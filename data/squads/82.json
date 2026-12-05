@@ -1,0 +1,173 @@
+{
+ "id": 82,
+ "name": "Getafe CF",
+ "venue": "Coliseum Alfonso Pérez",
+ "founded": 1946,
+ "clubColors": "Blue / White",
+ "area": "Spain",
+ "coach": "Pepe Bordalás",
+ "squad": [
+  {
+   "name": "David Soria",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-04-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jiří Letáček",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-01-09",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Dakonam Djené",
+   "position": "Defence",
+   "dateOfBirth": "1991-12-31",
+   "nationality": "Togo"
+  },
+  {
+   "name": "Johan Mojica",
+   "position": "Defence",
+   "dateOfBirth": "1992-08-21",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Femenía Far",
+   "position": "Defence",
+   "dateOfBirth": "1991-02-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Abdelkabir Abqar",
+   "position": "Defence",
+   "dateOfBirth": "1999-03-10",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Saba Sazonov",
+   "position": "Defence",
+   "dateOfBirth": "2002-02-01",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Zaid Romero",
+   "position": "Defence",
+   "dateOfBirth": "1999-12-15",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Andrés Garcia",
+   "position": "Defence",
+   "dateOfBirth": "2003-02-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Sebastián Boselli",
+   "position": "Defence",
+   "dateOfBirth": "2003-12-04",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Davinchi",
+   "position": "Defence",
+   "dateOfBirth": "2007-10-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Valou",
+   "position": "Defence",
+   "dateOfBirth": "2005-12-22",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Orel Mangala",
+   "position": "Midfield",
+   "dateOfBirth": "1998-03-18",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Nemanja Gudelj",
+   "position": "Midfield",
+   "dateOfBirth": "1991-11-16",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Yvan Neyou",
+   "position": "Midfield",
+   "dateOfBirth": "1997-01-03",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Francho Serrano",
+   "position": "Midfield",
+   "dateOfBirth": "2001-10-17",
+   "nationality": "Spain"
+  },
+  {
+   "name": "RamónTerrats Espacio",
+   "position": "Midfield",
+   "dateOfBirth": "2000-10-18",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mario Martin",
+   "position": "Midfield",
+   "dateOfBirth": "2004-03-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Juanmi",
+   "position": "Offence",
+   "dateOfBirth": "1993-05-20",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Borja Mayoral",
+   "position": "Offence",
+   "dateOfBirth": "1997-04-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Enes Ünal",
+   "position": "Offence",
+   "dateOfBirth": "1997-05-10",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Martin Satriano",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-20",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Ivan Azón",
+   "position": "Offence",
+   "dateOfBirth": "2002-12-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Chrisantus",
+   "position": "Offence",
+   "dateOfBirth": "2003-05-19",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Bafode Gassama",
+   "position": null,
+   "dateOfBirth": "2008-01-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mady",
+   "position": null,
+   "dateOfBirth": "2007-01-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ibra Danfakha",
+   "position": null,
+   "dateOfBirth": "2008-12-11",
+   "nationality": "Spain"
+  }
+ ]
+}

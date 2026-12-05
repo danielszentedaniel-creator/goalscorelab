@@ -1,0 +1,155 @@
+{
+ "id": 79,
+ "name": "CA Osasuna",
+ "venue": "Estadio El Sadar",
+ "founded": 1920,
+ "clubColors": "Red / Navy Blue",
+ "area": "Spain",
+ "coach": "Luis Ramis",
+ "squad": [
+  {
+   "name": "Sergio Herrera",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-06-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aitor Fernández",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-05-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Diego Rico",
+   "position": "Defence",
+   "dateOfBirth": "1993-02-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Valentin Rosier",
+   "position": "Defence",
+   "dateOfBirth": "1996-08-19",
+   "nationality": "France"
+  },
+  {
+   "name": "Catena",
+   "position": "Defence",
+   "dateOfBirth": "1994-10-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Flavien Boyomo",
+   "position": "Defence",
+   "dateOfBirth": "2001-10-07",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Jorge Herrando",
+   "position": "Defence",
+   "dateOfBirth": "2001-02-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Abel Bretones",
+   "position": "Defence",
+   "dateOfBirth": "2000-08-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Rockson Yeboah",
+   "position": "Defence",
+   "dateOfBirth": "2004-08-02",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Iñigo Arguibide",
+   "position": "Defence",
+   "dateOfBirth": "2005-04-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Lucas Torró",
+   "position": "Midfield",
+   "dateOfBirth": "1994-07-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Moi Gómez",
+   "position": "Midfield",
+   "dateOfBirth": "1994-06-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jon Moncayola",
+   "position": "Midfield",
+   "dateOfBirth": "1998-05-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aimar Oroz",
+   "position": "Midfield",
+   "dateOfBirth": "2001-11-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Iker Munoz",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Asier Osambela",
+   "position": "Midfield",
+   "dateOfBirth": "2004-02-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Romain Del Castillo",
+   "position": "Offence",
+   "dateOfBirth": "1996-03-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Ante Budimir",
+   "position": "Offence",
+   "dateOfBirth": "1991-07-22",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Kike Barja",
+   "position": "Offence",
+   "dateOfBirth": "1997-04-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Rubén García",
+   "position": "Offence",
+   "dateOfBirth": "1993-07-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Raúl",
+   "position": "Offence",
+   "dateOfBirth": "2000-11-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Raúl Moro",
+   "position": "Offence",
+   "dateOfBirth": "2002-12-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jonathan Dubasin",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mikel Bermejo",
+   "position": null,
+   "dateOfBirth": "2009-02-16",
+   "nationality": "Spain"
+  }
+ ]
+}

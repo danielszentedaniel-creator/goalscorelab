@@ -1,0 +1,203 @@
+{
+ "id": 81,
+ "name": "FC Barcelona",
+ "venue": "Camp Nou",
+ "founded": 1899,
+ "clubColors": "Red / Navy Blue / Orange",
+ "area": "Spain",
+ "coach": "Hansi Flick",
+ "squad": [
+  {
+   "name": "Wojciech Szczęsny",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-04-18",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Dominik Livaković",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-01-09",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Joan García",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-05-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "João Cancelo",
+   "position": "Defence",
+   "dateOfBirth": "1994-05-27",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Andreas Christensen",
+   "position": "Defence",
+   "dateOfBirth": "1996-04-10",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Jules Koundé",
+   "position": "Defence",
+   "dateOfBirth": "1998-11-12",
+   "nationality": "France"
+  },
+  {
+   "name": "Eric García",
+   "position": "Defence",
+   "dateOfBirth": "2001-01-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álex Balde",
+   "position": "Defence",
+   "dateOfBirth": "2003-10-18",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pau Cubarsí",
+   "position": "Defence",
+   "dateOfBirth": "2007-01-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Gerard Martín",
+   "position": "Defence",
+   "dateOfBirth": "2002-02-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Xavi Espart",
+   "position": "Defence",
+   "dateOfBirth": "2007-05-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Rodri",
+   "position": "Midfield",
+   "dateOfBirth": "1996-06-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Frenkie de Jong",
+   "position": "Midfield",
+   "dateOfBirth": "1997-05-12",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Dani Olmo",
+   "position": "Midfield",
+   "dateOfBirth": "1998-05-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pedri",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pablo Gavira",
+   "position": "Midfield",
+   "dateOfBirth": "2004-08-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Fermín López",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Marc Bernal",
+   "position": "Midfield",
+   "dateOfBirth": "2007-05-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Brian Fariñas",
+   "position": "Midfield",
+   "dateOfBirth": "2006-02-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Gabriel Jesus",
+   "position": "Offence",
+   "dateOfBirth": "1997-04-03",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Anthony Gordon",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-24",
+   "nationality": "England"
+  },
+  {
+   "name": "Raphinha",
+   "position": "Offence",
+   "dateOfBirth": "1996-12-14",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Karim Adeyemi",
+   "position": "Offence",
+   "dateOfBirth": "2002-01-18",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Roony Bardghji",
+   "position": "Offence",
+   "dateOfBirth": "2005-11-15",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Lamine Yamal",
+   "position": "Offence",
+   "dateOfBirth": "2007-07-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Hamza Abdelkarim",
+   "position": "Offence",
+   "dateOfBirth": "2008-01-01",
+   "nationality": "Egypt"
+  },
+  {
+   "name": "Jesse Bisiwu",
+   "position": "Offence",
+   "dateOfBirth": "2008-01-22",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Òscar Gistau",
+   "position": null,
+   "dateOfBirth": "2008-03-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ebrima Tunkara",
+   "position": null,
+   "dateOfBirth": "2010-03-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Orian Goren",
+   "position": null,
+   "dateOfBirth": "2009-03-15",
+   "nationality": "Israel"
+  },
+  {
+   "name": "Álex Campos",
+   "position": null,
+   "dateOfBirth": "2008-02-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Iker Rodríguez",
+   "position": null,
+   "dateOfBirth": "2008-02-22",
+   "nationality": "Spain"
+  }
+ ]
+}

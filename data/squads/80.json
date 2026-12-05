@@ -1,0 +1,155 @@
+{
+ "id": 80,
+ "name": "RCD Espanyol de Barcelona",
+ "venue": "RCDE Stadium",
+ "founded": 1900,
+ "clubColors": "Blue / White",
+ "area": "Spain",
+ "coach": "Manolo González",
+ "squad": [
+  {
+   "name": "Marko Dmitrović",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-01-24",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Ángel Fortuño Viñas",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-10-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Leandro Cabrera",
+   "position": "Defence",
+   "dateOfBirth": "1991-06-17",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Unai Núñez",
+   "position": "Defence",
+   "dateOfBirth": "1997-01-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Andoni Gorosabel",
+   "position": "Defence",
+   "dateOfBirth": "1996-08-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Vanja Drkušič",
+   "position": "Defence",
+   "dateOfBirth": "1999-10-30",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Clemens Riedel",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Quilindschy Hartman",
+   "position": "Defence",
+   "dateOfBirth": "2001-11-14",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Roger Hinojo",
+   "position": "Defence",
+   "dateOfBirth": "2005-02-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Edu Expósito",
+   "position": "Midfield",
+   "dateOfBirth": "1996-08-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pol Lozano",
+   "position": "Midfield",
+   "dateOfBirth": "1999-10-06",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Urko González",
+   "position": "Midfield",
+   "dateOfBirth": "2001-03-20",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Moscardo",
+   "position": "Midfield",
+   "dateOfBirth": "2005-09-28",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Álex Calatrava",
+   "position": "Midfield",
+   "dateOfBirth": "2000-06-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pere Milla",
+   "position": "Offence",
+   "dateOfBirth": "1992-09-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Kike García",
+   "position": "Offence",
+   "dateOfBirth": "1989-11-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Javi Puado",
+   "position": "Offence",
+   "dateOfBirth": "1998-05-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Tyrhys Dolan",
+   "position": "Offence",
+   "dateOfBirth": "2001-12-28",
+   "nationality": "England"
+  },
+  {
+   "name": "Jofre Carreras Pagès",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-17",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Roberto Fernández",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Marcos Fernández",
+   "position": "Offence",
+   "dateOfBirth": "2003-05-17",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Makar Kotovshchikov",
+   "position": null,
+   "dateOfBirth": "2008-06-10",
+   "nationality": "Russia"
+  },
+  {
+   "name": "Muñeco",
+   "position": null,
+   "dateOfBirth": "2007-05-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Víctor Mullerat",
+   "position": null,
+   "dateOfBirth": "2007-10-29",
+   "nationality": "Spain"
+  }
+ ]
+}

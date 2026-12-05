@@ -9275,11 +9275,11 @@
   },
   "id": 564772,
   "utcDate": "2026-12-05T13:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T01:32:00Z",
+  "lastUpdated": "2026-12-05T13:45:47Z",
   "homeTeam": {
    "id": 5335,
    "name": "Real Racing Club de Santander",
@@ -9295,11 +9295,11 @@
    "crest": "https://crests.football-data.org/560.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
     "home": null,
@@ -9375,7 +9375,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 206211,
+    "name": "Jesús Gil Manzano",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {
