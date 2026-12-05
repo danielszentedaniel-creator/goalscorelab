@@ -1,0 +1,191 @@
+{
+ "id": 64,
+ "name": "Liverpool FC",
+ "venue": "Anfield",
+ "founded": 1892,
+ "clubColors": "Red / White",
+ "area": "England",
+ "coach": "Andoni Iraola",
+ "squad": [
+  {
+   "name": "Alisson Becker",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-10-02",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Freddie Woodman",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-03-04",
+   "nationality": "England"
+  },
+  {
+   "name": "Giorgi Mamardashvili",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-09-29",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Vítězslav Jaroš",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-07-23",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Harvey Davies",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-09-03",
+   "nationality": "England"
+  },
+  {
+   "name": "Kostas Tsimikas",
+   "position": "Defence",
+   "dateOfBirth": "1996-05-12",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Joe Gomez",
+   "position": "Defence",
+   "dateOfBirth": "1997-05-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Virgil van Dijk",
+   "position": "Defence",
+   "dateOfBirth": "1991-07-08",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Ronald Araújo",
+   "position": "Defence",
+   "dateOfBirth": "1999-03-07",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Jeremie Frimpong",
+   "position": "Defence",
+   "dateOfBirth": "2000-12-10",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Milos Kerkez",
+   "position": "Defence",
+   "dateOfBirth": "2003-11-07",
+   "nationality": "Hungary"
+  },
+  {
+   "name": "Conor Bradley",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-09",
+   "nationality": "Northern Ireland"
+  },
+  {
+   "name": "Giovanni Leoni",
+   "position": "Defence",
+   "dateOfBirth": "2006-12-21",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Jeremy Jacquet",
+   "position": "Defence",
+   "dateOfBirth": "2005-07-13",
+   "nationality": "France"
+  },
+  {
+   "name": "Wataru Endō",
+   "position": "Midfield",
+   "dateOfBirth": "1993-02-09",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Dominik Szoboszlai",
+   "position": "Midfield",
+   "dateOfBirth": "2000-10-25",
+   "nationality": "Hungary"
+  },
+  {
+   "name": "Florian Wirtz",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Alexis Mac Allister",
+   "position": "Midfield",
+   "dateOfBirth": "1998-12-24",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Ryan Gravenberch",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-16",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "James McConnell",
+   "position": "Midfield",
+   "dateOfBirth": "2004-09-13",
+   "nationality": "England"
+  },
+  {
+   "name": "Trey Nyoni",
+   "position": "Midfield",
+   "dateOfBirth": "2007-06-30",
+   "nationality": "England"
+  },
+  {
+   "name": "Federico Chiesa",
+   "position": "Offence",
+   "dateOfBirth": "1997-10-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Alexander Isak",
+   "position": "Offence",
+   "dateOfBirth": "1999-09-21",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Cody Gakpo",
+   "position": "Offence",
+   "dateOfBirth": "1999-05-07",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Hugo Ekitike",
+   "position": "Offence",
+   "dateOfBirth": "2002-06-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Bradley Barcola",
+   "position": "Offence",
+   "dateOfBirth": "2002-09-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Lewis Koumas",
+   "position": "Offence",
+   "dateOfBirth": "2005-09-19",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Víctor Muñoz",
+   "position": "Offence",
+   "dateOfBirth": "2003-07-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Rio Ngumoha",
+   "position": "Offence",
+   "dateOfBirth": "2008-08-29",
+   "nationality": "England"
+  },
+  {
+   "name": "Joshua Sonni-Lambie",
+   "position": null,
+   "dateOfBirth": "2007-11-16",
+   "nationality": "England"
+  }
+ ]
+}

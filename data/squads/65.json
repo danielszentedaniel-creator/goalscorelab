@@ -1,0 +1,155 @@
+{
+ "id": 65,
+ "name": "Manchester City FC",
+ "venue": "Etihad Stadium",
+ "founded": 1880,
+ "clubColors": "Sky Blue / White",
+ "area": "England",
+ "coach": "Enzo Maresca",
+ "squad": [
+  {
+   "name": "Géronimo Rulli",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-05-20",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Gianluigi Donnarumma",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-02-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Marcus Bettinelli",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-05-24",
+   "nationality": "England"
+  },
+  {
+   "name": "Rayan Aït Nouri",
+   "position": "Defence",
+   "dateOfBirth": "2001-06-06",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Rúben Dias",
+   "position": "Defence",
+   "dateOfBirth": "1997-05-14",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Matheus Nunes",
+   "position": "Defence",
+   "dateOfBirth": "1998-08-27",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Marc Guéhi",
+   "position": "Defence",
+   "dateOfBirth": "2000-07-13",
+   "nationality": "England"
+  },
+  {
+   "name": "Joško Gvardiol",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-23",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Rico Lewis",
+   "position": "Defence",
+   "dateOfBirth": "2004-11-21",
+   "nationality": "England"
+  },
+  {
+   "name": "Nico O'Reilly",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-21",
+   "nationality": "England"
+  },
+  {
+   "name": "Abdukodir Khusanov",
+   "position": "Defence",
+   "dateOfBirth": "2004-02-29",
+   "nationality": "Uzbekistan"
+  },
+  {
+   "name": "Vitor Reis",
+   "position": "Defence",
+   "dateOfBirth": "2006-01-12",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Mateo Kovačić",
+   "position": "Midfield",
+   "dateOfBirth": "1994-05-06",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Phil Foden",
+   "position": "Midfield",
+   "dateOfBirth": "2000-05-28",
+   "nationality": "England"
+  },
+  {
+   "name": "Enzo Fernández",
+   "position": "Midfield",
+   "dateOfBirth": "2001-01-17",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Elliot Anderson",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-06",
+   "nationality": "England"
+  },
+  {
+   "name": "Rayan Cherki",
+   "position": "Midfield",
+   "dateOfBirth": "2003-08-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Ayyoub Bouaddi",
+   "position": "Midfield",
+   "dateOfBirth": "2007-10-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Antoine Semenyo",
+   "position": "Offence",
+   "dateOfBirth": "2000-01-07",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Erling Haaland",
+   "position": "Offence",
+   "dateOfBirth": "2000-07-21",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Iliman Ndiaye",
+   "position": "Offence",
+   "dateOfBirth": "2000-03-06",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Jeremy Doku",
+   "position": "Offence",
+   "dateOfBirth": "2002-05-27",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Allan",
+   "position": "Offence",
+   "dateOfBirth": "2004-04-19",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Ryan McAidoo",
+   "position": "Offence",
+   "dateOfBirth": "2008-06-24",
+   "nationality": "England"
+  }
+ ]
+}

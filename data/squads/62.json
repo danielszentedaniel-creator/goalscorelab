@@ -1,0 +1,143 @@
+{
+ "id": 62,
+ "name": "Everton FC",
+ "venue": "Goodison Park",
+ "founded": 1878,
+ "clubColors": "Blue / White",
+ "area": "England",
+ "coach": "David Moyes",
+ "squad": [
+  {
+   "name": "Jordan Pickford",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-03-07",
+   "nationality": "England"
+  },
+  {
+   "name": "Thomas King",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-03-09",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Mark Travers",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-05-18",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "James Tarkowski",
+   "position": "Defence",
+   "dateOfBirth": "1992-11-19",
+   "nationality": "England"
+  },
+  {
+   "name": "Ainsley Maitland-Niles",
+   "position": "Defence",
+   "dateOfBirth": "1997-08-29",
+   "nationality": "England"
+  },
+  {
+   "name": "Michael Keane",
+   "position": "Defence",
+   "dateOfBirth": "1993-01-11",
+   "nationality": "England"
+  },
+  {
+   "name": "Vitalii Mykolenko",
+   "position": "Defence",
+   "dateOfBirth": "1999-05-29",
+   "nationality": "Ukraine"
+  },
+  {
+   "name": "Jarrad Branthwaite",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-27",
+   "nationality": "England"
+  },
+  {
+   "name": "Jake O'Brien",
+   "position": "Defence",
+   "dateOfBirth": "2001-05-15",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Christian Nørgaard",
+   "position": "Midfield",
+   "dateOfBirth": "1994-03-10",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "James Garner",
+   "position": "Midfield",
+   "dateOfBirth": "2001-03-13",
+   "nationality": "England"
+  },
+  {
+   "name": "Hayden Hackney",
+   "position": "Midfield",
+   "dateOfBirth": "2002-06-26",
+   "nationality": "England"
+  },
+  {
+   "name": "Kiernan Dewsbury Hall",
+   "position": "Midfield",
+   "dateOfBirth": "1998-09-06",
+   "nationality": "England"
+  },
+  {
+   "name": "Carlos Alcaraz",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-30",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Merlin Röhl",
+   "position": "Midfield",
+   "dateOfBirth": "2002-07-05",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Harrison Armstrong",
+   "position": "Midfield",
+   "dateOfBirth": "2007-01-19",
+   "nationality": "England"
+  },
+  {
+   "name": "Jack Grealish",
+   "position": "Offence",
+   "dateOfBirth": "1995-09-10",
+   "nationality": "England"
+  },
+  {
+   "name": "Brennan Johnson",
+   "position": "Offence",
+   "dateOfBirth": "2001-05-23",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Thierno Barry",
+   "position": "Offence",
+   "dateOfBirth": "2000-01-12",
+   "nationality": "France"
+  },
+  {
+   "name": "Tyler Dibling",
+   "position": "Offence",
+   "dateOfBirth": "2006-02-17",
+   "nationality": "England"
+  },
+  {
+   "name": "Briaden Graham",
+   "position": "Offence",
+   "dateOfBirth": "2007-11-07",
+   "nationality": "Northern Ireland"
+  },
+  {
+   "name": "Tyrique George",
+   "position": "Offence",
+   "dateOfBirth": "2006-02-04",
+   "nationality": "England"
+  }
+ ]
+}
