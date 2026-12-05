@@ -1,0 +1,167 @@
+{
+ "id": 100,
+ "name": "AS Roma",
+ "venue": "Stadio Olimpico",
+ "founded": 1927,
+ "clubColors": "Maroon / Orange / White",
+ "area": "Italy",
+ "coach": "Gian Piero Gasperini",
+ "squad": [
+  {
+   "name": "Pierluigi Gollini",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-03-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Mile Svilar",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-08-27",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Devis Vásquez",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-05-12",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Giorgio De Marzi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2007-04-18",
+   "nationality": "USA"
+  },
+  {
+   "name": "Evan N'Dicka",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-20",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Gianluca Mancini",
+   "position": "Defence",
+   "dateOfBirth": "1996-04-17",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Mario Hermoso",
+   "position": "Defence",
+   "dateOfBirth": "1995-06-18",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nahuel Molina",
+   "position": "Defence",
+   "dateOfBirth": "1998-04-06",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Leonardo Balerdi",
+   "position": "Defence",
+   "dateOfBirth": "1999-01-26",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Anass Salah-Eddine",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-18",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Devyne Rensch",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-18",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Konstantinos Koulierakis",
+   "position": "Defence",
+   "dateOfBirth": "2003-11-28",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Wesley",
+   "position": "Defence",
+   "dateOfBirth": "2003-09-06",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Daniele Ghilardi",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-06",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Emanuele Lulli",
+   "position": "Defence",
+   "dateOfBirth": "2007-08-17",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lorenzo Pellegrini",
+   "position": "Midfield",
+   "dateOfBirth": "1996-06-19",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Bryan Cristante",
+   "position": "Midfield",
+   "dateOfBirth": "1995-03-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Marten de Roon",
+   "position": "Midfield",
+   "dateOfBirth": "1991-03-29",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Manu Koné",
+   "position": "Midfield",
+   "dateOfBirth": "2001-05-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Niccolo Pisilli",
+   "position": "Midfield",
+   "dateOfBirth": "2004-09-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Rodrigo Mora",
+   "position": "Midfield",
+   "dateOfBirth": "2007-05-05",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Paulo Dybala",
+   "position": "Offence",
+   "dateOfBirth": "1993-11-15",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Donyell Malen",
+   "position": "Offence",
+   "dateOfBirth": "1999-01-19",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Santiago Castro",
+   "position": "Offence",
+   "dateOfBirth": "2004-09-18",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Matias Soule",
+   "position": "Offence",
+   "dateOfBirth": "2003-04-15",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Alessandro Di Nunzio",
+   "position": null,
+   "dateOfBirth": "2007-04-21",
+   "nationality": "Italy"
+  }
+ ]
+}

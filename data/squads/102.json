@@ -1,0 +1,161 @@
+{
+ "id": 102,
+ "name": "Atalanta BC",
+ "venue": "Stadio Atleti Azzurri d'Italia",
+ "founded": 1904,
+ "clubColors": "Black / Blue",
+ "area": "Italy",
+ "coach": "Maurizio Sarri",
+ "squad": [
+  {
+   "name": "Marco Sportiello",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-05-10",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Marco Carnesecchi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-07-01",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Thomas Pompei",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-04-07",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Mattia Sonzogni",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2009-07-30",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Sead Kolašinac",
+   "position": "Defence",
+   "dateOfBirth": "1993-06-20",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Thomas Kristensen",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-17",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Giorgio Scalvini",
+   "position": "Defence",
+   "dateOfBirth": "2003-12-11",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Isak Hien",
+   "position": "Defence",
+   "dateOfBirth": "1999-01-13",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Odilon Kossounou",
+   "position": "Defence",
+   "dateOfBirth": "2001-01-04",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Éderson",
+   "position": "Midfield",
+   "dateOfBirth": "1989-03-13",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Franck Kessié",
+   "position": "Midfield",
+   "dateOfBirth": "1996-12-19",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Raoul Bellanova",
+   "position": "Midfield",
+   "dateOfBirth": "2000-05-17",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Mario Pašalić",
+   "position": "Midfield",
+   "dateOfBirth": "1995-02-09",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Davide Zappacosta",
+   "position": "Midfield",
+   "dateOfBirth": "1992-06-11",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Eljif Elmas",
+   "position": "Midfield",
+   "dateOfBirth": "1999-09-24",
+   "nationality": "North Macedonia"
+  },
+  {
+   "name": "Gianluca Gaetano",
+   "position": "Midfield",
+   "dateOfBirth": "2000-05-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Charles De Ketelaere",
+   "position": "Midfield",
+   "dateOfBirth": "2001-03-10",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Lazar Samardzic",
+   "position": "Midfield",
+   "dateOfBirth": "2002-02-24",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Lorenzo Bernasconi",
+   "position": "Midfield",
+   "dateOfBirth": "2003-11-16",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nicola Zalewski",
+   "position": "Midfield",
+   "dateOfBirth": "2002-01-23",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Gianluca Scamacca",
+   "position": "Offence",
+   "dateOfBirth": "1999-01-01",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Giacomo Raspadori",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nikola Krstović",
+   "position": "Offence",
+   "dateOfBirth": "2000-04-05",
+   "nationality": "Montenegro"
+  },
+  {
+   "name": "Kamal Deen Sulemana",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-15",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Jonathan Rowe",
+   "position": "Offence",
+   "dateOfBirth": "2003-04-30",
+   "nationality": "England"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": 613,
+ "name": "Fenerbahçe SK",
+ "venue": "Ülker Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi",
+ "founded": 1907,
+ "clubColors": "Yellow / Blue",
+ "area": "Turkey",
+ "coach": "İsmail Kartal",
+ "squad": [
+  {
+   "name": "Ederson",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-08-17",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Mert Günok",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1989-03-01",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Tarık Çetin",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-01-08",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Rodrigo Becão",
+   "position": "Defence",
+   "dateOfBirth": "1996-01-19",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Milan Škriniar",
+   "position": "Defence",
+   "dateOfBirth": "1995-02-11",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Nathan Aké",
+   "position": "Defence",
+   "dateOfBirth": "1995-02-18",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Çağlar Söyüncü",
+   "position": "Defence",
+   "dateOfBirth": "1996-05-23",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Mert Müldür",
+   "position": "Defence",
+   "dateOfBirth": "1999-04-03",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Nélson Semedo",
+   "position": "Defence",
+   "dateOfBirth": "1993-11-16",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Levent Mercan",
+   "position": "Defence",
+   "dateOfBirth": "2000-12-10",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Jayden Oosterwolde",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-26",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Archie Brown",
+   "position": "Defence",
+   "dateOfBirth": "2002-05-28",
+   "nationality": "England"
+  },
+  {
+   "name": "Yigit Efe Demir",
+   "position": "Defence",
+   "dateOfBirth": "2004-08-02",
+   "nationality": "Turkiye"
+  },
+  {
+   "name": "Kojo Peprah Oppong",
+   "position": "Defence",
+   "dateOfBirth": "2004-06-04",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Ognjen Mimović",
+   "position": "Defence",
+   "dateOfBirth": "2004-08-17",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Marco Asensio",
+   "position": "Midfield",
+   "dateOfBirth": "1996-01-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mattéo Guendouzi",
+   "position": "Midfield",
+   "dateOfBirth": "1999-04-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Talisca",
+   "position": "Midfield",
+   "dateOfBirth": "1994-02-01",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "N'Golo Kanté",
+   "position": "Midfield",
+   "dateOfBirth": "1991-03-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Mert Hakan Yandaş",
+   "position": "Midfield",
+   "dateOfBirth": "1994-08-19",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "İsmail Yüksek",
+   "position": "Midfield",
+   "dateOfBirth": "1999-01-26",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Bartuğ Elmaz",
+   "position": "Midfield",
+   "dateOfBirth": "2003-02-19",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "İrfan Kahveci",
+   "position": "Midfield",
+   "dateOfBirth": "1995-07-15",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Romelu Lukaku",
+   "position": "Offence",
+   "dateOfBirth": "1993-05-13",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Vedat Muriqi",
+   "position": "Offence",
+   "dateOfBirth": "1994-04-24",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Mason Greenwood",
+   "position": "Offence",
+   "dateOfBirth": "2001-10-01",
+   "nationality": "England"
+  },
+  {
+   "name": "Muhammed Kerem Aktürkoğlu",
+   "position": "Offence",
+   "dateOfBirth": "1998-10-21",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Oguz Aydin",
+   "position": "Offence",
+   "dateOfBirth": "2000-10-27",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Dorgeles Nene",
+   "position": "Offence",
+   "dateOfBirth": "2002-12-23",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Adem Yeşilyurt",
+   "position": "Offence",
+   "dateOfBirth": "2007-01-13",
+   "nationality": "Türkiye"
+  },
+  {
+   "name": "Amara Diouf",
+   "position": "Offence",
+   "dateOfBirth": "2008-06-07",
+   "nationality": "Senegal"
+  }
+ ]
+}

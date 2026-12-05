@@ -6638,7 +6638,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:12:59Z",
+  "lastUpdated": "2026-12-05T16:22:35Z",
   "homeTeam": {
    "id": 28,
    "name": "1. FC Union Berlin",
@@ -6704,7 +6704,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:12:59Z",
+  "lastUpdated": "2026-12-05T16:22:35Z",
   "homeTeam": {
    "id": 3,
    "name": "Bayer 04 Leverkusen",
@@ -6720,10 +6720,10 @@
    "crest": "https://crests.football-data.org/18.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "halfTime": {
@@ -6770,7 +6770,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:13:31Z",
+  "lastUpdated": "2026-12-05T16:23:07Z",
   "homeTeam": {
    "id": 721,
    "name": "RB Leipzig",
@@ -6786,11 +6786,11 @@
    "crest": "https://crests.football-data.org/15.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 1
+    "away": 3
    },
    "halfTime": {
     "home": 1,
@@ -6836,7 +6836,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:12:59Z",
+  "lastUpdated": "2026-12-05T16:23:06Z",
   "homeTeam": {
    "id": 17,
    "name": "SC Freiburg",
@@ -6902,7 +6902,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:13:31Z",
+  "lastUpdated": "2026-12-05T16:23:07Z",
   "homeTeam": {
    "id": 16,
    "name": "FC Augsburg",
