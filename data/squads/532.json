@@ -1,0 +1,155 @@
+{
+ "id": 532,
+ "name": "Angers SCO",
+ "venue": "Stade Raymond Kopa",
+ "founded": 1919,
+ "clubColors": "Black / White / Gold",
+ "area": "France",
+ "coach": "Stéphane Gilli",
+ "squad": [
+  {
+   "name": "Anthony Lopes",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-10-01",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Melvin Zinga",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-03-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Oumar Pona",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-06-21",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Carlens Arcus",
+   "position": "Defence",
+   "dateOfBirth": "1996-06-28",
+   "nationality": "Haiti"
+  },
+  {
+   "name": "Jordan Lefort",
+   "position": "Defence",
+   "dateOfBirth": "1993-08-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Ousman Camara",
+   "position": "Defence",
+   "dateOfBirth": "2003-03-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Emmanuel Biumla",
+   "position": "Defence",
+   "dateOfBirth": "2005-05-08",
+   "nationality": "France"
+  },
+  {
+   "name": "Lilian Rao-Lisoa",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Joseph Kalulu",
+   "position": "Defence",
+   "dateOfBirth": "2004-11-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Marius Louãr",
+   "position": "Defence",
+   "dateOfBirth": "2007-03-11",
+   "nationality": "France"
+  },
+  {
+   "name": "Haris Belkebla",
+   "position": "Midfield",
+   "dateOfBirth": "1994-01-28",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Branco van den Boomen",
+   "position": "Midfield",
+   "dateOfBirth": "1995-07-21",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Louis Mouton",
+   "position": "Midfield",
+   "dateOfBirth": "2002-06-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Yassin Belkhdim",
+   "position": "Midfield",
+   "dateOfBirth": "2002-02-14",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Bané Diatta",
+   "position": "Midfield",
+   "dateOfBirth": "2008-06-27",
+   "nationality": "France"
+  },
+  {
+   "name": "Jim Allevinah",
+   "position": "Offence",
+   "dateOfBirth": "1995-02-27",
+   "nationality": "Gabon"
+  },
+  {
+   "name": "Amine El Ouazzani",
+   "position": "Offence",
+   "dateOfBirth": "2001-07-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Mamadou Usman Simbakoli",
+   "position": "Offence",
+   "dateOfBirth": "2001-04-19",
+   "nationality": "Central African Republic"
+  },
+  {
+   "name": "Amine Sbaï",
+   "position": "Offence",
+   "dateOfBirth": "2000-11-05",
+   "nationality": "France"
+  },
+  {
+   "name": "Anthony Bermont",
+   "position": "Offence",
+   "dateOfBirth": "2005-02-10",
+   "nationality": "France"
+  },
+  {
+   "name": "Prosper Peter",
+   "position": "Offence",
+   "dateOfBirth": "2007-08-09",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Harouna Djibirin",
+   "position": "Offence",
+   "dateOfBirth": "2006-11-05",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Mamadou Diallo",
+   "position": null,
+   "dateOfBirth": "2010-04-05",
+   "nationality": "France"
+  },
+  {
+   "name": "Ianis Sacko",
+   "position": null,
+   "dateOfBirth": "2009-07-30",
+   "nationality": "Mali"
+  }
+ ]
+}

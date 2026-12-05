@@ -1,0 +1,191 @@
+{
+ "id": 28,
+ "name": "1. FC Union Berlin",
+ "venue": "Stadion An der Alten Försterei",
+ "founded": 1906,
+ "clubColors": "Red / White",
+ "area": "Germany",
+ "coach": "Mauro Lustrinelli",
+ "squad": [
+  {
+   "name": "Frederik Rønnow",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-08-04",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Carl Klaus",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-01-16",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Matheo Raab",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-12-18",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Marvin Friedrich",
+   "position": "Defence",
+   "dateOfBirth": "1995-12-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Christopher Trimmel",
+   "position": "Defence",
+   "dateOfBirth": "1987-02-24",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Ohis Uduokhai",
+   "position": "Defence",
+   "dateOfBirth": "1997-09-09",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Josip Juranović",
+   "position": "Defence",
+   "dateOfBirth": "1995-08-16",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Derrick Köhn",
+   "position": "Defence",
+   "dateOfBirth": "1999-02-04",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Leopold Querfeld",
+   "position": "Defence",
+   "dateOfBirth": "2003-12-20",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Tom Rothe",
+   "position": "Defence",
+   "dateOfBirth": "2004-10-29",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Zeno Van Den Bosch",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-06",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Stanley N'Soki",
+   "position": "Defence",
+   "dateOfBirth": "1999-04-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Andrik Markgraf",
+   "position": "Defence",
+   "dateOfBirth": "2006-09-07",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Rani Khedira",
+   "position": "Midfield",
+   "dateOfBirth": "1994-01-27",
+   "nationality": "Tunisia"
+  },
+  {
+   "name": "Janik Haberer",
+   "position": "Midfield",
+   "dateOfBirth": "1994-04-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Robert Skov",
+   "position": "Midfield",
+   "dateOfBirth": "1996-05-20",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Michel Aebischer",
+   "position": "Midfield",
+   "dateOfBirth": "1997-01-06",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Kastriot Imeri",
+   "position": "Midfield",
+   "dateOfBirth": "2000-06-27",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "András Schafer",
+   "position": "Midfield",
+   "dateOfBirth": "1999-04-13",
+   "nationality": "Hungary"
+  },
+  {
+   "name": "Jeong Wooyeong",
+   "position": "Midfield",
+   "dateOfBirth": "1999-09-20",
+   "nationality": "South Korea"
+  },
+  {
+   "name": "Aljoscha Kemlein",
+   "position": "Midfield",
+   "dateOfBirth": "2004-08-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Emmanuel Latte Lath",
+   "position": "Offence",
+   "dateOfBirth": "1999-01-01",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Tim Skarke",
+   "position": "Offence",
+   "dateOfBirth": "1996-09-07",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Oliver Burke",
+   "position": "Offence",
+   "dateOfBirth": "1997-04-07",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Andrej Ilic",
+   "position": "Offence",
+   "dateOfBirth": "2000-04-03",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Marin Ljubicic",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-28",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Livan Burcu",
+   "position": "Offence",
+   "dateOfBirth": "2004-09-28",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Julien Friedrich",
+   "position": "Offence",
+   "dateOfBirth": "2006-11-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Linus Güther",
+   "position": "Offence",
+   "dateOfBirth": "2010-04-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mekhi Gray",
+   "position": "Offence",
+   "dateOfBirth": "2007-02-19",
+   "nationality": "Jamaica"
+  }
+ ]
+}

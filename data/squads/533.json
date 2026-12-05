@@ -1,0 +1,173 @@
+{
+ "id": 533,
+ "name": "Le Havre AC",
+ "venue": "Stade Océane",
+ "founded": 1872,
+ "clubColors": "Sky Blue / Navy Blue",
+ "area": "France",
+ "coach": "Didier Digard",
+ "squad": [
+  {
+   "name": "Gauthier Gallon",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-04-23",
+   "nationality": "France"
+  },
+  {
+   "name": "Lionel Mpasi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-08-01",
+   "nationality": "Congo DR"
+  },
+  {
+   "name": "Paul Argney",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-05-23",
+   "nationality": "France"
+  },
+  {
+   "name": "Ahmed Touba",
+   "position": "Defence",
+   "dateOfBirth": "1999-03-13",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Vincent Sasso",
+   "position": "Defence",
+   "dateOfBirth": "1991-02-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Ayumu Seko",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-07",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Timothee Pembele",
+   "position": "Defence",
+   "dateOfBirth": "2002-09-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Elias Jelert Kristensen",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-12",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Stephan Zagadou",
+   "position": "Defence",
+   "dateOfBirth": "2008-10-24",
+   "nationality": "France"
+  },
+  {
+   "name": "Enzo Koffi",
+   "position": "Defence",
+   "dateOfBirth": "2006-03-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Kaito Mizuta",
+   "position": "Midfield",
+   "dateOfBirth": "2000-04-08",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Amir Richardson",
+   "position": "Midfield",
+   "dateOfBirth": "2002-01-24",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Rassoul N'Diaye",
+   "position": "Midfield",
+   "dateOfBirth": "2001-12-11",
+   "nationality": "France"
+  },
+  {
+   "name": "Junior Mwanga",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-11",
+   "nationality": "France"
+  },
+  {
+   "name": "Simon Ebonog",
+   "position": "Midfield",
+   "dateOfBirth": "2004-08-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Ismail Bouneb",
+   "position": "Midfield",
+   "dateOfBirth": "2006-06-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Daren Mosengo",
+   "position": "Midfield",
+   "dateOfBirth": "2006-08-11",
+   "nationality": "France"
+  },
+  {
+   "name": "Guy Zohouri",
+   "position": "Midfield",
+   "dateOfBirth": "2007-02-01",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Josh Maja",
+   "position": "Offence",
+   "dateOfBirth": "1998-12-27",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Mbwana Samatta",
+   "position": "Offence",
+   "dateOfBirth": "1992-12-13",
+   "nationality": "Tanzania"
+  },
+  {
+   "name": "Felix Mambimbi",
+   "position": "Offence",
+   "dateOfBirth": "2001-01-18",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Andy Logbo",
+   "position": "Offence",
+   "dateOfBirth": "2004-05-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Joan Tincres",
+   "position": "Offence",
+   "dateOfBirth": "2006-06-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Sota Nakamura",
+   "position": "Offence",
+   "dateOfBirth": "2002-10-15",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Rayan Fofana",
+   "position": "Offence",
+   "dateOfBirth": "2006-02-12",
+   "nationality": "France"
+  },
+  {
+   "name": "Bocar Wade",
+   "position": null,
+   "dateOfBirth": "2008-05-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Hakim Dongopandji",
+   "position": null,
+   "dateOfBirth": "2007-02-21",
+   "nationality": "France"
+  }
+ ]
+}
