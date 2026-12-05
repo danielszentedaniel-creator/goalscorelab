@@ -6634,11 +6634,11 @@
   },
   "id": 565875,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "TIMED",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:28Z",
+  "lastUpdated": "2026-12-05T23:25:01Z",
   "homeTeam": {
    "id": 28,
    "name": "1. FC Union Berlin",
@@ -6654,15 +6654,15 @@
    "crest": "https://crests.football-data.org/7.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -6700,11 +6700,11 @@
   },
   "id": 565877,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "TIMED",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:28Z",
+  "lastUpdated": "2026-12-05T23:25:01Z",
   "homeTeam": {
    "id": 3,
    "name": "Bayer 04 Leverkusen",
@@ -6720,15 +6720,15 @@
    "crest": "https://crests.football-data.org/18.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
@@ -6766,11 +6766,11 @@
   },
   "id": 565879,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "TIMED",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:28Z",
+  "lastUpdated": "2026-12-05T23:25:01Z",
   "homeTeam": {
    "id": 721,
    "name": "RB Leipzig",
@@ -6786,15 +6786,15 @@
    "crest": "https://crests.football-data.org/15.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 3
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -6832,11 +6832,11 @@
   },
   "id": 565881,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "TIMED",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:28Z",
+  "lastUpdated": "2026-12-05T23:25:01Z",
   "homeTeam": {
    "id": 17,
    "name": "SC Freiburg",
@@ -6852,15 +6852,15 @@
    "crest": "https://crests.football-data.org/2.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -6898,11 +6898,11 @@
   },
   "id": 565883,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "TIMED",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:28Z",
+  "lastUpdated": "2026-12-05T23:25:01Z",
   "homeTeam": {
    "id": 16,
    "name": "FC Augsburg",
@@ -6918,15 +6918,15 @@
    "crest": "https://crests.football-data.org/1.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -6964,11 +6964,11 @@
   },
   "id": 565878,
   "utcDate": "2026-12-05T17:30:00Z",
-  "status": "TIMED",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:28Z",
+  "lastUpdated": "2026-12-05T23:25:01Z",
   "homeTeam": {
    "id": 19,
    "name": "Eintracht Frankfurt",
@@ -6984,15 +6984,15 @@
    "crest": "https://crests.football-data.org/12.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {

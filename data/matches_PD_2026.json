@@ -9279,7 +9279,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T15:00:27Z",
+  "lastUpdated": "2026-12-05T23:25:09Z",
   "homeTeam": {
    "id": 5335,
    "name": "Real Racing Club de Santander",
@@ -9345,7 +9345,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T17:19:07Z",
+  "lastUpdated": "2026-12-05T23:25:09Z",
   "homeTeam": {
    "id": 87,
    "name": "Rayo Vallecano de Madrid",
@@ -9411,7 +9411,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T19:28:11Z",
+  "lastUpdated": "2026-12-05T23:25:09Z",
   "homeTeam": {
    "id": 94,
    "name": "Villarreal CF",
@@ -9477,7 +9477,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T22:07:07Z",
+  "lastUpdated": "2026-12-05T23:25:09Z",
   "homeTeam": {
    "id": 81,
    "name": "FC Barcelona",
@@ -11078,85 +11078,26 @@
    "currentMatchday": 23,
    "winner": null
   },
-  "id": 564798,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
+  "id": 564807,
+  "utcDate": "2027-01-02T13:00:00Z",
+  "status": "TIMED",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
+  "lastUpdated": "2026-12-05T23:25:09Z",
   "homeTeam": {
-   "id": 86,
-   "name": "Real Madrid CF",
-   "shortName": "Real Madrid",
-   "tla": "RMA",
-   "crest": "https://crests.football-data.org/86.png"
+   "id": 87,
+   "name": "Rayo Vallecano de Madrid",
+   "shortName": "Rayo Vallecano",
+   "tla": "RAY",
+   "crest": "https://crests.football-data.org/87.png"
   },
   "awayTeam": {
-   "id": 82,
-   "name": "Getafe CF",
-   "shortName": "Getafe",
-   "tla": "GET",
-   "crest": "https://crests.football-data.org/82.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2224,
-   "name": "Spain",
-   "code": "ESP",
-   "flag": "https://crests.football-data.org/760.svg"
-  },
-  "competition": {
-   "id": 2014,
-   "name": "Primera Division",
-   "code": "PD",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/laliga.png"
-  },
-  "season": {
-   "id": 2518,
-   "startDate": "2026-08-16",
-   "endDate": "2027-05-30",
-   "currentMatchday": 23,
-   "winner": null
-  },
-  "id": 564799,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 18,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
-  "homeTeam": {
-   "id": 92,
-   "name": "Real Sociedad de Fútbol",
-   "shortName": "Real Sociedad",
-   "tla": "RSO",
-   "crest": "https://crests.football-data.org/92.png"
-  },
-  "awayTeam": {
-   "id": 79,
-   "name": "CA Osasuna",
-   "shortName": "Osasuna",
-   "tla": "OSA",
-   "crest": "https://crests.football-data.org/79.png"
+   "id": 78,
+   "name": "Club Atlético de Madrid",
+   "shortName": "Atleti",
+   "tla": "ATL",
+   "crest": "https://crests.football-data.org/78.png"
   },
   "score": {
    "winner": null,
@@ -11197,12 +11138,12 @@
    "winner": null
   },
   "id": 564800,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-01-02T15:15:00Z",
+  "status": "TIMED",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
+  "lastUpdated": "2026-12-05T23:25:09Z",
   "homeTeam": {
    "id": 88,
    "name": "Levante UD",
@@ -11255,203 +11196,26 @@
    "currentMatchday": 23,
    "winner": null
   },
-  "id": 564801,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
+  "id": 564799,
+  "utcDate": "2027-01-02T17:30:00Z",
+  "status": "TIMED",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
+  "lastUpdated": "2026-12-05T23:25:10Z",
   "homeTeam": {
-   "id": 5335,
-   "name": "Real Racing Club de Santander",
-   "shortName": "Santander",
-   "tla": "SAN",
-   "crest": "https://crests.football-data.org/5335.png"
+   "id": 92,
+   "name": "Real Sociedad de Fútbol",
+   "shortName": "Real Sociedad",
+   "tla": "RSO",
+   "crest": "https://crests.football-data.org/92.png"
   },
   "awayTeam": {
-   "id": 77,
-   "name": "Athletic Club",
-   "shortName": "Athletic",
-   "tla": "ATH",
-   "crest": "https://crests.football-data.org/77.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2224,
-   "name": "Spain",
-   "code": "ESP",
-   "flag": "https://crests.football-data.org/760.svg"
-  },
-  "competition": {
-   "id": 2014,
-   "name": "Primera Division",
-   "code": "PD",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/laliga.png"
-  },
-  "season": {
-   "id": 2518,
-   "startDate": "2026-08-16",
-   "endDate": "2027-05-30",
-   "currentMatchday": 23,
-   "winner": null
-  },
-  "id": 564802,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 18,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
-  "homeTeam": {
-   "id": 84,
-   "name": "Málaga CF",
-   "shortName": "Málaga",
-   "tla": "MAL",
-   "crest": "https://crests.football-data.org/84.png"
-  },
-  "awayTeam": {
-   "id": 285,
-   "name": "Elche CF",
-   "shortName": "Elche",
-   "tla": "ELC",
-   "crest": "https://crests.football-data.org/285.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2224,
-   "name": "Spain",
-   "code": "ESP",
-   "flag": "https://crests.football-data.org/760.svg"
-  },
-  "competition": {
-   "id": 2014,
-   "name": "Primera Division",
-   "code": "PD",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/laliga.png"
-  },
-  "season": {
-   "id": 2518,
-   "startDate": "2026-08-16",
-   "endDate": "2027-05-30",
-   "currentMatchday": 23,
-   "winner": null
-  },
-  "id": 564803,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 18,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
-  "homeTeam": {
-   "id": 90,
-   "name": "Real Betis Balompié",
-   "shortName": "Real Betis",
-   "tla": "BET",
-   "crest": "https://crests.football-data.org/90.png"
-  },
-  "awayTeam": {
-   "id": 263,
-   "name": "Deportivo Alavés",
-   "shortName": "Alavés",
-   "tla": "ALA",
-   "crest": "https://crests.football-data.org/263.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2224,
-   "name": "Spain",
-   "code": "ESP",
-   "flag": "https://crests.football-data.org/760.svg"
-  },
-  "competition": {
-   "id": 2014,
-   "name": "Primera Division",
-   "code": "PD",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/laliga.png"
-  },
-  "season": {
-   "id": 2518,
-   "startDate": "2026-08-16",
-   "endDate": "2027-05-30",
-   "currentMatchday": 23,
-   "winner": null
-  },
-  "id": 564804,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 18,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
-  "homeTeam": {
-   "id": 558,
-   "name": "RC Celta de Vigo",
-   "shortName": "Celta",
-   "tla": "CEL",
-   "crest": "https://crests.football-data.org/558.png"
-  },
-  "awayTeam": {
-   "id": 560,
-   "name": "RC Deportivo La Coruña",
-   "shortName": "Deportivo",
-   "tla": "DEP",
-   "crest": "https://crests.football-data.org/560.png"
+   "id": 79,
+   "name": "CA Osasuna",
+   "shortName": "Osasuna",
+   "tla": "OSA",
+   "crest": "https://crests.football-data.org/79.png"
   },
   "score": {
    "winner": null,
@@ -11492,12 +11256,12 @@
    "winner": null
   },
   "id": 564805,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-01-02T20:00:00Z",
+  "status": "TIMED",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
+  "lastUpdated": "2026-12-05T23:25:10Z",
   "homeTeam": {
    "id": 80,
    "name": "RCD Espanyol de Barcelona",
@@ -11551,12 +11315,12 @@
    "winner": null
   },
   "id": 564806,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-01-03T13:00:00Z",
+  "status": "TIMED",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
+  "lastUpdated": "2026-12-05T23:25:10Z",
   "homeTeam": {
    "id": 94,
    "name": "Villarreal CF",
@@ -11609,26 +11373,262 @@
    "currentMatchday": 23,
    "winner": null
   },
-  "id": 564807,
-  "utcDate": "2027-01-03T00:00:00Z",
-  "status": "SCHEDULED",
+  "id": 564798,
+  "utcDate": "2027-01-03T15:15:00Z",
+  "status": "TIMED",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:29Z",
+  "lastUpdated": "2026-12-05T23:25:10Z",
   "homeTeam": {
-   "id": 87,
-   "name": "Rayo Vallecano de Madrid",
-   "shortName": "Rayo Vallecano",
-   "tla": "RAY",
-   "crest": "https://crests.football-data.org/87.png"
+   "id": 86,
+   "name": "Real Madrid CF",
+   "shortName": "Real Madrid",
+   "tla": "RMA",
+   "crest": "https://crests.football-data.org/86.png"
   },
   "awayTeam": {
-   "id": 78,
-   "name": "Club Atlético de Madrid",
-   "shortName": "Atleti",
-   "tla": "ATL",
-   "crest": "https://crests.football-data.org/78.png"
+   "id": 82,
+   "name": "Getafe CF",
+   "shortName": "Getafe",
+   "tla": "GET",
+   "crest": "https://crests.football-data.org/82.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2224,
+   "name": "Spain",
+   "code": "ESP",
+   "flag": "https://crests.football-data.org/760.svg"
+  },
+  "competition": {
+   "id": 2014,
+   "name": "Primera Division",
+   "code": "PD",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/laliga.png"
+  },
+  "season": {
+   "id": 2518,
+   "startDate": "2026-08-16",
+   "endDate": "2027-05-30",
+   "currentMatchday": 23,
+   "winner": null
+  },
+  "id": 564801,
+  "utcDate": "2027-01-03T17:30:00Z",
+  "status": "TIMED",
+  "matchday": 18,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-05T23:25:10Z",
+  "homeTeam": {
+   "id": 5335,
+   "name": "Real Racing Club de Santander",
+   "shortName": "Santander",
+   "tla": "SAN",
+   "crest": "https://crests.football-data.org/5335.png"
+  },
+  "awayTeam": {
+   "id": 77,
+   "name": "Athletic Club",
+   "shortName": "Athletic",
+   "tla": "ATH",
+   "crest": "https://crests.football-data.org/77.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2224,
+   "name": "Spain",
+   "code": "ESP",
+   "flag": "https://crests.football-data.org/760.svg"
+  },
+  "competition": {
+   "id": 2014,
+   "name": "Primera Division",
+   "code": "PD",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/laliga.png"
+  },
+  "season": {
+   "id": 2518,
+   "startDate": "2026-08-16",
+   "endDate": "2027-05-30",
+   "currentMatchday": 23,
+   "winner": null
+  },
+  "id": 564802,
+  "utcDate": "2027-01-03T17:30:00Z",
+  "status": "TIMED",
+  "matchday": 18,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-05T23:25:10Z",
+  "homeTeam": {
+   "id": 84,
+   "name": "Málaga CF",
+   "shortName": "Málaga",
+   "tla": "MAL",
+   "crest": "https://crests.football-data.org/84.png"
+  },
+  "awayTeam": {
+   "id": 285,
+   "name": "Elche CF",
+   "shortName": "Elche",
+   "tla": "ELC",
+   "crest": "https://crests.football-data.org/285.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2224,
+   "name": "Spain",
+   "code": "ESP",
+   "flag": "https://crests.football-data.org/760.svg"
+  },
+  "competition": {
+   "id": 2014,
+   "name": "Primera Division",
+   "code": "PD",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/laliga.png"
+  },
+  "season": {
+   "id": 2518,
+   "startDate": "2026-08-16",
+   "endDate": "2027-05-30",
+   "currentMatchday": 23,
+   "winner": null
+  },
+  "id": 564804,
+  "utcDate": "2027-01-03T20:00:00Z",
+  "status": "TIMED",
+  "matchday": 18,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-05T23:25:10Z",
+  "homeTeam": {
+   "id": 558,
+   "name": "RC Celta de Vigo",
+   "shortName": "Celta",
+   "tla": "CEL",
+   "crest": "https://crests.football-data.org/558.png"
+  },
+  "awayTeam": {
+   "id": 560,
+   "name": "RC Deportivo La Coruña",
+   "shortName": "Deportivo",
+   "tla": "DEP",
+   "crest": "https://crests.football-data.org/560.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2224,
+   "name": "Spain",
+   "code": "ESP",
+   "flag": "https://crests.football-data.org/760.svg"
+  },
+  "competition": {
+   "id": 2014,
+   "name": "Primera Division",
+   "code": "PD",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/laliga.png"
+  },
+  "season": {
+   "id": 2518,
+   "startDate": "2026-08-16",
+   "endDate": "2027-05-30",
+   "currentMatchday": 23,
+   "winner": null
+  },
+  "id": 564803,
+  "utcDate": "2027-01-04T20:00:00Z",
+  "status": "TIMED",
+  "matchday": 18,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-05T23:25:10Z",
+  "homeTeam": {
+   "id": 90,
+   "name": "Real Betis Balompié",
+   "shortName": "Real Betis",
+   "tla": "BET",
+   "crest": "https://crests.football-data.org/90.png"
+  },
+  "awayTeam": {
+   "id": 263,
+   "name": "Deportivo Alavés",
+   "shortName": "Alavés",
+   "tla": "ALA",
+   "crest": "https://crests.football-data.org/263.png"
   },
   "score": {
    "winner": null,
