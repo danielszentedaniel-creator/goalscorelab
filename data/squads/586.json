@@ -1,0 +1,191 @@
+{
+ "id": 586,
+ "name": "Torino FC",
+ "venue": "Stadio Olimpico di Torino",
+ "founded": 1894,
+ "clubColors": "Brown / White",
+ "area": "Italy",
+ "coach": "Ignazio Abate",
+ "squad": [
+  {
+   "name": "Lucas Perri",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-12-10",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Alberto Paleari",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-08-29",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Franco Israel",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-04-22",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Lapo Siviero",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-11-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Diego Mascardi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-09-26",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Cristiano Biraghi",
+   "position": "Defence",
+   "dateOfBirth": "1992-09-01",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Ardian Ismajli",
+   "position": "Defence",
+   "dateOfBirth": "1996-09-30",
+   "nationality": "Albania"
+  },
+  {
+   "name": "Eray Cömert",
+   "position": "Defence",
+   "dateOfBirth": "1998-02-04",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Saúl Coco",
+   "position": "Defence",
+   "dateOfBirth": "1999-02-09",
+   "nationality": "Equatorial Guinea"
+  },
+  {
+   "name": "Nathan Patterson",
+   "position": "Defence",
+   "dateOfBirth": "2001-10-16",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Rafik Belghali",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-07",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Pietro Comuzzo",
+   "position": "Defence",
+   "dateOfBirth": "2005-02-20",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Niccolò Fortini",
+   "position": "Defence",
+   "dateOfBirth": "2006-02-13",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Rolando Mandragora",
+   "position": "Midfield",
+   "dateOfBirth": "1997-06-29",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nikola Vlašić",
+   "position": "Midfield",
+   "dateOfBirth": "1997-10-04",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Daniel Bragança",
+   "position": "Midfield",
+   "dateOfBirth": "1999-05-27",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Faustino Anjorin",
+   "position": "Midfield",
+   "dateOfBirth": "2001-11-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Kian Fitz-Jim",
+   "position": "Midfield",
+   "dateOfBirth": "2003-07-05",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Gaetano Oristanio",
+   "position": "Midfield",
+   "dateOfBirth": "2002-09-28",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Emirhan Ilkhan",
+   "position": "Midfield",
+   "dateOfBirth": "2004-06-01",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Cesare Casadei",
+   "position": "Midfield",
+   "dateOfBirth": "2003-01-10",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Gvidas Gineitis",
+   "position": "Midfield",
+   "dateOfBirth": "2004-04-15",
+   "nationality": "Lithuania"
+  },
+  {
+   "name": "Alessio Cacciamani",
+   "position": "Midfield",
+   "dateOfBirth": "2007-06-29",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Andrea Luongo",
+   "position": "Midfield",
+   "dateOfBirth": "2008-02-16",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Giovanni Simeone",
+   "position": "Offence",
+   "dateOfBirth": "1995-07-05",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Duván Zapata",
+   "position": "Offence",
+   "dateOfBirth": "1991-04-01",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Che Adams",
+   "position": "Offence",
+   "dateOfBirth": "1996-07-13",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Pietro Pellegri",
+   "position": "Offence",
+   "dateOfBirth": "2001-03-17",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Sandro Kulenović",
+   "position": "Offence",
+   "dateOfBirth": "1999-12-04",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Zakaria Aboukhlal",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-18",
+   "nationality": "Morocco"
+  }
+ ]
+}

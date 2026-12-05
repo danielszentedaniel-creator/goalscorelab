@@ -1,0 +1,185 @@
+{
+ "id": 73,
+ "name": "Tottenham Hotspur FC",
+ "venue": "Tottenham Hotspur Stadium",
+ "founded": 1882,
+ "clubColors": "Navy Blue / White",
+ "area": "England",
+ "coach": "Roberto De Zerbi",
+ "squad": [
+  {
+   "name": "Martin Dúbravka",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1989-01-15",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Brandon Austin",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-01-08",
+   "nationality": "England"
+  },
+  {
+   "name": "Antonín Kinský",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-03-13",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Andrew Robertson",
+   "position": "Defence",
+   "dateOfBirth": "1994-03-11",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Tosin Adarabioyo",
+   "position": "Defence",
+   "dateOfBirth": "1997-09-24",
+   "nationality": "England"
+  },
+  {
+   "name": "Ben Davies",
+   "position": "Defence",
+   "dateOfBirth": "1993-04-24",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Marcos Senesi",
+   "position": "Defence",
+   "dateOfBirth": "1997-05-10",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Pedro Porro",
+   "position": "Defence",
+   "dateOfBirth": "1999-09-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jan Paul van Hecke",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-08",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Mickey van de Ven",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-19",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Destiny Udogie",
+   "position": "Defence",
+   "dateOfBirth": "2002-11-28",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Archie Gray",
+   "position": "Defence",
+   "dateOfBirth": "2006-03-12",
+   "nationality": "England"
+  },
+  {
+   "name": "Dejan Kulusevski",
+   "position": "Midfield",
+   "dateOfBirth": "2000-04-25",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Rodrigo Bentancur",
+   "position": "Midfield",
+   "dateOfBirth": "1997-06-25",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Sandro Tonali",
+   "position": "Midfield",
+   "dateOfBirth": "2000-05-08",
+   "nationality": "Italy"
+  },
+  {
+   "name": "James Maddison",
+   "position": "Midfield",
+   "dateOfBirth": "1996-11-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Conor Gallagher",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-06",
+   "nationality": "England"
+  },
+  {
+   "name": "Xavi Simons",
+   "position": "Midfield",
+   "dateOfBirth": "2003-04-21",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Mateus Fernandes",
+   "position": "Midfield",
+   "dateOfBirth": "2004-07-10",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Lucas Bergvall",
+   "position": "Midfield",
+   "dateOfBirth": "2006-02-02",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Luca Williams-Barnett",
+   "position": "Midfield",
+   "dateOfBirth": "2008-10-01",
+   "nationality": "England"
+  },
+  {
+   "name": "Dominic Solanke",
+   "position": "Offence",
+   "dateOfBirth": "1997-09-14",
+   "nationality": "England"
+  },
+  {
+   "name": "Richarlison",
+   "position": "Offence",
+   "dateOfBirth": "1997-05-10",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Omar Marmoush",
+   "position": "Offence",
+   "dateOfBirth": "1999-02-07",
+   "nationality": "Egypt"
+  },
+  {
+   "name": "Mohammed Kudus",
+   "position": "Offence",
+   "dateOfBirth": "2000-08-02",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Mykhailo Mudryk",
+   "position": "Offence",
+   "dateOfBirth": "2001-01-05",
+   "nationality": "Ukraine"
+  },
+  {
+   "name": "Sávio",
+   "position": "Offence",
+   "dateOfBirth": "2004-04-10",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Mathys Tel",
+   "position": "Offence",
+   "dateOfBirth": "2005-04-27",
+   "nationality": "France"
+  },
+  {
+   "name": "Wilson Odobert",
+   "position": "Offence",
+   "dateOfBirth": "2004-11-28",
+   "nationality": "France"
+  }
+ ]
+}

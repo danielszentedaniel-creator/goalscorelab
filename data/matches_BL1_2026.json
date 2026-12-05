@@ -6668,7 +6668,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57519,
+    "name": "Robert Schröder",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -6727,7 +6734,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 43943,
+    "name": "Tobias Stieler",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -6786,7 +6800,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 15408,
+    "name": "Daniel Siebert",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -6845,7 +6866,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 253,
+    "name": "Harm Osmers",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -6904,7 +6932,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57512,
+    "name": "Tobias Reichel",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {

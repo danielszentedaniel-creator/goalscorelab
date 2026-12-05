@@ -1,0 +1,173 @@
+{
+ "id": 77,
+ "name": "Athletic Club",
+ "venue": "San Mamés",
+ "founded": 1898,
+ "clubColors": "Red / White / Black",
+ "area": "Spain",
+ "coach": "Edin Terzić",
+ "squad": [
+  {
+   "name": "Unai Simón",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-06-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álex Padilla",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-09-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aymeric Laporte",
+   "position": "Defence",
+   "dateOfBirth": "1994-05-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Yuri Berchiche",
+   "position": "Defence",
+   "dateOfBirth": "1990-02-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Yeray Álvarez",
+   "position": "Defence",
+   "dateOfBirth": "1995-01-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Daniel Vivian",
+   "position": "Defence",
+   "dateOfBirth": "1999-07-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jesús Areso",
+   "position": "Defence",
+   "dateOfBirth": "1999-07-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aitor Paredes Casamichana",
+   "position": "Defence",
+   "dateOfBirth": "2000-04-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Hugo Rincón",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Unai Egiluz",
+   "position": "Defence",
+   "dateOfBirth": "2002-03-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ruiz de Galarreta",
+   "position": "Midfield",
+   "dateOfBirth": "1993-08-06",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Oihan Sancet",
+   "position": "Midfield",
+   "dateOfBirth": "2000-04-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Benat Prados",
+   "position": "Midfield",
+   "dateOfBirth": "2001-02-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mikel Jauregizar",
+   "position": "Midfield",
+   "dateOfBirth": "2003-11-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Peio Canales",
+   "position": "Midfield",
+   "dateOfBirth": "2005-01-17",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Alejandro Rego",
+   "position": "Midfield",
+   "dateOfBirth": "2003-06-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Beñat Gerenabarrena",
+   "position": "Midfield",
+   "dateOfBirth": "2003-03-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álex Berenguer",
+   "position": "Offence",
+   "dateOfBirth": "1995-07-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Iñaki Williams",
+   "position": "Offence",
+   "dateOfBirth": "1994-06-15",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Gorka Guruzeta",
+   "position": "Offence",
+   "dateOfBirth": "1996-09-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Roberto Navarro",
+   "position": "Offence",
+   "dateOfBirth": "2002-04-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nico Williams",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nico Serrano",
+   "position": "Offence",
+   "dateOfBirth": "2003-03-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álvaro Djaló",
+   "position": "Offence",
+   "dateOfBirth": "1999-08-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Sannadi",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Beñat Larrea",
+   "position": null,
+   "dateOfBirth": "2006-02-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Christian Imga",
+   "position": null,
+   "dateOfBirth": "2009-02-17",
+   "nationality": "Spain"
+  }
+ ]
+}
