@@ -1,0 +1,191 @@
+{
+ "id": 523,
+ "name": "Olympique Lyonnais",
+ "venue": "Groupama Stadium",
+ "founded": 1896,
+ "clubColors": "White / Red / Blue",
+ "area": "France",
+ "coach": "Paulo Fonseca",
+ "squad": [
+  {
+   "name": "Rémy Descamps",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-06-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Dominik Greif",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-04-06",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Justin Jose Bengui Joao",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2005-07-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Lassine Diarra",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-11-11",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Nicolás Tagliafico",
+   "position": "Defence",
+   "dateOfBirth": "1992-08-31",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Moussa Niakhaté",
+   "position": "Defence",
+   "dateOfBirth": "1996-03-08",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Clinton Mata",
+   "position": "Defence",
+   "dateOfBirth": "1992-11-07",
+   "nationality": "Angola"
+  },
+  {
+   "name": "Felix Bacher",
+   "position": "Defence",
+   "dateOfBirth": "2000-10-25",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Abner",
+   "position": "Defence",
+   "dateOfBirth": "2000-05-27",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Ruben Kluivert",
+   "position": "Defence",
+   "dateOfBirth": "2001-05-21",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Mohamed Ouédraogo",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-02",
+   "nationality": "Burkina Faso"
+  },
+  {
+   "name": "Zachary Athekame",
+   "position": "Defence",
+   "dateOfBirth": "2004-12-13",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Noham Kamara",
+   "position": "Defence",
+   "dateOfBirth": "2007-01-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Corentin Tolisso",
+   "position": "Midfield",
+   "dateOfBirth": "1994-08-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Paul Akouokou",
+   "position": "Midfield",
+   "dateOfBirth": "1997-12-20",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Pavel Šulc",
+   "position": "Midfield",
+   "dateOfBirth": "2000-12-29",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Tanner Tessmann",
+   "position": "Midfield",
+   "dateOfBirth": "2001-09-24",
+   "nationality": "USA"
+  },
+  {
+   "name": "Mads Bidstrup",
+   "position": "Midfield",
+   "dateOfBirth": "2001-02-25",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Tyler Morton",
+   "position": "Midfield",
+   "dateOfBirth": "2002-10-31",
+   "nationality": "England"
+  },
+  {
+   "name": "Noah Nartey",
+   "position": "Midfield",
+   "dateOfBirth": "2005-10-05",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Mathys De Carvalho",
+   "position": "Midfield",
+   "dateOfBirth": "2005-05-01",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Khalis Merah",
+   "position": "Midfield",
+   "dateOfBirth": "2007-02-24",
+   "nationality": "France"
+  },
+  {
+   "name": "Loïs Openda",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-16",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Julien Duranville",
+   "position": "Offence",
+   "dateOfBirth": "2006-05-05",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Ernest Nuamah",
+   "position": "Offence",
+   "dateOfBirth": "2003-11-01",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Kaïl Boudache",
+   "position": "Offence",
+   "dateOfBirth": "2006-06-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Alejandro Rodriguez",
+   "position": "Offence",
+   "dateOfBirth": "2008-03-11",
+   "nationality": "England"
+  },
+  {
+   "name": "Rémi Himbert",
+   "position": "Offence",
+   "dateOfBirth": "2008-02-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Cluver Sambi Mbungu",
+   "position": null,
+   "dateOfBirth": "2008-11-08",
+   "nationality": "DR Congo"
+  },
+  {
+   "name": "Ángel García",
+   "position": null,
+   "dateOfBirth": "2008-02-03",
+   "nationality": "France"
+  }
+ ]
+}

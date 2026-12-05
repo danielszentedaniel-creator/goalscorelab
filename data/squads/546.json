@@ -1,0 +1,191 @@
+{
+ "id": 546,
+ "name": "Racing Club de Lens",
+ "venue": "Stade Bollaert-Delelis",
+ "founded": 1906,
+ "clubColors": "Red / Yellow",
+ "area": "France",
+ "coach": "Yannick Cahuzac",
+ "squad": [
+  {
+   "name": "Mathieu Gorgelin",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-08-05",
+   "nationality": "France"
+  },
+  {
+   "name": "Régis Gurtner",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1986-12-08",
+   "nationality": "France"
+  },
+  {
+   "name": "Robin Risser",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-12-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Ilan Jourdren",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2008-07-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Jonathan Gradit",
+   "position": "Defence",
+   "dateOfBirth": "1992-11-24",
+   "nationality": "France"
+  },
+  {
+   "name": "Ruben Aguilar",
+   "position": "Defence",
+   "dateOfBirth": "1993-04-26",
+   "nationality": "France"
+  },
+  {
+   "name": "Matthieu Udol",
+   "position": "Defence",
+   "dateOfBirth": "1996-03-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Jean-Clair Todibo",
+   "position": "Defence",
+   "dateOfBirth": "1999-12-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Maik Nawrocki",
+   "position": "Defence",
+   "dateOfBirth": "2001-02-07",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Saud Abdulhamid",
+   "position": "Defence",
+   "dateOfBirth": "1999-07-18",
+   "nationality": "Saudi Arabia"
+  },
+  {
+   "name": "Jhoanner Chavez",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-25",
+   "nationality": "Ecuador"
+  },
+  {
+   "name": "Samson Baidoo",
+   "position": "Defence",
+   "dateOfBirth": "2004-03-31",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Pierre Ganiou",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Nidal Čelik",
+   "position": "Defence",
+   "dateOfBirth": "2006-07-17",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Kyllian Antonio",
+   "position": "Defence",
+   "dateOfBirth": "2008-01-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Souleymane Sagnan",
+   "position": "Defence",
+   "dateOfBirth": "2006-05-06",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Thorgan Hazard",
+   "position": "Midfield",
+   "dateOfBirth": "1993-03-29",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Mickaël Cuisance",
+   "position": "Midfield",
+   "dateOfBirth": "1999-08-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Amadou Haïdara",
+   "position": "Midfield",
+   "dateOfBirth": "1998-01-31",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Yacine Titraoui",
+   "position": "Midfield",
+   "dateOfBirth": "2003-07-26",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Andrija Bulatović",
+   "position": "Midfield",
+   "dateOfBirth": "2006-12-27",
+   "nationality": "Montenegro"
+  },
+  {
+   "name": "Mezian Soares",
+   "position": "Midfield",
+   "dateOfBirth": "2009-11-08",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Florian Thauvin",
+   "position": "Offence",
+   "dateOfBirth": "1993-01-26",
+   "nationality": "France"
+  },
+  {
+   "name": "Odsonne Edouard",
+   "position": "Offence",
+   "dateOfBirth": "1998-01-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Florian Sotoca",
+   "position": "Offence",
+   "dateOfBirth": "1990-10-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Michał Skóraś",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-15",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Junior Kadile",
+   "position": "Offence",
+   "dateOfBirth": "2002-12-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Abdallah Sima",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-17",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Franjo Ivanovic",
+   "position": "Offence",
+   "dateOfBirth": "2003-10-01",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Léopold Joursky",
+   "position": null,
+   "dateOfBirth": "2008-10-03",
+   "nationality": "France"
+  }
+ ]
+}

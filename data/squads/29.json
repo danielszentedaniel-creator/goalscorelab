@@ -1,0 +1,203 @@
+{
+ "id": 29,
+ "name": "SC Paderborn 07",
+ "venue": "Benteler-Arena",
+ "founded": 1985,
+ "clubColors": "Black / Blue",
+ "area": "Germany",
+ "coach": "Ralf Kettemann",
+ "squad": [
+  {
+   "name": "Markus Schubert",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-06-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Nahuel Noll",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-03-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Florian Pruhs",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-02-06",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Felix Götze",
+   "position": "Defence",
+   "dateOfBirth": "1998-02-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Marcel Hoffmeier",
+   "position": "Defence",
+   "dateOfBirth": "1999-07-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Tjark Scheller",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jano ter Horst",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mattes Hansen",
+   "position": "Defence",
+   "dateOfBirth": "2004-05-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Tristan Zobel",
+   "position": "Defence",
+   "dateOfBirth": "2003-10-04",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jonah Sticker",
+   "position": "Defence",
+   "dateOfBirth": "2004-05-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Nyamekye Awortwie-Grant",
+   "position": "Defence",
+   "dateOfBirth": "2000-08-07",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ruben Müller",
+   "position": "Defence",
+   "dateOfBirth": "2005-08-24",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Tom Baack",
+   "position": "Midfield",
+   "dateOfBirth": "1999-03-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Sebastian Klaas",
+   "position": "Midfield",
+   "dateOfBirth": "1998-06-30",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Raphael Obermair",
+   "position": "Midfield",
+   "dateOfBirth": "1996-04-01",
+   "nationality": "Philippines"
+  },
+  {
+   "name": "Timur Gayret",
+   "position": "Midfield",
+   "dateOfBirth": "1998-08-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Laurin Curda",
+   "position": "Midfield",
+   "dateOfBirth": "2001-10-30",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Laurin Ulrich",
+   "position": "Midfield",
+   "dateOfBirth": "2005-01-31",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Santiago Castaneda",
+   "position": "Midfield",
+   "dateOfBirth": "2004-11-13",
+   "nationality": "USA"
+  },
+  {
+   "name": "Luka Đurić",
+   "position": "Midfield",
+   "dateOfBirth": "2003-06-18",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Clemens Lippmann",
+   "position": "Midfield",
+   "dateOfBirth": "2006-06-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Niklas Mohr",
+   "position": "Midfield",
+   "dateOfBirth": "2004-07-23",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Steffen Tigges",
+   "position": "Offence",
+   "dateOfBirth": "1998-07-31",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Sven Michel",
+   "position": "Offence",
+   "dateOfBirth": "1990-07-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Oliver Batista-Meier",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-16",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Marvin Pieringer",
+   "position": "Offence",
+   "dateOfBirth": "1999-10-04",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Rayan Philippe",
+   "position": "Offence",
+   "dateOfBirth": "2000-10-23",
+   "nationality": "France"
+  },
+  {
+   "name": "Gabriel Vidovic",
+   "position": "Offence",
+   "dateOfBirth": "2003-12-01",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Stefano Marino",
+   "position": "Offence",
+   "dateOfBirth": "2004-03-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Deniz Zeitler",
+   "position": "Offence",
+   "dateOfBirth": "2006-12-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Albert Millgramm",
+   "position": "Offence",
+   "dateOfBirth": "2004-11-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lasse Eickel",
+   "position": "Offence",
+   "dateOfBirth": "2008-02-28",
+   "nationality": "Germany"
+  }
+ ]
+}

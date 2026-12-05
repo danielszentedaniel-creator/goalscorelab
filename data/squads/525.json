@@ -1,0 +1,161 @@
+{
+ "id": 525,
+ "name": "FC Lorient",
+ "venue": "Stade Yves Allainmat - Le Moustoir",
+ "founded": 1926,
+ "clubColors": "Orange / Black",
+ "area": "France",
+ "coach": "Alexandre Dujeux",
+ "squad": [
+  {
+   "name": "Benjamin Leroy",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1989-04-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Bingourou Kamara",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-10-21",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Yvon Mvogo",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-06-06",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Alec Georgen",
+   "position": "Defence",
+   "dateOfBirth": "1998-09-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Souleymane Isaak Toure",
+   "position": "Defence",
+   "dateOfBirth": "2003-03-28",
+   "nationality": "France"
+  },
+  {
+   "name": "Formose Mendy",
+   "position": "Defence",
+   "dateOfBirth": "2001-01-02",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Montassar Talbi",
+   "position": "Defence",
+   "dateOfBirth": "1998-05-26",
+   "nationality": "Tunisia"
+  },
+  {
+   "name": "Dembo Sylla",
+   "position": "Defence",
+   "dateOfBirth": "2002-11-10",
+   "nationality": "Guinea"
+  },
+  {
+   "name": "Nathaniel Adjei",
+   "position": "Defence",
+   "dateOfBirth": "2002-08-21",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Srđan Kuzmić",
+   "position": "Defence",
+   "dateOfBirth": "2004-01-16",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Nosa Edward Obaretin",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-26",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Kan Guy Arsène Kouassi",
+   "position": "Defence",
+   "dateOfBirth": "2004-09-11",
+   "nationality": "Burkina Faso"
+  },
+  {
+   "name": "Jean-Victor Makengo",
+   "position": "Midfield",
+   "dateOfBirth": "1998-06-12",
+   "nationality": "France"
+  },
+  {
+   "name": "Noah Cadiou",
+   "position": "Midfield",
+   "dateOfBirth": "1998-10-26",
+   "nationality": "France"
+  },
+  {
+   "name": "Bandiougou Fadiga",
+   "position": "Midfield",
+   "dateOfBirth": "2001-01-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Noah Mbamba",
+   "position": "Midfield",
+   "dateOfBirth": "2005-01-05",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Theo Le Bris",
+   "position": "Midfield",
+   "dateOfBirth": "2002-10-01",
+   "nationality": "France"
+  },
+  {
+   "name": "Panos Katseris",
+   "position": "Midfield",
+   "dateOfBirth": "2001-07-05",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Arthur Ebong",
+   "position": "Midfield",
+   "dateOfBirth": "2004-12-15",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Gabin Bernardeau",
+   "position": "Midfield",
+   "dateOfBirth": "2006-01-24",
+   "nationality": "France"
+  },
+  {
+   "name": "Aiyegun Tosin",
+   "position": "Offence",
+   "dateOfBirth": "1998-06-26",
+   "nationality": "Benin"
+  },
+  {
+   "name": "Isak Jensen",
+   "position": "Offence",
+   "dateOfBirth": "2003-12-23",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Ibrahima Baldé",
+   "position": "Offence",
+   "dateOfBirth": "2003-01-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Mohamed Bamba",
+   "position": "Offence",
+   "dateOfBirth": "2001-12-10",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Souleymane Faye",
+   "position": "Offence",
+   "dateOfBirth": "2003-02-08",
+   "nationality": "Senegal"
+  }
+ ]
+}
