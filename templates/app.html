@@ -142,7 +142,9 @@ const I = {
     details:"Részletek", match:"/meccs/", accLive:"Élesben", accLiveNote:"A kezdés előtt rögzített, befagyasztott előrejelzések. Ez a modell valódi teljesítménye.",
     accBack:"Összes kiértékelt", accBackNote:"Az élesek mellett a korábbi meccsekre utólag számolt (visszamenőleges) előrejelzések is, mindig csak az adott meccs előtti adatokból.",
     accLiveEmpty:"Az éles előrejelzések kiértékelése az első lejátszott meccsek után jelenik meg.",
-    sideTable:"Tabella", sideSeason:"Szezonvégi esélyek", sideAcc:"Pontosság élesben"},
+    sideTable:"Tabella", sideSeason:"Szezonvégi esélyek", sideAcc:"Pontosság élesben",
+    miss:{upset:"Nagy meglepetés", draw:"Döntetlen lett", close:"Szoros, szinte pénzfeldobás", other:"Mellément"},
+    missTitle:"Mi volt a tévedések oka?", missNote:"A nem eltalált meccsek típus szerint. A döntetlenek és a szoros meccsek a foci véletlenszerűségéből adódnak, nem a modell hibájából."},
   en: {tabs:["Matches","Table","Season","Accuracy"], all:"All", updated:"Updated", switch:"HU",
     demo:"Preview with <b>made-up sample data</b>. Team names are real, results are simulated.",
     noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", played:"Recent results",
@@ -163,7 +165,9 @@ const I = {
     details:"Details", match:"/en/match/", accLive:"Live", accLiveNote:"Forecasts recorded and frozen before kick-off. This is the model's real performance.",
     accBack:"All evaluated", accBackNote:"Live forecasts plus back-tested ones calculated afterwards for earlier matches, always using only data from before each match.",
     accLiveEmpty:"Live accuracy appears after the first matches have been played.",
-    sideTable:"Table", sideSeason:"Season-end chances", sideAcc:"Live accuracy"}
+    sideTable:"Table", sideSeason:"Season-end chances", sideAcc:"Live accuracy",
+    miss:{upset:"Big upset", draw:"Ended in a draw", close:"Close call, nearly a coin flip", other:"Missed"},
+    missTitle:"Why were forecasts wrong?", missNote:"Missed forecasts by type. Draws and close calls come from football's randomness rather than model errors."}
 }[LANG];
 
 const S = {data:null, comp:"ALL", tab:"m", day:"all"};
@@ -279,7 +283,7 @@ function tip(m, fin){
                             p.result.hit ? `<span class="res ok">${I.hit}</span>` : `<span class="res no">${I.miss}</span>`;
   const seg = (cls, v, k) => `<div class="${cls} ${p.pick===k?"pick":""}" style="width:${Math.max(v*100,4)}%">${pct(v)>=9?pct(v)+"%":""}</div>`;
   return `<div class="tip">
-    <div class="tiphead"><span>${I.forecast}: <b>${esc(p.score)}</b> · ${I.outcome[p.pick]||""}</span>${res || `<span>${I.rel}: ${esc(I.relv[p.reliability]||p.reliability)}</span>`}</div>
+    <div class="tiphead"><span>${I.forecast}: <b>${esc(p.score)}</b> · ${I.outcome[p.pick]||""}</span>${res ? res + (p.miss ? ` <span style="margin-left:6px">${esc(I.miss[p.miss.type]||"")}</span>` : "") : `<span>${I.rel}: ${esc(I.relv[p.reliability]||p.reliability)}</span>`}</div>
     <div class="bar">${seg("h",p.p_home,"1")}${seg("d",p.p_draw,"X")}${seg("a",p.p_away,"2")}</div>
     <div class="legend"><span>${I.home}</span><span>${I.draw}</span><span>${I.away}</span></div></div>`;
 }
@@ -325,6 +329,12 @@ function accuracyView(){
   const name = S.comp==="ALL" ? I.allComps : esc(cname(S.comp));
   let out = L && L.n ? block(L, `${I.accLive} · ${name}`, I.accLiveNote) : `<div class="day">${I.accLive} · ${name}</div><p class="note">${I.accLiveEmpty}</p>`;
   if(A && A.n) out += block(A, `${I.accBack} · ${name}`, I.accBackNote);
+  const M = (S.data.miss_stats||{})[S.comp] || (S.data.miss_stats||{}).ALL;
+  if(M && M.n){
+    out += `<div class="day">${I.missTitle}</div><div class="tablewrap"><table><tbody>` +
+      ["draw","close","upset","other"].map(k => `<tr><td style="text-align:left">${I.miss[k]}</td><td><b>${pct(M[k]/M.n)}%</b></td><td style="color:var(--muted)">${Number(M[k])}</td></tr>`).join("") +
+      `</tbody></table></div><p class="note">${I.missNote}</p>`;
+  }
   return out + `<p class="note">${I.accNote}</p>`;
 }
 

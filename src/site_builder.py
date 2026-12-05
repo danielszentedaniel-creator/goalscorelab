@@ -647,6 +647,11 @@ def match_page(lang, m, ctx):
                      f'<div class="mt" style="margin-top:10px"><span>{E(t["over25"])}: <b style="color:var(--ink)">{pct(info["over25"])}</b></span>'
                      f'<span>{E(t["btts"])}: <b style="color:var(--ink)">{pct(info["btts"])}</b></span></div>'
                      f'<p class="note">{E(t["pick_note"])}</p>')
+        if fin and p.get("result"):
+            ok = p["result"]["hit"]
+            verdict = ("✓ " + ("Talált" if lang == "hu" else "Correct")) if ok else ("✗ " + ("Nem talált" if lang == "hu" else "Wrong"))
+            body += (f'<p style="margin-top:12px"><b style="color:{"var(--pitch)" if ok else "var(--bad)"}">{verdict}</b>'
+                     f'{" · " + E(texts_auto.miss_text(lang, p["miss"], H, A)) if not ok and p.get("miss") else ""}</p>')
         body += f'<p class="note">{E(t["backfilled"] if p.get("backfilled") else t["frozen"]) if fin or live else ""}</p></div>'
     body += (f'<h2>{E(t["preview"])}</h2><div class="card prose">' + "".join(f"<p>{E(x)}</p>" for x in paras) +
              f'<p class="note">{E(t["generated"])} <a href="{PATHS[lang]["method"]}">{E(t["method"])}</a></p></div>')
@@ -710,8 +715,8 @@ def league_page(lang, code, ctx):
             intro.append(f'A {cname} élén {a["team"]} áll {a["pts"]} ponttal, {gap} ponttal megelőzve {b["team"]} csapatát.'
                          if gap else f'A {cname} élén {a["team"]} és {b["team"]} holtversenyben áll, {a["pts"]} ponttal.')
         else:
-            intro.append(f'{a["team"]} lead the {cname} on {a["pts"]} points, {gap} clear of {b["team"]}.'
-                         if gap else f'{a["team"]} and {b["team"]} are level at the top of the {cname} on {a["pts"]} points.')
+            intro.append(f'{a["team"]} lead {texts_auto.the(cname)} on {a["pts"]} points, {gap} clear of {b["team"]}.'
+                         if gap else f'{a["team"]} and {b["team"]} are level at the top of {texts_auto.the(cname)} on {a["pts"]} points.')
     if f and f["rows"]:
         z = ZONES.get(code, [])
         if z:

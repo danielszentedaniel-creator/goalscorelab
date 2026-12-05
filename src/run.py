@@ -169,6 +169,25 @@ def main():
             for code in (m["comp"], "ALL"):
                 s = table[code]
                 s["n"] += 1; s["outcome_hits"] += hit; s["exact_hits"] += exact; s["brier"] += brier
+    # Tévedések magyarázata (tévedéstípus a számokból) + összesítés
+    import texts_auto
+    resid_hist = {}   # csapat -> [lőtt gól - várt gól] meccsenként, időrendben
+    miss_stats = {c: {"n": 0, "upset": 0, "draw": 0, "close": 0, "other": 0} for c in list(COMPETITIONS) + ["ALL"]}
+    for m in finished:
+        p = hist.get(m["id"])
+        if p and not p.get("void") and p.get("result"):
+            hr = resid_hist.get(m["home"], [])[-5:]
+            ar = resid_hist.get(m["away"], [])[-5:]
+            if not p["result"]["hit"]:
+                p["miss"] = texts_auto.classify_miss(p, m["hg"], m["ag"],
+                                                     sum(hr) if len(hr) == 5 else None, sum(ar) if len(ar) == 5 else None)
+                for code in (m["comp"], "ALL"):
+                    miss_stats[code]["n"] += 1
+                    miss_stats[code][p["miss"]["type"]] += 1
+            else:
+                p.pop("miss", None)
+            resid_hist.setdefault(m["home"], []).append(m["hg"] - p["xg_home"])
+            resid_hist.setdefault(m["away"], []).append(m["ag"] - p["xg_away"])
     for s in list(stats.values()) + list(stats_live.values()):
         n = s["n"] or 1
         s["outcome_rate"] = round(s["outcome_hits"] / n, 3)
@@ -242,7 +261,7 @@ def main():
             shown.append(item)
 
     payload = {"competitions": COMPETITIONS, "matches": shown, "standings": standings,
-               "stats": stats, "stats_live": stats_live, "forecast": forecast}
+               "stats": stats, "stats_live": stats_live, "miss_stats": miss_stats, "forecast": forecast}
     if "--demo" in sys.argv:
         payload["demo"] = True
     out = SITE_DIR / "data.json"
