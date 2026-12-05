@@ -5,7 +5,8 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-from config import API_BASE, API_KEY, COMPETITIONS, DATA_DIR
+from config import (API_BASE, API_KEY, COMPETITIONS, DATA_DIR, SCORERS_MAX_AGE_HOURS, SQUAD_MAX_AGE_DAYS,
+                    SQUADS_PER_RUN)
 
 
 def current_season(now=None):
@@ -65,3 +66,50 @@ def fetch_all():
             pm = _get(f"/competitions/{code}/matches?season={season - 1}")
             _save(prev.name, pm.get("matches", []) if pm else [])
         time.sleep(2)  # kis szünet; a pontos lassítást a válaszfejlécek vezérlik
+    try:
+        fetch_players(season)
+    except Exception as exc:  # a játékosadat nem kötelező: hiba esetén az oldal nélküle frissül
+        print("Játékosadatok kihagyva:", exc)
+
+
+def _age_hours(path):
+    return (time.time() - path.stat().st_mtime) / 3600 if path.exists() else 1e9
+
+
+def fetch_players(season):
+    """Góllövőlisták és csapatkeretek – fokozatosan, hogy ne fogyjon el a percenkénti keret."""
+    flag = DATA_DIR / "players_unavailable.json"
+    if flag.exists() and _age_hours(flag) < 24 * 7:
+        return  # az ingyenes csomag nem adta – hetente egyszer próbáljuk újra
+    for code in COMPETITIONS:
+        path = DATA_DIR / f"scorers_{code}.json"
+        if _age_hours(path) >= SCORERS_MAX_AGE_HOURS:
+            sc = _get(f"/competitions/{code}/scorers?season={season}&limit=30")
+            if sc is None:
+                _save(flag.name, {"reason": "scorers not available"})
+                return
+            _save(path.name, sc.get("scorers", []))
+    # keretek: a még hiányzó vagy legrégebbi csapatok közül néhány
+    team_ids = set()
+    for f in DATA_DIR.glob(f"matches_*_{season}.json"):
+        for m in json.loads(f.read_text(encoding="utf-8")):
+            for side in ("homeTeam", "awayTeam"):
+                if (m.get(side) or {}).get("id"):
+                    team_ids.add(m[side]["id"])
+    sq_dir = DATA_DIR / "squads"
+    sq_dir.mkdir(parents=True, exist_ok=True)
+    todo = sorted(team_ids, key=lambda t: _age_hours(sq_dir / f"{t}.json"), reverse=True)
+    for tid in todo[:SQUADS_PER_RUN]:
+        p = sq_dir / f"{tid}.json"
+        if _age_hours(p) < SQUAD_MAX_AGE_DAYS * 24:
+            break
+        t = _get(f"/teams/{tid}")
+        if t is None:
+            continue
+        keep = {"id": t.get("id"), "name": t.get("name"), "venue": t.get("venue"), "founded": t.get("founded"),
+                "clubColors": t.get("clubColors"), "area": (t.get("area") or {}).get("name"),
+                "coach": (t.get("coach") or {}).get("name"),
+                "squad": [{"name": x.get("name"), "position": x.get("position"),
+                           "dateOfBirth": x.get("dateOfBirth"), "nationality": x.get("nationality")}
+                          for x in t.get("squad", [])]}
+        p.write_text(json.dumps(keep, ensure_ascii=False, indent=1), encoding="utf-8")

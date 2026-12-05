@@ -2,7 +2,7 @@
 
 Élő oldal: https://goalscorelab.com (angolul: https://goalscorelab.com/en/)
 
-Az oldal 10 percenként magától frissül. Hat sorozatot követ: Premier League, Bajnokok Ligája, La Liga, Serie A, Bundesliga és Ligue 1. Minden meccsre statisztikai előrejelzést készít, kiszámolja a szezonvégi esélyeket, és nyilvánosan méri a saját pontosságát. Magyar és angol nyelven is elérhető, a csapatoknak saját oldaluk van, és ha beállítod, minden reggel posztol egy Telegram-csatornára.
+Az oldal 10 percenként magától frissül. Hat sorozatot követ: Premier League, Bajnokok Ligája, La Liga, Serie A, Bundesliga és Ligue 1. Minden meccsre statisztikai előrejelzést készít, kiszámolja a szezonvégi esélyeket, és nyilvánosan méri a saját pontosságát. Magyar és angol nyelven is elérhető. Minden csapatnak és minden meccsnek saját oldala van, automatikusan generált elemző szöveggel, és ha beállítod, minden reggel posztol egy Telegram-csatornára.
 
 ---
 
@@ -23,6 +23,7 @@ Az oldal 10 percenként magától frissül. Hat sorozatot követ: Premier League
 **Mappák:**
 - `src/`: a program
 - `templates/`: a főoldal sablonja
+- `static/`: logó, ikonok, megosztási kép (minden futáskor bemásolódik az oldalba)
 - `data/`: adatok és előrejelzés-előzmények (automatikusan frissül)
 - `docs/`: a kész weboldal (automatikusan készül, kézzel ne szerkeszd)
 
@@ -34,6 +35,8 @@ Az oldal 10 percenként magától frissül. Hat sorozatot követ: Premier League
 |---|---|
 | `COMPETITIONS` | Követett sorozatok. Ingyenes csomagban még elérhető: DED, PPL, ELC, BSA |
 | `GOATCOUNTER_CODE` | Látogatottságmérés süti nélkül (lásd lent) |
+| `NAME_FIXES` | Csapatnevek javítása (pl. „Brighton Hove” helyett „Brighton”) |
+| `SQUADS_PER_RUN` | Futásonként hány csapat keretét frissítse |
 | `TELEGRAM_LANG`, `TELEGRAM_POST_HOUR` | A Telegram-poszt nyelve és időpontja |
 | `HALF_LIFE_DAYS`, `PRIOR_MATCHES` | Modellhangolás |
 
@@ -71,6 +74,12 @@ Nem használ sütit és nem gyűjt személyes adatot, ezért süti-felugró sem 
 A bot ezután minden reggel 8 óra után egyszer posztol: a tegnapi eredményeket (✅/❌ a modell találataival) és a mai meccsek előrejelzéseit.
 
 ---
+
+## Pontosság és hangolás
+
+A modell paramétereit negyedévente magától újrahangolja a program (`src/tuning.py`). Minden hétre újratanítja a modellt csak az addig lejátszott meccseken (visszamérés), a beállításokat a meccsek 75%-án keresi meg, és csak akkor veszi át az újat, ha a maradék 25%-on is jobb, mint a régi. Így a modell nem lehet rosszabb. Az eredmény a `data/tuning.json` fájlba kerül.
+
+A modell figyelembe veszi a csapatonkénti hazai előnyt és a fáradtságot (3 napon belüli meccs) is, ha a visszamérés szerint ezek javítanak.
 
 ## A modell röviden
 

@@ -53,6 +53,30 @@ PRIOR_MATCHES = 4         # kevés adatú csapatokat ennyi "átlagos meccsel" h�
 MAX_GOALS = 10            # eredménymátrix mérete
 DIXON_COLES_RHO = -0.08   # alacsony gólszámú eredmények korrekciója (0 = kikapcsolva)
 
+# Csapatnév-javítások: az adatforrás néhol furcsa rövid neveket ad (forrásnév -> megjelenített név)
+NAME_FIXES = {
+    "Brighton Hove": "Brighton",
+    "Shaktar": "Shakhtar Donetsk",
+    "Shakhtar": "Shakhtar Donetsk",
+    "Sl. Bratislava": "Slovan Bratislava",
+    "Nottingham": "Nottingham Forest",
+    "Barça": "Barcelona",
+    "Leverkusen": "Bayer Leverkusen",
+    "M'gladbach": "Gladbach",
+    "Atleti": "Atlético Madrid",
+    "PSV": "PSV Eindhoven",
+    "Wolverhampton": "Wolves",
+}
+
+# Játékosadatok (keret, góllövők) – ha az ingyenes csomag nem adja, az oldal ezek nélkül működik
+SQUADS_PER_RUN = 4          # futásonként ennyi csapat keretét frissíti (kíméli a percenkénti keretet)
+SQUAD_MAX_AGE_DAYS = 14     # ennyi naponként frissül egy csapat kerete
+SCORERS_MAX_AGE_HOURS = 6   # góllövőlisták frissítése
+
+# Meccsoldalak: ennyi nappal korábbi / későbbi meccsekhez készül külön oldal
+MATCH_PAGE_PAST_DAYS = 21
+MATCH_PAGE_FUTURE_DAYS = 14
+
 # Meddig mutassuk a meccseket a főoldalon
 SHOW_PAST_DAYS = 14
 SHOW_FUTURE_DAYS = 14

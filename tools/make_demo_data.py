@@ -5,6 +5,7 @@ FIGYELEM: az eredmények NEM valódiak, csak a csapatnevek.
 """
 import json
 import math
+import os
 import random
 import sys
 from datetime import datetime, timedelta, timezone
@@ -139,6 +140,26 @@ def main():
         files[f"matches_{code}_{season}.json"] = cur
         files[f"matches_{code}_{season - 1}.json"] = league(season - 1, teams)
         files[f"standings_{code}.json"] = standings(cur)
+    # demó góllövők és keretek
+    first = ["Liam", "Noah", "Lucas", "Mateo", "Leo", "Hugo", "Marco", "Jonas", "Ádám", "Dani", "Kai", "Luca"]
+    last = ["Silva", "Müller", "Rossi", "García", "Martin", "Kovács", "Smith", "Dubois", "Jensen", "Novak"]
+    pos = ["Goalkeeper"] * 3 + ["Centre-Back"] * 4 + ["Left-Back", "Right-Back"] + ["Central Midfield"] * 4 + \
+          ["Attacking Midfield", "Left Winger", "Right Winger", "Centre-Forward", "Centre-Forward"]
+    comp_teams = {"PL": PL, "CL": CL, **LEAGUES}
+    os.makedirs(DATA_DIR / "squads", exist_ok=True)
+    for code, teams in comp_teams.items():
+        sc = []
+        for t in teams[:15]:
+            sc.append({"player": {"name": f"{random.choice(first)} {random.choice(last)}"},
+                       "team": {"id": ids[t], "shortName": t}, "goals": random.randint(2, 14),
+                       "assists": random.randint(0, 7), "playedMatches": random.randint(8, 15)})
+        files[f"scorers_{code}.json"] = sc
+    for t in PL[:6] + ["Real Madrid", "Bayern"]:
+        sq = {"id": ids[t], "name": t, "venue": None, "coach": f"{random.choice(first)} {random.choice(last)}",
+              "squad": [{"name": f"{random.choice(first)} {random.choice(last)}", "position": p_,
+                         "dateOfBirth": f"{random.randint(1992, 2006)}-0{random.randint(1, 9)}-1{random.randint(0, 9)}",
+                         "nationality": random.choice(["England", "Spain", "France", "Hungary", "Brazil"])} for p_ in pos]}
+        (DATA_DIR / "squads" / f"{ids[t]}.json").write_text(json.dumps(sq, ensure_ascii=False), encoding="utf-8")
     for name, obj in files.items():
         (DATA_DIR / name).write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
     print("Demóadat kész:", ", ".join(files))
