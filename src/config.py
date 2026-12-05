@@ -15,7 +15,7 @@ SITE_NAME = "GoalScoreLab"
 BASE_URL = "https://goalscorelab.com"   # saját domain, perjel nélkül
 
 # Süti nélküli látogatottságmérés (elég az egyiket kitölteni, üresen kikapcsolva)
-GOATCOUNTER_CODE = ""          # pl. "goalscorelab"  ->  goalscorelab.goatcounter.com
+GOATCOUNTER_CODE = "goalscorelab"          # pl. "goalscorelab"  ->  goalscorelab.goatcounter.com
 CLOUDFLARE_ANALYTICS_TOKEN = ""  # a Cloudflare Web Analytics "token" értéke
 
 # Telegram: a kulcsok a GitHub titkos beállításai közé kerülnek (lásd README)
