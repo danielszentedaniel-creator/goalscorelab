@@ -1,0 +1,167 @@
+{
+ "id": 19,
+ "name": "Eintracht Frankfurt",
+ "venue": "Deutsche Bank Park",
+ "founded": 1899,
+ "clubColors": "Red / Black",
+ "area": "Germany",
+ "coach": "Adi Hütter",
+ "squad": [
+  {
+   "name": "Jens Grahl",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1988-09-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Noah Atubolu",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-05-25",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Kauã Santos",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-04-11",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Amil Siljevic",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2007-01-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Timmy Chandler",
+   "position": "Defence",
+   "dateOfBirth": "1990-03-29",
+   "nationality": "USA"
+  },
+  {
+   "name": "Robin Koch",
+   "position": "Defence",
+   "dateOfBirth": "1996-07-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lilian Brassier",
+   "position": "Defence",
+   "dateOfBirth": "1999-11-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Nnamdi Collins",
+   "position": "Defence",
+   "dateOfBirth": "2004-01-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Elias Baum",
+   "position": "Defence",
+   "dateOfBirth": "2005-10-26",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Keita Kosugi",
+   "position": "Defence",
+   "dateOfBirth": "2006-03-18",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Otávio",
+   "position": "Defence",
+   "dateOfBirth": "2005-11-25",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Mario Götze",
+   "position": "Midfield",
+   "dateOfBirth": "1992-06-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Raphael Onyedika",
+   "position": "Midfield",
+   "dateOfBirth": "2001-04-19",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Fares Chaïbi",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-28",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Can Uzun",
+   "position": "Midfield",
+   "dateOfBirth": "2005-11-11",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Noel Aseko Nkili",
+   "position": "Midfield",
+   "dateOfBirth": "2005-11-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Oscar Højlund",
+   "position": "Midfield",
+   "dateOfBirth": "2005-01-04",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Love Arrhov",
+   "position": "Midfield",
+   "dateOfBirth": "2008-05-17",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Ritsu Doan",
+   "position": "Offence",
+   "dateOfBirth": "1998-06-16",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Jonathan Burkardt",
+   "position": "Offence",
+   "dateOfBirth": "2000-07-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jessic Ngankam",
+   "position": "Offence",
+   "dateOfBirth": "2000-07-20",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ansgar Knauff",
+   "position": "Offence",
+   "dateOfBirth": "2002-01-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Younes Ebnoutalib",
+   "position": "Offence",
+   "dateOfBirth": "2003-09-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ayoube Amaimouni-Echghouyab",
+   "position": "Offence",
+   "dateOfBirth": "2004-11-30",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Malik Pimpong",
+   "position": "Offence",
+   "dateOfBirth": "2008-01-01",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Niko Iličević",
+   "position": null,
+   "dateOfBirth": "2010-10-30",
+   "nationality": "Germany"
+  }
+ ]
+}

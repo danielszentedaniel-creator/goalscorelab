@@ -1,0 +1,173 @@
+{
+ "id": 17,
+ "name": "SC Freiburg",
+ "venue": "Schwarzwald-Stadion",
+ "founded": 1912,
+ "clubColors": "Red / White",
+ "area": "Germany",
+ "coach": "Julian Schuster",
+ "squad": [
+  {
+   "name": "Florian Müller",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-11-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jannik Huth",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-04-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mio Backhaus",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-04-16",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Matthias Ginter",
+   "position": "Defence",
+   "dateOfBirth": "1994-01-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Christian Günter",
+   "position": "Defence",
+   "dateOfBirth": "1993-02-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lukas Kübler",
+   "position": "Defence",
+   "dateOfBirth": "1992-08-30",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Philipp Lienhart",
+   "position": "Defence",
+   "dateOfBirth": "1996-07-11",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Anthony Jung",
+   "position": "Defence",
+   "dateOfBirth": "1991-11-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Philipp Treu",
+   "position": "Defence",
+   "dateOfBirth": "2000-12-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jordy Makengo",
+   "position": "Defence",
+   "dateOfBirth": "2001-08-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Max Rosenfelder",
+   "position": "Defence",
+   "dateOfBirth": "2003-02-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ifechukwu Ogbus",
+   "position": "Defence",
+   "dateOfBirth": "2005-12-17",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Berkay Yılmaz",
+   "position": "Defence",
+   "dateOfBirth": "2005-02-25",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Maximilian Eggestein",
+   "position": "Midfield",
+   "dateOfBirth": "1996-12-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Rihito Yamamoto",
+   "position": "Midfield",
+   "dateOfBirth": "2001-12-12",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Patrick Osterhage",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-01",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Yannik Engelhardt",
+   "position": "Midfield",
+   "dateOfBirth": "2001-02-07",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Rouven Tarnutzer",
+   "position": "Midfield",
+   "dateOfBirth": "2007-07-24",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Jan-Niklas Beste",
+   "position": "Offence",
+   "dateOfBirth": "1999-01-04",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Vincenzo Grifo",
+   "position": "Offence",
+   "dateOfBirth": "1993-04-07",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Florent Muslija",
+   "position": "Offence",
+   "dateOfBirth": "1998-07-06",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Lucas Höler",
+   "position": "Offence",
+   "dateOfBirth": "1994-07-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Yuito Suzuki",
+   "position": "Offence",
+   "dateOfBirth": "2001-10-25",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Igor Matanovic",
+   "position": "Offence",
+   "dateOfBirth": "2003-03-31",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Derry Scherhant",
+   "position": "Offence",
+   "dateOfBirth": "2002-11-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Cyriaque Irié",
+   "position": "Offence",
+   "dateOfBirth": "2005-06-20",
+   "nationality": "Burkina Faso"
+  },
+  {
+   "name": "Keisuke Goto",
+   "position": "Offence",
+   "dateOfBirth": "2005-06-03",
+   "nationality": "Japan"
+  }
+ ]
+}

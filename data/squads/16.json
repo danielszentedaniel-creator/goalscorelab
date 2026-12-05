@@ -1,0 +1,185 @@
+{
+ "id": 16,
+ "name": "FC Augsburg",
+ "venue": "WWK Arena",
+ "founded": 1907,
+ "clubColors": "Red / Green / White",
+ "area": "Germany",
+ "coach": "Manuel Baum",
+ "squad": [
+  {
+   "name": "Finn Dahmen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-03-27",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Nediljko Labrović",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-10-10",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Tom Wisbereit",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2007-11-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jeffrey Gouweleeuw",
+   "position": "Defence",
+   "dateOfBirth": "1991-07-10",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Marius Wolf",
+   "position": "Defence",
+   "dateOfBirth": "1995-05-27",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Calvin Brackelmann",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Chrislain Matsima",
+   "position": "Defence",
+   "dateOfBirth": "2002-05-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Young-woo Seol",
+   "position": "Defence",
+   "dateOfBirth": "1998-12-05",
+   "nationality": "South Korea"
+  },
+  {
+   "name": "Noahkai Banks",
+   "position": "Defence",
+   "dateOfBirth": "2006-12-01",
+   "nationality": "USA"
+  },
+  {
+   "name": "Hennes Behrens",
+   "position": "Defence",
+   "dateOfBirth": "2005-01-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Juma Bah",
+   "position": "Defence",
+   "dateOfBirth": "2006-04-11",
+   "nationality": "Sierra Leone"
+  },
+  {
+   "name": "Alexis Claude Maurice",
+   "position": "Midfield",
+   "dateOfBirth": "1998-06-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Kristijan Jakić",
+   "position": "Midfield",
+   "dateOfBirth": "1997-05-14",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Robin Fellhauer",
+   "position": "Midfield",
+   "dateOfBirth": "1998-01-21",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Yannik Keitel",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Han-Noah Massengo",
+   "position": "Midfield",
+   "dateOfBirth": "2001-07-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Fabian Rieder",
+   "position": "Midfield",
+   "dateOfBirth": "2002-02-16",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Tim Breithaupt",
+   "position": "Midfield",
+   "dateOfBirth": "2002-02-07",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Anton Kade",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mert Kömür",
+   "position": "Midfield",
+   "dateOfBirth": "2005-07-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Sima Suso",
+   "position": "Midfield",
+   "dateOfBirth": "2005-05-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Tim Schnitzer",
+   "position": "Midfield",
+   "dateOfBirth": "2008-02-07",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Michael Gregoritsch",
+   "position": "Offence",
+   "dateOfBirth": "1994-04-18",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Steve Mounié",
+   "position": "Offence",
+   "dateOfBirth": "1994-09-29",
+   "nationality": "Benin"
+  },
+  {
+   "name": "Nathanael Mbuku",
+   "position": "Offence",
+   "dateOfBirth": "2002-03-16",
+   "nationality": "Congo DR"
+  },
+  {
+   "name": "Arijon Ibrahimovic",
+   "position": "Offence",
+   "dateOfBirth": "2005-12-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Rodrigo Ribeiro",
+   "position": "Offence",
+   "dateOfBirth": "2005-04-28",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Faik Sakar",
+   "position": "Offence",
+   "dateOfBirth": "2008-01-14",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Uchenna Ogundu",
+   "position": "Offence",
+   "dateOfBirth": "2006-05-12",
+   "nationality": "Nigeria"
+  }
+ ]
+}

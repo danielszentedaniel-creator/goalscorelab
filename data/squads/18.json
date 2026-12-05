@@ -1,0 +1,197 @@
+{
+ "id": 18,
+ "name": "Borussia Mönchengladbach",
+ "venue": "Stadion im Borussia-Park",
+ "founded": 1900,
+ "clubColors": "Black / White / Green",
+ "area": "Germany",
+ "coach": "Eugen Polański",
+ "squad": [
+  {
+   "name": "Tobias Sippel",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1988-03-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Moritz Nicolas",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-10-21",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Daniel Batz",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-01-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jan Jakob Olschowsky",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-11-18",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Kevin Diks",
+   "position": "Defence",
+   "dateOfBirth": "1996-10-06",
+   "nationality": "Indonesia"
+  },
+  {
+   "name": "Daiki Hashioka",
+   "position": "Defence",
+   "dateOfBirth": "1999-05-17",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Ko Itakura",
+   "position": "Defence",
+   "dateOfBirth": "1997-01-27",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Joseph Scally",
+   "position": "Defence",
+   "dateOfBirth": "2002-12-31",
+   "nationality": "USA"
+  },
+  {
+   "name": "Yukhym Konoplya",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-26",
+   "nationality": "Ukraine"
+  },
+  {
+   "name": "Fabio Chiarodia",
+   "position": "Defence",
+   "dateOfBirth": "2005-06-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "David Herold",
+   "position": "Defence",
+   "dateOfBirth": "2003-02-20",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lukas Ullrich",
+   "position": "Defence",
+   "dateOfBirth": "2004-03-16",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jan Leszczyński",
+   "position": "Defence",
+   "dateOfBirth": "2007-04-12",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Florian Neuhaus",
+   "position": "Midfield",
+   "dateOfBirth": "1997-03-16",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Kevin Stöger",
+   "position": "Midfield",
+   "dateOfBirth": "1993-08-27",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Philipp Sander",
+   "position": "Midfield",
+   "dateOfBirth": "1998-02-21",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Enzo Leopold",
+   "position": "Midfield",
+   "dateOfBirth": "2000-07-23",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jens Castrop",
+   "position": "Midfield",
+   "dateOfBirth": "2003-07-29",
+   "nationality": "South Korea"
+  },
+  {
+   "name": "Zento Uno",
+   "position": "Midfield",
+   "dateOfBirth": "2003-11-20",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Fritz Fleck",
+   "position": "Midfield",
+   "dateOfBirth": "2007-05-30",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Wael Mohya",
+   "position": "Midfield",
+   "dateOfBirth": "2008-12-31",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mathieu Nguefack",
+   "position": "Midfield",
+   "dateOfBirth": "2008-05-14",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Robin Hack",
+   "position": "Offence",
+   "dateOfBirth": "1998-08-27",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Franck Honorat",
+   "position": "Offence",
+   "dateOfBirth": "1996-08-11",
+   "nationality": "France"
+  },
+  {
+   "name": "Tim Kleindienst",
+   "position": "Offence",
+   "dateOfBirth": "1995-08-31",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Isac Lidberg",
+   "position": "Offence",
+   "dateOfBirth": "1998-09-08",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Tomáš Čvančara",
+   "position": "Offence",
+   "dateOfBirth": "2000-08-13",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Nicolas Kühn",
+   "position": "Offence",
+   "dateOfBirth": "2000-01-01",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Hugo Bolin",
+   "position": "Offence",
+   "dateOfBirth": "2003-07-24",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Shuto Machino",
+   "position": "Offence",
+   "dateOfBirth": "2002-12-14",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Iaia Danfa",
+   "position": "Offence",
+   "dateOfBirth": "2007-04-06",
+   "nationality": "Guinea-Bissau"
+  }
+ ]
+}
