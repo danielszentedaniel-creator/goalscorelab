@@ -64,7 +64,7 @@ T = {
         "over25": "2,5 gól felett", "btts": "Mindkét csapat betalál", "h2h": "Egymás elleni meccsek",
         "key_players": "Kulcsjátékosok", "details": "Részletek", "venue": "Helyszín",
         "match_desc": "{h} – {a} ({d}): statisztikai előrejelzés, esélyek, forma, egymás elleni mérleg.",
-        "round": "{n}. forduló", "live_note": "A meccs folyamatban van.",
+        "round": "{n}. forduló", "live_note": "A meccs folyamatban van. Az állás néhány percet késhet, mert az oldal kb. 10 percenként frissül.",
         "frozen": "Az előrejelzés a kezdéskor befagyott, utólag nem módosult.",
         "about_nav": "Rólunk", "leagues": "Bajnokságok", "generated": "Ezt az elemzést a GoalScoreLab programja automatikusan készítette a meccsadatokból.",
         "season_matches": "Idei meccsek", "upcoming_round": "Következő meccsek", "recent": "Legutóbbi eredmények",
@@ -104,7 +104,7 @@ T = {
         "over25": "Over 2.5 goals", "btts": "Both teams to score", "h2h": "Head to head",
         "key_players": "Key players", "details": "Details", "venue": "Venue",
         "match_desc": "{h} vs {a} ({d}): statistical forecast, probabilities, form and head-to-head record.",
-        "round": "Matchday {n}", "live_note": "The match is in progress.",
+        "round": "Matchday {n}", "live_note": "The match is in progress. The score may be a few minutes behind, as the site updates about every 10 minutes.",
         "frozen": "The forecast was frozen at kick-off and has not been changed since.",
         "about_nav": "About", "leagues": "Leagues", "generated": "This analysis was generated automatically by GoalScoreLab from match data.",
         "season_matches": "This season's matches", "upcoming_round": "Upcoming matches", "recent": "Recent results",
@@ -722,8 +722,10 @@ def league_page(lang, code, ctx):
         if z:
             top = max(f["rows"], key=lambda r: r["zones"][0])
             zl = t["zones"][z[0][0]]
+            goal_en = {"title": "to win the title", "top8": "to finish in the top 8", "top4": "to finish in the top 4",
+                       "top3": "to finish in the top 3", "advance": "to qualify"}.get(z[0][0], f"to finish in the {zl} zone")
             intro.append((f'A modell szerint {top["team"]} esélye a legnagyobb ({zl}: {pct(top["zones"][0])}).') if lang == "hu"
-                         else f'The model rates {top["team"]} as most likely to finish in the {zl} zone ({pct(top["zones"][0])}).')
+                         else f'The model rates {top["team"]} as most likely {goal_en} ({pct(top["zones"][0])}).')
             rel = [i for i, (k, _, _) in enumerate(z) if k == "releg"]
             if rel:
                 cands = sorted(f["rows"], key=lambda r: -r["zones"][rel[0]])[:3]
@@ -776,7 +778,8 @@ def league_page(lang, code, ctx):
     jsonld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": SITE_NAME, "item": BASE_URL + PATHS[lang]["home"]},
         {"@type": "ListItem", "position": 2, "name": cname, "item": BASE_URL + p_self}]}
-    return page(lang, f'{t["league_title"].format(c=cname)} | {SITE_NAME}', t["league_desc"].format(c=cname),
+    short = f"{cname} tabella és előrejelzés" if lang == "hu" else f"{cname} table and predictions"
+    return page(lang, f'{short} | {SITE_NAME}', t["league_desc"].format(c=cname),
                 p_self, p_alt, body, "", jsonld)
 
 

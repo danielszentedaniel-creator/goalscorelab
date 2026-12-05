@@ -13,6 +13,12 @@ def the(comp):
     return comp if comp in NO_ARTICLE else f"the {comp}"
 
 
+def az(n):
+    """Magyar névelő szám előtt: 'az 1.', 'az 5.', 'a 11.'."""
+    t = str(n)
+    return "az" if t[0] == "5" or (t[0] == "1" and len(t) in (1, 4, 7)) else "a"
+
+
 def _pct(x):
     return f"{round(x * 100)}%"
 
@@ -68,7 +74,7 @@ def match_preview(lang, i):
         if lang == "hu":
             t = f"{name}"
             if pos:
-                t += f" jelenleg a {pos}. helyen áll {pts} ponttal"
+                t += f" jelenleg {az(pos)} {pos}. helyen áll {pts} ponttal"
             if form:
                 t += (", és " if pos else " ") + _form_mood(form, lang) + \
                      f": az utolsó {len(form)} meccsén {_form_words(form, lang)}"
@@ -161,7 +167,7 @@ def team_summary(lang, i):
     s = []
     if lang == "hu":
         if i.get("pos"):
-            s.append(f"{n} a {i['comp']} tabelláján jelenleg a {i['pos']}. helyen áll {i['pts']} ponttal.")
+            s.append(f"{n} a {i['comp']} tabelláján jelenleg {az(i['pos'])} {i['pos']}. helyen áll {i['pts']} ponttal.")
         if i.get("form"):
             s.append(f"A csapat {_form_mood(i['form'], lang)}: az utolsó {len(i['form'])} meccsén {_form_words(i['form'], lang)}.")
         if i.get("att") is not None:

@@ -67,6 +67,9 @@ main{max-width:640px;margin:0 auto;padding:12px 12px 40px}
 .res.ok{background:rgba(61,220,132,.15);color:var(--pitch)}
 .res.ex{background:var(--pitch);color:#06210f}
 .res.no{background:rgba(229,103,94,.14);color:var(--bad)}
+.res{white-space:nowrap}
+.why{margin-top:6px;font-size:12px;color:var(--muted)}
+.why::before{content:"↳ ";color:var(--bad)}
 .bar{display:flex;height:22px;border-radius:6px;overflow:hidden;font:600 11.5px Inter;color:#0b140f}
 .bar div{display:grid;place-items:center;min-width:0;white-space:nowrap}
 .bar .h{background:var(--home)}.bar .d{background:var(--draw)}.bar .a{background:var(--away)}
@@ -94,7 +97,7 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 .zbad i{background:var(--bad)}.zgood i{background:var(--pitch)}
 .foot{font-size:11px;color:var(--muted);text-align:center;margin-top:26px}
 .hr{display:flex;align-items:center;gap:10px}
-@media(max-width:520px){.logo img{width:160px}.upd .lbl{display:none}}
+@media(max-width:520px){.logo img{width:150px}.upd{font-size:10.5px;line-height:1.25;max-width:92px}.upd .lbl{display:block}}
 {{LANGSW_CSS}}
 .team a,td.t a{color:inherit;text-decoration:none}.team a:hover,td.t a:hover{color:var(--pitch)}
 .links{display:flex;justify-content:center;gap:16px;margin-top:10px;font-size:12.5px}
@@ -122,9 +125,9 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 {
 const LANG = document.documentElement.lang === "en" ? "en" : "hu";
 const I = {
-  hu: {tabs:["Meccsek","Tabella","Szezon","Pontosság"], all:"Összes", updated:"Frissítve", switch:"EN",
+  hu: {tabs:["Meccsek","Tabella","Szezon","Pontosság"], all:"Összes", updated:"Utolsó változás", switch:"EN",
     demo:"Előnézet <b>kitalált mintaadatokkal</b>. A csapatnevek valódiak, az eredmények szimuláltak.",
-    noData:"Az adatok nem tölthetők be.", noMatch:"Nincs meccs a kiválasztott időszakban.", live:"Élő", played:"Lejátszott meccsek",
+    noData:"Az adatok nem tölthetők be.", noMatch:"Nincs meccs a kiválasztott időszakban.", live:"Élő", liveNote:"Az élő állás néhány percet késhet, mert az oldal kb. 10 percenként frissül.", played:"Lejátszott meccsek",
     round:n=>n+". forduló", liveB:"ÉLŐ", ended:"Vége", postponed:"Elhalasztva",
     forecast:"Előrejelzés", outcome:{"1":"hazai győzelem","X":"döntetlen","2":"vendéggyőzelem"}, rel:"Megbízhatóság",
     relv:{"magas":"magas","közepes":"közepes","alacsony":"alacsony"},
@@ -143,11 +146,17 @@ const I = {
     accBack:"Összes kiértékelt", accBackNote:"Az élesek mellett a korábbi meccsekre utólag számolt (visszamenőleges) előrejelzések is, mindig csak az adott meccs előtti adatokból.",
     accLiveEmpty:"Az éles előrejelzések kiértékelése az első lejátszott meccsek után jelenik meg.",
     sideTable:"Tabella", sideSeason:"Szezonvégi esélyek", sideAcc:"Pontosság élesben",
-    miss:{upset:"Nagy meglepetés", draw:"Döntetlen lett", close:"Szoros, szinte pénzfeldobás", other:"Mellément"},
+    missType:{upset:"Nagy meglepetés", draw:"Döntetlen lett", close:"Szoros, szinte pénzfeldobás", other:"Mellément"},
+    stTitle:"Sorozatok", stLive:"élesben", stAll:"összes kiértékelt", stCur:"Jelenlegi sorozat", stHit:"találat", stMiss:"rontás",
+    stBestHit:"Leghosszabb találatsorozat", stBestMiss:"Leghosszabb rontássorozat", stEvery:n=>`Átlagosan minden ${n}. előrejelzés nem jön be`,
+    stLast:"Utolsó 10", stNote:"A meccsek függetlenek egymástól: egy hosszabb rontássorozat után sem „jár” találat. Kb. 50%-os találati aránynál a 7–10-es sorozatok is teljesen normálisak.",
+    bkTitle:"Mennyire lehet bízni benne?", bkHead:["A modell esélye","Meccs","Bejött"],
+    bkLabels:{"70+":"70% felett","55-70":"55–70%","45-55":"45–55%","0-45":"45% alatt"},
+    bkNote:"Minél magabiztosabb a modell, annál gyakrabban jön be az előrejelzés. A 45% alatti, szoros meccseken szinte pénzfeldobás.",
     missTitle:"Mi volt a tévedések oka?", missNote:"A nem eltalált meccsek típus szerint. A döntetlenek és a szoros meccsek a foci véletlenszerűségéből adódnak, nem a modell hibájából."},
-  en: {tabs:["Matches","Table","Season","Accuracy"], all:"All", updated:"Updated", switch:"HU",
+  en: {tabs:["Matches","Table","Season","Accuracy"], all:"All", updated:"Last change", switch:"HU",
     demo:"Preview with <b>made-up sample data</b>. Team names are real, results are simulated.",
-    noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", played:"Recent results",
+    noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", liveNote:"Live scores may be a few minutes behind, as the site updates about every 10 minutes.", played:"Recent results",
     round:n=>"Matchday "+n, liveB:"LIVE", ended:"FT", postponed:"Postponed",
     forecast:"Forecast", outcome:{"1":"home win","X":"draw","2":"away win"}, rel:"Reliability",
     relv:{"magas":"high","közepes":"medium","alacsony":"low"},
@@ -166,7 +175,13 @@ const I = {
     accBack:"All evaluated", accBackNote:"Live forecasts plus back-tested ones calculated afterwards for earlier matches, always using only data from before each match.",
     accLiveEmpty:"Live accuracy appears after the first matches have been played.",
     sideTable:"Table", sideSeason:"Season-end chances", sideAcc:"Live accuracy",
-    miss:{upset:"Big upset", draw:"Ended in a draw", close:"Close call, nearly a coin flip", other:"Missed"},
+    missType:{upset:"Big upset", draw:"Ended in a draw", close:"Close call, nearly a coin flip", other:"Missed"},
+    stTitle:"Streaks", stLive:"live", stAll:"all evaluated", stCur:"Current streak", stHit:"correct", stMiss:"wrong",
+    stBestHit:"Longest correct streak", stBestMiss:"Longest wrong streak", stEvery:n=>`On average every ${n}th forecast is wrong`,
+    stLast:"Last 10", stNote:"Matches are independent: a long wrong streak doesn't make a correct one 'due'. With a hit rate around 50%, streaks of 7–10 are completely normal.",
+    bkTitle:"How far can you trust it?", bkHead:["Model's probability","Matches","Correct"],
+    bkLabels:{"70+":"over 70%","55-70":"55–70%","45-55":"45–55%","0-45":"under 45%"},
+    bkNote:"The more confident the model, the more often it's right. Below 45%, close games are close to a coin flip.",
     missTitle:"Why were forecasts wrong?", missNote:"Missed forecasts by type. Draws and close calls come from football's randomness rather than model errors."}
 }[LANG];
 
@@ -206,7 +221,7 @@ async function load(){
 function render(){
   const d = S.data;
   const u = d.updated_at ? new Date(d.updated_at) : null;
-  document.getElementById("upd").innerHTML = u ? `<span class="lbl">${I.updated}: </span>` + esc(u.toLocaleString(I.locale,{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"})) : "";
+  document.getElementById("upd").innerHTML = u ? `<span class="lbl">${I.updated}:</span> ` + esc(u.toLocaleString(I.locale,{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"})) : "";
   const comps = [["ALL", I.all], ...Object.keys(d.competitions).map(c => [c, cname(c)])];
   document.getElementById("comps").innerHTML = comps.map(([c,n]) =>
     `<button data-c="${esc(c)}" class="${c===S.comp?"on":""}">${esc(n)}</button>`).join("");
@@ -224,7 +239,7 @@ function matchesView(){
   const live = ms.filter(m => LIVE.includes(m.status));
   const up = ms.filter(m => !LIVE.includes(m.status) && m.status!=="FINISHED");
   const done = ms.filter(m => m.status==="FINISHED").reverse();
-  let out = live.length ? `<div class="day">${I.live}</div>` + live.map(card).join("") : "";
+  let out = live.length ? `<div class="day">${I.live}</div><p class="note" style="margin:-4px 4px 10px">${I.liveNote}</p>` + live.map(card).join("") : "";
   let last = "";
   for(const m of up.slice(0,60)){
     const day = new Date(m.date).toLocaleDateString(I.locale,{timeZone:TZ,weekday:"long",month:"long",day:"numeric"});
@@ -283,9 +298,9 @@ function tip(m, fin){
                             p.result.hit ? `<span class="res ok">${I.hit}</span>` : `<span class="res no">${I.miss}</span>`;
   const seg = (cls, v, k) => `<div class="${cls} ${p.pick===k?"pick":""}" style="width:${Math.max(v*100,4)}%">${pct(v)>=9?pct(v)+"%":""}</div>`;
   return `<div class="tip">
-    <div class="tiphead"><span>${I.forecast}: <b>${esc(p.score)}</b> · ${I.outcome[p.pick]||""}</span>${res ? res + (p.miss ? ` <span style="margin-left:6px">${esc(I.miss[p.miss.type]||"")}</span>` : "") : `<span>${I.rel}: ${esc(I.relv[p.reliability]||p.reliability)}</span>`}</div>
+    <div class="tiphead"><span>${I.forecast}: <b>${esc(p.score)}</b> · ${I.outcome[p.pick]||""}</span>${res || `<span>${I.rel}: ${esc(I.relv[p.reliability]||p.reliability)}</span>`}</div>
     <div class="bar">${seg("h",p.p_home,"1")}${seg("d",p.p_draw,"X")}${seg("a",p.p_away,"2")}</div>
-    <div class="legend"><span>${I.home}</span><span>${I.draw}</span><span>${I.away}</span></div></div>`;
+    <div class="legend"><span>${I.home}</span><span>${I.draw}</span><span>${I.away}</span></div>${p.miss && fin ? `<div class="why">${esc(I.missType[p.miss.type]||"")}</div>` : ""}</div>`;
 }
 
 function standingsView(){
@@ -329,10 +344,30 @@ function accuracyView(){
   const name = S.comp==="ALL" ? I.allComps : esc(cname(S.comp));
   let out = L && L.n ? block(L, `${I.accLive} · ${name}`, I.accLiveNote) : `<div class="day">${I.accLive} · ${name}</div><p class="note">${I.accLiveEmpty}</p>`;
   if(A && A.n) out += block(A, `${I.accBack} · ${name}`, I.accBackNote);
+  // magabiztosság szerinti bontás + sorozatok (élesben, ha már van elég, különben összesen)
+  const pick = (obj) => { const live = ((obj||{}).live||{})[S.comp]; const all = ((obj||{}).all||{})[S.comp];
+    return live && (live.n||0) >= 30 ? [live, I.stLive] : all ? [all, I.stAll] : [null, ""]; };
+  const bkRows = (((S.data.buckets||{}).live||{})[S.comp]||[]).reduce((a,r)=>a+r[1],0) >= 30
+    ? [S.data.buckets.live[S.comp], I.stLive] : [((S.data.buckets||{}).all||{})[S.comp], I.stAll];
+  if(bkRows[0]){
+    out += `<div class="day">${I.bkTitle} · ${bkRows[1]}</div><div class="tablewrap"><table><thead><tr><th style="text-align:left">${I.bkHead[0]}</th><th>${I.bkHead[1]}</th><th>${I.bkHead[2]}</th></tr></thead><tbody>` +
+      bkRows[0].filter(r=>r[1]).map(r=>`<tr><td style="text-align:left">${I.bkLabels[r[0]]}</td><td>${Number(r[1])}</td><td><b>${pct(r[2]/r[1])}%</b></td></tr>`).join("") +
+      `</tbody></table></div><p class="note">${I.bkNote}</p>`;
+  }
+  const [st, stLbl] = pick(S.data.streaks);
+  if(st && st.n){
+    const last = st.last10.split("").map(c=>`<span class="res ${c==="1"?"ok":"no"}" style="padding:2px 6px;margin-right:3px">${c==="1"?"✓":"✗"}</span>`).join("");
+    out += `<div class="day">${I.stTitle} · ${stLbl}</div><div class="stats">
+      <div class="stat"><div class="v">${Number(st.current)}</div><div class="l">${I.stCur} (${st.current_hit?I.stHit:I.stMiss})</div></div>
+      <div class="stat"><div class="v">${Number(st.best_hit)}</div><div class="l">${I.stBestHit}</div></div>
+      <div class="stat"><div class="v">${Number(st.best_miss)}</div><div class="l">${I.stBestMiss}</div></div>
+      <div class="stat"><div class="v">${st.miss_every ? dec(st.miss_every,1) : "–"}</div><div class="l">${st.miss_every ? I.stEvery(dec(st.miss_every,1)) : ""}</div></div>
+    </div><p class="note" style="margin-top:10px">${I.stLast}: ${last}</p><p class="note">${I.stNote}</p>`;
+  }
   const M = (S.data.miss_stats||{})[S.comp] || (S.data.miss_stats||{}).ALL;
   if(M && M.n){
     out += `<div class="day">${I.missTitle}</div><div class="tablewrap"><table><tbody>` +
-      ["draw","close","upset","other"].map(k => `<tr><td style="text-align:left">${I.miss[k]}</td><td><b>${pct(M[k]/M.n)}%</b></td><td style="color:var(--muted)">${Number(M[k])}</td></tr>`).join("") +
+      ["draw","close","upset","other"].map(k => `<tr><td style="text-align:left">${I.missType[k]}</td><td><b>${pct(M[k]/M.n)}%</b></td><td style="color:var(--muted)">${Number(M[k])}</td></tr>`).join("") +
       `</tbody></table></div><p class="note">${I.missNote}</p>`;
   }
   return out + `<p class="note">${I.accNote}</p>`;
@@ -345,7 +380,9 @@ document.addEventListener("click", e => {
   if(t){ S.tab = t.dataset.t; document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on", b===t)); render(); window.scrollTo(0,0); }
 });
 load();
-setInterval(load, 60000);
+// csak látható lapnál frissít (telefonon kíméli az adatforgalmat); visszaváltáskor azonnal frissít
+setInterval(() => { if(!document.hidden) load(); }, 60000);
+document.addEventListener("visibilitychange", () => { if(!document.hidden) load(); });
 }
 </script>
 </body>

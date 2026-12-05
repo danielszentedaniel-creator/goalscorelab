@@ -188,6 +188,34 @@ def main():
                 p.pop("miss", None)
             resid_hist.setdefault(m["home"], []).append(m["hg"] - p["xg_home"])
             resid_hist.setdefault(m["away"], []).append(m["ag"] - p["xg_away"])
+    # Sorozatok és magabiztosság szerinti bontás (élesben és összesen)
+    BUCKETS = [("70+", 0.70, 1.01), ("55-70", 0.55, 0.70), ("45-55", 0.45, 0.55), ("0-45", 0.0, 0.45)]
+    seqs = {"all": {}, "live": {}}
+    bucket = {"all": {}, "live": {}}
+    for m in finished:
+        p = hist.get(m["id"])
+        if not p or p.get("void") or not p.get("result"):
+            continue
+        top = max(p["p_home"], p["p_draw"], p["p_away"])
+        bk = next(k for k, lo, hi in BUCKETS if lo <= top < hi)
+        for kind in (("all",) if p.get("backfilled") else ("all", "live")):
+            for code in (m["comp"], "ALL"):
+                seqs[kind].setdefault(code, []).append(p["result"]["hit"])
+                bb = bucket[kind].setdefault(code, {k: [0, 0] for k, _, _ in BUCKETS})
+                bb[bk][0] += 1; bb[bk][1] += p["result"]["hit"]
+
+    def streak_info(seq):
+        best_w = best_l = w = l = 0
+        for x in seq:
+            w, l = (w + 1, 0) if x else (0, l + 1)
+            best_w, best_l = max(best_w, w), max(best_l, l)
+        misses = len(seq) - sum(seq)
+        return {"n": len(seq), "best_hit": best_w, "best_miss": best_l,
+                "current": w if seq[-1] else l, "current_hit": bool(seq[-1]),
+                "last10": "".join("1" if x else "0" for x in seq[-10:]),
+                "miss_every": round(len(seq) / misses, 2) if misses else None}
+    streaks = {kind: {c: streak_info(v) for c, v in d.items() if v} for kind, d in seqs.items()}
+    buckets = {kind: {c: [[k] + v for k, v in d.items()] for c, d in dd.items()} for kind, dd in bucket.items()}
     for s in list(stats.values()) + list(stats_live.values()):
         n = s["n"] or 1
         s["outcome_rate"] = round(s["outcome_hits"] / n, 3)
@@ -261,7 +289,8 @@ def main():
             shown.append(item)
 
     payload = {"competitions": COMPETITIONS, "matches": shown, "standings": standings,
-               "stats": stats, "stats_live": stats_live, "miss_stats": miss_stats, "forecast": forecast}
+               "stats": stats, "stats_live": stats_live, "miss_stats": miss_stats, "forecast": forecast,
+               "streaks": streaks, "buckets": buckets}
     if "--demo" in sys.argv:
         payload["demo"] = True
     out = SITE_DIR / "data.json"
