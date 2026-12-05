@@ -1,0 +1,179 @@
+{
+ "id": 560,
+ "name": "RC Deportivo La Coruña",
+ "venue": "Estadio Abanca-Riazor",
+ "founded": 1906,
+ "clubColors": "Blue / White",
+ "area": "Spain",
+ "coach": "Antonio Hidalgo",
+ "squad": [
+  {
+   "name": "Álvaro Fernández",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-04-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "German Parreno",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-02-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Leo Román",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-07-06",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ximo Navarro",
+   "position": "Defence",
+   "dateOfBirth": "1990-01-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Angeliño",
+   "position": "Defence",
+   "dateOfBirth": "1997-01-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Giacomo Quagliata",
+   "position": "Defence",
+   "dateOfBirth": "2000-02-19",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Arnau Comas",
+   "position": "Defence",
+   "dateOfBirth": "2000-04-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Lucas Noubi",
+   "position": "Defence",
+   "dateOfBirth": "2005-01-15",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Adrià Altimira",
+   "position": "Defence",
+   "dateOfBirth": "2001-03-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Miguel Loureiro",
+   "position": "Defence",
+   "dateOfBirth": "1996-11-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "José Giménez",
+   "position": "Defence",
+   "dateOfBirth": "1995-01-20",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Dani Barcia",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ede Bright",
+   "position": "Defence",
+   "dateOfBirth": "2007-02-18",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Mario Soriano",
+   "position": "Midfield",
+   "dateOfBirth": "2002-04-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Riki Rodríguez",
+   "position": "Midfield",
+   "dateOfBirth": "1997-09-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Marc Casado",
+   "position": "Midfield",
+   "dateOfBirth": "2003-09-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Lorenzo Amatucci",
+   "position": "Midfield",
+   "dateOfBirth": "2004-02-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Diego Villares",
+   "position": "Midfield",
+   "dateOfBirth": "1996-06-17",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Teun Gijselhart",
+   "position": "Midfield",
+   "dateOfBirth": "2005-04-06",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jonathan Asp-Jensen",
+   "position": "Midfield",
+   "dateOfBirth": "2006-01-14",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Noé Carrillo",
+   "position": "Midfield",
+   "dateOfBirth": "2006-12-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Adama Traoré",
+   "position": "Offence",
+   "dateOfBirth": "1996-01-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pierre-Emerick Aubameyang",
+   "position": "Offence",
+   "dateOfBirth": "1989-06-18",
+   "nationality": "Gabon"
+  },
+  {
+   "name": "Zakaria Eddahchouri",
+   "position": "Offence",
+   "dateOfBirth": "2000-05-11",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Luismi Cruz",
+   "position": "Offence",
+   "dateOfBirth": "2001-05-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "David Mella",
+   "position": "Offence",
+   "dateOfBirth": "2005-05-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Peke",
+   "position": "Offence",
+   "dateOfBirth": "2002-12-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nsongo Tonfack",
+   "position": "Offence",
+   "dateOfBirth": "2004-09-21",
+   "nationality": "Cameroon"
+  }
+ ]
+}

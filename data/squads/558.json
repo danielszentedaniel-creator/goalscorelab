@@ -1,0 +1,161 @@
+{
+ "id": 558,
+ "name": "RC Celta de Vigo",
+ "venue": "Estadio de Balaídos",
+ "founded": 1923,
+ "clubColors": "Sky Blue / White",
+ "area": "Spain",
+ "coach": "Claudio",
+ "squad": [
+  {
+   "name": "Ionuț Radu",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-05-28",
+   "nationality": "Romania"
+  },
+  {
+   "name": "Altay Bayındır",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-04-14",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Iván Villar",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-07-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Marcos Alonso",
+   "position": "Defence",
+   "dateOfBirth": "1990-12-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Sebastían Cáceres",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-18",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Carl Starfelt",
+   "position": "Defence",
+   "dateOfBirth": "1995-06-01",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Javier Galán",
+   "position": "Defence",
+   "dateOfBirth": "1994-11-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Abdoulaye Fayé",
+   "position": "Defence",
+   "dateOfBirth": "1978-02-26",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Sergio Carreira",
+   "position": "Defence",
+   "dateOfBirth": "2000-10-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álvaro Núñez",
+   "position": "Defence",
+   "dateOfBirth": "2000-07-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Javi Rodríguez",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Yoel Lago",
+   "position": "Defence",
+   "dateOfBirth": "2004-03-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Javi Rueda",
+   "position": "Defence",
+   "dateOfBirth": "2002-05-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aleix Febas",
+   "position": "Midfield",
+   "dateOfBirth": "1996-02-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ilaix Moriba",
+   "position": "Midfield",
+   "dateOfBirth": "2003-01-19",
+   "nationality": "Guinea"
+  },
+  {
+   "name": "Miguel Román",
+   "position": "Midfield",
+   "dateOfBirth": "2002-12-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Iago Aspas",
+   "position": "Offence",
+   "dateOfBirth": "1987-08-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Borja Iglesias",
+   "position": "Offence",
+   "dateOfBirth": "1993-01-17",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ferran Jutglà",
+   "position": "Offence",
+   "dateOfBirth": "1999-02-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Couhaib Driouech",
+   "position": "Offence",
+   "dateOfBirth": "2002-04-17",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Williot Swedberg",
+   "position": "Offence",
+   "dateOfBirth": "2004-02-01",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Hugo Alvarez",
+   "position": "Offence",
+   "dateOfBirth": "2003-07-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Hugo Gonzalez",
+   "position": "Offence",
+   "dateOfBirth": "2003-02-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jones El-Abdellaoui",
+   "position": "Offence",
+   "dateOfBirth": "2006-01-12",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Pablo Duran",
+   "position": "Offence",
+   "dateOfBirth": "2001-05-25",
+   "nationality": "Spain"
+  }
+ ]
+}

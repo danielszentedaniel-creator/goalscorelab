@@ -1,0 +1,191 @@
+{
+ "id": 559,
+ "name": "Sevilla FC",
+ "venue": "Estadio Ramón Sánchez Pizjuán",
+ "founded": 1905,
+ "clubColors": "White / Red",
+ "area": "Spain",
+ "coach": "Luís García",
+ "squad": [
+  {
+   "name": "Odisseas Vlachodimos",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-04-26",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Fran Gonzalez",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2005-06-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Gabriel Suazo",
+   "position": "Defence",
+   "dateOfBirth": "1997-08-09",
+   "nationality": "Chile"
+  },
+  {
+   "name": "Fábio Cardoso",
+   "position": "Defence",
+   "dateOfBirth": "1994-04-19",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Marcão",
+   "position": "Defence",
+   "dateOfBirth": "1996-06-05",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Juan Iglesias",
+   "position": "Defence",
+   "dateOfBirth": "1998-07-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Arouna Sangante",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-12",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Jose Angel Carmona",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Kike Salas",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Castrin",
+   "position": "Defence",
+   "dateOfBirth": "2003-05-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Julio Díaz",
+   "position": "Defence",
+   "dateOfBirth": "2005-01-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jon Guridi",
+   "position": "Midfield",
+   "dateOfBirth": "1995-02-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Youssouf Fofana",
+   "position": "Midfield",
+   "dateOfBirth": "1999-01-10",
+   "nationality": "France"
+  },
+  {
+   "name": "Lucien Agoume",
+   "position": "Midfield",
+   "dateOfBirth": "2002-02-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Giorgi Kochorashvili",
+   "position": "Midfield",
+   "dateOfBirth": "1999-06-29",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Manu Bueno",
+   "position": "Midfield",
+   "dateOfBirth": "2004-07-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nicolás Guillén",
+   "position": "Midfield",
+   "dateOfBirth": "2008-01-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ruben Vargas",
+   "position": "Offence",
+   "dateOfBirth": "1998-08-05",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Alfonso González",
+   "position": "Offence",
+   "dateOfBirth": "1999-05-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Chidera Ejuke",
+   "position": "Offence",
+   "dateOfBirth": "1998-01-02",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Félix Correia",
+   "position": "Offence",
+   "dateOfBirth": "2001-01-22",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Peque",
+   "position": "Offence",
+   "dateOfBirth": "2002-10-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Robbie Ure",
+   "position": "Offence",
+   "dateOfBirth": "2004-02-26",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Lucas Stassin",
+   "position": "Offence",
+   "dateOfBirth": "2004-11-29",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Isaac",
+   "position": "Offence",
+   "dateOfBirth": "2000-05-18",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Miguel Ángel Sierra",
+   "position": "Offence",
+   "dateOfBirth": "2004-07-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Adrián Pérez",
+   "position": null,
+   "dateOfBirth": "2007-09-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Marc Scuri",
+   "position": null,
+   "dateOfBirth": "2005-08-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Tamiou Kpebane",
+   "position": null,
+   "dateOfBirth": "2006-05-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jesús Morales",
+   "position": null,
+   "dateOfBirth": "2007-06-24",
+   "nationality": "Spain"
+  }
+ ]
+}

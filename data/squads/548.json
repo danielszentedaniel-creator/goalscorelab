@@ -1,0 +1,173 @@
+{
+ "id": 548,
+ "name": "AS Monaco FC",
+ "venue": "Stade Louis II.",
+ "founded": 1919,
+ "clubColors": "Red / White",
+ "area": "Monaco",
+ "coach": "Filipe Luis",
+ "squad": [
+  {
+   "name": "Lukáš Hrádecký",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1989-11-24",
+   "nationality": "Finland"
+  },
+  {
+   "name": "Philipp Köhn",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-04-02",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Yann Lienard",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-03-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Eric Dier",
+   "position": "Defence",
+   "dateOfBirth": "1994-01-15",
+   "nationality": "England"
+  },
+  {
+   "name": "Thilo Kehrer",
+   "position": "Defence",
+   "dateOfBirth": "1996-09-21",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jordan Teze",
+   "position": "Defence",
+   "dateOfBirth": "1999-09-30",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Mohammed Salisu",
+   "position": "Defence",
+   "dateOfBirth": "1999-04-17",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Vanderson",
+   "position": "Defence",
+   "dateOfBirth": "2001-06-21",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Flávio Nazinho",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-20",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Christian Mawissa",
+   "position": "Defence",
+   "dateOfBirth": "2005-04-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Sadibou Sané",
+   "position": "Defence",
+   "dateOfBirth": "2004-06-10",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Samuel Nibombe",
+   "position": "Defence",
+   "dateOfBirth": "2007-08-15",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Aleksandr Golovin",
+   "position": "Midfield",
+   "dateOfBirth": "1996-05-30",
+   "nationality": "Russia"
+  },
+  {
+   "name": "Denis Zakaria",
+   "position": "Midfield",
+   "dateOfBirth": "1996-11-20",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Edan Diop",
+   "position": "Midfield",
+   "dateOfBirth": "2004-08-28",
+   "nationality": "France"
+  },
+  {
+   "name": "Lamine Camara",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-01",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Stanis Idumbo-Muzambo",
+   "position": "Midfield",
+   "dateOfBirth": "2005-06-29",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Mamadou Coulibaly",
+   "position": "Midfield",
+   "dateOfBirth": "2004-04-21",
+   "nationality": "France"
+  },
+  {
+   "name": "Pape Cabral",
+   "position": "Midfield",
+   "dateOfBirth": "2007-01-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Takumi Minamino",
+   "position": "Offence",
+   "dateOfBirth": "1995-01-16",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Ansu Fati",
+   "position": "Offence",
+   "dateOfBirth": "2002-10-31",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Folarin Balogun",
+   "position": "Offence",
+   "dateOfBirth": "2001-07-03",
+   "nationality": "USA"
+  },
+  {
+   "name": "Matthis Abline",
+   "position": "Offence",
+   "dateOfBirth": "2003-03-28",
+   "nationality": "France"
+  },
+  {
+   "name": "Mika Biereth",
+   "position": "Offence",
+   "dateOfBirth": "2003-02-08",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Paris Brunner",
+   "position": "Offence",
+   "dateOfBirth": "2006-02-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mathys Detourbet",
+   "position": "Offence",
+   "dateOfBirth": "2007-04-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Ilies Belmokhtar",
+   "position": null,
+   "dateOfBirth": "2008-05-12",
+   "nationality": "Morocco"
+  }
+ ]
+}
