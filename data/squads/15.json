@@ -1,0 +1,179 @@
+{
+ "id": 15,
+ "name": "1. FSV Mainz 05",
+ "venue": "Opel Arena",
+ "founded": 1905,
+ "clubColors": "Red / White",
+ "area": "Germany",
+ "coach": "Urs Fischer",
+ "squad": [
+  {
+   "name": "Robin Zentner",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-10-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Alexander Schwolow",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-06-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Maximilian Kinzig",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-12-04",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Dominik Kohr",
+   "position": "Defence",
+   "dateOfBirth": "1994-01-31",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Stefan Posch",
+   "position": "Defence",
+   "dateOfBirth": "1997-05-14",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Silvan Widmer",
+   "position": "Defence",
+   "dateOfBirth": "1993-03-05",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Philipp Mwene",
+   "position": "Defence",
+   "dateOfBirth": "1994-01-29",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Stefan Bell",
+   "position": "Defence",
+   "dateOfBirth": "1991-08-24",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Danny da Costa",
+   "position": "Defence",
+   "dateOfBirth": "1993-07-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Anthony Caci",
+   "position": "Defence",
+   "dateOfBirth": "1997-07-01",
+   "nationality": "France"
+  },
+  {
+   "name": "Fabio Gruber",
+   "position": "Defence",
+   "dateOfBirth": "2002-09-03",
+   "nationality": "Peru"
+  },
+  {
+   "name": "Kacper Potulski",
+   "position": "Defence",
+   "dateOfBirth": "2007-10-19",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Nadiem Amiri",
+   "position": "Midfield",
+   "dateOfBirth": "1996-10-27",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lee Jaesung",
+   "position": "Midfield",
+   "dateOfBirth": "1992-08-10",
+   "nationality": "Korea, South"
+  },
+  {
+   "name": "Marco Richter",
+   "position": "Midfield",
+   "dateOfBirth": "1997-11-24",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lennart Maloney",
+   "position": "Midfield",
+   "dateOfBirth": "1999-10-08",
+   "nationality": "USA"
+  },
+  {
+   "name": "Kaishu Sano",
+   "position": "Midfield",
+   "dateOfBirth": "2000-12-30",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Sota Kawasaki",
+   "position": "Midfield",
+   "dateOfBirth": "2001-07-30",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Paul Nebel",
+   "position": "Midfield",
+   "dateOfBirth": "2002-10-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Eric Martel",
+   "position": "Midfield",
+   "dateOfBirth": "2002-04-29",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Hyun-seok Hong",
+   "position": "Midfield",
+   "dateOfBirth": "1999-06-16",
+   "nationality": "South Korea"
+  },
+  {
+   "name": "Otto Ruoppi",
+   "position": "Midfield",
+   "dateOfBirth": "2003-01-31",
+   "nationality": "Finland"
+  },
+  {
+   "name": "Sheraldo Becker",
+   "position": "Offence",
+   "dateOfBirth": "1995-02-09",
+   "nationality": "Suriname"
+  },
+  {
+   "name": "Phillip Tietz",
+   "position": "Offence",
+   "dateOfBirth": "1997-07-09",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Silas Wamangituka",
+   "position": "Offence",
+   "dateOfBirth": "1999-10-06",
+   "nationality": "DR Congo"
+  },
+  {
+   "name": "Ransford Königsdörffer",
+   "position": "Offence",
+   "dateOfBirth": "2001-09-13",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Benedict Hollerbach",
+   "position": "Offence",
+   "dateOfBirth": "2001-05-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Alynho Haidara",
+   "position": "Offence",
+   "dateOfBirth": "2008-07-26",
+   "nationality": "Ivory Coast"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": 524,
+ "name": "Paris Saint-Germain FC",
+ "venue": "Parc des Princes",
+ "founded": 1904,
+ "clubColors": "Red / Blue / White",
+ "area": "France",
+ "coach": "Luis Enrique",
+ "squad": [
+  {
+   "name": "Matvei Safonov",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-02-25",
+   "nationality": "Russia"
+  },
+  {
+   "name": "Lucas Chevalier",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-11-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Achraf Hakimi",
+   "position": "Defence",
+   "dateOfBirth": "1998-11-04",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Marquinhos",
+   "position": "Defence",
+   "dateOfBirth": "1994-05-14",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Lucas Digne",
+   "position": "Defence",
+   "dateOfBirth": "1993-07-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Lucas Hernández",
+   "position": "Defence",
+   "dateOfBirth": "1996-02-14",
+   "nationality": "France"
+  },
+  {
+   "name": "William Pacho",
+   "position": "Defence",
+   "dateOfBirth": "2001-10-16",
+   "nationality": "Ecuador"
+  },
+  {
+   "name": "Illia Zabarnyi",
+   "position": "Defence",
+   "dateOfBirth": "2002-09-01",
+   "nationality": "Ukraine"
+  },
+  {
+   "name": "Nuno Mendes",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-19",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Lucas Beraldo",
+   "position": "Defence",
+   "dateOfBirth": "2003-11-24",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Fabián Ruiz",
+   "position": "Midfield",
+   "dateOfBirth": "1996-04-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Vitinha",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-13",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Warren Zaïre-Emery",
+   "position": "Midfield",
+   "dateOfBirth": "2006-03-08",
+   "nationality": "France"
+  },
+  {
+   "name": "Joao Neves",
+   "position": "Midfield",
+   "dateOfBirth": "2004-09-27",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Senny Mayulu",
+   "position": "Midfield",
+   "dateOfBirth": "2006-05-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Pedro Fernández",
+   "position": "Midfield",
+   "dateOfBirth": "2008-01-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ousmane Dembélé",
+   "position": "Offence",
+   "dateOfBirth": "1997-05-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Ferrán Torres",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Khvicha Kvaratskhelia",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-12",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Maghnes Akliouche",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Desire Doue",
+   "position": "Offence",
+   "dateOfBirth": "2005-06-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Mika Godts",
+   "position": "Offence",
+   "dateOfBirth": "2005-06-07",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Quentin Ndjantou",
+   "position": "Offence",
+   "dateOfBirth": "2007-07-23",
+   "nationality": "France"
+  },
+  {
+   "name": "Younes Idder",
+   "position": null,
+   "dateOfBirth": "2008-01-18",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Arthur Bar",
+   "position": null,
+   "dateOfBirth": "2010-01-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Adam Mouak",
+   "position": null,
+   "dateOfBirth": "2009-06-01",
+   "nationality": "Morocco"
+  }
+ ]
+}
