@@ -8738,7 +8738,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T17:05:47Z",
+  "lastUpdated": "2026-12-05T17:51:39Z",
   "homeTeam": {
    "id": 470,
    "name": "Frosinone Calcio",
@@ -8754,11 +8754,11 @@
    "crest": "https://crests.football-data.org/108.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 3,
+    "away": 1
    },
    "halfTime": {
     "home": null,
@@ -8834,7 +8834,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57764,
+    "name": "Luca Zufferli",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {

@@ -1,0 +1,185 @@
+{
+ "id": 674,
+ "name": "PSV",
+ "venue": "Philips Stadion",
+ "founded": 1913,
+ "clubColors": "Red / White",
+ "area": "Netherlands",
+ "coach": "Peter Bosz",
+ "squad": [
+  {
+   "name": "Nick Olij",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-08-01",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Matej Kovar",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-05-17",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Tijn Smolenaars",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2005-02-23",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Filip Kostić",
+   "position": "Defence",
+   "dateOfBirth": "1992-11-01",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Armando Obispo",
+   "position": "Defence",
+   "dateOfBirth": "1999-03-05",
+   "nationality": "Curaçao"
+  },
+  {
+   "name": "Mauro Júnior",
+   "position": "Defence",
+   "dateOfBirth": "1999-05-06",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Lutsharel Geertruida",
+   "position": "Defence",
+   "dateOfBirth": "2000-07-18",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Sergiño Dest",
+   "position": "Defence",
+   "dateOfBirth": "2000-11-03",
+   "nationality": "USA"
+  },
+  {
+   "name": "Kiliann Sildillia",
+   "position": "Defence",
+   "dateOfBirth": "2002-05-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Adamo Nagalo",
+   "position": "Defence",
+   "dateOfBirth": "2002-09-22",
+   "nationality": "Burkina Faso"
+  },
+  {
+   "name": "Ryan Flamingo",
+   "position": "Defence",
+   "dateOfBirth": "2002-12-31",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Yarek Gasiorowski",
+   "position": "Defence",
+   "dateOfBirth": "2005-01-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Fabian Merién",
+   "position": "Defence",
+   "dateOfBirth": "2008-09-26",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Guus Til",
+   "position": "Midfield",
+   "dateOfBirth": "1997-12-22",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jerdy Schouten",
+   "position": "Midfield",
+   "dateOfBirth": "1997-01-12",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Sven Mijnans",
+   "position": "Midfield",
+   "dateOfBirth": "2000-03-09",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Paul Wanner",
+   "position": "Midfield",
+   "dateOfBirth": "2005-12-23",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Isaac Babadi",
+   "position": "Midfield",
+   "dateOfBirth": "2005-04-06",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Kodai Sano",
+   "position": "Midfield",
+   "dateOfBirth": "2003-09-25",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Joel van den Berg",
+   "position": "Midfield",
+   "dateOfBirth": "2007-02-11",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Noah Fernandez",
+   "position": "Midfield",
+   "dateOfBirth": "2008-01-09",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Ivan Perišić",
+   "position": "Offence",
+   "dateOfBirth": "1989-02-02",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Alassane Pléa",
+   "position": "Offence",
+   "dateOfBirth": "1993-03-10",
+   "nationality": "France"
+  },
+  {
+   "name": "Dennis Man",
+   "position": "Offence",
+   "dateOfBirth": "1998-08-26",
+   "nationality": "Romania"
+  },
+  {
+   "name": "Ricardo Pepi",
+   "position": "Offence",
+   "dateOfBirth": "2003-01-09",
+   "nationality": "USA"
+  },
+  {
+   "name": "Ruben van Bommel",
+   "position": "Offence",
+   "dateOfBirth": "2004-08-03",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Esmir Bajraktarevic",
+   "position": "Offence",
+   "dateOfBirth": "2005-03-10",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Sami Ouaissa",
+   "position": "Offence",
+   "dateOfBirth": "2004-10-02",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Amir Bouhamdi",
+   "position": "Offence",
+   "dateOfBirth": "2008-06-17",
+   "nationality": "Netherlands"
+  }
+ ]
+}

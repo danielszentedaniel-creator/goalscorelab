@@ -1,0 +1,203 @@
+{
+ "id": 675,
+ "name": "Feyenoord Rotterdam",
+ "venue": "Stadion Feijenoord",
+ "founded": 1908,
+ "clubColors": "Red / White / Black",
+ "area": "Netherlands",
+ "coach": "Giovanni van Bronckhorst",
+ "squad": [
+  {
+   "name": "Liam Bossin",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-07-15",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Florian Kastenmeier",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-06-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Tjark Ernst",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-03-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mannou Berger",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-10-15",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jerry St. Juste",
+   "position": "Defence",
+   "dateOfBirth": "1996-10-19",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Bart Nieuwkoop",
+   "position": "Defence",
+   "dateOfBirth": "1996-03-07",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jordan Lotomba",
+   "position": "Defence",
+   "dateOfBirth": "1998-09-29",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Mats Deijl",
+   "position": "Defence",
+   "dateOfBirth": "1997-07-15",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Gijs Smal",
+   "position": "Defence",
+   "dateOfBirth": "1997-08-31",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Javi López",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Tsuyoshi Watanabe",
+   "position": "Defence",
+   "dateOfBirth": "1997-02-05",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Jordan Bos",
+   "position": "Defence",
+   "dateOfBirth": "2002-10-29",
+   "nationality": "Australia"
+  },
+  {
+   "name": "Mika Marmol",
+   "position": "Defence",
+   "dateOfBirth": "2001-07-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Thomas Beelen",
+   "position": "Defence",
+   "dateOfBirth": "2001-06-11",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Givairo Read",
+   "position": "Defence",
+   "dateOfBirth": "2004-02-20",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Thijs Kraaijeveld",
+   "position": "Defence",
+   "dateOfBirth": "2007-05-03",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Tijme Wessels",
+   "position": "Defence",
+   "dateOfBirth": "2007-02-23",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Charles Vanhoutte",
+   "position": "Midfield",
+   "dateOfBirth": "1998-09-16",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Sem Steijn",
+   "position": "Midfield",
+   "dateOfBirth": "2001-11-17",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jakub Moder",
+   "position": "Midfield",
+   "dateOfBirth": "1999-04-07",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Oussama Targhalline",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-20",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Luciano Valente",
+   "position": "Midfield",
+   "dateOfBirth": "2003-10-04",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Gjivai Zechiël",
+   "position": "Midfield",
+   "dateOfBirth": "2004-06-01",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Tobias van den Elshout",
+   "position": "Midfield",
+   "dateOfBirth": "2007-02-02",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Gonçalo Borges",
+   "position": "Offence",
+   "dateOfBirth": "2001-03-29",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Nacho Ferri",
+   "position": "Offence",
+   "dateOfBirth": "2004-10-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Anis Moussa",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-11",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Gaoussou Diarra",
+   "position": "Offence",
+   "dateOfBirth": "2002-11-21",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Shaqueel van Persie",
+   "position": "Offence",
+   "dateOfBirth": "2006-11-16",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jivayno Zinhagel",
+   "position": "Offence",
+   "dateOfBirth": "2009-04-18",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Dani Slory",
+   "position": null,
+   "dateOfBirth": "2008-11-23",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Theodoros Delianidis",
+   "position": null,
+   "dateOfBirth": "2006-03-11",
+   "nationality": "Greece"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": 115,
+ "name": "Udinese Calcio",
+ "venue": "Dacia Arena",
+ "founded": 1896,
+ "clubColors": "White / Black",
+ "area": "Italy",
+ "coach": "Kosta Runjaić",
+ "squad": [
+  {
+   "name": "Daniele Padelli",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1985-10-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Maduka Okoye",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-08-28",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Bartosz Mrozek",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-02-23",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Edoardo Piana",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-09-29",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Enzo Ebosse",
+   "position": "Defence",
+   "dateOfBirth": "1999-03-11",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Hassane Kamara",
+   "position": "Defence",
+   "dateOfBirth": "1994-03-05",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Alessandro Zanoli",
+   "position": "Defence",
+   "dateOfBirth": "2000-10-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Christian Kabasele",
+   "position": "Defence",
+   "dateOfBirth": "1991-02-24",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Oumar Solet",
+   "position": "Defence",
+   "dateOfBirth": "2000-02-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Mërgim Vojvoda",
+   "position": "Defence",
+   "dateOfBirth": "1995-02-01",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Nicolo Bertola",
+   "position": "Defence",
+   "dateOfBirth": "2003-03-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "James Abankwah",
+   "position": "Defence",
+   "dateOfBirth": "2004-01-16",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Matteo Palma",
+   "position": "Defence",
+   "dateOfBirth": "2008-03-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jurgen Ekkelenkamp",
+   "position": "Midfield",
+   "dateOfBirth": "2000-04-05",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Giorgi Chakvetadze",
+   "position": "Midfield",
+   "dateOfBirth": "1999-08-29",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Sandi Lovric",
+   "position": "Midfield",
+   "dateOfBirth": "1998-03-28",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Jesper Karlström",
+   "position": "Midfield",
+   "dateOfBirth": "1995-06-21",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Jakub Piotrowski",
+   "position": "Midfield",
+   "dateOfBirth": "1997-10-04",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Oier Zarraga",
+   "position": "Midfield",
+   "dateOfBirth": "1999-01-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Lennon Miller",
+   "position": "Midfield",
+   "dateOfBirth": "2006-08-25",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Unai Gomez",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Juan Arizala",
+   "position": "Midfield",
+   "dateOfBirth": "2005-10-10",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "David Pejičić",
+   "position": "Midfield",
+   "dateOfBirth": "2007-06-14",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Nicolò Zaniolo",
+   "position": "Offence",
+   "dateOfBirth": "1999-07-02",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Keinan Davis",
+   "position": "Offence",
+   "dateOfBirth": "1998-02-13",
+   "nationality": "England"
+  },
+  {
+   "name": "Vakoun Issouf Bayo",
+   "position": "Offence",
+   "dateOfBirth": "1997-01-10",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Lazar Jovanovic",
+   "position": "Offence",
+   "dateOfBirth": "2006-11-30",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Idrissa Guèye",
+   "position": "Offence",
+   "dateOfBirth": "2006-09-16",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Giulio Vinciati",
+   "position": "Offence",
+   "dateOfBirth": "2007-08-29",
+   "nationality": "Italy"
+  }
+ ]
+}
