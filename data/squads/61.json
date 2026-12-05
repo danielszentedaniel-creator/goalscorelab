@@ -1,0 +1,179 @@
+{
+ "id": 61,
+ "name": "Chelsea FC",
+ "venue": "Stamford Bridge",
+ "founded": 1905,
+ "clubColors": "Royal Blue / White",
+ "area": "England",
+ "coach": "Xabi Alonso",
+ "squad": [
+  {
+   "name": "Emiliano Martínez",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-09-02",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Gabriel Slonina",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-05-15",
+   "nationality": "USA"
+  },
+  {
+   "name": "Teddy Sharman-Lowe",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-01-19",
+   "nationality": "England"
+  },
+  {
+   "name": "Mike Penders",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2005-07-31",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Wesley Fofana",
+   "position": "Defence",
+   "dateOfBirth": "2000-12-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Reece James",
+   "position": "Defence",
+   "dateOfBirth": "1999-12-08",
+   "nationality": "England"
+  },
+  {
+   "name": "Maxence Lacroix",
+   "position": "Defence",
+   "dateOfBirth": "2000-04-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Pep Chavarría",
+   "position": "Defence",
+   "dateOfBirth": "1998-04-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Malo Gusto",
+   "position": "Defence",
+   "dateOfBirth": "2003-05-19",
+   "nationality": "France"
+  },
+  {
+   "name": "Levi Colwill",
+   "position": "Defence",
+   "dateOfBirth": "2003-02-26",
+   "nationality": "England"
+  },
+  {
+   "name": "Jorrel Hato",
+   "position": "Defence",
+   "dateOfBirth": "2006-03-07",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Marco Palestra",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Aaron Anselmino",
+   "position": "Defence",
+   "dateOfBirth": "2005-04-29",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Josh Acheampong",
+   "position": "Defence",
+   "dateOfBirth": "2006-05-05",
+   "nationality": "England"
+  },
+  {
+   "name": "Jordan Henderson",
+   "position": "Midfield",
+   "dateOfBirth": "1990-06-17",
+   "nationality": "England"
+  },
+  {
+   "name": "Morgan Rogers",
+   "position": "Midfield",
+   "dateOfBirth": "2002-07-26",
+   "nationality": "England"
+  },
+  {
+   "name": "Moisés Caicedo",
+   "position": "Midfield",
+   "dateOfBirth": "2001-11-02",
+   "nationality": "Ecuador"
+  },
+  {
+   "name": "Cole Palmer",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-06",
+   "nationality": "England"
+  },
+  {
+   "name": "Valentin Barco",
+   "position": "Midfield",
+   "dateOfBirth": "2004-07-23",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Romeo Lavia",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-06",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Mahdi Nicoll-Jazuli",
+   "position": "Midfield",
+   "dateOfBirth": "2010-01-06",
+   "nationality": "England"
+  },
+  {
+   "name": "Pedro Neto",
+   "position": "Offence",
+   "dateOfBirth": "2000-03-09",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Danny Welbeck",
+   "position": "Offence",
+   "dateOfBirth": "1990-11-26",
+   "nationality": "England"
+  },
+  {
+   "name": "João Pedro",
+   "position": "Offence",
+   "dateOfBirth": "2001-09-26",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Emanuel Emegha",
+   "position": "Offence",
+   "dateOfBirth": "2003-02-03",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jamie Bynoe-Gittens",
+   "position": "Offence",
+   "dateOfBirth": "2004-08-08",
+   "nationality": "England"
+  },
+  {
+   "name": "Geovany Quenda",
+   "position": "Offence",
+   "dateOfBirth": "2007-04-30",
+   "nationality": "Guinea-Bissau"
+  },
+  {
+   "name": "Estevao",
+   "position": "Offence",
+   "dateOfBirth": "2007-04-24",
+   "nationality": "Brazil"
+  }
+ ]
+}

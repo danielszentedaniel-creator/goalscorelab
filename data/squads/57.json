@@ -1,0 +1,161 @@
+{
+ "id": 57,
+ "name": "Arsenal FC",
+ "venue": "Emirates Stadium",
+ "founded": 1886,
+ "clubColors": "Red / White",
+ "area": "England",
+ "coach": "Mikel Arteta",
+ "squad": [
+  {
+   "name": "Kepa Arrizabalaga",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-10-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "David Raya",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-09-15",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Illan Meslier",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-03-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Ben White",
+   "position": "Defence",
+   "dateOfBirth": "1997-10-08",
+   "nationality": "England"
+  },
+  {
+   "name": "Ezri Konsa",
+   "position": "Defence",
+   "dateOfBirth": "1997-10-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Gabriel Magalhães",
+   "position": "Defence",
+   "dateOfBirth": "1997-12-19",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "William Saliba",
+   "position": "Defence",
+   "dateOfBirth": "2001-03-24",
+   "nationality": "France"
+  },
+  {
+   "name": "Jurrien Timber",
+   "position": "Defence",
+   "dateOfBirth": "2001-06-17",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Piero Hincapié",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-09",
+   "nationality": "Ecuador"
+  },
+  {
+   "name": "Riccardo Calafiori",
+   "position": "Defence",
+   "dateOfBirth": "2002-05-19",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Cristhian Mosquera",
+   "position": "Defence",
+   "dateOfBirth": "2004-06-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Bruno Guimarães",
+   "position": "Midfield",
+   "dateOfBirth": "1997-11-16",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Eberechi Eze",
+   "position": "Midfield",
+   "dateOfBirth": "1998-06-29",
+   "nationality": "England"
+  },
+  {
+   "name": "Martin Ødegaard",
+   "position": "Midfield",
+   "dateOfBirth": "1998-12-17",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Mikel Merino",
+   "position": "Midfield",
+   "dateOfBirth": "1996-06-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Declan Rice",
+   "position": "Midfield",
+   "dateOfBirth": "1999-01-14",
+   "nationality": "England"
+  },
+  {
+   "name": "Martín Zubimendi",
+   "position": "Midfield",
+   "dateOfBirth": "1999-02-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Myles Lewis-Skelly",
+   "position": "Midfield",
+   "dateOfBirth": "2006-09-26",
+   "nationality": "England"
+  },
+  {
+   "name": "Kai Havertz",
+   "position": "Offence",
+   "dateOfBirth": "1999-06-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Viktor Gyökeres",
+   "position": "Offence",
+   "dateOfBirth": "1998-06-04",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Bukayo Saka",
+   "position": "Offence",
+   "dateOfBirth": "2001-09-05",
+   "nationality": "England"
+  },
+  {
+   "name": "Christos Tzolis",
+   "position": "Offence",
+   "dateOfBirth": "2002-01-30",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Noni Madueke",
+   "position": "Offence",
+   "dateOfBirth": "2002-03-10",
+   "nationality": "England"
+  },
+  {
+   "name": "Max Dowman",
+   "position": "Offence",
+   "dateOfBirth": "2009-12-31",
+   "nationality": "England"
+  },
+  {
+   "name": "Maalik Hashi",
+   "position": null,
+   "dateOfBirth": "2008-09-03",
+   "nationality": "England"
+  }
+ ]
+}

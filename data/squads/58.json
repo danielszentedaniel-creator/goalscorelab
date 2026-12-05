@@ -1,0 +1,179 @@
+{
+ "id": 58,
+ "name": "Aston Villa FC",
+ "venue": "Villa Park",
+ "founded": 1872,
+ "clubColors": "Claret / Sky Blue",
+ "area": "England",
+ "coach": "Unai Emery",
+ "squad": [
+  {
+   "name": "Marco Bizot",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-03-10",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Zion Suzuki",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-08-21",
+   "nationality": "Japan"
+  },
+  {
+   "name": "James Wright",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-12-02",
+   "nationality": "England"
+  },
+  {
+   "name": "Victor Nilsson-Lindelöf",
+   "position": "Defence",
+   "dateOfBirth": "1994-07-17",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Aaron Wan-Bissaka",
+   "position": "Defence",
+   "dateOfBirth": "1997-11-26",
+   "nationality": "Congo DR"
+  },
+  {
+   "name": "Tyrone Mings",
+   "position": "Defence",
+   "dateOfBirth": "1993-03-13",
+   "nationality": "England"
+  },
+  {
+   "name": "Matty Cash",
+   "position": "Defence",
+   "dateOfBirth": "1997-08-07",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Pau Torres",
+   "position": "Defence",
+   "dateOfBirth": "1997-01-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Taylor Harwood-Bellis",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-30",
+   "nationality": "England"
+  },
+  {
+   "name": "Ian Maatsen",
+   "position": "Defence",
+   "dateOfBirth": "2002-03-10",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Matteo Ruggeri",
+   "position": "Defence",
+   "dateOfBirth": "2002-07-11",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Modou Keba Cisse",
+   "position": "Defence",
+   "dateOfBirth": "2005-08-04",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Leon Goretzka",
+   "position": "Midfield",
+   "dateOfBirth": "1995-02-06",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ross Barkley",
+   "position": "Midfield",
+   "dateOfBirth": "1993-12-05",
+   "nationality": "England"
+  },
+  {
+   "name": "Boubacar Kamara",
+   "position": "Midfield",
+   "dateOfBirth": "1999-11-23",
+   "nationality": "France"
+  },
+  {
+   "name": "Emiliano Buendía",
+   "position": "Midfield",
+   "dateOfBirth": "1996-12-25",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "John McGinn",
+   "position": "Midfield",
+   "dateOfBirth": "1994-10-18",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Amadou Onana",
+   "position": "Midfield",
+   "dateOfBirth": "2001-08-16",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "João Gomes",
+   "position": "Midfield",
+   "dateOfBirth": "2001-02-12",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Lamare Bogarde",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-05",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Johan Manzambi",
+   "position": "Midfield",
+   "dateOfBirth": "2005-10-14",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Tammy Abraham",
+   "position": "Offence",
+   "dateOfBirth": "1997-10-02",
+   "nationality": "England"
+  },
+  {
+   "name": "Nicolas Jackson",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-20",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Alejandro Garnacho",
+   "position": "Offence",
+   "dateOfBirth": "2004-07-01",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Alysson",
+   "position": "Offence",
+   "dateOfBirth": "2006-05-05",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Ibrahim M'Baye",
+   "position": "Offence",
+   "dateOfBirth": "2008-01-24",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Brian Madjo",
+   "position": "Offence",
+   "dateOfBirth": "2009-01-12",
+   "nationality": "Luxembourg"
+  },
+  {
+   "name": "George Hemmings",
+   "position": "Offence",
+   "dateOfBirth": "2007-03-04",
+   "nationality": "England"
+  }
+ ]
+}
