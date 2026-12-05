@@ -1,20 +1,25 @@
-"""Fő folyamat: lekérés -> modell -> tippek mentése -> kiértékelés -> weboldal-adat.
+"""Fő folyamat: lekérés -> modell -> előrejelzések -> kiértékelés -> weboldal.
 
 Használat:
     python src/run.py            # élő adat az API-ból
     python src/run.py --offline  # csak a meglévő data/ fájlokból (pl. demóadat)
+    python src/run.py --offline --demo   # demó: jelzés az oldalon, Telegram nélkül
 """
 import json
+import re
 import sys
+import unicodedata
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 from config import COMPETITIONS, DATA_DIR, SHOW_FUTURE_DAYS, SHOW_PAST_DAYS, SITE_DIR
+from fetch import current_season
 from model import PoissonModel
 from season import simulate
-from fetch import current_season
 
 LIVE = {"IN_PLAY", "PAUSED", "LIVE"}
 UPCOMING = {"SCHEDULED", "TIMED"}
+TZ = ZoneInfo("Europe/Budapest")
 
 
 def load_json(path, default):
@@ -22,6 +27,20 @@ def load_json(path, default):
         return json.loads(path.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         return default
+
+
+def write_if_changed(path, text):
+    """Csak akkor ír, ha a tartalom változott (így nincs felesleges git-commit)."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return False
+    path.write_text(text, encoding="utf-8")
+    return True
+
+
+def slugify(name):
+    s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "csapat"
 
 
 def normalize(raw, code):
@@ -33,8 +52,8 @@ def normalize(raw, code):
         "id": raw["id"], "comp": code, "date": raw["utcDate"], "status": raw["status"],
         "stage": raw.get("stage"), "matchday": raw.get("matchday"),
         "home": ht["id"], "away": at["id"],
-        "home_name": ht.get("shortName") or ht.get("name"), "away_name": at.get("shortName") or at.get("name"),
-        "home_crest": None, "away_crest": None,  # címerek: jogvédettek, lásd README
+        "home_name": ht.get("shortName") or ht.get("name"),
+        "away_name": at.get("shortName") or at.get("name"),
         "hg": ft.get("home"), "ag": ft.get("away"),
     }
 
@@ -47,43 +66,69 @@ def load_matches():
                 m = normalize(raw, code)
                 if m:
                     out[m["id"]] = m
-    return list(out.values())
+    return sorted(out.values(), key=lambda x: x["date"])
 
 
 def outcome(hg, ag):
     return "1" if hg > ag else "2" if hg < ag else "X"
 
 
+def build_teams(matches, season_start):
+    """Csapatnyilvántartás: id -> név, egyedi URL-név (slug), sorozatok."""
+    teams = {}
+    for m in matches:
+        for side in ("home", "away"):
+            t = teams.setdefault(m[side], {"id": m[side], "name": m[f"{side}_name"], "comps": set()})
+            if m["date"] >= season_start:
+                t["comps"].add(m["comp"])
+                t["name"] = m[f"{side}_name"]  # a legfrissebb név
+    used = {}
+    for t in sorted(teams.values(), key=lambda t: t["id"]):
+        s = slugify(t["name"])
+        if s in used:
+            s = f"{s}-{t['id']}"
+        used[s] = True
+        t["slug"] = s
+    return teams
+
+
 def main():
-    if "--offline" not in sys.argv:
+    offline = "--offline" in sys.argv
+    if not offline:
         from fetch import fetch_all
         fetch_all()
 
     now = datetime.now(timezone.utc)
+    # A modell a nap elejéhez igazodik: egy napon belül csak új eredmény változtat rajta
+    model_now = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    season_start = f"{current_season(now)}-07-01"
     matches = load_matches()
     finished = [m for m in matches if m["status"] == "FINISHED" and m["hg"] is not None]
-    model = PoissonModel().fit(finished, now)
+    model = PoissonModel().fit(finished, model_now)
+    teams = build_teams(matches, season_start)
 
-    # Tipp-előzmények: kezdés előtt frissül, kezdés után befagy (így tisztességes a kiértékelés)
+    # Előrejelzés-előzmények: kezdés előtt frissül, kezdéskor befagy
     hist_path = DATA_DIR / "predictions.json"
     hist = {int(k): v for k, v in load_json(hist_path, {}).items()}
     backfill_models = {}
-    for m in sorted(matches, key=lambda x: x["date"]):
+    fin_dates = [f["date"] for f in finished]
+    for m in matches:
         if m["status"] in UPCOMING:
             p = model.predict(m["home"], m["away"], neutral=(m["stage"] == "FINAL"))
             old_p = {k: v for k, v in hist.get(m["id"], {}).items() if k != "made_at"}
-            if old_p != p:  # csak valódi változáskor frissítünk
+            if old_p != p:
                 p["made_at"] = now.isoformat(timespec="seconds")
                 hist[m["id"]] = p
-        elif m["status"] in ({"FINISHED"} | LIVE) and m["id"] not in hist and "--backfill" in sys.argv:
-            # Visszamenőleges tipp: csak a meccs ELŐTTI adatokból tanítva
-            before = [f for f in finished if f["date"] < m["date"]]
-            kickoff = datetime.fromisoformat(m["date"].replace("Z", "+00:00"))
-            if len(before) >= 30:
-                key = m["date"][:10]
-                if key not in backfill_models:
-                    backfill_models[key] = PoissonModel().fit(before, kickoff)
-                p = backfill_models[key].predict(m["home"], m["away"], neutral=(m["stage"] == "FINAL"))
+        elif m["status"] in ({"FINISHED"} | LIVE) and m["id"] not in hist and "--no-backfill" not in sys.argv:
+            # Visszamenőleges előrejelzés: csak a meccs ELŐTTI adatokból tanítva
+            key = m["date"][:10]
+            if key not in backfill_models:
+                before = [f for f, d in zip(finished, fin_dates) if d < key]
+                backfill_models[key] = (PoissonModel().fit(before, datetime.fromisoformat(key + "T00:00:00+00:00"), iters=25)
+                                        if len(before) >= 30 else None)
+            bm = backfill_models[key]
+            if bm:
+                p = bm.predict(m["home"], m["away"], neutral=(m["stage"] == "FINAL"))
                 p["made_at"] = m["date"]
                 p["backfilled"] = True
                 hist[m["id"]] = p
@@ -91,9 +136,7 @@ def main():
             hist[m["id"]]["void"] = True
 
     # Kiértékelés
-    stats = {}
-    for code in list(COMPETITIONS) + ["ALL"]:
-        stats[code] = {"n": 0, "outcome_hits": 0, "exact_hits": 0, "brier": 0.0}
+    stats = {c: {"n": 0, "outcome_hits": 0, "exact_hits": 0, "brier": 0.0} for c in list(COMPETITIONS) + ["ALL"]}
     for m in finished:
         p = hist.get(m["id"])
         if not p or p.get("void"):
@@ -112,40 +155,57 @@ def main():
         s["outcome_rate"] = round(s["outcome_hits"] / n, 3)
         s["exact_rate"] = round(s["exact_hits"] / n, 3)
         s["brier"] = round(s["brier"] / n, 3)
+    write_if_changed(hist_path, json.dumps({str(k): v for k, v in sorted(hist.items())}, ensure_ascii=False, indent=1))
 
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    hist_path.write_text(json.dumps({str(k): v for k, v in hist.items()}, ensure_ascii=False, indent=1), encoding="utf-8")
-
-    # Weboldal-adat
-    lo, hi = now - timedelta(days=SHOW_PAST_DAYS), now + timedelta(days=SHOW_FUTURE_DAYS)
-    shown = []
-    for m in sorted(matches, key=lambda x: x["date"]):
-        d = datetime.fromisoformat(m["date"].replace("Z", "+00:00"))
-        if lo <= d <= hi or m["status"] in LIVE:
-            item = {k: m[k] for k in ("id", "comp", "date", "status", "stage", "matchday",
-                                      "home_name", "away_name", "home_crest", "away_crest", "hg", "ag")}
-            item["prediction"] = hist.get(m["id"])
-            shown.append(item)
-
+    # Tabellák
+    by_id_name = {}
     standings = {}
     for code in COMPETITIONS:
         groups = load_json(DATA_DIR / f"standings_{code}.json", [])
-        standings[code] = [
-            {"group": g.get("group"), "rows": [
-                {"pos": r["position"], "team": r["team"].get("shortName") or r["team"]["name"],
-                 "crest": None, "p": r["playedGames"], "w": r["won"], "d": r["draw"],
-                 "l": r["lost"], "gf": r["goalsFor"], "ga": r["goalsAgainst"], "pts": r["points"]}
-                for r in g.get("table", [])]}
-            for g in groups if g.get("type", "TOTAL") == "TOTAL"]
+        standings[code] = []
+        for g in groups:
+            if g.get("type", "TOTAL") != "TOTAL":
+                continue
+            rows = []
+            for r in g.get("table", []):
+                tid = r["team"]["id"]
+                t = teams.get(tid)
+                rows.append({"pos": r["position"], "team": r["team"].get("shortName") or r["team"]["name"],
+                             "slug": t["slug"] if t else None, "p": r["playedGames"], "w": r["won"],
+                             "d": r["draw"], "l": r["lost"], "gf": r["goalsFor"], "ga": r["goalsAgainst"],
+                             "pts": r["points"]})
+                by_id_name[tid] = rows[-1]["team"]
+            standings[code].append({"group": g.get("group"), "rows": rows})
 
-    # Szezon-előrejelzés (aktuális szezon meccsei sorozatonként)
-    season_start = f"{current_season(now)}-07-01"
+    # Szezon-előrejelzés + napi előzmény (a csapatoldalak grafikonjához)
     forecast = {}
     for code in COMPETITIONS:
         cur = [m for m in matches if m["comp"] == code and m["date"] >= season_start]
         f = simulate(code, cur, model)
         if f:
+            for r in f["rows"]:
+                r["slug"] = teams[r["id"]]["slug"]
             forecast[code] = f
+    fh_path = DATA_DIR / "forecast_history.json"
+    fhist = load_json(fh_path, {})
+    today = now.astimezone(TZ).date().isoformat()
+    for code, f in forecast.items():
+        day = fhist.setdefault(code, {})
+        day[today] = {str(r["id"]): [r["pts_exp"]] + r["zones"] for r in f["rows"]}
+    write_if_changed(fh_path, json.dumps(fhist, ensure_ascii=False, separators=(",", ":")))
+
+    # Főoldal adatai
+    lo, hi = now - timedelta(days=SHOW_PAST_DAYS), now + timedelta(days=SHOW_FUTURE_DAYS)
+    shown = []
+    for m in matches:
+        d = datetime.fromisoformat(m["date"].replace("Z", "+00:00"))
+        if lo <= d <= hi or m["status"] in LIVE:
+            item = {k: m[k] for k in ("id", "comp", "date", "status", "stage", "matchday",
+                                      "home_name", "away_name", "hg", "ag")}
+            item["home_slug"] = teams[m["home"]]["slug"]
+            item["away_slug"] = teams[m["away"]]["slug"]
+            item["prediction"] = hist.get(m["id"])
+            shown.append(item)
 
     payload = {"competitions": COMPETITIONS, "matches": shown, "standings": standings,
                "stats": stats, "forecast": forecast}
@@ -154,13 +214,24 @@ def main():
     out = SITE_DIR / "data.json"
     old = load_json(out, {})
     old.pop("updated_at", None)
-    if old != payload:  # csak akkor írunk, ha tényleg változott valami
+    if old != json.loads(json.dumps(payload)):
         payload["updated_at"] = now.isoformat(timespec="seconds")
-        SITE_DIR.mkdir(parents=True, exist_ok=True)
-        out.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
-        print("Frissítve:", len(shown), "meccs")
+        write_if_changed(out, json.dumps(payload, ensure_ascii=False))
+        print("Adatok frissítve:", len(shown), "meccs")
     else:
-        print("Nincs változás.")
+        payload["updated_at"] = load_json(out, {}).get("updated_at")
+        print("Nincs új adat.")
+
+    # Statikus oldalak (csapatok, módszertan, angol változat, sitemap)
+    import site_builder
+    n = site_builder.build(payload=payload, matches=matches, teams=teams, model=model,
+                           hist=hist, fhist=fhist, season_start=season_start, now=now)
+    print("Statikus oldalak módosítva:", n)
+
+    # Telegram (csak élesben)
+    if not offline and "--demo" not in sys.argv:
+        import telegram
+        telegram.maybe_post(matches, hist, teams, now)
 
 
 if __name__ == "__main__":

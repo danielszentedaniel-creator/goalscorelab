@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+{{HEAD}}
+<style>
+:root{
+  --bg:#0d1411;--panel:#16201b;--panel2:#1d2a23;--line:#273830;
+  --ink:#eef3ef;--muted:#8fa69a;--pitch:#3ddc84;--home:#3ddc84;--draw:#c9b458;--away:#5aa9e6;
+  --live:#ff5a4e;--bad:#e5675e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+header{position:sticky;top:0;z-index:5;background:rgba(13,20,17,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);padding:calc(14px + env(safe-area-inset-top)) 16px 0}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.logo{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.5px;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.logo span{color:var(--pitch)}
+.upd{font-size:11.5px;color:var(--muted);text-align:right}
+.comps{display:flex;gap:6px;margin:12px 0 10px;overflow-x:auto;scrollbar-width:none}
+.comps button{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--muted);
+  padding:6px 12px;border-radius:999px;font:500 13px Inter,sans-serif;cursor:pointer}
+.comps button.on{background:var(--pitch);color:#06210f;border-color:var(--pitch)}
+nav{display:flex}
+nav button{flex:1;background:none;border:0;color:var(--muted);padding:10px 0 11px;
+  font:600 15px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-transform:uppercase;
+  border-bottom:2px solid transparent;cursor:pointer}
+nav button.on{color:var(--ink);border-color:var(--pitch)}
+main{max-width:640px;margin:0 auto;padding:12px 12px 40px}
+.demo{background:#2a2414;border:1px solid #5b4c1d;color:#e8d79a;border-radius:10px;
+  padding:9px 12px;font-size:12.5px;margin-bottom:12px}
+.day{font:600 14px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.8px;text-transform:uppercase;
+  color:var(--muted);margin:18px 4px 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.card.live{border-color:rgba(255,90,78,.55);box-shadow:0 0 0 1px rgba(255,90,78,.2) inset}
+.top{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-bottom:8px}
+.badge{color:var(--live);font-weight:600;display:inline-flex;align-items:center;gap:5px}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--live);animation:p 1.4s infinite}
+@keyframes p{50%{opacity:.25}}
+.row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.team{display:flex;align-items:center;gap:8px;min-width:0;font-weight:500}
+.team.r{flex-direction:row-reverse;text-align:right}
+.team span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crest{width:26px;height:26px;flex:none;border-radius:50%;background:var(--panel2);display:grid;place-items:center;
+  font:700 11px "Barlow Condensed","Arial Narrow",sans-serif;color:var(--muted);overflow:hidden}
+.crest img{width:100%;height:100%;object-fit:contain}
+.score{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;min-width:62px;text-align:center;letter-spacing:1px}
+.score.time{font-size:19px;color:var(--muted)}
+.tip{margin-top:11px;padding-top:10px;border-top:1px dashed var(--line)}
+.tiphead{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin-bottom:6px}
+.tiphead b{color:var(--ink);font-weight:600}
+.res{font-weight:600;font-size:11.5px;padding:2px 8px;border-radius:999px}
+.res.ok{background:rgba(61,220,132,.15);color:var(--pitch)}
+.res.ex{background:var(--pitch);color:#06210f}
+.res.no{background:rgba(229,103,94,.14);color:var(--bad)}
+.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;font:600 11.5px Inter;color:#0b140f}
+.bar div{display:grid;place-items:center;min-width:0;white-space:nowrap}
+.bar .h{background:var(--home)}.bar .d{background:var(--draw)}.bar .a{background:var(--away)}
+.bar .pick{box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+.legend{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{font:600 12px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);
+  text-align:center;padding:8px 4px;border-bottom:1px solid var(--line)}
+td{padding:8px 4px;text-align:center;border-bottom:1px solid var(--line)}
+td.t{text-align:left;display:flex;align-items:center;gap:8px}
+td.t .crest{width:20px;height:20px;font-size:9px}
+td.pts{font-weight:700}
+tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
+.tablewrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px 8px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat .v{font:700 34px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--pitch)}
+.stat .l{font-size:12px;color:var(--muted);margin-top:6px}
+.note{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.55}
+.empty{text-align:center;color:var(--muted);padding:40px 10px}
+.fc{font-size:12.5px}.fc td,.fc th{padding:7px 3px;font-variant-numeric:tabular-nums}.fc td.t{white-space:nowrap;max-width:118px;overflow:hidden;text-overflow:ellipsis;display:table-cell}
+.pc{position:relative;font-weight:600;font-size:12.5px}
+.pc i{position:absolute;inset:5px 3px;border-radius:4px;opacity:.28;z-index:0}
+.pc span{position:relative;z-index:1}
+.zbad i{background:var(--bad)}.zgood i{background:var(--pitch)}
+.foot{font-size:11px;color:var(--muted);text-align:center;margin-top:26px}
+.hr{display:flex;align-items:center;gap:12px}
+.lang{font:600 12px Inter,sans-serif;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 9px;text-decoration:none}
+.team a,td.t a{color:inherit;text-decoration:none}.team a:hover,td.t a:hover{color:var(--pitch)}
+.links{display:flex;justify-content:center;gap:16px;margin-top:10px;font-size:12.5px}
+.links a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><a class="logo" href="/" id="home">GoalScore<span>Lab</span></a>
+    <div class="hr"><div class="upd" id="upd"></div><a class="lang" href="{{ALT_HOME}}" id="lang"></a></div></div>
+  <div class="comps" id="comps"></div>
+  <nav id="tabs">
+    <button data-t="m" class="on"></button>
+    <button data-t="s"></button>
+    <button data-t="f"></button>
+    <button data-t="a"></button>
+  </nav>
+</header>
+<main id="main">{{PRERENDER}}</main>
+<div class="foot" id="foot">{{ATTRIBUTION}}</div>
+
+<script>
+{
+const LANG = document.documentElement.lang === "en" ? "en" : "hu";
+const I = {
+  hu: {tabs:["Meccsek","Tabella","Szezon","Pontosság"], all:"Összes", updated:"Frissítve", switch:"EN",
+    demo:"Előnézet <b>kitalált mintaadatokkal</b>. A csapatnevek valódiak, az eredmények szimuláltak.",
+    noData:"Az adatok nem tölthetők be.", noMatch:"Nincs meccs a kiválasztott időszakban.", live:"Élő", played:"Lejátszott meccsek",
+    round:n=>n+". forduló", liveB:"ÉLŐ", ended:"Vége", postponed:"Elhalasztva",
+    forecast:"Előrejelzés", outcome:{"1":"hazai győzelem","X":"döntetlen","2":"vendéggyőzelem"}, rel:"Megbízhatóság",
+    relv:{"magas":"magas","közepes":"közepes","alacsony":"alacsony"},
+    exact:"Telitalálat", hit:"✓ Talált", miss:"✗ Nem talált", home:"Hazai", draw:"Döntetlen", away:"Vendég",
+    th:["#","Csapat","M","GY","D","V","GK","P"], noTable:"Nincs tabella.",
+    seasonEnd:"szezonvégi előrejelzés", pts:"Pont", exp:"Várh.",
+    zones:{title:"Bajnok",top4:"Top 4",top3:"Top 3",releg:"Kiesés",top8:"Top 8",advance:"Továbbjutás"},
+    simNote:(r,n)=>`A hátralévő ${r} meccset a modell ${n}-szer játssza le. A százalék azt mutatja, a lejátszások hány százalékában végzett a csapat az adott helyen. A „Pont” a jelenlegi, a „Várh.” a várható szezonvégi pontszám.`,
+    noForecast:"Ehhez a sorozathoz nincs szezon-előrejelzés.", allComps:"Összes sorozat", noEval:"Még nincs kiértékelt előrejelzés.",
+    acc:["eltalált kimenetel (1/X/2)","pontos végeredmény","kiértékelt meccs","Brier-pontszám (kisebb = jobb, a véletlenszerű becslés ≈ 0,67)"],
+    accNote:"Viszonyításképp: ha valaki mindig a hazai győzelmet jósolja, nagyjából 45%-ot ér el, a jó statisztikai modellek 50–55% körül teljesítenek. A pontos végeredmény 10% körüli aránya is jónak számít. Az előrejelzések a meccs kezdésekor befagynak, így utólag nem lehet szépíteni rajtuk.",
+    disclaimer:"Az előrejelzések statisztikai becslések, nem fogadási ajánlások.",
+    links:[["Csapatok","/csapatok/"],["Hogyan számolunk?","/hogyan-szamolunk/"]], team:"/csapat/", homeUrl:"/", locale:"hu-HU"},
+  en: {tabs:["Matches","Table","Season","Accuracy"], all:"All", updated:"Updated", switch:"HU",
+    demo:"Preview with <b>made-up sample data</b>. Team names are real, results are simulated.",
+    noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", played:"Recent results",
+    round:n=>"Matchday "+n, liveB:"LIVE", ended:"FT", postponed:"Postponed",
+    forecast:"Forecast", outcome:{"1":"home win","X":"draw","2":"away win"}, rel:"Reliability",
+    relv:{"magas":"high","közepes":"medium","alacsony":"low"},
+    exact:"Exact score", hit:"✓ Correct", miss:"✗ Wrong", home:"Home", draw:"Draw", away:"Away",
+    th:["#","Team","P","W","D","L","GD","Pts"], noTable:"No table.",
+    seasonEnd:"season-end forecast", pts:"Pts", exp:"Exp.",
+    zones:{title:"Champion",top4:"Top 4",top3:"Top 3",releg:"Relegation",top8:"Top 8",advance:"Qualify"},
+    simNote:(r,n)=>`The model plays out the remaining ${r} matches ${n} times. Each percentage shows how often the team finished in that zone. “Pts” is the current total, “Exp.” the expected final total.`,
+    noForecast:"No season forecast for this competition.", allComps:"All competitions", noEval:"No evaluated forecasts yet.",
+    acc:["correct outcome (1/X/2)","exact score","matches evaluated","Brier score (lower = better, random ≈ 0.67)"],
+    accNote:"For reference: always picking the home team gets about 45%; good statistical models reach 50–55%. Around 10% exact scores is also good. Forecasts are frozen at kick-off, so they can't be polished afterwards.",
+    disclaimer:"Forecasts are statistical estimates, not betting advice.",
+    links:[["Teams","/en/teams/"],["How it works","/en/methodology/"]], team:"/en/team/", homeUrl:"/en/", locale:"en-GB"}
+}[LANG];
+
+const S = {data:null, comp:"ALL", tab:"m"};
+const TZ = "Europe/Budapest";
+const LIVE = ["IN_PLAY","PAUSED","LIVE"];
+const pct = x => Math.round(x*100);
+const dec = (x,d) => LANG==="hu" ? x.toFixed(d).replace(".",",") : x.toFixed(d);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cname = c => { const v = S.data.competitions[c]; return v ? (typeof v === "string" ? v : v[LANG]) : c; };
+const tlink = (slug, name) => slug ? `<a href="${I.team}${encodeURIComponent(slug)}/">${esc(name)}</a>` : esc(name);
+
+document.getElementById("home").href = I.homeUrl;
+document.getElementById("lang").textContent = I.switch;
+document.querySelectorAll("#tabs button").forEach((b,i) => b.textContent = I.tabs[i]);
+
+async function load(){
+  try{
+    const r = await fetch("/data.json?t=" + Date.now(), {cache:"no-store"});
+    S.data = await r.json();
+    render();
+  }catch(e){
+    if(!S.data) document.getElementById("main").insertAdjacentHTML("afterbegin", `<div class="empty">${I.noData}</div>`);
+  }
+}
+
+function render(){
+  const d = S.data;
+  const u = d.updated_at ? new Date(d.updated_at) : null;
+  document.getElementById("upd").textContent = u ? I.updated + ": " + u.toLocaleString(I.locale,{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"}) : "";
+  const comps = [["ALL", I.all], ...Object.keys(d.competitions).map(c => [c, cname(c)])];
+  document.getElementById("comps").innerHTML = comps.map(([c,n]) =>
+    `<button data-c="${esc(c)}" class="${c===S.comp?"on":""}">${esc(n)}</button>`).join("");
+  const demo = d.demo ? `<div class="demo">${I.demo}</div>` : "";
+  const html = S.tab==="m" ? matchesView() : S.tab==="s" ? standingsView() : S.tab==="f" ? forecastView() : accuracyView();
+  document.getElementById("main").innerHTML = demo + html;
+  document.getElementById("foot").innerHTML = `Football data provided by the Football-Data.org API · ${I.disclaimer}
+    <div class="links">${I.links.map(([n,h]) => `<a href="${h}">${esc(n)}</a>`).join("")}</div>`;
+}
+
+function matchesView(){
+  const ms = S.data.matches.filter(m => S.comp==="ALL" || m.comp===S.comp);
+  if(!ms.length) return `<div class="empty">${I.noMatch}</div>`;
+  const live = ms.filter(m => LIVE.includes(m.status));
+  const up = ms.filter(m => !LIVE.includes(m.status) && m.status!=="FINISHED");
+  const done = ms.filter(m => m.status==="FINISHED").reverse();
+  let out = live.length ? `<div class="day">${I.live}</div>` + live.map(card).join("") : "";
+  let last = "";
+  for(const m of up.slice(0,60)){
+    const day = new Date(m.date).toLocaleDateString(I.locale,{timeZone:TZ,weekday:"long",month:"long",day:"numeric"});
+    if(day!==last){ out += `<div class="day">${esc(day)}</div>`; last = day; }
+    out += card(m);
+  }
+  if(done.length) out += `<div class="day" style="margin-top:28px">${I.played}</div>` + done.slice(0,40).map(card).join("");
+  return out;
+}
+
+function card(m){
+  const isLive = LIVE.includes(m.status), fin = m.status==="FINISHED";
+  const t = new Date(m.date);
+  const time = t.toLocaleTimeString(I.locale,{timeZone:TZ,hour:"2-digit",minute:"2-digit"});
+  const date = t.toLocaleDateString(I.locale,{timeZone:TZ,month:"short",day:"numeric"});
+  const sub = m.matchday ? " · " + I.round(m.matchday) : "";
+  const status = isLive ? `<span class="badge">${I.liveB}</span>` : fin ? `${I.ended} · ${esc(date)}` :
+                 m.status==="POSTPONED" ? I.postponed : `${esc(date)} ${esc(time)}`;
+  const score = (isLive||fin) && m.hg!=null ? `<div class="score">${Number(m.hg)} – ${Number(m.ag)}</div>` : `<div class="score time">${esc(time)}</div>`;
+  return `<div class="card ${isLive?"live":""}">
+    <div class="top"><span>${esc(cname(m.comp))}${sub}</span><span>${status}</span></div>
+    <div class="row">
+      <div class="team"><span>${tlink(m.home_slug, m.home_name)}</span></div>
+      ${score}
+      <div class="team r"><span>${tlink(m.away_slug, m.away_name)}</span></div>
+    </div>${tip(m, fin)}</div>`;
+}
+
+function tip(m, fin){
+  const p = m.prediction; if(!p || p.void) return "";
+  let res = "";
+  if(fin && p.result) res = p.result.exact ? `<span class="res ex">${I.exact}</span>` :
+                            p.result.hit ? `<span class="res ok">${I.hit}</span>` : `<span class="res no">${I.miss}</span>`;
+  const seg = (cls, v, k) => `<div class="${cls} ${p.pick===k?"pick":""}" style="width:${Math.max(v*100,4)}%">${pct(v)>=9?pct(v)+"%":""}</div>`;
+  return `<div class="tip">
+    <div class="tiphead"><span>${I.forecast}: <b>${esc(p.score)}</b> · ${I.outcome[p.pick]||""}</span>${res || `<span>${I.rel}: ${esc(I.relv[p.reliability]||p.reliability)}</span>`}</div>
+    <div class="bar">${seg("h",p.p_home,"1")}${seg("d",p.p_draw,"X")}${seg("a",p.p_away,"2")}</div>
+    <div class="legend"><span>${I.home}</span><span>${I.draw}</span><span>${I.away}</span></div></div>`;
+}
+
+function standingsView(){
+  const codes = S.comp==="ALL" ? Object.keys(S.data.competitions) : [S.comp];
+  return codes.map(c => (S.data.standings[c]||[]).map(g => `
+    <div class="day">${esc(cname(c))}${g.group? " · "+esc(g.group):""}</div>
+    <div class="tablewrap"><table><thead><tr>${I.th.map((h,i)=>`<th${i===1?' style="text-align:left"':""}>${h}</th>`).join("")}</tr></thead><tbody>
+    ${g.rows.map(r=>`<tr class="${(c==="CL"? r.pos<=8 : r.pos<=4)?"cl":""}"><td>${Number(r.pos)}</td><td class="t">${tlink(r.slug, r.team)}</td><td>${Number(r.p)}</td><td>${Number(r.w)}</td><td>${Number(r.d)}</td><td>${Number(r.l)}</td><td>${r.gf-r.ga>0?"+":""}${r.gf-r.ga}</td><td class="pts">${Number(r.pts)}</td></tr>`).join("")}
+    </tbody></table></div>`).join("")).join("") || `<div class="empty">${I.noTable}</div>`;
+}
+
+function forecastView(){
+  const codes = S.comp==="ALL" ? Object.keys(S.data.competitions) : [S.comp];
+  const out = codes.map(c => {
+    const f = (S.data.forecast||{})[c]; if(!f) return "";
+    const cell = (v, bad) => {
+      const t = v>=0.995 ? ">99%" : v>0 && v<0.005 ? "<1%" : v===0 ? "–" : pct(v)+"%";
+      return `<td class="pc ${bad?"zbad":"zgood"}"><i style="right:${100-Math.round(v*94)}%"></i><span>${t}</span></td>`;
+    };
+    return `<div class="day">${esc(cname(c))} · ${I.seasonEnd}</div>
+    <div class="tablewrap"><table class="fc"><thead><tr><th style="text-align:left">${I.th[1]}</th><th>${I.pts}</th><th>${I.exp}</th>
+    ${f.zones.map(z=>`<th>${esc(I.zones[z]||z)}</th>`).join("")}</tr></thead><tbody>
+    ${f.rows.map(r=>`<tr><td class="t">${tlink(r.slug, r.team)}</td><td>${Number(r.pts_now)}</td><td><b>${dec(r.pts_exp,1)}</b></td>
+      ${r.zones.map((v,i)=>cell(v, f.zones[i]==="releg")).join("")}</tr>`).join("")}
+    </tbody></table></div>
+    <p class="note">${I.simNote(f.remaining, f.simulations.toLocaleString(I.locale))}</p>`;
+  }).join("");
+  return out || `<div class="empty">${I.noForecast}</div>`;
+}
+
+function accuracyView(){
+  const s = S.data.stats[S.comp] || S.data.stats.ALL;
+  if(!s || !s.n) return `<div class="empty">${I.noEval}</div>`;
+  return `<div class="day">${S.comp==="ALL" ? I.allComps : esc(cname(S.comp))}</div>
+  <div class="stats">
+    <div class="stat"><div class="v">${pct(s.outcome_rate)}%</div><div class="l">${I.acc[0]}</div></div>
+    <div class="stat"><div class="v">${pct(s.exact_rate)}%</div><div class="l">${I.acc[1]}</div></div>
+    <div class="stat"><div class="v">${Number(s.n)}</div><div class="l">${I.acc[2]}</div></div>
+    <div class="stat"><div class="v">${dec(s.brier,2)}</div><div class="l">${I.acc[3]}</div></div>
+  </div>
+  <p class="note">${I.accNote}</p>`;
+}
+
+document.addEventListener("click", e => {
+  const c = e.target.closest("[data-c]"), t = e.target.closest("[data-t]");
+  if(c){ S.comp = c.dataset.c; render(); }
+  if(t){ S.tab = t.dataset.t; document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on", b===t)); render(); window.scrollTo(0,0); }
+});
+load();
+setInterval(load, 60000);
+}
+</script>
+</body>
+</html>

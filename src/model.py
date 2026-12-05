@@ -16,7 +16,7 @@ def _parse(d):
 
 
 class PoissonModel:
-    def fit(self, matches, now):
+    def fit(self, matches, now, iters=60):
         """matches: dict-ek listája: home, away, hg, ag, date (lejátszott meccsek)."""
         xi = math.log(2) / HALF_LIFE_DAYS
         games = []
@@ -30,7 +30,7 @@ class PoissonModel:
         self.avg = (sum((g[2] + g[3]) * g[4] for g in games) / (2 * tw)) if games else 1.35
         home = 1.2
         avg = self.avg
-        for _ in range(60):
+        for _ in range(iters):
             sc = {t: PRIOR_MATCHES * avg for t in teams}
             se = {t: PRIOR_MATCHES * avg for t in teams}
             ca = {t: 0.0 for t in teams}

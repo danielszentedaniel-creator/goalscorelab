@@ -24,10 +24,22 @@ CL_OTHERS = ["Real Madrid", "Barcelona", "Atlético", "Bayern", "Dortmund", "Lev
              "Ajax", "PSV", "Celtic", "Club Brugge", "Galatasaray", "Salzburg", "Shakhtar",
              "Slavia Praha", "Ferencváros", "Olympiacos", "Copenhagen", "Bodø/Glimt", "Atalanta",
              "Frankfurt", "Marseille", "Villarreal"]
+LEAGUES = {
+    "PD": ["Real Madrid", "Barcelona", "Atlético", "Villarreal", "Sevilla", "Real Sociedad", "Betis", "Athletic",
+           "Valencia", "Girona", "Osasuna", "Celta", "Mallorca", "Getafe", "Rayo Vallecano", "Alavés",
+           "Espanyol", "Elche", "Levante", "Oviedo"],
+    "SA": ["Inter", "Milan", "Juventus", "Napoli", "Atalanta", "Roma", "Lazio", "Fiorentina", "Bologna", "Torino",
+           "Udinese", "Genoa", "Como", "Cagliari", "Lecce", "Parma", "Verona", "Sassuolo", "Pisa", "Cremonese"],
+    "BL1": ["Bayern", "Dortmund", "Leverkusen", "Leipzig", "Frankfurt", "Stuttgart", "Freiburg", "Wolfsburg",
+            "Gladbach", "Mainz", "Union Berlin", "Hoffenheim", "Werder", "Augsburg", "Köln", "Heidenheim",
+            "St. Pauli", "HSV"],
+    "FL1": ["PSG", "Monaco", "Marseille", "Lille", "Lyon", "Nice", "Lens", "Rennes", "Strasbourg", "Toulouse",
+            "Brest", "Nantes", "Auxerre", "Angers", "Le Havre", "Lorient", "Metz", "Paris FC"],
+}
 CL = ["Arsenal", "Liverpool", "Man City", "Chelsea", "Tottenham"] + CL_OTHERS
 
 ids, strength = {}, {}
-for i, t in enumerate(dict.fromkeys(PL + CL)):
+for i, t in enumerate(dict.fromkeys(PL + CL + [x for v in LEAGUES.values() for x in v])):
     ids[t] = 1000 + i
     strength[t] = (random.uniform(0.7, 1.5), random.uniform(0.7, 1.3))
 for top in ["Man City", "Liverpool", "Arsenal", "Real Madrid", "Bayern", "PSG", "Barcelona", "Inter"]:
@@ -66,10 +78,11 @@ def round_robin(teams):
     return rounds + [[(b, a) for a, b in r] for r in rounds]
 
 
-def league(season):
+def league(season, teams=None):
+    teams = teams or PL
     start = datetime(season, 8, 16, 14, 0, tzinfo=timezone.utc)
     out = []
-    for md, rnd in enumerate(round_robin(random.sample(PL, len(PL))), 1):
+    for md, rnd in enumerate(round_robin(random.sample(teams, len(teams))), 1):
         day = start + timedelta(weeks=md - 1)
         for k, (h, a) in enumerate(rnd):
             out.append(match(h, a, day + timedelta(hours=2 * (k % 4)), "REGULAR_SEASON", md))
@@ -121,6 +134,11 @@ def main():
     files = {f"matches_PL_{season}.json": pl_now, f"matches_PL_{season - 1}.json": league(season - 1),
              f"matches_CL_{season}.json": cl_now, f"matches_CL_{season - 1}.json": ucl(season - 1),
              "standings_PL.json": standings(pl_now), "standings_CL.json": standings(cl_now)}
+    for code, teams in LEAGUES.items():
+        cur = league(season, teams)
+        files[f"matches_{code}_{season}.json"] = cur
+        files[f"matches_{code}_{season - 1}.json"] = league(season - 1, teams)
+        files[f"standings_{code}.json"] = standings(cur)
     for name, obj in files.items():
         (DATA_DIR / name).write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
     print("Demóadat kész:", ", ".join(files))

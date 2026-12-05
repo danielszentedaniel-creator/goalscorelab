@@ -62,7 +62,7 @@ def simulate(code, season_matches, model):
             for zi, (_, lo, hi) in enumerate(zones):
                 if lo <= pos <= hi:
                     zone_hits[t][zi] += 1
-    rows = [{"team": names[t], "pts_now": pts[t], "pts_exp": round(total_pts[t] / n_sim, 1),
+    rows = [{"id": t, "team": names[t], "pts_now": pts[t], "pts_exp": round(total_pts[t] / n_sim, 1),
              "zones": [round(z / n_sim, 3) for z in zone_hits[t]]} for t in teams]
     rows.sort(key=lambda r: -r["pts_exp"])
     return {"zones": [z[0] for z in zones], "remaining": len(remaining), "simulations": n_sim, "rows": rows}
