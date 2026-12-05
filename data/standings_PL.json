@@ -70,12 +70,12 @@
      "tla": "BHA",
      "crest": "https://crests.football-data.org/397.png"
     },
-    "playedGames": 13,
-    "form": "D,L,L,W,W",
+    "playedGames": 14,
+    "form": "D,D,L,L,W",
     "won": 7,
-    "draw": 2,
+    "draw": 3,
     "lost": 4,
-    "points": 23,
+    "points": 24,
     "goalsFor": 26,
     "goalsAgainst": 10,
     "goalDifference": 16
@@ -279,12 +279,12 @@
      "tla": "NOT",
      "crest": "https://crests.football-data.org/351.png"
     },
-    "playedGames": 13,
-    "form": "D,W,L,W,L",
+    "playedGames": 14,
+    "form": "D,D,W,L,W",
     "won": 3,
-    "draw": 4,
+    "draw": 5,
     "lost": 6,
-    "points": 13,
+    "points": 14,
     "goalsFor": 13,
     "goalsAgainst": 18,
     "goalDifference": -5
@@ -660,6 +660,25 @@
    {
     "position": 15,
     "team": {
+     "id": 351,
+     "name": "Nottingham Forest FC",
+     "shortName": "Nottingham",
+     "tla": "NOT",
+     "crest": "https://crests.football-data.org/351.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 2,
+    "draw": 2,
+    "lost": 3,
+    "points": 8,
+    "goalsFor": 6,
+    "goalsAgainst": 6,
+    "goalDifference": 0
+   },
+   {
+    "position": 16,
+    "team": {
      "id": 349,
      "name": "Ipswich Town FC",
      "shortName": "Ipswich Town",
@@ -677,7 +696,7 @@
     "goalDifference": -1
    },
    {
-    "position": 16,
+    "position": 17,
     "team": {
      "id": 66,
      "name": "Manchester United FC",
@@ -694,25 +713,6 @@
     "goalsFor": 13,
     "goalsAgainst": 16,
     "goalDifference": -3
-   },
-   {
-    "position": 17,
-    "team": {
-     "id": 351,
-     "name": "Nottingham Forest FC",
-     "shortName": "Nottingham",
-     "tla": "NOT",
-     "crest": "https://crests.football-data.org/351.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 2,
-    "draw": 1,
-    "lost": 3,
-    "points": 7,
-    "goalsFor": 6,
-    "goalsAgainst": 6,
-    "goalDifference": 0
    },
    {
     "position": 18,
@@ -819,6 +819,25 @@
    {
     "position": 3,
     "team": {
+     "id": 397,
+     "name": "Brighton & Hove Albion FC",
+     "shortName": "Brighton Hove",
+     "tla": "BHA",
+     "crest": "https://crests.football-data.org/397.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 3,
+    "draw": 2,
+    "lost": 3,
+    "points": 11,
+    "goalsFor": 11,
+    "goalsAgainst": 8,
+    "goalDifference": 3
+   },
+   {
+    "position": 4,
+    "team": {
      "id": 65,
      "name": "Manchester City FC",
      "shortName": "Man City",
@@ -834,25 +853,6 @@
     "goalsFor": 12,
     "goalsAgainst": 8,
     "goalDifference": 4
-   },
-   {
-    "position": 4,
-    "team": {
-     "id": 397,
-     "name": "Brighton & Hove Albion FC",
-     "shortName": "Brighton Hove",
-     "tla": "BHA",
-     "crest": "https://crests.football-data.org/397.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 3,
-    "draw": 1,
-    "lost": 3,
-    "points": 10,
-    "goalsFor": 11,
-    "goalsAgainst": 8,
-    "goalDifference": 3
    },
    {
     "position": 5,

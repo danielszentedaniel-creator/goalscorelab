@@ -1,0 +1,167 @@
+{
+ "id": 263,
+ "name": "Deportivo Alavés",
+ "venue": "Estadio de Mendizorroza",
+ "founded": 1921,
+ "clubColors": "Blue / White",
+ "area": "Spain",
+ "coach": "Quique Sanchez Flores",
+ "squad": [
+  {
+   "name": "Sivera",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-08-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Adrian Rodriguez",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-12-12",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Jonny Otto",
+   "position": "Defence",
+   "dateOfBirth": "1994-03-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Facundo Garcés",
+   "position": "Defence",
+   "dateOfBirth": "1999-09-05",
+   "nationality": "Malaysia"
+  },
+  {
+   "name": "Nahuel Tenaglia",
+   "position": "Defence",
+   "dateOfBirth": "1996-02-21",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Ville Koski",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-27",
+   "nationality": "Finland"
+  },
+  {
+   "name": "Hugo Novoa",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nicolas Valentini",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-06",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Yusi",
+   "position": "Defence",
+   "dateOfBirth": "2005-10-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aleñà",
+   "position": "Midfield",
+   "dateOfBirth": "1998-01-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Denís Suárez",
+   "position": "Midfield",
+   "dateOfBirth": "1994-01-06",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Carlos Benavidez",
+   "position": "Midfield",
+   "dateOfBirth": "1998-03-30",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Ander Guevara",
+   "position": "Midfield",
+   "dateOfBirth": "1997-07-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Antonio Blanco",
+   "position": "Midfield",
+   "dateOfBirth": "2000-07-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pablo Ibáñez Tébar",
+   "position": "Midfield",
+   "dateOfBirth": "1998-09-20",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Tomas Mendes",
+   "position": "Midfield",
+   "dateOfBirth": "2004-11-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Selu Diallo",
+   "position": "Midfield",
+   "dateOfBirth": "2003-10-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mikel Rodríguez",
+   "position": "Midfield",
+   "dateOfBirth": "2002-04-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mariano Díaz",
+   "position": "Offence",
+   "dateOfBirth": "1993-08-01",
+   "nationality": "Dominican Republic"
+  },
+  {
+   "name": "Lucas Boyé",
+   "position": "Offence",
+   "dateOfBirth": "1996-02-28",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Toni Martínez",
+   "position": "Offence",
+   "dateOfBirth": "1997-06-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Miguel Rodríguez",
+   "position": "Offence",
+   "dateOfBirth": "2003-04-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Abde Rebbach",
+   "position": "Offence",
+   "dateOfBirth": "1998-08-11",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Aitor Mañas",
+   "position": "Offence",
+   "dateOfBirth": "2003-01-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ángel Pérez",
+   "position": "Offence",
+   "dateOfBirth": "2002-06-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ibón Martínez",
+   "position": null,
+   "dateOfBirth": null,
+   "nationality": "Spain"
+  }
+ ]
+}

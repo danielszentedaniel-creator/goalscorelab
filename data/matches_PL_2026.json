@@ -8932,11 +8932,11 @@
   },
   "id": 560680,
   "utcDate": "2026-12-05T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T18:39:06Z",
+  "lastUpdated": "2026-12-05T19:28:11Z",
   "homeTeam": {
    "id": 351,
    "name": "Nottingham Forest FC",

@@ -1,0 +1,197 @@
+{
+ "id": 5911,
+ "name": "AC Monza",
+ "venue": "Stadio Comunale Brianteo",
+ "founded": 1912,
+ "clubColors": "Red / White",
+ "area": "Italy",
+ "coach": "Ivan Juric",
+ "squad": [
+  {
+   "name": "Demba Thiam",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-03-09",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Noel Törnqvist",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-02-01",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Aljaž Strajnar",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2007-08-16",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Valentin Antov",
+   "position": "Defence",
+   "dateOfBirth": "2000-11-09",
+   "nationality": "Bulgaria"
+  },
+  {
+   "name": "Samuele Birindelli",
+   "position": "Defence",
+   "dateOfBirth": "1999-07-19",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Ricardo Mangas",
+   "position": "Defence",
+   "dateOfBirth": "1998-03-19",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Andrea Carboni",
+   "position": "Defence",
+   "dateOfBirth": "2001-02-04",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Saba Goglichidze",
+   "position": "Defence",
+   "dateOfBirth": "2004-06-25",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Jan Ziółkowski",
+   "position": "Defence",
+   "dateOfBirth": "2005-06-05",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Lorenzo Lucchesi",
+   "position": "Defence",
+   "dateOfBirth": "2003-05-09",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Eddy Kouadio",
+   "position": "Defence",
+   "dateOfBirth": "2006-05-07",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Adam Bakoune",
+   "position": "Defence",
+   "dateOfBirth": "2006-02-06",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Yvan Maye",
+   "position": "Defence",
+   "dateOfBirth": "2006-03-21",
+   "nationality": "France"
+  },
+  {
+   "name": "Andrea Colpani",
+   "position": "Midfield",
+   "dateOfBirth": "1999-05-11",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Matteo Pessina",
+   "position": "Midfield",
+   "dateOfBirth": "1997-04-21",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Patrick Ciurria",
+   "position": "Midfield",
+   "dateOfBirth": "1995-02-09",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Michael Folorunsho",
+   "position": "Midfield",
+   "dateOfBirth": "1998-02-07",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Idrissa Touré",
+   "position": "Midfield",
+   "dateOfBirth": "1998-04-29",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Leonardo Colombo",
+   "position": "Midfield",
+   "dateOfBirth": "2005-06-04",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Ebenezer Akinsanmiro",
+   "position": "Midfield",
+   "dateOfBirth": "2004-11-25",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Manga Foe Ondoa",
+   "position": "Midfield",
+   "dateOfBirth": "2005-12-12",
+   "nationality": "France"
+  },
+  {
+   "name": "Mathis Mout",
+   "position": "Midfield",
+   "dateOfBirth": "2007-08-06",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Patrick Cutrone",
+   "position": "Offence",
+   "dateOfBirth": "1998-01-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Dany Mota Carvalho",
+   "position": "Offence",
+   "dateOfBirth": "1998-05-02",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Keïta Baldé",
+   "position": "Offence",
+   "dateOfBirth": "1995-03-08",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Cyril Ngonge",
+   "position": "Offence",
+   "dateOfBirth": "2000-05-26",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Exequiel Zeballos",
+   "position": "Offence",
+   "dateOfBirth": "2002-04-24",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Omari Forson",
+   "position": "Offence",
+   "dateOfBirth": "2004-07-20",
+   "nationality": "England"
+  },
+  {
+   "name": "Gustavo Varela",
+   "position": "Offence",
+   "dateOfBirth": "2005-01-30",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Jay Robinson",
+   "position": "Offence",
+   "dateOfBirth": "2007-03-15",
+   "nationality": "England"
+  },
+  {
+   "name": "Kevin Martins",
+   "position": "Offence",
+   "dateOfBirth": "2005-01-31",
+   "nationality": "Italy"
+  }
+ ]
+}
