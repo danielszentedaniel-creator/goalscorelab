@@ -1,0 +1,161 @@
+{
+ "id": 90,
+ "name": "Real Betis Balompié",
+ "venue": "Estadio Benito Villamarín",
+ "founded": 1907,
+ "clubColors": "Green / White",
+ "area": "Spain",
+ "coach": "Manuel Pellegrini",
+ "squad": [
+  {
+   "name": "Álvaro Vallés Rosa",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-07-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Diego Conde",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-10-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Diego Llorente",
+   "position": "Defence",
+   "dateOfBirth": "1993-08-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Héctor Bellerín",
+   "position": "Defence",
+   "dateOfBirth": "1995-03-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Júnior Firpo",
+   "position": "Defence",
+   "dateOfBirth": "1996-05-10",
+   "nationality": "Dominican Republic"
+  },
+  {
+   "name": "Bartra",
+   "position": "Defence",
+   "dateOfBirth": "1991-01-15",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Francisco Garcia",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Natan",
+   "position": "Defence",
+   "dateOfBirth": "2001-02-06",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Valentín Gómez",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-26",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Ángel Ortiz",
+   "position": "Defence",
+   "dateOfBirth": "2004-07-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Isco",
+   "position": "Midfield",
+   "dateOfBirth": "1992-04-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Dani Ceballos",
+   "position": "Midfield",
+   "dateOfBirth": "1996-08-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Giovani Lo Celso",
+   "position": "Midfield",
+   "dateOfBirth": "1996-04-09",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Marc Roca",
+   "position": "Midfield",
+   "dateOfBirth": "1996-11-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pablo Fornals",
+   "position": "Midfield",
+   "dateOfBirth": "1996-02-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álvaro Fidalgo",
+   "position": "Midfield",
+   "dateOfBirth": "1997-04-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Iker Losada",
+   "position": "Midfield",
+   "dateOfBirth": "2001-08-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nelson Deossa",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-06",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Facundo Bernal",
+   "position": "Midfield",
+   "dateOfBirth": "2003-08-21",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Cucho Hernández",
+   "position": "Offence",
+   "dateOfBirth": "1999-04-20",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Aitor Ruibal",
+   "position": "Offence",
+   "dateOfBirth": "1996-03-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Antony",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-24",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Rodrigo Riquelme",
+   "position": "Offence",
+   "dateOfBirth": "2000-04-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Troy Parrott",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-04",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Abdessamad Ezzalzouli",
+   "position": "Offence",
+   "dateOfBirth": "2001-12-17",
+   "nationality": "Morocco"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "id": 5720,
+ "name": "Viking FK",
+ "venue": "SR-Bank Arena",
+ "founded": 1899,
+ "clubColors": "Dark Blue / White",
+ "area": "Norway",
+ "coach": "Morten Jensen",
+ "squad": [
+  {
+   "name": "Erlend Jacobsen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-06-25",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Ľubomír Belko",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-02-04",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Arild Östbö",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-04-19",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Kristoffer Haugen",
+   "position": "Defence",
+   "dateOfBirth": "1994-02-21",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Viljar Vevatne",
+   "position": "Defence",
+   "dateOfBirth": "1994-12-07",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Sondre Bjørshol",
+   "position": "Defence",
+   "dateOfBirth": "1994-04-30",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Gianni Stensness",
+   "position": "Defence",
+   "dateOfBirth": "1999-02-07",
+   "nationality": "Australia"
+  },
+  {
+   "name": "Jesper Daland",
+   "position": "Defence",
+   "dateOfBirth": "2000-01-06",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Henrik Falchener",
+   "position": "Defence",
+   "dateOfBirth": "2003-05-08",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Herman Haugen",
+   "position": "Defence",
+   "dateOfBirth": "2000-04-25",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Henrik Heggheim",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-22",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Vetle Auklend",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-22",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Essiën Bassey",
+   "position": "Defence",
+   "dateOfBirth": "2006-11-01",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Rasmus Gjelsvik Steigen",
+   "position": "Defence",
+   "dateOfBirth": "2009-02-04",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Jonathan Debes",
+   "position": "Defence",
+   "dateOfBirth": "2009-12-18",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Mats Sekse Johannesen",
+   "position": "Defence",
+   "dateOfBirth": "2008-06-18",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Anders Fiskum Larsen",
+   "position": "Defence",
+   "dateOfBirth": "2010-01-01",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Elias Dahman",
+   "position": "Defence",
+   "dateOfBirth": "2007-07-15",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Henrik Bjørdal",
+   "position": "Midfield",
+   "dateOfBirth": "1997-02-04",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Kristoffer Askildsen",
+   "position": "Midfield",
+   "dateOfBirth": "2001-01-09",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Joe Bell",
+   "position": "Midfield",
+   "dateOfBirth": "1999-04-27",
+   "nationality": "New Zealand"
+  },
+  {
+   "name": "Ruben Alte",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-28",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Simen Kvia-Egeskog",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-26",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Jakob Hansen",
+   "position": "Midfield",
+   "dateOfBirth": "2005-06-16",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Tobias Moi",
+   "position": "Midfield",
+   "dateOfBirth": "2006-03-03",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Ola Visted",
+   "position": "Midfield",
+   "dateOfBirth": "2005-03-30",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Jacob Middelthon",
+   "position": "Midfield",
+   "dateOfBirth": "2007-05-25",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Henrik Kvelvane",
+   "position": "Midfield",
+   "dateOfBirth": "2008-07-23",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Erik Botheim",
+   "position": "Offence",
+   "dateOfBirth": "2000-01-10",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Zlatko Tripić",
+   "position": "Offence",
+   "dateOfBirth": "1992-12-02",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Peter Christiansen",
+   "position": "Offence",
+   "dateOfBirth": "1999-12-02",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Romano Postema",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-07",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Edvin Austbø",
+   "position": "Offence",
+   "dateOfBirth": "2005-05-01",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Niklas Fuglestad",
+   "position": "Offence",
+   "dateOfBirth": "2006-05-20",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Kelvin Frimpong",
+   "position": "Offence",
+   "dateOfBirth": null,
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Amin Cosic",
+   "position": "Offence",
+   "dateOfBirth": "2005-10-27",
+   "nationality": "Iceland"
+  },
+  {
+   "name": "Sondre Tveiten",
+   "position": "Offence",
+   "dateOfBirth": "2007-10-17",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Christopher Salvesen-Svenning",
+   "position": "Offence",
+   "dateOfBirth": "2009-04-30",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Sondre Bakken",
+   "position": "Offence",
+   "dateOfBirth": "2009-07-29",
+   "nationality": "Norway"
+  }
+ ]
+}

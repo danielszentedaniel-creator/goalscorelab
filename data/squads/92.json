@@ -1,0 +1,155 @@
+{
+ "id": 92,
+ "name": "Real Sociedad de Fútbol",
+ "venue": "Estadio Municipal de Anoeta",
+ "founded": 1903,
+ "clubColors": "Blue / White",
+ "area": "Spain",
+ "coach": "Pellegrino Matarazzo",
+ "squad": [
+  {
+   "name": "Álex Remiro",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-03-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Unai Marrero",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-10-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álvaro Odriozola",
+   "position": "Defence",
+   "dateOfBirth": "1995-12-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Igor Zubeldía",
+   "position": "Defence",
+   "dateOfBirth": "1997-03-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Sergio Gómez",
+   "position": "Defence",
+   "dateOfBirth": "2000-09-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aihen Muñoz",
+   "position": "Defence",
+   "dateOfBirth": "1997-08-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jon Aramburu",
+   "position": "Defence",
+   "dateOfBirth": "2002-07-23",
+   "nationality": "Venezuela"
+  },
+  {
+   "name": "Jon Pacheco",
+   "position": "Defence",
+   "dateOfBirth": "2001-01-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mamadou Sarr",
+   "position": "Defence",
+   "dateOfBirth": "2005-08-29",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Héctor Fort",
+   "position": "Defence",
+   "dateOfBirth": "2006-08-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jon Martín",
+   "position": "Defence",
+   "dateOfBirth": "2006-04-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Carlos Soler",
+   "position": "Midfield",
+   "dateOfBirth": "1997-01-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Yangel Herrera",
+   "position": "Midfield",
+   "dateOfBirth": "1998-01-07",
+   "nationality": "Venezuela"
+  },
+  {
+   "name": "Luka Sučić",
+   "position": "Midfield",
+   "dateOfBirth": "2002-09-08",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Beñat Turrientes",
+   "position": "Midfield",
+   "dateOfBirth": "2002-01-31",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Arsen Zakharyan",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-26",
+   "nationality": "Russia"
+  },
+  {
+   "name": "Pablo Marin",
+   "position": "Midfield",
+   "dateOfBirth": "2003-07-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jon Gorrotxategi",
+   "position": "Midfield",
+   "dateOfBirth": "2002-02-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Gonçalo Guedes",
+   "position": "Offence",
+   "dateOfBirth": "1996-11-29",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Takefusa Kubo",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-04",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Ander Barrenetxea",
+   "position": "Offence",
+   "dateOfBirth": "2001-12-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mikel Oyarzabal",
+   "position": "Offence",
+   "dateOfBirth": "1997-04-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Orri Steinn Óskarsson",
+   "position": "Offence",
+   "dateOfBirth": "2004-08-29",
+   "nationality": "Iceland"
+  },
+  {
+   "name": "Ochieng",
+   "position": "Offence",
+   "dateOfBirth": "2003-01-17",
+   "nationality": "Kenya"
+  }
+ ]
+}

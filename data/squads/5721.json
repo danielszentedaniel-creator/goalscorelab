@@ -1,0 +1,221 @@
+{
+ "id": 5721,
+ "name": "FK Bodø/Glimt",
+ "venue": "Aspmyra Stadion",
+ "founded": 1916,
+ "clubColors": "Yellow / Black",
+ "area": "Norway",
+ "coach": "Kjetil Knutsen",
+ "squad": [
+  {
+   "name": "Julian Lund",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-05-20",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Nikita Haikin",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-07-11",
+   "nationality": "Russia"
+  },
+  {
+   "name": "Martin Lund Andersen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2008-09-20",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Fredrik Bjørkan",
+   "position": "Defence",
+   "dateOfBirth": "1998-08-21",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Odin Lurås Bjørtuft",
+   "position": "Defence",
+   "dateOfBirth": "1998-12-19",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Jostein Gundersen",
+   "position": "Defence",
+   "dateOfBirth": "1996-04-02",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Isak Määttä",
+   "position": "Defence",
+   "dateOfBirth": "2001-09-19",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Fredrik Sjøvold",
+   "position": "Defence",
+   "dateOfBirth": "2003-08-17",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Haitam Aleesami",
+   "position": "Defence",
+   "dateOfBirth": "1991-07-31",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Villads Nielsen",
+   "position": "Defence",
+   "dateOfBirth": "2005-01-29",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Mathias Olsen",
+   "position": "Defence",
+   "dateOfBirth": "2007-07-20",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Kasper Solhaug",
+   "position": "Defence",
+   "dateOfBirth": "2007-05-03",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Matias Bobo Høgsæt Jaiteh",
+   "position": "Defence",
+   "dateOfBirth": "2008-01-10",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Tobias Solbakken",
+   "position": "Defence",
+   "dateOfBirth": "2009-05-15",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Patrick Berg",
+   "position": "Midfield",
+   "dateOfBirth": "1997-11-24",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Ulrik Saltnes",
+   "position": "Midfield",
+   "dateOfBirth": "1992-11-10",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Joshua Kitolano",
+   "position": "Midfield",
+   "dateOfBirth": "2001-08-03",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Sondre Fet",
+   "position": "Midfield",
+   "dateOfBirth": "1997-01-17",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Sondre Auklend",
+   "position": "Midfield",
+   "dateOfBirth": "2003-06-10",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Magnus Riisnæs",
+   "position": "Midfield",
+   "dateOfBirth": "2004-11-04",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Teo Ingilæ",
+   "position": "Midfield",
+   "dateOfBirth": "2007-05-30",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Erling Eliassen",
+   "position": "Midfield",
+   "dateOfBirth": "2009-01-13",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Levi Monsen Yeboah",
+   "position": "Midfield",
+   "dateOfBirth": "2010-03-25",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Milton Käld",
+   "position": "Midfield",
+   "dateOfBirth": "2010-04-06",
+   "nationality": "Finland"
+  },
+  {
+   "name": "Jesper Rabben Nygård",
+   "position": "Midfield",
+   "dateOfBirth": "2009-07-06",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Assan Sanyang",
+   "position": "Midfield",
+   "dateOfBirth": "2008-08-03",
+   "nationality": "Gambia"
+  },
+  {
+   "name": "Andreas Helmersen",
+   "position": "Offence",
+   "dateOfBirth": "1998-03-15",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Jens Hauge",
+   "position": "Offence",
+   "dateOfBirth": "1999-10-12",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Ola Brynhildsen",
+   "position": "Offence",
+   "dateOfBirth": "1999-04-27",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Joel Mugisha",
+   "position": "Offence",
+   "dateOfBirth": "2002-11-12",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Ole Blomberg",
+   "position": "Offence",
+   "dateOfBirth": "2000-06-12",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Daniel Bassi",
+   "position": "Offence",
+   "dateOfBirth": "2004-10-31",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Mikkel Hansen",
+   "position": "Offence",
+   "dateOfBirth": "2009-01-15",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Hindrin Najah Chooly",
+   "position": "Offence",
+   "dateOfBirth": "2008-06-18",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Jakob Strand",
+   "position": "Offence",
+   "dateOfBirth": "2009-10-11",
+   "nationality": "Norway"
+  }
+ ]
+}

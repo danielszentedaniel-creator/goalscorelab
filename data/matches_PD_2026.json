@@ -9275,11 +9275,11 @@
   },
   "id": 564772,
   "utcDate": "2026-12-05T13:00:00Z",
-  "status": "IN_PLAY",
+  "status": "TIMED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T14:32:43Z",
+  "lastUpdated": "2026-12-05T01:32:00Z",
   "homeTeam": {
    "id": 5335,
    "name": "Real Racing Club de Santander",
@@ -9295,15 +9295,15 @@
    "crest": "https://crests.football-data.org/560.png"
   },
   "score": {
-   "winner": "AWAY_TEAM",
+   "winner": null,
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 2
+    "home": null,
+    "away": null
    },
    "halfTime": {
-    "home": 1,
-    "away": 1
+    "home": null,
+    "away": null
    }
   },
   "odds": {
