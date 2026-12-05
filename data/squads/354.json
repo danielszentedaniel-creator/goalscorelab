@@ -1,0 +1,191 @@
+{
+ "id": 354,
+ "name": "Crystal Palace FC",
+ "venue": "Selhurst Park",
+ "founded": 1905,
+ "clubColors": "Red / Blue",
+ "area": "England",
+ "coach": "Pierre Sage",
+ "squad": [
+  {
+   "name": "Dean Henderson",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-03-12",
+   "nationality": "England"
+  },
+  {
+   "name": "Remi Matthews",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-02-10",
+   "nationality": "England"
+  },
+  {
+   "name": "Walter Benítez",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-03-19",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Axel Disasi",
+   "position": "Defence",
+   "dateOfBirth": "1998-03-11",
+   "nationality": "France"
+  },
+  {
+   "name": "Ben Chilwell",
+   "position": "Defence",
+   "dateOfBirth": "1996-12-21",
+   "nationality": "England"
+  },
+  {
+   "name": "Takehiro Tomiyasu",
+   "position": "Defence",
+   "dateOfBirth": "1998-11-05",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Chris Richards",
+   "position": "Defence",
+   "dateOfBirth": "2000-03-28",
+   "nationality": "USA"
+  },
+  {
+   "name": "Tyrick Mitchell",
+   "position": "Defence",
+   "dateOfBirth": "1999-09-01",
+   "nationality": "England"
+  },
+  {
+   "name": "Óscar Mingueza",
+   "position": "Defence",
+   "dateOfBirth": "1999-05-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Chadi Riad",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-17",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Anan Khalaili",
+   "position": "Defence",
+   "dateOfBirth": "2004-09-03",
+   "nationality": "Israel"
+  },
+  {
+   "name": "Jaydee Canvot",
+   "position": "Defence",
+   "dateOfBirth": "2006-07-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Honest Ahanor",
+   "position": "Defence",
+   "dateOfBirth": "2008-02-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Jefferson Lerma",
+   "position": "Midfield",
+   "dateOfBirth": "1994-10-25",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Daichi Kamada",
+   "position": "Midfield",
+   "dateOfBirth": "1996-08-05",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Will Hughes",
+   "position": "Midfield",
+   "dateOfBirth": "1995-04-17",
+   "nationality": "England"
+  },
+  {
+   "name": "Cheick Doucouré",
+   "position": "Midfield",
+   "dateOfBirth": "2000-01-08",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Quinten Timber",
+   "position": "Midfield",
+   "dateOfBirth": "2001-06-17",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Adam Wharton",
+   "position": "Midfield",
+   "dateOfBirth": "2004-06-02",
+   "nationality": "England"
+  },
+  {
+   "name": "Nathanael Kalembo",
+   "position": "Midfield",
+   "dateOfBirth": "2010-10-28",
+   "nationality": "England"
+  },
+  {
+   "name": "Jean-Philippe Mateta",
+   "position": "Offence",
+   "dateOfBirth": "1997-06-28",
+   "nationality": "France"
+  },
+  {
+   "name": "Ismaïla Sarr",
+   "position": "Offence",
+   "dateOfBirth": "1998-02-25",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Eddie Nketiah",
+   "position": "Offence",
+   "dateOfBirth": "1999-05-30",
+   "nationality": "England"
+  },
+  {
+   "name": "Dwight McNeil",
+   "position": "Offence",
+   "dateOfBirth": "1999-11-22",
+   "nationality": "England"
+  },
+  {
+   "name": "Evann Guessand",
+   "position": "Offence",
+   "dateOfBirth": "2001-07-01",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Yeremi Pino",
+   "position": "Offence",
+   "dateOfBirth": "2002-10-20",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Darío Osorio",
+   "position": "Offence",
+   "dateOfBirth": "2004-01-24",
+   "nationality": "Chile"
+  },
+  {
+   "name": "Jørgen Strand Larsen",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-06",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Zavier Gozo",
+   "position": "Offence",
+   "dateOfBirth": "2007-03-22",
+   "nationality": "USA"
+  },
+  {
+   "name": "Charlie Walker-Smith",
+   "position": null,
+   "dateOfBirth": "2007-09-19",
+   "nationality": "Wales"
+  }
+ ]
+}

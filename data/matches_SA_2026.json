@@ -8804,7 +8804,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T20:33:15Z",
+  "lastUpdated": "2026-12-05T21:24:27Z",
   "homeTeam": {
    "id": 113,
    "name": "SSC Napoli",
@@ -8827,8 +8827,8 @@
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
