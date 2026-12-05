@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Porto – statisztika és előrejelzés | GoalScoreLab</title>
+<meta name="description" content="Porto: forma, gólátlagok, következő meccsek statisztikai előrejelzéssel és szezonvégi esélyek.">
+<link rel="canonical" href="https://goalscorelab.com/csapat/porto/">
+<link rel="alternate" hreflang="hu" href="https://goalscorelab.com/csapat/porto/">
+<link rel="alternate" hreflang="en" href="https://goalscorelab.com/en/team/porto/">
+<link rel="alternate" hreflang="x-default" href="https://goalscorelab.com/csapat/porto/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoalScoreLab">
+<meta property="og:title" content="Porto – statisztika és előrejelzés | GoalScoreLab">
+<meta property="og:description" content="Porto: forma, gólátlagok, következő meccsek statisztikai előrejelzéssel és szezonvégi esélyek.">
+<meta property="og:url" content="https://goalscorelab.com/csapat/porto/">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="theme-color" content="#0d1411">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1411'/%3E%3Cpath d='M7 23 L12 15 L17 18 L25 8' stroke='%233ddc84' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='8' r='3' fill='%23eef3ef'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0d1411;--panel:#16201b;--panel2:#1d2a23;--line:#273830;--ink:#eef3ef;--muted:#8fa69a;
+--pitch:#3ddc84;--draw:#c9b458;--away:#5aa9e6;--bad:#e5675e}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--pitch);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);padding:calc(12px + env(safe-area-inset-top)) 16px 12px}
+.top .in{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font:700 24px/1 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.5px;color:var(--ink)}
+.brand span{color:var(--pitch)}.brand:hover{text-decoration:none}
+.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}.nav a{color:var(--muted)}.nav a.on{color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:22px 16px 40px}
+h1{font:700 40px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-wrap:balance}
+h2{font:600 20px/1.2 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.6px;text-transform:uppercase;
+color:var(--muted);margin:30px 0 10px}
+.sub{color:var(--muted);margin-top:6px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.stat .v{font:700 30px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--pitch)}
+.stat .l{font-size:13px;color:var(--muted);margin-top:6px}
+.zrow{display:grid;grid-template-columns:110px 1fr 52px;gap:10px;align-items:center;margin:7px 0;font-size:14px}
+.zbar{height:10px;background:var(--panel2);border-radius:5px;overflow:hidden}
+.zbar i{display:block;height:100%;background:var(--pitch);border-radius:5px}.zbar i.bad{background:var(--bad)}
+.zrow b{text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{font:600 12px "Barlow Condensed",sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;font-weight:700;font-size:12px}
+.res.W{background:var(--pitch);color:#06210f}.res.D{background:var(--draw);color:#211c06}.res.L{background:var(--bad);color:#250705}
+.bar{display:flex;height:20px;border-radius:6px;overflow:hidden;font:600 11px Inter,sans-serif;color:#0b140f;margin-top:8px}
+.bar div{display:grid;place-items:center;white-space:nowrap}
+.bar .h{background:var(--pitch)}.bar .d{background:var(--draw)}.bar .a{background:var(--away)}
+.legend{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:3px}
+.mt{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.teams{columns:2 220px;column-gap:24px}.teams li{list-style:none;padding:5px 0;break-inside:avoid}
+.prose p{margin:0 0 14px;max-width:68ch}.prose ul{margin:0 0 14px 20px;max-width:66ch}.prose li{margin:5px 0}
+.prose h2{margin-top:34px}
+.chart{width:100%;height:auto;max-height:300px;display:block}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+footer a{color:var(--muted);text-decoration:underline}
+@media(max-width:520px){h1{font-size:32px}.zrow{grid-template-columns:90px 1fr 46px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SportsTeam", "name": "Porto", "sport": "Soccer", "url": "https://goalscorelab.com/csapat/porto/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GoalScoreLab", "item": "https://goalscorelab.com/"}, {"@type": "ListItem", "position": 2, "name": "Csapatok", "item": "https://goalscorelab.com/csapatok/"}, {"@type": "ListItem", "position": 3, "name": "Porto", "item": "https://goalscorelab.com/csapat/porto/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="/">GoalScore<span>Lab</span></a>
+<nav class="nav"><a href="/" class="">Meccsek</a><a href="/csapatok/" class="on">Csapatok</a><a href="/hogyan-szamolunk/" class="">Hogyan számolunk?</a><a href="/en/team/porto/" hreflang="en">English</a></nav>
+</div></header>
+<main>
+<h1>Porto</h1><p class="sub">Bajnokok Ligája</p><h2>Bajnokok Ligája</h2><div class="card"><div class="mt"><span>Helyezés: <b style="color:var(--ink)">22.</b> · 6 pont</span><span>10,2 várható pont a szezon végén</span></div><div class="zrow"><span>Top 8</span><div class="zbar"><i class="" style="width:0.9%"></i></div><b>1%</b></div><div class="zrow"><span>Továbbjutás</span><div class="zbar"><i class="" style="width:67.4%"></i></div><b>67%</b></div><h3 class="note" style="margin-top:14px">Esélyek alakulása</h3><p class="note">A grafikon néhány nap adatgyűjtés után jelenik meg.</p></div><h2>Forma – utolsó 5 meccs</h2><div class="card"><table><tbody><tr><td style="width:36px"><span class="res W">GY</span></td><td>@ <a href="/csapat/feyenoord/">Feyenoord</a><div class="note" style="margin:0">Bajnokok Ligája · nov. 24.</div></td><td class="r"><b>1–0</b></td></tr><tr><td style="width:36px"><span class="res W">GY</span></td><td><a href="/csapat/napoli/">Napoli</a><div class="note" style="margin:0">Bajnokok Ligája · nov. 4.</div></td><td class="r"><b>4–1</b></td></tr><tr><td style="width:36px"><span class="res L">V</span></td><td><a href="/csapat/psv/">PSV</a><div class="note" style="margin:0">Bajnokok Ligája · okt. 20.</div></td><td class="r"><b>0–1</b></td></tr><tr><td style="width:36px"><span class="res L">V</span></td><td>@ <a href="/csapat/real-betis/">Real Betis</a><div class="note" style="margin:0">Bajnokok Ligája · okt. 14.</div></td><td class="r"><b>2–3</b></td></tr><tr><td style="width:36px"><span class="res L">V</span></td><td><a href="/csapat/man-city/">Man City</a><div class="note" style="margin:0">Bajnokok Ligája · szept. 8.</div></td><td class="r"><b>0–2</b></td></tr></tbody></table></div><h2>Idei számok</h2><div class="grid"><div class="card stat"><div class="v">5</div><div class="l">Lejátszott meccs</div></div><div class="card stat"><div class="v">1,40</div><div class="l">Lőtt gól / meccs</div></div><div class="card stat"><div class="v">1,40</div><div class="l">Kapott gól / meccs</div></div><div class="card stat"><div class="v">1–0–2</div><div class="l">Otthon (GY–D–V)</div></div><div class="card stat"><div class="v">1–0–1</div><div class="l">Idegenben (GY–D–V)</div></div><div class="card stat"><div class="v">1</div><div class="l">Kapott gól nélküli meccs</div></div></div><h2>A modell értékelése</h2><div class="grid"><div class="card stat"><div class="v">1,04</div><div class="l">Támadóerő</div></div><div class="card stat"><div class="v">0,94</div><div class="l">Védekezési gyengeség</div></div></div><p class="note">1,00 = átlagos csapat. Támadásnál a magasabb, védekezésnél az alacsonyabb érték a jobb.</p><h2>Következő meccsek</h2><div class="card"><div class="mt"><span>Bajnokok Ligája</span><span>dec. 9. 21:00</span></div><div style="font-weight:600;margin-top:6px"><a href="/csapat/liverpool/">Liverpool</a> – <a href="/csapat/porto/">Porto</a> · <span style=color:var(--muted)>2-1</span></div><div class="bar"><div class="h" style="width:58.0%">58%</div><div class="d" style="width:21.8%">22%</div><div class="a" style="width:20.2%">20%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div><div class="card"><div class="mt"><span>Bajnokok Ligája</span><span>jan. 19. 21:00</span></div><div style="font-weight:600;margin-top:6px"><a href="/csapat/porto/">Porto</a> – <a href="/csapat/slavia-praha/">Slavia Praha</a> · <span style=color:var(--muted)>2-1</span></div><div class="bar"><div class="h" style="width:58.5%">58%</div><div class="d" style="width:22.7%">23%</div><div class="a" style="width:18.7%">19%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div><div class="card"><div class="mt"><span>Bajnokok Ligája</span><span>jan. 27. 21:00</span></div><div style="font-weight:600;margin-top:6px"><a href="/csapat/lask/">LASK</a> – <a href="/csapat/porto/">Porto</a> · <span style=color:var(--muted)>2-1</span></div><div class="bar"><div class="h" style="width:39.5%">40%</div><div class="d" style="width:23.3%">23%</div><div class="a" style="width:37.3%">37%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div><h2>A modell pontossága ennél a csapatnál</h2><p>5 meccsből 3 kimenetelt talált el (60%).</p>
+</main>
+<footer>Football data provided by the Football-Data.org API · Az előrejelzések statisztikai becslések, nem fogadási ajánlások. · <a href="/hogyan-szamolunk/">Hogyan számolunk?</a></footer>
+</body>
+</html>

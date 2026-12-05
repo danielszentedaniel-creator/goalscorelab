@@ -3,9 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gólvonal – eredmények és statisztika</title>
+<title>GoalScoreLab – Focieredmények és statisztikai előrejelzések</title>
+<meta name="description" content="Premier League, Bajnokok Ligája és a top európai bajnokságok: eredmények, statisztikai előrejelzések, szezonvégi esélyek és nyilvános pontosságmérés.">
+<link rel="canonical" href="https://goalscorelab.com/">
+<link rel="alternate" hreflang="hu" href="https://goalscorelab.com/">
+<link rel="alternate" hreflang="en" href="https://goalscorelab.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://goalscorelab.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoalScoreLab">
+<meta property="og:title" content="GoalScoreLab – Focieredmények és statisztikai előrejelzések">
+<meta property="og:description" content="Premier League, Bajnokok Ligája és a top európai bajnokságok: eredmények, statisztikai előrejelzések, szezonvégi esélyek és nyilvános pontosságmérés.">
+<meta property="og:url" content="https://goalscorelab.com/">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="theme-color" content="#0d1411">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1411'/%3E%3Cpath d='M7 23 L12 15 L17 18 L25 8' stroke='%233ddc84' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='8' r='3' fill='%23eef3ef'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GoalScoreLab", "url": "https://goalscorelab.com/", "inLanguage": "hu"}</script>
 <style>
 :root{
   --bg:#0d1411;--panel:#16201b;--panel2:#1d2a23;--line:#273830;
@@ -18,8 +33,8 @@ body{background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-s
 header{position:sticky;top:0;z-index:5;background:rgba(13,20,17,.92);backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line);padding:calc(14px + env(safe-area-inset-top)) 16px 0}
 .brand{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
-h1{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.5px;text-transform:uppercase}
-h1 span{color:var(--pitch)}
+.logo{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.5px;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.logo span{color:var(--pitch)}
 .upd{font-size:11.5px;color:var(--muted);text-align:right}
 .comps{display:flex;gap:6px;margin:12px 0 10px;overflow-x:auto;scrollbar-width:none}
 .comps button{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--muted);
@@ -83,112 +98,157 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 .pc span{position:relative;z-index:1}
 .zbad i{background:var(--bad)}.zgood i{background:var(--pitch)}
 .foot{font-size:11px;color:var(--muted);text-align:center;margin-top:26px}
+.hr{display:flex;align-items:center;gap:12px}
+.lang{font:600 12px Inter,sans-serif;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 9px;text-decoration:none}
+.team a,td.t a{color:inherit;text-decoration:none}.team a:hover,td.t a:hover{color:var(--pitch)}
+.links{display:flex;justify-content:center;gap:16px;margin-top:10px;font-size:12.5px}
+.links a{color:var(--muted)}
 </style>
 </head>
 <body>
 <header>
-  <div class="brand"><h1>Gól<span>vonal</span></h1><div class="upd" id="upd"></div></div>
+  <div class="brand"><a class="logo" href="/" id="home">GoalScore<span>Lab</span></a>
+    <div class="hr"><div class="upd" id="upd"></div><a class="lang" href="/en/" id="lang"></a></div></div>
   <div class="comps" id="comps"></div>
   <nav id="tabs">
-    <button data-t="m" class="on">Meccsek</button>
-    <button data-t="s">Tabella</button>
-    <button data-t="f">Szezon</button>
-    <button data-t="a">Pontosság</button>
+    <button data-t="m" class="on"></button>
+    <button data-t="s"></button>
+    <button data-t="f"></button>
+    <button data-t="a"></button>
   </nav>
 </header>
-<main id="main"><div class="empty">Betöltés…</div></main>
+<main id="main"><h1 style="font:700 28px/1.1 'Barlow Condensed',sans-serif;margin:8px 4px 4px">Focieredmények és statisztikai előrejelzések</h1><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 13:30</span></div><div class="row"><div class="team"><span><a href="/csapat/chelsea/">Chelsea</a></span></div><div class="score time">1-2</div><div class="team r"><span><a href="/csapat/liverpool/">Liverpool</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 14:00</span></div><div class="row"><div class="team"><span><a href="/csapat/santander/">Santander</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/deportivo/">Deportivo</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 15:00</span></div><div class="row"><div class="team"><span><a href="/csapat/monza/">Monza</a></span></div><div class="score time">1-2</div><div class="team r"><span><a href="/csapat/como-1907/">Como 1907</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/union-berlin/">Union Berlin</a></span></div><div class="score time">1-2</div><div class="team r"><span><a href="/csapat/hsv/">HSV</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/leverkusen/">Leverkusen</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/m-gladbach/">M&#x27;gladbach</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/rb-leipzig/">RB Leipzig</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/mainz/">Mainz</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/freiburg/">Freiburg</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/hoffenheim/">Hoffenheim</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/augsburg/">Augsburg</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/1-fc-koln/">1. FC Köln</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a href="/csapat/man-united/">Man United</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/coventry-city/">Coventry City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a href="/csapat/leeds-united/">Leeds United</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/ipswich-town/">Ipswich Town</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a href="/csapat/bournemouth/">Bournemouth</a></span></div><div class="score time">1-0</div><div class="team r"><span><a href="/csapat/hull-city/">Hull City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a href="/csapat/aston-villa/">Aston Villa</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/crystal-palace/">Crystal Palace</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 16:15</span></div><div class="row"><div class="team"><span><a href="/csapat/rayo-vallecano/">Rayo Vallecano</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/levante/">Levante</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>dec. 5. 17:15</span></div><div class="row"><div class="team"><span><a href="/csapat/lille/">Lille</a></span></div><div class="score time">1-0</div><div class="team r"><span><a href="/csapat/auxerre/">Auxerre</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 18:00</span></div><div class="row"><div class="team"><span><a href="/csapat/frosinone/">Frosinone</a></span></div><div class="score time">1-2</div><div class="team r"><span><a href="/csapat/inter/">Inter</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a href="/csapat/nottingham/">Nottingham</a></span></div><div class="score time">0-1</div><div class="team r"><span><a href="/csapat/brighton-hove/">Brighton Hove</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a href="/csapat/villarreal/">Villarreal</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/real-sociedad/">Real Sociedad</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a href="/csapat/frankfurt/">Frankfurt</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/bremen/">Bremen</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 20:45</span></div><div class="row"><div class="team"><span><a href="/csapat/napoli/">Napoli</a></span></div><div class="score time">2-0</div><div class="team r"><span><a href="/csapat/lecce/">Lecce</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>dec. 5. 20:45</span></div><div class="row"><div class="team"><span><a href="/csapat/monaco/">Monaco</a></span></div><div class="score time">2-0</div><div class="team r"><span><a href="/csapat/angers-sco/">Angers SCO</a></span></div></div></div></main>
+<div class="foot" id="foot">Football data provided by the Football-Data.org API</div>
 
 <script>
+{
+const LANG = document.documentElement.lang === "en" ? "en" : "hu";
+const I = {
+  hu: {tabs:["Meccsek","Tabella","Szezon","Pontosság"], all:"Összes", updated:"Frissítve", switch:"EN",
+    demo:"Előnézet <b>kitalált mintaadatokkal</b>. A csapatnevek valódiak, az eredmények szimuláltak.",
+    noData:"Az adatok nem tölthetők be.", noMatch:"Nincs meccs a kiválasztott időszakban.", live:"Élő", played:"Lejátszott meccsek",
+    round:n=>n+". forduló", liveB:"ÉLŐ", ended:"Vége", postponed:"Elhalasztva",
+    forecast:"Előrejelzés", outcome:{"1":"hazai győzelem","X":"döntetlen","2":"vendéggyőzelem"}, rel:"Megbízhatóság",
+    relv:{"magas":"magas","közepes":"közepes","alacsony":"alacsony"},
+    exact:"Telitalálat", hit:"✓ Talált", miss:"✗ Nem talált", home:"Hazai", draw:"Döntetlen", away:"Vendég",
+    th:["#","Csapat","M","GY","D","V","GK","P"], noTable:"Nincs tabella.",
+    seasonEnd:"szezonvégi előrejelzés", pts:"Pont", exp:"Várh.",
+    zones:{title:"Bajnok",top4:"Top 4",top3:"Top 3",releg:"Kiesés",top8:"Top 8",advance:"Továbbjutás"},
+    simNote:(r,n)=>`A hátralévő ${r} meccset a modell ${n}-szer játssza le. A százalék azt mutatja, a lejátszások hány százalékában végzett a csapat az adott helyen. A „Pont” a jelenlegi, a „Várh.” a várható szezonvégi pontszám.`,
+    noForecast:"Ehhez a sorozathoz nincs szezon-előrejelzés.", allComps:"Összes sorozat", noEval:"Még nincs kiértékelt előrejelzés.",
+    acc:["eltalált kimenetel (1/X/2)","pontos végeredmény","kiértékelt meccs","Brier-pontszám (kisebb = jobb, a véletlenszerű becslés ≈ 0,67)"],
+    accNote:"Viszonyításképp: ha valaki mindig a hazai győzelmet jósolja, nagyjából 45%-ot ér el, a jó statisztikai modellek 50–55% körül teljesítenek. A pontos végeredmény 10% körüli aránya is jónak számít. Az előrejelzések a meccs kezdésekor befagynak, így utólag nem lehet szépíteni rajtuk.",
+    disclaimer:"Az előrejelzések statisztikai becslések, nem fogadási ajánlások.",
+    links:[["Csapatok","/csapatok/"],["Hogyan számolunk?","/hogyan-szamolunk/"]], team:"/csapat/", homeUrl:"/", locale:"hu-HU"},
+  en: {tabs:["Matches","Table","Season","Accuracy"], all:"All", updated:"Updated", switch:"HU",
+    demo:"Preview with <b>made-up sample data</b>. Team names are real, results are simulated.",
+    noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", played:"Recent results",
+    round:n=>"Matchday "+n, liveB:"LIVE", ended:"FT", postponed:"Postponed",
+    forecast:"Forecast", outcome:{"1":"home win","X":"draw","2":"away win"}, rel:"Reliability",
+    relv:{"magas":"high","közepes":"medium","alacsony":"low"},
+    exact:"Exact score", hit:"✓ Correct", miss:"✗ Wrong", home:"Home", draw:"Draw", away:"Away",
+    th:["#","Team","P","W","D","L","GD","Pts"], noTable:"No table.",
+    seasonEnd:"season-end forecast", pts:"Pts", exp:"Exp.",
+    zones:{title:"Champion",top4:"Top 4",top3:"Top 3",releg:"Relegation",top8:"Top 8",advance:"Qualify"},
+    simNote:(r,n)=>`The model plays out the remaining ${r} matches ${n} times. Each percentage shows how often the team finished in that zone. “Pts” is the current total, “Exp.” the expected final total.`,
+    noForecast:"No season forecast for this competition.", allComps:"All competitions", noEval:"No evaluated forecasts yet.",
+    acc:["correct outcome (1/X/2)","exact score","matches evaluated","Brier score (lower = better, random ≈ 0.67)"],
+    accNote:"For reference: always picking the home team gets about 45%; good statistical models reach 50–55%. Around 10% exact scores is also good. Forecasts are frozen at kick-off, so they can't be polished afterwards.",
+    disclaimer:"Forecasts are statistical estimates, not betting advice.",
+    links:[["Teams","/en/teams/"],["How it works","/en/methodology/"]], team:"/en/team/", homeUrl:"/en/", locale:"en-GB"}
+}[LANG];
+
 const S = {data:null, comp:"ALL", tab:"m"};
 const TZ = "Europe/Budapest";
 const LIVE = ["IN_PLAY","PAUSED","LIVE"];
 const pct = x => Math.round(x*100);
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const initials = n => esc((n||"?").split(/\s+/).map(w=>w[0]).join("").slice(0,3).toUpperCase());
-const crest = (url, name) => `<div class="crest">${url ? `<img src="${esc(url)}" alt="" loading="lazy">` : initials(name)}</div>`;
+const dec = (x,d) => LANG==="hu" ? x.toFixed(d).replace(".",",") : x.toFixed(d);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cname = c => { const v = S.data.competitions[c]; return v ? (typeof v === "string" ? v : v[LANG]) : c; };
+const tlink = (slug, name) => slug ? `<a href="${I.team}${encodeURIComponent(slug)}/">${esc(name)}</a>` : esc(name);
+
+document.getElementById("home").href = I.homeUrl;
+document.getElementById("lang").textContent = I.switch;
+document.querySelectorAll("#tabs button").forEach((b,i) => b.textContent = I.tabs[i]);
 
 async function load(){
   try{
-    const r = await fetch("data.json?t=" + Date.now(), {cache:"no-store"});
+    const r = await fetch("/data.json?t=" + Date.now(), {cache:"no-store"});
     S.data = await r.json();
     render();
   }catch(e){
-    if(!S.data) document.getElementById("main").innerHTML = '<div class="empty">Az adatok nem tölthetők be.</div>';
+    if(!S.data) document.getElementById("main").insertAdjacentHTML("afterbegin", `<div class="empty">${I.noData}</div>`);
   }
 }
 
 function render(){
   const d = S.data;
   const u = d.updated_at ? new Date(d.updated_at) : null;
-  document.getElementById("upd").textContent = u ? "Frissítve: " + u.toLocaleString("hu-HU",{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"}) : "";
-  const comps = [["ALL","Összes"], ...Object.entries(d.competitions)];
+  document.getElementById("upd").textContent = u ? I.updated + ": " + u.toLocaleString(I.locale,{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"}) : "";
+  const comps = [["ALL", I.all], ...Object.keys(d.competitions).map(c => [c, cname(c)])];
   document.getElementById("comps").innerHTML = comps.map(([c,n]) =>
-    `<button data-c="${c}" class="${c===S.comp?"on":""}">${esc(n)}</button>`).join("");
-  const demo = d.demo ? `<div class="demo">Előnézet <b>kitalált mintaadatokkal</b>. A csapatnevek valódiak, az eredmények szimuláltak. Élesben az adatok a football-data.org-ról jönnek.</div>` : "";
+    `<button data-c="${esc(c)}" class="${c===S.comp?"on":""}">${esc(n)}</button>`).join("");
+  const demo = d.demo ? `<div class="demo">${I.demo}</div>` : "";
   const html = S.tab==="m" ? matchesView() : S.tab==="s" ? standingsView() : S.tab==="f" ? forecastView() : accuracyView();
-  document.getElementById("main").innerHTML = demo + html + `<div class="foot">Football data provided by the Football-Data.org API · Az előrejelzések statisztikai becslések, nem fogadási ajánlások.</div>`;
+  document.getElementById("main").innerHTML = demo + html;
+  document.getElementById("foot").innerHTML = `Football data provided by the Football-Data.org API · ${I.disclaimer}
+    <div class="links">${I.links.map(([n,h]) => `<a href="${h}">${esc(n)}</a>`).join("")}</div>`;
 }
 
 function matchesView(){
-  let ms = S.data.matches.filter(m => S.comp==="ALL" || m.comp===S.comp);
-  if(!ms.length) return '<div class="empty">Nincs meccs a kiválasztott időszakban.</div>';
-  const now = Date.now();
+  const ms = S.data.matches.filter(m => S.comp==="ALL" || m.comp===S.comp);
+  if(!ms.length) return `<div class="empty">${I.noMatch}</div>`;
   const live = ms.filter(m => LIVE.includes(m.status));
   const up = ms.filter(m => !LIVE.includes(m.status) && m.status!=="FINISHED");
   const done = ms.filter(m => m.status==="FINISHED").reverse();
-  const group = (list, title) => {
-    if(!list.length) return "";
-    let out = title ? `<div class="day">${title}</div>` : "", last = "";
-    for(const m of list){
-      const day = new Date(m.date).toLocaleDateString("hu-HU",{timeZone:TZ,weekday:"long",month:"long",day:"numeric"});
-      if(!title && day!==last){ out += `<div class="day">${day}</div>`; last = day; }
-      out += card(m);
-    }
-    return out;
-  };
-  return group(live,"Élő") + group(up.slice(0,40),"") +
-         (done.length ? `<div class="day" style="margin-top:28px">Lejátszott meccsek</div>` + done.slice(0,40).map(card).join("") : "");
+  let out = live.length ? `<div class="day">${I.live}</div>` + live.map(card).join("") : "";
+  let last = "";
+  for(const m of up.slice(0,60)){
+    const day = new Date(m.date).toLocaleDateString(I.locale,{timeZone:TZ,weekday:"long",month:"long",day:"numeric"});
+    if(day!==last){ out += `<div class="day">${esc(day)}</div>`; last = day; }
+    out += card(m);
+  }
+  if(done.length) out += `<div class="day" style="margin-top:28px">${I.played}</div>` + done.slice(0,40).map(card).join("");
+  return out;
 }
 
 function card(m){
   const isLive = LIVE.includes(m.status), fin = m.status==="FINISHED";
   const t = new Date(m.date);
-  const time = t.toLocaleTimeString("hu-HU",{timeZone:TZ,hour:"2-digit",minute:"2-digit"});
-  const date = t.toLocaleDateString("hu-HU",{timeZone:TZ,month:"short",day:"numeric"});
-  const compName = S.data.competitions[m.comp];
-  const sub = m.matchday ? `${m.matchday}. forduló` : "";
-  const status = isLive ? `<span class="badge">ÉLŐ</span>` : fin ? `Vége · ${date}` :
-                 m.status==="POSTPONED" ? "Elhalasztva" : `${date} ${time}`;
-  const score = (isLive||fin) && m.hg!=null ? `<div class="score">${m.hg} – ${m.ag}</div>` : `<div class="score time">${time}</div>`;
+  const time = t.toLocaleTimeString(I.locale,{timeZone:TZ,hour:"2-digit",minute:"2-digit"});
+  const date = t.toLocaleDateString(I.locale,{timeZone:TZ,month:"short",day:"numeric"});
+  const sub = m.matchday ? " · " + I.round(m.matchday) : "";
+  const status = isLive ? `<span class="badge">${I.liveB}</span>` : fin ? `${I.ended} · ${esc(date)}` :
+                 m.status==="POSTPONED" ? I.postponed : `${esc(date)} ${esc(time)}`;
+  const score = (isLive||fin) && m.hg!=null ? `<div class="score">${Number(m.hg)} – ${Number(m.ag)}</div>` : `<div class="score time">${esc(time)}</div>`;
   return `<div class="card ${isLive?"live":""}">
-    <div class="top"><span>${esc(compName)}${sub?" · "+sub:""}</span><span>${status}</span></div>
+    <div class="top"><span>${esc(cname(m.comp))}${sub}</span><span>${status}</span></div>
     <div class="row">
-      <div class="team">${crest(m.home_crest,m.home_name)}<span>${esc(m.home_name)}</span></div>
+      <div class="team"><span>${tlink(m.home_slug, m.home_name)}</span></div>
       ${score}
-      <div class="team r">${crest(m.away_crest,m.away_name)}<span>${esc(m.away_name)}</span></div>
+      <div class="team r"><span>${tlink(m.away_slug, m.away_name)}</span></div>
     </div>${tip(m, fin)}</div>`;
 }
 
 function tip(m, fin){
   const p = m.prediction; if(!p || p.void) return "";
   let res = "";
-  if(fin && p.result) res = p.result.exact ? `<span class="res ex">Telitalálat</span>` :
-                            p.result.hit ? `<span class="res ok">✓ Talált</span>` : `<span class="res no">✗ Nem talált</span>`;
-  const lab = {"1":"hazai győzelem","X":"döntetlen","2":"vendéggyőzelem"}[p.pick];
+  if(fin && p.result) res = p.result.exact ? `<span class="res ex">${I.exact}</span>` :
+                            p.result.hit ? `<span class="res ok">${I.hit}</span>` : `<span class="res no">${I.miss}</span>`;
   const seg = (cls, v, k) => `<div class="${cls} ${p.pick===k?"pick":""}" style="width:${Math.max(v*100,4)}%">${pct(v)>=9?pct(v)+"%":""}</div>`;
   return `<div class="tip">
-    <div class="tiphead"><span>Előrejelzés: <b>${p.score}</b> · ${lab}</span>${res || `<span>Megbízhatóság: ${p.reliability}</span>`}</div>
+    <div class="tiphead"><span>${I.forecast}: <b>${esc(p.score)}</b> · ${I.outcome[p.pick]||""}</span>${res || `<span>${I.rel}: ${esc(I.relv[p.reliability]||p.reliability)}</span>`}</div>
     <div class="bar">${seg("h",p.p_home,"1")}${seg("d",p.p_draw,"X")}${seg("a",p.p_away,"2")}</div>
-    <div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div>`;
+    <div class="legend"><span>${I.home}</span><span>${I.draw}</span><span>${I.away}</span></div></div>`;
 }
 
 function standingsView(){
   const codes = S.comp==="ALL" ? Object.keys(S.data.competitions) : [S.comp];
   return codes.map(c => (S.data.standings[c]||[]).map(g => `
-    <div class="day">${esc(S.data.competitions[c])}${g.group? " · "+esc(g.group):""}</div>
-    <div class="tablewrap"><table><thead><tr><th>#</th><th style="text-align:left">Csapat</th><th>M</th><th>GY</th><th>D</th><th>V</th><th>GK</th><th>P</th></tr></thead><tbody>
-    ${g.rows.map(r=>`<tr class="${(c==="CL"? r.pos<=8 : r.pos<=4)?"cl":""}"><td>${r.pos}</td><td class="t">${crest(r.crest,r.team)}${esc(r.team)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf-r.ga>0?"+":""}${r.gf-r.ga}</td><td class="pts">${r.pts}</td></tr>`).join("")}
-    </tbody></table></div>`).join("")).join("") || '<div class="empty">Nincs tabella.</div>';
+    <div class="day">${esc(cname(c))}${g.group? " · "+esc(g.group):""}</div>
+    <div class="tablewrap"><table><thead><tr>${I.th.map((h,i)=>`<th${i===1?' style="text-align:left"':""}>${h}</th>`).join("")}</tr></thead><tbody>
+    ${g.rows.map(r=>`<tr class="${(c==="CL"? r.pos<=8 : r.pos<=4)?"cl":""}"><td>${Number(r.pos)}</td><td class="t">${tlink(r.slug, r.team)}</td><td>${Number(r.p)}</td><td>${Number(r.w)}</td><td>${Number(r.d)}</td><td>${Number(r.l)}</td><td>${r.gf-r.ga>0?"+":""}${r.gf-r.ga}</td><td class="pts">${Number(r.pts)}</td></tr>`).join("")}
+    </tbody></table></div>`).join("")).join("") || `<div class="empty">${I.noTable}</div>`;
 }
 
 function forecastView(){
@@ -199,28 +259,28 @@ function forecastView(){
       const t = v>=0.995 ? ">99%" : v>0 && v<0.005 ? "<1%" : v===0 ? "–" : pct(v)+"%";
       return `<td class="pc ${bad?"zbad":"zgood"}"><i style="right:${100-Math.round(v*94)}%"></i><span>${t}</span></td>`;
     };
-    return `<div class="day">${esc(S.data.competitions[c])} · szezonvégi előrejelzés</div>
-    <div class="tablewrap"><table class="fc"><thead><tr><th style="text-align:left">Csapat</th><th>Pont</th><th>Várh.</th>
-    ${f.zones.map(z=>`<th>${esc(z)}</th>`).join("")}</tr></thead><tbody>
-    ${f.rows.map(r=>`<tr><td class="t">${esc(r.team)}</td><td>${r.pts_now}</td><td><b>${r.pts_exp.toFixed(1).replace(".",",")}</b></td>
-      ${r.zones.map((v,i)=>cell(v, /Kies/.test(f.zones[i]))).join("")}</tr>`).join("")}
+    return `<div class="day">${esc(cname(c))} · ${I.seasonEnd}</div>
+    <div class="tablewrap"><table class="fc"><thead><tr><th style="text-align:left">${I.th[1]}</th><th>${I.pts}</th><th>${I.exp}</th>
+    ${f.zones.map(z=>`<th>${esc(I.zones[z]||z)}</th>`).join("")}</tr></thead><tbody>
+    ${f.rows.map(r=>`<tr><td class="t">${tlink(r.slug, r.team)}</td><td>${Number(r.pts_now)}</td><td><b>${dec(r.pts_exp,1)}</b></td>
+      ${r.zones.map((v,i)=>cell(v, f.zones[i]==="releg")).join("")}</tr>`).join("")}
     </tbody></table></div>
-    <p class="note">A hátralévő ${f.remaining} meccset a modell ${f.simulations.toLocaleString("hu-HU")}-szer játssza le. A százalék azt mutatja, a lejátszások hány százalékában végzett a csapat az adott helyen. A „Pont” a jelenlegi, a „Várh.” a várható szezonvégi pontszám.</p>`;
+    <p class="note">${I.simNote(f.remaining, f.simulations.toLocaleString(I.locale))}</p>`;
   }).join("");
-  return out || '<div class="empty">Ehhez a sorozathoz nincs szezon-előrejelzés.</div>';
+  return out || `<div class="empty">${I.noForecast}</div>`;
 }
 
 function accuracyView(){
   const s = S.data.stats[S.comp] || S.data.stats.ALL;
-  if(!s || !s.n) return '<div class="empty">Még nincs kiértékelt előrejelzés.</div>';
-  return `<div class="day">${S.comp==="ALL"?"Összes sorozat":esc(S.data.competitions[S.comp])}</div>
+  if(!s || !s.n) return `<div class="empty">${I.noEval}</div>`;
+  return `<div class="day">${S.comp==="ALL" ? I.allComps : esc(cname(S.comp))}</div>
   <div class="stats">
-    <div class="stat"><div class="v">${pct(s.outcome_rate)}%</div><div class="l">eltalált kimenetel (1/X/2)</div></div>
-    <div class="stat"><div class="v">${pct(s.exact_rate)}%</div><div class="l">pontos végeredmény</div></div>
-    <div class="stat"><div class="v">${s.n}</div><div class="l">kiértékelt meccs</div></div>
-    <div class="stat"><div class="v">${s.brier.toFixed(2).replace(".",",")}</div><div class="l">Brier-pontszám (kisebb = jobb, a véletlenszerű becslés ≈ 0,67)</div></div>
+    <div class="stat"><div class="v">${pct(s.outcome_rate)}%</div><div class="l">${I.acc[0]}</div></div>
+    <div class="stat"><div class="v">${pct(s.exact_rate)}%</div><div class="l">${I.acc[1]}</div></div>
+    <div class="stat"><div class="v">${Number(s.n)}</div><div class="l">${I.acc[2]}</div></div>
+    <div class="stat"><div class="v">${dec(s.brier,2)}</div><div class="l">${I.acc[3]}</div></div>
   </div>
-  <p class="note">Viszonyításképp: ha valaki mindig a hazai győzelmet jósolja, nagyjából 45%-ot ér el, a jó statisztikai modellek 50–55% körül teljesítenek. A pontos végeredmény 10% körüli aránya is jónak számít. Az előrejelzések a meccs kezdésekor befagynak, így utólag nem lehet szépíteni rajtuk.</p>`;
+  <p class="note">${I.accNote}</p>`;
 }
 
 document.addEventListener("click", e => {
@@ -230,6 +290,7 @@ document.addEventListener("click", e => {
 });
 load();
 setInterval(load, 60000);
+}
 </script>
 </body>
 </html>

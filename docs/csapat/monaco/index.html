@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monaco – statisztika és előrejelzés | GoalScoreLab</title>
+<meta name="description" content="Monaco: forma, gólátlagok, következő meccsek statisztikai előrejelzéssel és szezonvégi esélyek.">
+<link rel="canonical" href="https://goalscorelab.com/csapat/monaco/">
+<link rel="alternate" hreflang="hu" href="https://goalscorelab.com/csapat/monaco/">
+<link rel="alternate" hreflang="en" href="https://goalscorelab.com/en/team/monaco/">
+<link rel="alternate" hreflang="x-default" href="https://goalscorelab.com/csapat/monaco/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GoalScoreLab">
+<meta property="og:title" content="Monaco – statisztika és előrejelzés | GoalScoreLab">
+<meta property="og:description" content="Monaco: forma, gólátlagok, következő meccsek statisztikai előrejelzéssel és szezonvégi esélyek.">
+<meta property="og:url" content="https://goalscorelab.com/csapat/monaco/">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="theme-color" content="#0d1411">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1411'/%3E%3Cpath d='M7 23 L12 15 L17 18 L25 8' stroke='%233ddc84' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='8' r='3' fill='%23eef3ef'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0d1411;--panel:#16201b;--panel2:#1d2a23;--line:#273830;--ink:#eef3ef;--muted:#8fa69a;
+--pitch:#3ddc84;--draw:#c9b458;--away:#5aa9e6;--bad:#e5675e}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--pitch);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);padding:calc(12px + env(safe-area-inset-top)) 16px 12px}
+.top .in{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font:700 24px/1 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.5px;color:var(--ink)}
+.brand span{color:var(--pitch)}.brand:hover{text-decoration:none}
+.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}.nav a{color:var(--muted)}.nav a.on{color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:22px 16px 40px}
+h1{font:700 40px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-wrap:balance}
+h2{font:600 20px/1.2 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.6px;text-transform:uppercase;
+color:var(--muted);margin:30px 0 10px}
+.sub{color:var(--muted);margin-top:6px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.stat .v{font:700 30px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--pitch)}
+.stat .l{font-size:13px;color:var(--muted);margin-top:6px}
+.zrow{display:grid;grid-template-columns:110px 1fr 52px;gap:10px;align-items:center;margin:7px 0;font-size:14px}
+.zbar{height:10px;background:var(--panel2);border-radius:5px;overflow:hidden}
+.zbar i{display:block;height:100%;background:var(--pitch);border-radius:5px}.zbar i.bad{background:var(--bad)}
+.zrow b{text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{font:600 12px "Barlow Condensed",sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;font-weight:700;font-size:12px}
+.res.W{background:var(--pitch);color:#06210f}.res.D{background:var(--draw);color:#211c06}.res.L{background:var(--bad);color:#250705}
+.bar{display:flex;height:20px;border-radius:6px;overflow:hidden;font:600 11px Inter,sans-serif;color:#0b140f;margin-top:8px}
+.bar div{display:grid;place-items:center;white-space:nowrap}
+.bar .h{background:var(--pitch)}.bar .d{background:var(--draw)}.bar .a{background:var(--away)}
+.legend{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:3px}
+.mt{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.teams{columns:2 220px;column-gap:24px}.teams li{list-style:none;padding:5px 0;break-inside:avoid}
+.prose p{margin:0 0 14px;max-width:68ch}.prose ul{margin:0 0 14px 20px;max-width:66ch}.prose li{margin:5px 0}
+.prose h2{margin-top:34px}
+.chart{width:100%;height:auto;max-height:300px;display:block}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+footer a{color:var(--muted);text-decoration:underline}
+@media(max-width:520px){h1{font-size:32px}.zrow{grid-template-columns:90px 1fr 46px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SportsTeam", "name": "Monaco", "sport": "Soccer", "url": "https://goalscorelab.com/csapat/monaco/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GoalScoreLab", "item": "https://goalscorelab.com/"}, {"@type": "ListItem", "position": 2, "name": "Csapatok", "item": "https://goalscorelab.com/csapatok/"}, {"@type": "ListItem", "position": 3, "name": "Monaco", "item": "https://goalscorelab.com/csapat/monaco/"}]}]}</script>
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="/">GoalScore<span>Lab</span></a>
+<nav class="nav"><a href="/" class="">Meccsek</a><a href="/csapatok/" class="on">Csapatok</a><a href="/hogyan-szamolunk/" class="">Hogyan számolunk?</a><a href="/en/team/monaco/" hreflang="en">English</a></nav>
+</div></header>
+<main>
+<h1>Monaco</h1><p class="sub">Ligue 1</p><h2>Ligue 1</h2><div class="card"><div class="mt"><span>Helyezés: <b style="color:var(--ink)">8.</b> · 20 pont</span><span>55,1 várható pont a szezon végén</span></div><div class="zrow"><span>Bajnok</span><div class="zbar"><i class="" style="width:0.0%"></i></div><b>0%</b></div><div class="zrow"><span>Top 3</span><div class="zbar"><i class="" style="width:26.6%"></i></div><b>27%</b></div><div class="zrow"><span>Kiesés</span><div class="zbar"><i class="bad" style="width:0.0%"></i></div><b>0%</b></div><h3 class="note" style="margin-top:14px">Esélyek alakulása</h3><p class="note">A grafikon néhány nap adatgyűjtés után jelenik meg.</p></div><h2>Forma – utolsó 5 meccs</h2><div class="card"><table><tbody><tr><td style="width:36px"><span class="res W">GY</span></td><td>@ <a href="/csapat/olympique-lyon/">Olympique Lyon</a><div class="note" style="margin:0">Ligue 1 · nov. 29.</div></td><td class="r"><b>3–1</b></td></tr><tr><td style="width:36px"><span class="res D">D</span></td><td><a href="/csapat/auxerre/">Auxerre</a><div class="note" style="margin:0">Ligue 1 · nov. 21.</div></td><td class="r"><b>1–1</b></td></tr><tr><td style="width:36px"><span class="res D">D</span></td><td>@ <a href="/csapat/le-mans/">Le Mans</a><div class="note" style="margin:0">Ligue 1 · nov. 8.</div></td><td class="r"><b>1–1</b></td></tr><tr><td style="width:36px"><span class="res L">V</span></td><td>@ <a href="/csapat/paris-fc/">Paris FC</a><div class="note" style="margin:0">Ligue 1 · nov. 1.</div></td><td class="r"><b>1–3</b></td></tr><tr><td style="width:36px"><span class="res D">D</span></td><td><a href="/csapat/lille/">Lille</a><div class="note" style="margin:0">Ligue 1 · okt. 25.</div></td><td class="r"><b>1–1</b></td></tr></tbody></table></div><h2>Idei számok</h2><div class="grid"><div class="card stat"><div class="v">12</div><div class="l">Lejátszott meccs</div></div><div class="card stat"><div class="v">1,42</div><div class="l">Lőtt gól / meccs</div></div><div class="card stat"><div class="v">1,08</div><div class="l">Kapott gól / meccs</div></div><div class="card stat"><div class="v">2–3–0</div><div class="l">Otthon (GY–D–V)</div></div><div class="card stat"><div class="v">3–2–2</div><div class="l">Idegenben (GY–D–V)</div></div><div class="card stat"><div class="v">2</div><div class="l">Kapott gól nélküli meccs</div></div></div><h2>A modell értékelése</h2><div class="grid"><div class="card stat"><div class="v">1,08</div><div class="l">Támadóerő</div></div><div class="card stat"><div class="v">0,92</div><div class="l">Védekezési gyengeség</div></div></div><p class="note">1,00 = átlagos csapat. Támadásnál a magasabb, védekezésnél az alacsonyabb érték a jobb.</p><h2>Következő meccsek</h2><div class="card"><div class="mt"><span>Ligue 1</span><span>dec. 5. 20:45</span></div><div style="font-weight:600;margin-top:6px"><a href="/csapat/monaco/">Monaco</a> – <a href="/csapat/angers-sco/">Angers SCO</a> · <span style=color:var(--muted)>2-0</span></div><div class="bar"><div class="h" style="width:68.3%">68%</div><div class="d" style="width:19.3%">19%</div><div class="a" style="width:12.4%">12%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div><div class="card"><div class="mt"><span>Ligue 1</span><span>dec. 13. 17:15</span></div><div style="font-weight:600;margin-top:6px"><a href="/csapat/stade-rennais/">Stade Rennais</a> – <a href="/csapat/monaco/">Monaco</a> · <span style=color:var(--muted)>2-1</span></div><div class="bar"><div class="h" style="width:39.5%">40%</div><div class="d" style="width:22.5%">22%</div><div class="a" style="width:38.0%">38%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div><div class="card"><div class="mt"><span>Ligue 1</span><span>jan. 2. 21:00</span></div><div style="font-weight:600;margin-top:6px"><a href="/csapat/monaco/">Monaco</a> – <a href="/csapat/nice/">Nice</a> · <span style=color:var(--muted)>2-1</span></div><div class="bar"><div class="h" style="width:48.7%">49%</div><div class="d" style="width:24.3%">24%</div><div class="a" style="width:27.0%">27%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div><div class="card"><div class="mt"><span>Ligue 1</span><span>jan. 17. 17:15</span></div><div style="font-weight:600;margin-top:6px"><a href="/csapat/monaco/">Monaco</a> – <a href="/csapat/brest/">Brest</a> · <span style=color:var(--muted)>2-1</span></div><div class="bar"><div class="h" style="width:42.9%">43%</div><div class="d" style="width:26.1%">26%</div><div class="a" style="width:31.0%">31%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div><div class="card"><div class="mt"><span>Ligue 1</span><span>jan. 22. 20:45</span></div><div style="font-weight:600;margin-top:6px"><a href="/csapat/troyes/">Troyes</a> – <a href="/csapat/monaco/">Monaco</a> · <span style=color:var(--muted)>1-2</span></div><div class="bar"><div class="h" style="width:22.9%">23%</div><div class="d" style="width:24.6%">25%</div><div class="a" style="width:52.4%">52%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div></div><h2>A modell pontossága ennél a csapatnál</h2><p>12 meccsből 2 kimenetelt talált el (17%).</p>
+</main>
+<footer>Football data provided by the Football-Data.org API · Az előrejelzések statisztikai becslések, nem fogadási ajánlások. · <a href="/hogyan-szamolunk/">Hogyan számolunk?</a></footer>
+</body>
+</html>
