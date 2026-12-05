@@ -56,5 +56,22 @@ jobs:
         if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         with:
           path: docs
-      - uses: actions/deploy-pages@v4
+      - name: Oldal kirakása
+        id: deploy1
+        uses: actions/deploy-pages@v4
         if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+      - name: Várakozás újrapróbálás előtt
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 60
+      - name: Oldal kirakása (újrapróbálás)
+        id: deploy2
+        uses: actions/deploy-pages@v4
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+      - name: Várakozás második újrapróbálás előtt
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 120
+      - name: Oldal kirakása (második újrapróbálás)
+        uses: actions/deploy-pages@v4
+        if: steps.deploy2.outcome == 'failure'
