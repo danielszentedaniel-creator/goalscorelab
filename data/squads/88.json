@@ -1,0 +1,179 @@
+{
+ "id": 88,
+ "name": "Levante UD",
+ "venue": "Estadio Ciudad de Valencia",
+ "founded": 1909,
+ "clubColors": "Crimson / Blue",
+ "area": "Spain",
+ "coach": "Luís Castro",
+ "squad": [
+  {
+   "name": "Maty Ryan",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-04-08",
+   "nationality": "Australia"
+  },
+  {
+   "name": "Pablo Cuñat",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-04-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álex Primo",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-07-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aïssa Mandi",
+   "position": "Defence",
+   "dateOfBirth": "1991-10-22",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Jeremy Toljan",
+   "position": "Defence",
+   "dateOfBirth": "1994-08-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Adrián de la Fuente",
+   "position": "Defence",
+   "dateOfBirth": "1999-02-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Manuel Sánchez",
+   "position": "Defence",
+   "dateOfBirth": "2000-08-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Xavi Grande",
+   "position": "Defence",
+   "dateOfBirth": "2005-05-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jorge Cabello",
+   "position": "Defence",
+   "dateOfBirth": "2004-04-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Axel Tape",
+   "position": "Defence",
+   "dateOfBirth": "2007-08-10",
+   "nationality": "France"
+  },
+  {
+   "name": "Ifeanyi Ndukwe",
+   "position": "Defence",
+   "dateOfBirth": "2008-03-03",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Nacho Pérez",
+   "position": "Defence",
+   "dateOfBirth": "2008-08-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Marc Santos",
+   "position": "Defence",
+   "dateOfBirth": "2010-11-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Oriol Rey",
+   "position": "Midfield",
+   "dateOfBirth": "1998-02-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Carlos Álvarez",
+   "position": "Midfield",
+   "dateOfBirth": "2003-08-06",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jon Olasagasti",
+   "position": "Midfield",
+   "dateOfBirth": "2000-08-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Hugo Sotelo",
+   "position": "Midfield",
+   "dateOfBirth": "2003-12-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Enzo Bardeli",
+   "position": "Midfield",
+   "dateOfBirth": "2001-04-11",
+   "nationality": "France"
+  },
+  {
+   "name": "Dani Requena",
+   "position": "Midfield",
+   "dateOfBirth": "2004-02-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Roger Brugué",
+   "position": "Offence",
+   "dateOfBirth": "1996-11-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Víctor García",
+   "position": "Offence",
+   "dateOfBirth": "1997-01-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Iván Romero",
+   "position": "Offence",
+   "dateOfBirth": "2001-04-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Thiago Fernandez",
+   "position": "Offence",
+   "dateOfBirth": "2004-04-03",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Karl Etta Eyong",
+   "position": "Offence",
+   "dateOfBirth": "2003-10-14",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Petar Ratkov",
+   "position": "Offence",
+   "dateOfBirth": "2003-08-18",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Paco Cortés",
+   "position": "Offence",
+   "dateOfBirth": "2007-08-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Yanis Musuayi",
+   "position": "Offence",
+   "dateOfBirth": "2007-06-26",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Aldiyar Nurgali",
+   "position": null,
+   "dateOfBirth": "2008-03-11",
+   "nationality": "Kazakhstan"
+  }
+ ]
+}

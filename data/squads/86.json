@@ -1,0 +1,179 @@
+{
+ "id": 86,
+ "name": "Real Madrid CF",
+ "venue": "Estadio Santiago Bernabéu",
+ "founded": 1902,
+ "clubColors": "White / Purple",
+ "area": "Spain",
+ "coach": "José Mourinho",
+ "squad": [
+  {
+   "name": "Thibaut Courtois",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-05-11",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Andriy Lunin",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-02-11",
+   "nationality": "Ukraine"
+  },
+  {
+   "name": "Éder Militão",
+   "position": "Defence",
+   "dateOfBirth": "1998-01-18",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Antonio Rüdiger",
+   "position": "Defence",
+   "dateOfBirth": "1993-03-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Denzel Dumfries",
+   "position": "Defence",
+   "dateOfBirth": "1996-04-18",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Trent Alexander-Arnold",
+   "position": "Defence",
+   "dateOfBirth": "1998-10-07",
+   "nationality": "England"
+  },
+  {
+   "name": "Ferland Mendy",
+   "position": "Defence",
+   "dateOfBirth": "1995-06-08",
+   "nationality": "France"
+  },
+  {
+   "name": "Ibrahima Konaté",
+   "position": "Defence",
+   "dateOfBirth": "1999-05-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Cucurella",
+   "position": "Defence",
+   "dateOfBirth": "1998-07-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álvaro Carreras",
+   "position": "Defence",
+   "dateOfBirth": "2003-03-23",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Dean Huijsen",
+   "position": "Defence",
+   "dateOfBirth": "2005-04-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Raúl",
+   "position": "Defence",
+   "dateOfBirth": "2003-02-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Federico Valverde",
+   "position": "Midfield",
+   "dateOfBirth": "1998-07-22",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Bernardo Silva",
+   "position": "Midfield",
+   "dateOfBirth": "1994-08-10",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Aurélien Tchouameni",
+   "position": "Midfield",
+   "dateOfBirth": "2000-01-27",
+   "nationality": "France"
+  },
+  {
+   "name": "Eduardo Camavinga",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-10",
+   "nationality": "France"
+  },
+  {
+   "name": "Jude Bellingham",
+   "position": "Midfield",
+   "dateOfBirth": "2003-06-29",
+   "nationality": "England"
+  },
+  {
+   "name": "Arda Guler",
+   "position": "Midfield",
+   "dateOfBirth": "2005-02-25",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Thiago Pitarch",
+   "position": "Midfield",
+   "dateOfBirth": "2007-08-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jorge Cestero",
+   "position": "Midfield",
+   "dateOfBirth": "2006-03-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Rodrygo",
+   "position": "Offence",
+   "dateOfBirth": "2001-01-09",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Vinicius Junior",
+   "position": "Offence",
+   "dateOfBirth": "2000-07-12",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Kylian Mbappé",
+   "position": "Offence",
+   "dateOfBirth": "1998-12-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Brahim Diaz",
+   "position": "Offence",
+   "dateOfBirth": "1999-08-03",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Endrick",
+   "position": "Offence",
+   "dateOfBirth": "2006-07-21",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Carlos Espí",
+   "position": "Offence",
+   "dateOfBirth": "2005-07-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Yan Diomandé",
+   "position": "Offence",
+   "dateOfBirth": "2006-11-14",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Ilya Voloshyn",
+   "position": null,
+   "dateOfBirth": "2007-01-15",
+   "nationality": "Ukraine"
+  }
+ ]
+}

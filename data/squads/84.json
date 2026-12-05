@@ -1,0 +1,179 @@
+{
+ "id": 84,
+ "name": "Málaga CF",
+ "venue": "Estadio La Rosaleda",
+ "founded": 1933,
+ "clubColors": "Blue / White",
+ "area": "Spain",
+ "coach": "Juan Funes",
+ "squad": [
+  {
+   "name": "Alfonso Herrero",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-04-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Lopez Nogueras",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-11-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Fernando Calero",
+   "position": "Defence",
+   "dateOfBirth": "1995-09-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Juan Berrocal",
+   "position": "Defence",
+   "dateOfBirth": "1999-02-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Alex Pastor Carayol",
+   "position": "Defence",
+   "dateOfBirth": "1999-10-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "José Salinas",
+   "position": "Defence",
+   "dateOfBirth": "2000-09-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ángel Recio",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Diego Murillo",
+   "position": "Defence",
+   "dateOfBirth": "2001-03-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Einar Galilea",
+   "position": "Defence",
+   "dateOfBirth": "1994-05-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Rafa Garrido",
+   "position": "Defence",
+   "dateOfBirth": "2004-01-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Adam Aznou",
+   "position": "Defence",
+   "dateOfBirth": "2006-06-02",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Puga",
+   "position": "Defence",
+   "dateOfBirth": "2000-11-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jens Cajuste",
+   "position": "Midfield",
+   "dateOfBirth": "1999-08-10",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Pablo Martínez",
+   "position": "Midfield",
+   "dateOfBirth": "1998-02-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ramón Enríquez Rodríguez",
+   "position": "Midfield",
+   "dateOfBirth": "2001-04-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Dani Lorenzo",
+   "position": "Midfield",
+   "dateOfBirth": "2003-04-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Carlos Dotor",
+   "position": "Midfield",
+   "dateOfBirth": "2001-03-15",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Rafa Rodriguez",
+   "position": "Midfield",
+   "dateOfBirth": "2003-07-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Izan Merino",
+   "position": "Midfield",
+   "dateOfBirth": "2006-04-15",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aarón Ochoa",
+   "position": "Midfield",
+   "dateOfBirth": "2007-04-18",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Eneko Jauregi Escobar",
+   "position": "Offence",
+   "dateOfBirth": "1996-07-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Juan Cruz",
+   "position": "Offence",
+   "dateOfBirth": "2000-04-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Joaquín Muñoz",
+   "position": "Offence",
+   "dateOfBirth": "1999-03-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Julen Lobete",
+   "position": "Offence",
+   "dateOfBirth": "2000-09-18",
+   "nationality": "Spain"
+  },
+  {
+   "name": "David Larrubia",
+   "position": "Offence",
+   "dateOfBirth": "2002-04-20",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Haitam Abaida",
+   "position": "Offence",
+   "dateOfBirth": "2002-06-01",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Adrián Niño",
+   "position": "Offence",
+   "dateOfBirth": "2004-06-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Chupete",
+   "position": "Offence",
+   "dateOfBirth": "2004-08-24",
+   "nationality": "Spain"
+  }
+ ]
+}

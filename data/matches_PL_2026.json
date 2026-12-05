@@ -8606,7 +8606,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T13:45:47Z",
+  "lastUpdated": "2026-12-05T14:31:39Z",
   "homeTeam": {
    "id": 61,
    "name": "Chelsea FC",
@@ -8625,7 +8625,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 3,
     "away": 0
    },
    "halfTime": {

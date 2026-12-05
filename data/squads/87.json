@@ -1,0 +1,173 @@
+{
+ "id": 87,
+ "name": "Rayo Vallecano de Madrid",
+ "venue": "Estadio del Rayo Vallecano",
+ "founded": 1924,
+ "clubColors": "White / Red",
+ "area": "Spain",
+ "coach": "Beñat San José",
+ "squad": [
+  {
+   "name": "Emil Audero",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-01-18",
+   "nationality": "Indonesia"
+  },
+  {
+   "name": "Augusto Batalla",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-04-30",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Morro",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-09-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Dani Cárdenas",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-03-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Luiz Felipe",
+   "position": "Defence",
+   "dateOfBirth": "1997-03-22",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Marash Kumbulla",
+   "position": "Defence",
+   "dateOfBirth": "2000-02-08",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Florian Lejeune",
+   "position": "Defence",
+   "dateOfBirth": "1991-05-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Iván Balliu",
+   "position": "Defence",
+   "dateOfBirth": "1992-01-01",
+   "nationality": "Albania"
+  },
+  {
+   "name": "Mujaid Sadick",
+   "position": "Defence",
+   "dateOfBirth": "2000-03-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pedrosa",
+   "position": "Defence",
+   "dateOfBirth": "1998-05-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Andrei Rațiu",
+   "position": "Defence",
+   "dateOfBirth": "1998-06-20",
+   "nationality": "Romania"
+  },
+  {
+   "name": "Jozhua Vertrouwd",
+   "position": "Defence",
+   "dateOfBirth": "2004-08-21",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Pelayo Fernández",
+   "position": "Defence",
+   "dateOfBirth": "2003-04-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Óscar Valentín",
+   "position": "Midfield",
+   "dateOfBirth": "1994-08-20",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Unai López",
+   "position": "Midfield",
+   "dateOfBirth": "1995-10-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pedro Díaz",
+   "position": "Midfield",
+   "dateOfBirth": "1998-06-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pathé Ciss",
+   "position": "Midfield",
+   "dateOfBirth": "1994-03-16",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Randy Ntekja",
+   "position": "Midfield",
+   "dateOfBirth": "1997-12-06",
+   "nationality": "Angola"
+  },
+  {
+   "name": "Gnangoro Bouare",
+   "position": "Midfield",
+   "dateOfBirth": "2004-06-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Raúl de Tomás",
+   "position": "Offence",
+   "dateOfBirth": "1994-10-17",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álvaro García",
+   "position": "Offence",
+   "dateOfBirth": "1992-10-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Isi Palazón",
+   "position": "Offence",
+   "dateOfBirth": "1994-12-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Alexandre Alemão",
+   "position": "Offence",
+   "dateOfBirth": "1998-04-01",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Sergio Camello",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jorge de Frutos",
+   "position": "Offence",
+   "dateOfBirth": "1997-02-20",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Fran Perez",
+   "position": "Offence",
+   "dateOfBirth": "2002-09-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Georgiy Tsitaishvili",
+   "position": "Offence",
+   "dateOfBirth": "2000-11-18",
+   "nationality": "Georgia"
+  }
+ ]
+}
