@@ -1,0 +1,197 @@
+{
+ "id": 113,
+ "name": "SSC Napoli",
+ "venue": "Stadio San Paolo",
+ "founded": 1904,
+ "clubColors": "Sky Blue / White",
+ "area": "Italy",
+ "coach": "Massimiliano Allegri",
+ "squad": [
+  {
+   "name": "Vanja Milinković-Savić",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-02-20",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Alex Meret",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-03-22",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nikita Contini Baranovsky",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-05-21",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Claudio Pugliese",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2008-04-15",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Leonardo Spinazzola",
+   "position": "Defence",
+   "dateOfBirth": "1993-03-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Alessandro Buongiorno",
+   "position": "Defence",
+   "dateOfBirth": "1999-06-06",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Giovanni Di Lorenzo",
+   "position": "Defence",
+   "dateOfBirth": "1993-08-04",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Amir Rrahmani",
+   "position": "Defence",
+   "dateOfBirth": "1994-02-24",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Mathías Olivera",
+   "position": "Defence",
+   "dateOfBirth": "1997-10-31",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Sam Beukema",
+   "position": "Defence",
+   "dateOfBirth": "1998-11-17",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Benoît Badiashile",
+   "position": "Defence",
+   "dateOfBirth": "2001-03-26",
+   "nationality": "France"
+  },
+  {
+   "name": "Rafa Marin",
+   "position": "Defence",
+   "dateOfBirth": "2002-05-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Costantino Favasuli",
+   "position": "Defence",
+   "dateOfBirth": "2004-04-26",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Luca Marianucci",
+   "position": "Defence",
+   "dateOfBirth": "2004-07-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Kevin De Bruyne",
+   "position": "Midfield",
+   "dateOfBirth": "1991-06-28",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Scott McTominay",
+   "position": "Midfield",
+   "dateOfBirth": "1996-12-08",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "André Zambo Anguissa",
+   "position": "Midfield",
+   "dateOfBirth": "1995-11-16",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Stanislav Lobotka",
+   "position": "Midfield",
+   "dateOfBirth": "1994-11-25",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Billy Gilmour",
+   "position": "Midfield",
+   "dateOfBirth": "2001-06-11",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Antonio Vergara",
+   "position": "Midfield",
+   "dateOfBirth": "2003-01-16",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Matteo Politano",
+   "position": "Offence",
+   "dateOfBirth": "1993-08-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Noa Lang",
+   "position": "Offence",
+   "dateOfBirth": "1999-06-17",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "David Neres",
+   "position": "Offence",
+   "dateOfBirth": "1997-03-03",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Lorenzo Lucca",
+   "position": "Offence",
+   "dateOfBirth": "2000-09-10",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Rasmus Højlund",
+   "position": "Offence",
+   "dateOfBirth": "2003-02-04",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Giovane Nascimento",
+   "position": "Offence",
+   "dateOfBirth": "2003-11-24",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Alisson Santos",
+   "position": "Offence",
+   "dateOfBirth": "2002-09-27",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Dinis Rodrigues",
+   "position": "Offence",
+   "dateOfBirth": "2005-01-12",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Claudio Lieto",
+   "position": null,
+   "dateOfBirth": "2008-01-22",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nikita Melnyk",
+   "position": null,
+   "dateOfBirth": "2008-01-08",
+   "nationality": "Ukraine"
+  },
+  {
+   "name": "Andrea Chiummariello",
+   "position": null,
+   "dateOfBirth": "2008-01-04",
+   "nationality": "Italy"
+  }
+ ]
+}

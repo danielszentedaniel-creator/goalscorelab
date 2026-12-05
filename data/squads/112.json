@@ -1,0 +1,173 @@
+{
+ "id": 112,
+ "name": "Parma Calcio 1913",
+ "venue": "Stadio Ennio Tardini",
+ "founded": 1913,
+ "clubColors": "White / Black",
+ "area": "Italy",
+ "coach": "Carlos Cuesta",
+ "squad": [
+  {
+   "name": "Simone Ghidotti",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-03-19",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Edoardo Corvi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-03-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Giovanni Daffara",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-12-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Enrico Del Prato",
+   "position": "Defence",
+   "dateOfBirth": "1999-11-10",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Diego Carlos",
+   "position": "Defence",
+   "dateOfBirth": "1993-03-15",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Emanuele Valeri",
+   "position": "Defence",
+   "dateOfBirth": "1998-12-07",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lautaro Valenti",
+   "position": "Defence",
+   "dateOfBirth": "1999-01-14",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Franco Carboni",
+   "position": "Defence",
+   "dateOfBirth": "2003-04-04",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Abdoulaye N'Diaye",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-10",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Mariano Troilo",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-22",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Ousmane Diallo",
+   "position": "Defence",
+   "dateOfBirth": "2007-06-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Sascha Britschgi",
+   "position": "Defence",
+   "dateOfBirth": "2006-08-27",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Dominik Drobnič",
+   "position": "Defence",
+   "dateOfBirth": "2007-04-05",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Adrián Bernabé",
+   "position": "Midfield",
+   "dateOfBirth": "2001-05-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Hans Nicolussi Caviglia",
+   "position": "Midfield",
+   "dateOfBirth": "2000-06-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Mandela Keita",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-10",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Giovanni Fabbian",
+   "position": "Midfield",
+   "dateOfBirth": "2003-01-14",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Christian Ordonez",
+   "position": "Midfield",
+   "dateOfBirth": "2004-07-24",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Abdou-Salam Konate",
+   "position": "Midfield",
+   "dateOfBirth": "2006-11-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Pontus Almqvist",
+   "position": "Offence",
+   "dateOfBirth": "1999-07-10",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "El Bilal Touré",
+   "position": "Offence",
+   "dateOfBirth": "2001-10-03",
+   "nationality": "Mali"
+  },
+  {
+   "name": "José Romero",
+   "position": "Offence",
+   "dateOfBirth": "2003-03-25",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Matija Frigan",
+   "position": "Offence",
+   "dateOfBirth": "2003-02-11",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Nesta Elphege",
+   "position": "Offence",
+   "dateOfBirth": "2001-01-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Thomas de Martis",
+   "position": "Offence",
+   "dateOfBirth": "2008-06-26",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Simone Lontani",
+   "position": "Offence",
+   "dateOfBirth": "2008-01-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Djibril Diallo",
+   "position": null,
+   "dateOfBirth": "2009-03-09",
+   "nationality": "Italy"
+  }
+ ]
+}
