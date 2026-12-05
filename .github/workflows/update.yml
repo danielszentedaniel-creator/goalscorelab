@@ -1,0 +1,62 @@
+name: Eredmények és előrejelzések frissítése
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Adatok lekérése, előrejelzések számolása
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: |
+          if [ -f data/predictions.json ]; then
+            python src/run.py
+          else
+            python src/run.py --backfill
+          fi
+
+      - name: Változások mentése
+        id: save
+        run: |
+          git config user.name "golvonal-bot"
+          git config user.email "golvonal-bot@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then
+            echo "Nincs változás."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git commit -m "Adatfrissítés $(date -u +'%Y-%m-%d %H:%M')"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
