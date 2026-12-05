@@ -1,0 +1,185 @@
+{
+ "id": 3,
+ "name": "Bayer 04 Leverkusen",
+ "venue": "BayArena",
+ "founded": 1904,
+ "clubColors": "Red / White / Black",
+ "area": "Germany",
+ "coach": "Carles Martínez",
+ "squad": [
+  {
+   "name": "Niklas Lomb",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-07-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Janis Blaswich",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-05-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mark Flekken",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-06-13",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Lucas Vázquez",
+   "position": "Defence",
+   "dateOfBirth": "1991-07-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Facundo Medina",
+   "position": "Defence",
+   "dateOfBirth": "1999-05-28",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Edmond Tapsoba",
+   "position": "Defence",
+   "dateOfBirth": "1999-02-02",
+   "nationality": "Burkina Faso"
+  },
+  {
+   "name": "Loïc Bade",
+   "position": "Defence",
+   "dateOfBirth": "2000-04-11",
+   "nationality": "France"
+  },
+  {
+   "name": "Miguel Gutiérrez",
+   "position": "Defence",
+   "dateOfBirth": "2001-07-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jarell Quansah",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-29",
+   "nationality": "England"
+  },
+  {
+   "name": "Tim Oermann",
+   "position": "Defence",
+   "dateOfBirth": "2003-10-06",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jonas Hofmann",
+   "position": "Midfield",
+   "dateOfBirth": "1992-07-14",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Aleix García",
+   "position": "Midfield",
+   "dateOfBirth": "1997-06-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Robert Andrich",
+   "position": "Midfield",
+   "dateOfBirth": "1994-09-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Malik Tillman",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-28",
+   "nationality": "USA"
+  },
+  {
+   "name": "Ignacio Fernández",
+   "position": "Midfield",
+   "dateOfBirth": "2002-07-25",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Ibrahim Maza",
+   "position": "Midfield",
+   "dateOfBirth": "2005-11-24",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Kennet Eichhorn",
+   "position": "Midfield",
+   "dateOfBirth": "2009-07-27",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Naba Mensah",
+   "position": "Midfield",
+   "dateOfBirth": "2007-05-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Patrik Schick",
+   "position": "Offence",
+   "dateOfBirth": "1996-01-24",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Moussa Diaby",
+   "position": "Offence",
+   "dateOfBirth": "1999-07-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Martin Terrier",
+   "position": "Offence",
+   "dateOfBirth": "1997-03-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Victor Boniface",
+   "position": "Offence",
+   "dateOfBirth": "2000-12-23",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Nathan Tella",
+   "position": "Offence",
+   "dateOfBirth": "1999-07-05",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Eliesse Ben Seghir",
+   "position": "Offence",
+   "dateOfBirth": "2005-02-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Afonso Moreira",
+   "position": "Offence",
+   "dateOfBirth": "2005-03-19",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Christian Kofane",
+   "position": "Offence",
+   "dateOfBirth": "2006-07-26",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Montrell Culbreath",
+   "position": "Offence",
+   "dateOfBirth": "2007-08-29",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ndjicoura Bomba",
+   "position": "Offence",
+   "dateOfBirth": "2008-03-12",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Dustin Buck",
+   "position": null,
+   "dateOfBirth": "2008-04-23",
+   "nationality": "Germany"
+  }
+ ]
+}

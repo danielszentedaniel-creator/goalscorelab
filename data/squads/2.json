@@ -1,0 +1,179 @@
+{
+ "id": 2,
+ "name": "TSG 1899 Hoffenheim",
+ "venue": "PreZero Arena",
+ "founded": 1921,
+ "clubColors": "Blue / White",
+ "area": "Germany",
+ "coach": "Christian Ilzer",
+ "squad": [
+  {
+   "name": "Oliver Baumann",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-06-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Luca Philipp",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-11-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lukas Petersson",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-02-09",
+   "nationality": "Iceland"
+  },
+  {
+   "name": "Bernardo",
+   "position": "Defence",
+   "dateOfBirth": "1995-05-14",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Ozan Kabak",
+   "position": "Defence",
+   "dateOfBirth": "2000-03-25",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Koki Machida",
+   "position": "Defence",
+   "dateOfBirth": "1997-08-25",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Vladimir Coufal",
+   "position": "Defence",
+   "dateOfBirth": "1992-08-22",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Valentin Gendrey",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-21",
+   "nationality": "France"
+  },
+  {
+   "name": "Albian Hajdari",
+   "position": "Defence",
+   "dateOfBirth": "2003-05-18",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Arthur Chaves",
+   "position": "Defence",
+   "dateOfBirth": "2001-01-29",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Robin Hranac",
+   "position": "Defence",
+   "dateOfBirth": "2000-01-29",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Mats Rots",
+   "position": "Defence",
+   "dateOfBirth": "2006-03-11",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Sean Dulic",
+   "position": "Defence",
+   "dateOfBirth": "2005-06-05",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Natnael Abraha",
+   "position": "Defence",
+   "dateOfBirth": "2008-03-14",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Wouter Burger",
+   "position": "Midfield",
+   "dateOfBirth": "2001-02-16",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Alexander Prass",
+   "position": "Midfield",
+   "dateOfBirth": "2001-05-26",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Bambase Conte",
+   "position": "Midfield",
+   "dateOfBirth": "2003-07-07",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Leon Avdullahu",
+   "position": "Midfield",
+   "dateOfBirth": "1991-03-20",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Luis Engelns",
+   "position": "Midfield",
+   "dateOfBirth": "2007-03-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Nathan De Cat",
+   "position": "Midfield",
+   "dateOfBirth": "2008-07-19",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Cajetan Lenz",
+   "position": "Midfield",
+   "dateOfBirth": "2006-06-16",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Andrej Kramarić",
+   "position": "Offence",
+   "dateOfBirth": "1991-06-19",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Adam Hložek",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-25",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Patrick Wimmer",
+   "position": "Offence",
+   "dateOfBirth": "2001-05-30",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Tim Lemperle",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-05",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Fisnik Asllani",
+   "position": "Offence",
+   "dateOfBirth": "2002-08-08",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Adam Daghim",
+   "position": "Offence",
+   "dateOfBirth": "2005-09-28",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Max Moerstedt",
+   "position": "Offence",
+   "dateOfBirth": "2006-01-15",
+   "nationality": "Germany"
+  }
+ ]
+}

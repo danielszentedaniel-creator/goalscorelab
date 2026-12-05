@@ -17,24 +17,43 @@
 <meta property="og:locale" content="hu_HU">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="theme-color" content="#0d1411">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1411'/%3E%3Cpath d='M7 23 L12 15 L17 18 L25 8' stroke='%233ddc84' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='8' r='3' fill='%23eef3ef'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://goalscorelab.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GoalScoreLab", "url": "https://goalscorelab.com/", "inLanguage": "hu"}</script>
 <style>
 :root{
   --bg:#0d1411;--panel:#16201b;--panel2:#1d2a23;--line:#273830;
-  --ink:#eef3ef;--muted:#8fa69a;--pitch:#3ddc84;--home:#3ddc84;--draw:#c9b458;--away:#5aa9e6;
+  --ink:#eef3ef;--muted:#8fa69a;--pitch:#5cc400;--home:#5cc400;--draw:#c9b458;--away:#5aa9e6;
   --live:#ff5a4e;--bad:#e5675e;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;
   -webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
-header{position:sticky;top:0;z-index:5;background:rgba(13,20,17,.92);backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line);padding:calc(14px + env(safe-area-inset-top)) 16px 0}
-.brand{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
-.logo{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.5px;text-transform:uppercase;color:var(--ink);text-decoration:none}
-.logo span{color:var(--pitch)}
+header{padding:calc(10px + env(safe-area-inset-top)) 16px 0}
+.stick{position:sticky;top:0;z-index:5;background:rgba(13,20,17,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);padding:0 16px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:1100px;margin:0 auto}
+.logo{display:block;line-height:0}.logo img{width:260px;height:auto}
+.stick .in{max-width:1100px;margin:0 auto}
+.wrap{max-width:1100px;margin:0 auto}
+aside{display:none}
+@media(min-width:1100px){.wrap{display:grid;grid-template-columns:minmax(0,640px) 400px;gap:28px;justify-content:center;padding:0 16px}
+  aside{display:block;padding:12px 0 40px}aside .box{position:sticky;top:120px}main{margin:0;max-width:none}}
+.chips{display:flex;gap:6px;margin:14px 0 2px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:none;color:var(--muted);padding:5px 12px;border-radius:999px;
+  font:500 12.5px Inter,sans-serif;cursor:pointer;min-height:32px}
+.chips button.on{border-color:var(--pitch);color:var(--ink);background:rgba(92,196,0,.12)}
+.more{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;color:var(--pitch);text-decoration:none}
+.more:hover{text-decoration:underline}
+.team a,td.t a{text-decoration:underline;text-decoration-color:rgba(92,196,0,.35);text-underline-offset:3px}
+.side h3{font:600 14px "Barlow Condensed",sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:4px 2px 8px}
+.side .tablewrap{margin-bottom:16px}.side table{font-size:12.5px}.side td,.side th{padding:6px 3px}
 .upd{font-size:11.5px;color:var(--muted);text-align:right}
 .comps{display:flex;gap:6px;margin:12px 0 10px;overflow-x:auto;scrollbar-width:none}
 .comps button{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--muted);
@@ -98,8 +117,9 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 .pc span{position:relative;z-index:1}
 .zbad i{background:var(--bad)}.zgood i{background:var(--pitch)}
 .foot{font-size:11px;color:var(--muted);text-align:center;margin-top:26px}
-.hr{display:flex;align-items:center;gap:12px}
-.lang{font:600 12px Inter,sans-serif;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 9px;text-decoration:none}
+.hr{display:flex;align-items:center;gap:10px}
+@media(max-width:520px){.logo img{width:160px}.upd .lbl{display:none}}
+.langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}.langsw a{display:flex;align-items:center;gap:6px;padding:5px 10px;font:600 12px Inter,sans-serif;color:var(--muted);text-decoration:none;min-height:30px}.langsw a svg{border-radius:2px;flex:none}.langsw a.on{background:var(--panel2);color:var(--ink);box-shadow:inset 0 -2px var(--pitch)}.langsw a:not(.on):hover{color:var(--ink)}@media(max-width:520px){.langsw a{padding:5px 8px}.langsw a span{display:none}}
 .team a,td.t a{color:inherit;text-decoration:none}.team a:hover,td.t a:hover{color:var(--pitch)}
 .links{display:flex;justify-content:center;gap:16px;margin-top:10px;font-size:12.5px}
 .links a{color:var(--muted)}
@@ -107,8 +127,10 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 </head>
 <body>
 <header>
-  <div class="brand"><a class="logo" href="/" id="home">GoalScore<span>Lab</span></a>
-    <div class="hr"><div class="upd" id="upd"></div><a class="lang" href="/en/" id="lang"></a></div></div>
+  <div class="brand"><a class="logo" href="/" id="home"><img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196"></a>
+    <div class="hr"><div class="upd" id="upd"></div><div class="langsw" role="group" aria-label="Nyelv / Language"><a href="/" hreflang="hu" lang="hu" class="on" aria-current="true"><svg width="18" height="12" viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="4" fill="#fff"/><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg><span>HU</span></a><a href="/en/" hreflang="en" lang="en" class=""><svg width="18" height="12" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="12"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></a></div></div></div>
+</header>
+<div class="stick"><div class="in">
   <div class="comps" id="comps"></div>
   <nav id="tabs">
     <button data-t="m" class="on"></button>
@@ -116,9 +138,9 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
     <button data-t="f"></button>
     <button data-t="a"></button>
   </nav>
-</header>
-<main id="main"><h1 style="font:700 28px/1.1 'Barlow Condensed',sans-serif;margin:8px 4px 4px">Focieredmények és statisztikai előrejelzések</h1><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 13:30</span></div><div class="row"><div class="team"><span><a href="/csapat/chelsea/">Chelsea</a></span></div><div class="score time">1-2</div><div class="team r"><span><a href="/csapat/liverpool/">Liverpool</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 14:00</span></div><div class="row"><div class="team"><span><a href="/csapat/santander/">Santander</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/deportivo/">Deportivo</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 15:00</span></div><div class="row"><div class="team"><span><a href="/csapat/monza/">Monza</a></span></div><div class="score time">1-2</div><div class="team r"><span><a href="/csapat/como-1907/">Como 1907</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/union-berlin/">Union Berlin</a></span></div><div class="score time">1-2</div><div class="team r"><span><a href="/csapat/hsv/">HSV</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/leverkusen/">Leverkusen</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/m-gladbach/">M&#x27;gladbach</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/rb-leipzig/">RB Leipzig</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/mainz/">Mainz</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/freiburg/">Freiburg</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/hoffenheim/">Hoffenheim</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a href="/csapat/augsburg/">Augsburg</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/1-fc-koln/">1. FC Köln</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a href="/csapat/man-united/">Man United</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/coventry-city/">Coventry City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a href="/csapat/leeds-united/">Leeds United</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/ipswich-town/">Ipswich Town</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a href="/csapat/bournemouth/">Bournemouth</a></span></div><div class="score time">1-0</div><div class="team r"><span><a href="/csapat/hull-city/">Hull City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a href="/csapat/aston-villa/">Aston Villa</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/crystal-palace/">Crystal Palace</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 16:15</span></div><div class="row"><div class="team"><span><a href="/csapat/rayo-vallecano/">Rayo Vallecano</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/levante/">Levante</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>dec. 5. 17:15</span></div><div class="row"><div class="team"><span><a href="/csapat/lille/">Lille</a></span></div><div class="score time">1-0</div><div class="team r"><span><a href="/csapat/auxerre/">Auxerre</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 18:00</span></div><div class="row"><div class="team"><span><a href="/csapat/frosinone/">Frosinone</a></span></div><div class="score time">1-2</div><div class="team r"><span><a href="/csapat/inter/">Inter</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a href="/csapat/nottingham/">Nottingham</a></span></div><div class="score time">0-1</div><div class="team r"><span><a href="/csapat/brighton-hove/">Brighton Hove</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a href="/csapat/villarreal/">Villarreal</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/real-sociedad/">Real Sociedad</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a href="/csapat/frankfurt/">Frankfurt</a></span></div><div class="score time">2-1</div><div class="team r"><span><a href="/csapat/bremen/">Bremen</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 20:45</span></div><div class="row"><div class="team"><span><a href="/csapat/napoli/">Napoli</a></span></div><div class="score time">2-0</div><div class="team r"><span><a href="/csapat/lecce/">Lecce</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>dec. 5. 20:45</span></div><div class="row"><div class="team"><span><a href="/csapat/monaco/">Monaco</a></span></div><div class="score time">2-0</div><div class="team r"><span><a href="/csapat/angers-sco/">Angers SCO</a></span></div></div></div></main>
-<div class="foot" id="foot">Football data provided by the Football-Data.org API</div>
+</div></div>
+<div class="wrap"><main id="main"><h1 style="font:700 28px/1.1 'Barlow Condensed',sans-serif;margin:8px 4px 4px">Focieredmények és statisztikai előrejelzések</h1><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 13:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/chelsea/">Chelsea</a></span></div><div class="score time"><a href="/meccs/chelsea-liverpool-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/csapat/liverpool/">Liverpool</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 14:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/santander/">Santander</a></span></div><div class="score time"><a href="/meccs/santander-deportivo-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/deportivo/">Deportivo</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/monza/">Monza</a></span></div><div class="score time"><a href="/meccs/monza-como-1907-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/csapat/como-1907/">Como 1907</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/union-berlin/">Union Berlin</a></span></div><div class="score time"><a href="/meccs/union-berlin-hsv-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/hsv/">HSV</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/bayer-leverkusen/">Bayer Leverkusen</a></span></div><div class="score time"><a href="/meccs/bayer-leverkusen-gladbach-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/gladbach/">Gladbach</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/rb-leipzig/">RB Leipzig</a></span></div><div class="score time"><a href="/meccs/rb-leipzig-mainz-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/mainz/">Mainz</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/freiburg/">Freiburg</a></span></div><div class="score time"><a href="/meccs/freiburg-hoffenheim-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/hoffenheim/">Hoffenheim</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 15:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/augsburg/">Augsburg</a></span></div><div class="score time"><a href="/meccs/augsburg-1-fc-koln-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/1-fc-koln/">1. FC Köln</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/man-united/">Man United</a></span></div><div class="score time"><a href="/meccs/man-united-coventry-city-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/coventry-city/">Coventry City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/leeds-united/">Leeds United</a></span></div><div class="score time"><a href="/meccs/leeds-united-ipswich-town-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/ipswich-town/">Ipswich Town</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/bournemouth/">Bournemouth</a></span></div><div class="score time"><a href="/meccs/bournemouth-hull-city-2026-12-05/">1-0</a></div><div class="team r"><span><a class="tlink" href="/csapat/hull-city/">Hull City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/aston-villa/">Aston Villa</a></span></div><div class="score time"><a href="/meccs/aston-villa-crystal-palace-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/crystal-palace/">Crystal Palace</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 16:15</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/rayo-vallecano/">Rayo Vallecano</a></span></div><div class="score time"><a href="/meccs/rayo-vallecano-levante-2026-12-05/">1-0</a></div><div class="team r"><span><a class="tlink" href="/csapat/levante/">Levante</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>dec. 5. 17:15</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/lille/">Lille</a></span></div><div class="score time"><a href="/meccs/lille-auxerre-2026-12-05/">1-0</a></div><div class="team r"><span><a class="tlink" href="/csapat/auxerre/">Auxerre</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 18:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/frosinone/">Frosinone</a></span></div><div class="score time"><a href="/meccs/frosinone-inter-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/csapat/inter/">Inter</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/nottingham-forest/">Nottingham Forest</a></span></div><div class="score time"><a href="/meccs/nottingham-forest-brighton-2026-12-05/">0-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/brighton/">Brighton</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/villarreal/">Villarreal</a></span></div><div class="score time"><a href="/meccs/villarreal-real-sociedad-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/real-sociedad/">Real Sociedad</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>dec. 5. 18:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/frankfurt/">Frankfurt</a></span></div><div class="score time"><a href="/meccs/frankfurt-bremen-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/csapat/bremen/">Bremen</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>dec. 5. 20:45</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/napoli/">Napoli</a></span></div><div class="score time"><a href="/meccs/napoli-lecce-2026-12-05/">2-0</a></div><div class="team r"><span><a class="tlink" href="/csapat/lecce/">Lecce</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>dec. 5. 20:45</span></div><div class="row"><div class="team"><span><a class="tlink" href="/csapat/monaco/">Monaco</a></span></div><div class="score time"><a href="/meccs/monaco-angers-sco-2026-12-05/">2-0</a></div><div class="team r"><span><a class="tlink" href="/csapat/angers-sco/">Angers SCO</a></span></div></div></div></main><aside id="aside"></aside></div>
+<div class="foot" id="foot">Football data provided by the Football-Data.org API · Az előrejelzések statisztikai becslések, nem fogadási ajánlások.<div class="links" style="flex-wrap:wrap"><a href="/bajnoksag/premier-league/">Premier League</a><a href="/bajnoksag/champions-league/">Bajnokok Ligája</a><a href="/bajnoksag/la-liga/">La Liga</a><a href="/bajnoksag/serie-a/">Serie A</a><a href="/bajnoksag/bundesliga/">Bundesliga</a><a href="/bajnoksag/ligue-1/">Ligue 1</a></div><div class="links"><a href="/csapatok/">Csapatok</a><a href="/hogyan-szamolunk/">Hogyan számolunk?</a><a href="/rolunk/">Rólunk</a></div></div>
 
 <script>
 {
@@ -139,7 +161,12 @@ const I = {
     acc:["eltalált kimenetel (1/X/2)","pontos végeredmény","kiértékelt meccs","Brier-pontszám (kisebb = jobb, a véletlenszerű becslés ≈ 0,67)"],
     accNote:"Viszonyításképp: ha valaki mindig a hazai győzelmet jósolja, nagyjából 45%-ot ér el, a jó statisztikai modellek 50–55% körül teljesítenek. A pontos végeredmény 10% körüli aránya is jónak számít. Az előrejelzések a meccs kezdésekor befagynak, így utólag nem lehet szépíteni rajtuk.",
     disclaimer:"Az előrejelzések statisztikai becslések, nem fogadási ajánlások.",
-    links:[["Csapatok","/csapatok/"],["Hogyan számolunk?","/hogyan-szamolunk/"]], team:"/csapat/", homeUrl:"/", locale:"hu-HU"},
+    links:[["Csapatok","/csapatok/"],["Hogyan számolunk?","/hogyan-szamolunk/"]], team:"/csapat/", homeUrl:"/", locale:"hu-HU",
+    days:{all:"Mind",today:"Ma",tomorrow:"Holnap",weekend:"Hétvége"}, noDay:"Erre a napra nincs meccs.",
+    details:"Részletek", match:"/meccs/", accLive:"Élesben", accLiveNote:"A kezdés előtt rögzített, befagyasztott előrejelzések. Ez a modell valódi teljesítménye.",
+    accBack:"Összes kiértékelt", accBackNote:"Az élesek mellett a korábbi meccsekre utólag számolt (visszamenőleges) előrejelzések is, mindig csak az adott meccs előtti adatokból.",
+    accLiveEmpty:"Az éles előrejelzések kiértékelése az első lejátszott meccsek után jelenik meg.",
+    sideTable:"Tabella", sideSeason:"Szezonvégi esélyek", sideAcc:"Pontosság élesben"},
   en: {tabs:["Matches","Table","Season","Accuracy"], all:"All", updated:"Updated", switch:"HU",
     demo:"Preview with <b>made-up sample data</b>. Team names are real, results are simulated.",
     noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", played:"Recent results",
@@ -155,10 +182,26 @@ const I = {
     acc:["correct outcome (1/X/2)","exact score","matches evaluated","Brier score (lower = better, random ≈ 0.67)"],
     accNote:"For reference: always picking the home team gets about 45%; good statistical models reach 50–55%. Around 10% exact scores is also good. Forecasts are frozen at kick-off, so they can't be polished afterwards.",
     disclaimer:"Forecasts are statistical estimates, not betting advice.",
-    links:[["Teams","/en/teams/"],["How it works","/en/methodology/"]], team:"/en/team/", homeUrl:"/en/", locale:"en-GB"}
+    links:[["Teams","/en/teams/"],["How it works","/en/methodology/"]], team:"/en/team/", homeUrl:"/en/", locale:"en-GB",
+    days:{all:"All",today:"Today",tomorrow:"Tomorrow",weekend:"Weekend"}, noDay:"No matches on this day.",
+    details:"Details", match:"/en/match/", accLive:"Live", accLiveNote:"Forecasts recorded and frozen before kick-off. This is the model's real performance.",
+    accBack:"All evaluated", accBackNote:"Live forecasts plus back-tested ones calculated afterwards for earlier matches, always using only data from before each match.",
+    accLiveEmpty:"Live accuracy appears after the first matches have been played.",
+    sideTable:"Table", sideSeason:"Season-end chances", sideAcc:"Live accuracy"}
 }[LANG];
 
-const S = {data:null, comp:"ALL", tab:"m"};
+const S = {data:null, comp:"ALL", tab:"m", day:"all"};
+const ymd = d => d.toLocaleDateString("sv-SE",{timeZone:"Europe/Budapest"});
+function dayOk(m){
+  if(S.day==="all") return true;
+  const md = ymd(new Date(m.date)), now = new Date();
+  const today = ymd(now), tomorrow = ymd(new Date(now.getTime()+864e5));
+  if(S.day==="today") return md===today;
+  if(S.day==="tomorrow") return md===tomorrow;
+  const wd = new Date(m.date).toLocaleDateString("en-US",{weekday:"short",timeZone:"Europe/Budapest"});
+  const diff = (new Date(md) - new Date(today)) / 864e5;
+  return (wd==="Sat"||wd==="Sun") && diff>=0 && diff<7;
+}
 const TZ = "Europe/Budapest";
 const LIVE = ["IN_PLAY","PAUSED","LIVE"];
 const pct = x => Math.round(x*100);
@@ -168,7 +211,6 @@ const cname = c => { const v = S.data.competitions[c]; return v ? (typeof v === 
 const tlink = (slug, name) => slug ? `<a href="${I.team}${encodeURIComponent(slug)}/">${esc(name)}</a>` : esc(name);
 
 document.getElementById("home").href = I.homeUrl;
-document.getElementById("lang").textContent = I.switch;
 document.querySelectorAll("#tabs button").forEach((b,i) => b.textContent = I.tabs[i]);
 
 async function load(){
@@ -184,20 +226,21 @@ async function load(){
 function render(){
   const d = S.data;
   const u = d.updated_at ? new Date(d.updated_at) : null;
-  document.getElementById("upd").textContent = u ? I.updated + ": " + u.toLocaleString(I.locale,{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"}) : "";
+  document.getElementById("upd").innerHTML = u ? `<span class="lbl">${I.updated}: </span>` + esc(u.toLocaleString(I.locale,{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"})) : "";
   const comps = [["ALL", I.all], ...Object.keys(d.competitions).map(c => [c, cname(c)])];
   document.getElementById("comps").innerHTML = comps.map(([c,n]) =>
     `<button data-c="${esc(c)}" class="${c===S.comp?"on":""}">${esc(n)}</button>`).join("");
   const demo = d.demo ? `<div class="demo">${I.demo}</div>` : "";
   const html = S.tab==="m" ? matchesView() : S.tab==="s" ? standingsView() : S.tab==="f" ? forecastView() : accuracyView();
   document.getElementById("main").innerHTML = demo + html;
-  document.getElementById("foot").innerHTML = `Football data provided by the Football-Data.org API · ${I.disclaimer}
-    <div class="links">${I.links.map(([n,h]) => `<a href="${h}">${esc(n)}</a>`).join("")}</div>`;
+  document.getElementById("aside").innerHTML = asideView();
 }
 
 function matchesView(){
-  const ms = S.data.matches.filter(m => S.comp==="ALL" || m.comp===S.comp);
-  if(!ms.length) return `<div class="empty">${I.noMatch}</div>`;
+  const chips = `<div class="chips">${Object.entries(I.days).map(([k,v]) =>
+    `<button data-day="${k}" class="${S.day===k?"on":""}">${v}</button>`).join("")}</div>`;
+  const ms = S.data.matches.filter(m => (S.comp==="ALL" || m.comp===S.comp) && dayOk(m));
+  if(!ms.length) return chips + `<div class="empty">${S.day==="all" ? I.noMatch : I.noDay}</div>`;
   const live = ms.filter(m => LIVE.includes(m.status));
   const up = ms.filter(m => !LIVE.includes(m.status) && m.status!=="FINISHED");
   const done = ms.filter(m => m.status==="FINISHED").reverse();
@@ -209,7 +252,7 @@ function matchesView(){
     out += card(m);
   }
   if(done.length) out += `<div class="day" style="margin-top:28px">${I.played}</div>` + done.slice(0,40).map(card).join("");
-  return out;
+  return chips + out;
 }
 
 function card(m){
@@ -227,7 +270,30 @@ function card(m){
       <div class="team"><span>${tlink(m.home_slug, m.home_name)}</span></div>
       ${score}
       <div class="team r"><span>${tlink(m.away_slug, m.away_name)}</span></div>
-    </div>${tip(m, fin)}</div>`;
+    </div>${tip(m, fin)}${m.slug ? `<a class="more" href="${I.match}${encodeURIComponent(m.slug)}/">${I.details} →</a>` : ""}</div>`;
+}
+
+function asideView(){
+  const code = S.comp==="ALL" ? Object.keys(S.data.competitions)[0] : S.comp;
+  let out = `<div class="box side">`;
+  const g = (S.data.standings[code]||[])[0];
+  if(g){
+    out += `<h3>${esc(cname(code))} · ${I.sideTable}</h3><div class="tablewrap"><table><thead><tr>${[0,1,2,7].map(i=>`<th${i===1?' style="text-align:left"':""}>${I.th[i]}</th>`).join("")}</tr></thead><tbody>` +
+      g.rows.slice(0,20).map(r=>`<tr><td>${Number(r.pos)}</td><td class="t">${tlink(r.slug, r.team)}</td><td>${Number(r.p)}</td><td class="pts">${Number(r.pts)}</td></tr>`).join("") +
+      `</tbody></table></div>`;
+  }
+  const f = (S.data.forecast||{})[code];
+  if(f){
+    out += `<h3>${I.sideSeason}</h3><div class="tablewrap"><table><thead><tr><th style="text-align:left">${I.th[1]}</th>${f.zones.slice(0,2).map(z=>`<th>${esc(I.zones[z]||z)}</th>`).join("")}</tr></thead><tbody>` +
+      f.rows.slice(0,6).map(r=>`<tr><td class="t">${tlink(r.slug, r.team)}</td>${r.zones.slice(0,2).map(v=>`<td>${pct(v)}%</td>`).join("")}</tr>`).join("") +
+      `</tbody></table></div>`;
+  }
+  const L = (S.data.stats_live||{})[S.comp] || (S.data.stats_live||{}).ALL;
+  if(L && L.n){
+    out += `<h3>${I.sideAcc}</h3><div class="stats"><div class="stat"><div class="v">${pct(L.outcome_rate)}%</div><div class="l">${I.acc[0]}</div></div>
+      <div class="stat"><div class="v">${Number(L.n)}</div><div class="l">${I.acc[2]}</div></div></div>`;
+  }
+  return out + `</div>`;
 }
 
 function tip(m, fin){
@@ -271,20 +337,24 @@ function forecastView(){
 }
 
 function accuracyView(){
-  const s = S.data.stats[S.comp] || S.data.stats.ALL;
-  if(!s || !s.n) return `<div class="empty">${I.noEval}</div>`;
-  return `<div class="day">${S.comp==="ALL" ? I.allComps : esc(cname(S.comp))}</div>
+  const block = (s, title, note) => `<div class="day">${title}</div>
   <div class="stats">
     <div class="stat"><div class="v">${pct(s.outcome_rate)}%</div><div class="l">${I.acc[0]}</div></div>
     <div class="stat"><div class="v">${pct(s.exact_rate)}%</div><div class="l">${I.acc[1]}</div></div>
     <div class="stat"><div class="v">${Number(s.n)}</div><div class="l">${I.acc[2]}</div></div>
     <div class="stat"><div class="v">${dec(s.brier,2)}</div><div class="l">${I.acc[3]}</div></div>
-  </div>
-  <p class="note">${I.accNote}</p>`;
+  </div><p class="note">${note}</p>`;
+  const L = (S.data.stats_live||{})[S.comp] || (S.data.stats_live||{}).ALL;
+  const A = S.data.stats[S.comp] || S.data.stats.ALL;
+  const name = S.comp==="ALL" ? I.allComps : esc(cname(S.comp));
+  let out = L && L.n ? block(L, `${I.accLive} · ${name}`, I.accLiveNote) : `<div class="day">${I.accLive} · ${name}</div><p class="note">${I.accLiveEmpty}</p>`;
+  if(A && A.n) out += block(A, `${I.accBack} · ${name}`, I.accBackNote);
+  return out + `<p class="note">${I.accNote}</p>`;
 }
 
 document.addEventListener("click", e => {
-  const c = e.target.closest("[data-c]"), t = e.target.closest("[data-t]");
+  const c = e.target.closest("[data-c]"), t = e.target.closest("[data-t]"), dy = e.target.closest("[data-day]");
+  if(dy){ S.day = dy.dataset.day; render(); }
   if(c){ S.comp = c.dataset.c; render(); }
   if(t){ S.tab = t.dataset.t; document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on", b===t)); render(); window.scrollTo(0,0); }
 });

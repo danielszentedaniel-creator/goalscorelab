@@ -1,0 +1,197 @@
+{
+ "id": 1,
+ "name": "1. FC Köln",
+ "venue": "RheinEnergieSTADION",
+ "founded": 1948,
+ "clubColors": "Red / White",
+ "area": "Germany",
+ "coach": "René Wagner",
+ "squad": [
+  {
+   "name": "Matthias Köbbing",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-05-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ron-Robert Zieler",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1989-02-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Marvin Schwäbe",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-04-25",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Martin James",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2008-02-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Timo Hübers",
+   "position": "Defence",
+   "dateOfBirth": "1996-07-20",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Alessio Castro-Montes",
+   "position": "Defence",
+   "dateOfBirth": "1997-05-17",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Borna Sosa",
+   "position": "Defence",
+   "dateOfBirth": "1998-01-21",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Gideon Mensah",
+   "position": "Defence",
+   "dateOfBirth": "1998-07-18",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Luka Lochoshvili",
+   "position": "Defence",
+   "dateOfBirth": "1998-05-29",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Joël Schmied",
+   "position": "Defence",
+   "dateOfBirth": "1998-09-23",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Sebastian Sebulonsen",
+   "position": "Defence",
+   "dateOfBirth": "2000-01-27",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Rav van den Berg",
+   "position": "Defence",
+   "dateOfBirth": "2004-07-07",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Elias Bakatukanda",
+   "position": "Defence",
+   "dateOfBirth": "2004-04-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Julian Pauli",
+   "position": "Defence",
+   "dateOfBirth": "2005-07-18",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jahmai Simpson-Pusey",
+   "position": "Defence",
+   "dateOfBirth": "2005-11-04",
+   "nationality": "England"
+  },
+  {
+   "name": "Ellyes Skhiri",
+   "position": "Midfield",
+   "dateOfBirth": "1995-05-10",
+   "nationality": "Tunisia"
+  },
+  {
+   "name": "Tom Krauß",
+   "position": "Midfield",
+   "dateOfBirth": "2001-06-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ísak Bergmann Jóhannesson",
+   "position": "Midfield",
+   "dateOfBirth": "2003-03-23",
+   "nationality": "Iceland"
+  },
+  {
+   "name": "Paul Okon-Engstler",
+   "position": "Midfield",
+   "dateOfBirth": "2005-01-24",
+   "nationality": "Australia"
+  },
+  {
+   "name": "Gil Neves",
+   "position": "Midfield",
+   "dateOfBirth": "2008-02-09",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Linton Maina",
+   "position": "Offence",
+   "dateOfBirth": "1999-06-23",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Gian-Luca Waldschmidt",
+   "position": "Offence",
+   "dateOfBirth": "1996-05-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ragnar Ache",
+   "position": "Offence",
+   "dateOfBirth": "1998-07-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Thijs Dallinga",
+   "position": "Offence",
+   "dateOfBirth": "2000-08-03",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Imad Rondić",
+   "position": "Offence",
+   "dateOfBirth": "1999-02-16",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Marius Bülter",
+   "position": "Offence",
+   "dateOfBirth": "1993-03-29",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jan Thielmann",
+   "position": "Offence",
+   "dateOfBirth": "2002-05-26",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Said El Mala",
+   "position": "Offence",
+   "dateOfBirth": "2006-08-26",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Malek El Mala",
+   "position": "Offence",
+   "dateOfBirth": "2005-04-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mikey Moore",
+   "position": "Offence",
+   "dateOfBirth": "2007-08-11",
+   "nationality": "England"
+  },
+  {
+   "name": "Reigan Heskey",
+   "position": "Offence",
+   "dateOfBirth": "2008-01-19",
+   "nationality": "England"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": 512,
+ "name": "Stade Brestois 29",
+ "venue": "Stade Francis-Le Blé",
+ "founded": 1903,
+ "clubColors": "White / Red",
+ "area": "France",
+ "coach": null,
+ "squad": [
+  {
+   "name": "Egil Selvik",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-07-30",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Romain Cagnon",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-05-12",
+   "nationality": "France"
+  },
+  {
+   "name": "Mathieu Patouillet",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-02-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Brendan Chardonnet",
+   "position": "Defence",
+   "dateOfBirth": "1994-12-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Gautier Lloris",
+   "position": "Defence",
+   "dateOfBirth": "1995-07-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Kenny Lala",
+   "position": "Defence",
+   "dateOfBirth": "1991-10-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Bradley Locko",
+   "position": "Defence",
+   "dateOfBirth": "2002-05-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Luc Zogbe",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-24",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Raphaël Le Guen",
+   "position": "Defence",
+   "dateOfBirth": "2006-09-01",
+   "nationality": "France"
+  },
+  {
+   "name": "Justin Bourgault",
+   "position": "Defence",
+   "dateOfBirth": "2005-09-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Lucas Tousart",
+   "position": "Midfield",
+   "dateOfBirth": "1997-04-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Hugo Magnetti",
+   "position": "Midfield",
+   "dateOfBirth": "1998-05-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Joris Chotard",
+   "position": "Midfield",
+   "dateOfBirth": "2001-09-24",
+   "nationality": "France"
+  },
+  {
+   "name": "Mamady Diambou",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-11",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Kamory Doumbia",
+   "position": "Midfield",
+   "dateOfBirth": "2003-02-18",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Axel Camblan",
+   "position": "Midfield",
+   "dateOfBirth": "2003-08-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Joseph Nonge",
+   "position": "Midfield",
+   "dateOfBirth": "2005-05-15",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Hamidou Makalou",
+   "position": "Midfield",
+   "dateOfBirth": "2006-07-15",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Ludovic Ajorque",
+   "position": "Offence",
+   "dateOfBirth": "1994-02-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Mama Baldé",
+   "position": "Offence",
+   "dateOfBirth": "1995-11-06",
+   "nationality": "Guinea-Bissau"
+  },
+  {
+   "name": "Noah Edjouma",
+   "position": "Offence",
+   "dateOfBirth": "2005-10-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Pathé Mboup",
+   "position": "Offence",
+   "dateOfBirth": "2003-10-19",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Enzo Monchatre",
+   "position": null,
+   "dateOfBirth": "2008-02-02",
+   "nationality": "France"
+  }
+ ]
+}

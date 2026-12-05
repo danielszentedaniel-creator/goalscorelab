@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-05",
+ "params": {
+  "half_life": 540,
+  "prior": 8,
+  "rho": -0.08,
+  "team_home_k": 20.0,
+  "rest_pen": 0.02
+ },
+ "adopted": true,
+ "holdout": {
+  "new": {
+   "n": 662,
+   "logloss": 0.9605,
+   "brier": 0.5683,
+   "accuracy": 0.5483
+  },
+  "previous": {
+   "n": 662,
+   "logloss": 0.9615,
+   "brier": 0.569,
+   "accuracy": 0.5408
+  },
+  "original": {
+   "n": 662,
+   "logloss": 0.9615,
+   "brier": 0.569,
+   "accuracy": 0.5408
+  }
+ },
+ "all": {
+  "new": {
+   "n": 2336,
+   "logloss": 0.9941,
+   "brier": 0.5924,
+   "accuracy": 0.5214
+  },
+  "original": {
+   "n": 2336,
+   "logloss": 0.9962,
+   "brier": 0.5938,
+   "accuracy": 0.5146
+  }
+ },
+ "seconds": 53
+}
