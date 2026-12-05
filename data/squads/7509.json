@@ -1,0 +1,17 @@
+{
+ "id": 7509,
+ "name": "ŠK Slovan Bratislava",
+ "venue": "Štadión Tehelné pole",
+ "founded": 1919,
+ "clubColors": "Light Blue / White",
+ "area": "Slovakia",
+ "coach": null,
+ "squad": [
+  {
+   "name": "Daniel Gramblička",
+   "position": null,
+   "dateOfBirth": "2008-12-22",
+   "nationality": "Slovakia"
+  }
+ ]
+}

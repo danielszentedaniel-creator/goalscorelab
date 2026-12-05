@@ -1,0 +1,155 @@
+{
+ "id": 341,
+ "name": "Leeds United FC",
+ "venue": "Elland Road",
+ "founded": 1904,
+ "clubColors": "White / Blue",
+ "area": "England",
+ "coach": "Daniel Farke",
+ "squad": [
+  {
+   "name": "Alex Cairns",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-01-04",
+   "nationality": "England"
+  },
+  {
+   "name": "Michael Zetterer",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-07-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "James Trafford",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-10-10",
+   "nationality": "England"
+  },
+  {
+   "name": "Nico Elvedi",
+   "position": "Defence",
+   "dateOfBirth": "1996-09-30",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Jayden Bogle",
+   "position": "Defence",
+   "dateOfBirth": "2000-07-27",
+   "nationality": "England"
+  },
+  {
+   "name": "James Justin",
+   "position": "Defence",
+   "dateOfBirth": "1998-02-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Joe Rodon",
+   "position": "Defence",
+   "dateOfBirth": "1997-10-22",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Gabriel Gudmundsson",
+   "position": "Defence",
+   "dateOfBirth": "1999-04-29",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Jaka Bijol",
+   "position": "Defence",
+   "dateOfBirth": "1999-02-05",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Melvin Bard",
+   "position": "Defence",
+   "dateOfBirth": "2000-11-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Tarik Muharemović",
+   "position": "Defence",
+   "dateOfBirth": "2003-02-28",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Sean Longstaff",
+   "position": "Midfield",
+   "dateOfBirth": "1997-10-30",
+   "nationality": "England"
+  },
+  {
+   "name": "Ethan Ampadu",
+   "position": "Midfield",
+   "dateOfBirth": "2000-09-14",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Ao Tanaka",
+   "position": "Midfield",
+   "dateOfBirth": "1998-09-10",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Anton Stach",
+   "position": "Midfield",
+   "dateOfBirth": "1998-11-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ilia Gruev",
+   "position": "Midfield",
+   "dateOfBirth": "2000-05-06",
+   "nationality": "Bulgaria"
+  },
+  {
+   "name": "Brenden Aaronson",
+   "position": "Midfield",
+   "dateOfBirth": "2000-10-22",
+   "nationality": "USA"
+  },
+  {
+   "name": "Dominic Calvert-Lewin",
+   "position": "Offence",
+   "dateOfBirth": "1997-03-16",
+   "nationality": "England"
+  },
+  {
+   "name": "Lukas Nmecha",
+   "position": "Offence",
+   "dateOfBirth": "1998-12-14",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Daniel James",
+   "position": "Offence",
+   "dateOfBirth": "1997-11-10",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Harry Wilson",
+   "position": "Offence",
+   "dateOfBirth": "1997-03-22",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Noah Okafor",
+   "position": "Offence",
+   "dateOfBirth": "2000-05-24",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Mateo Fernandez",
+   "position": "Offence",
+   "dateOfBirth": "2003-10-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jean Bahoya",
+   "position": "Offence",
+   "dateOfBirth": "2005-05-07",
+   "nationality": "France"
+  }
+ ]
+}

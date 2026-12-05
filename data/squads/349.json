@@ -1,0 +1,179 @@
+{
+ "id": 349,
+ "name": "Ipswich Town FC",
+ "venue": "Portman Road Stadium",
+ "founded": 1887,
+ "clubColors": "Blue / White",
+ "area": "England",
+ "coach": "Gary O'Neil",
+ "squad": [
+  {
+   "name": "David Button",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1989-02-27",
+   "nationality": "England"
+  },
+  {
+   "name": "Christian Walton",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-11-09",
+   "nationality": "England"
+  },
+  {
+   "name": "Alex Palmer",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-08-10",
+   "nationality": "England"
+  },
+  {
+   "name": "Kjell Scherpen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-01-23",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Darnell Furlong",
+   "position": "Defence",
+   "dateOfBirth": "1995-10-31",
+   "nationality": "England"
+  },
+  {
+   "name": "Issa Diop",
+   "position": "Defence",
+   "dateOfBirth": "1997-01-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Dara O'Shea",
+   "position": "Defence",
+   "dateOfBirth": "1999-03-04",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Cédric Kipré",
+   "position": "Defence",
+   "dateOfBirth": "1996-12-09",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Leif Davis",
+   "position": "Defence",
+   "dateOfBirth": "1999-12-31",
+   "nationality": "England"
+  },
+  {
+   "name": "Jacob Greaves",
+   "position": "Defence",
+   "dateOfBirth": "2000-09-12",
+   "nationality": "England"
+  },
+  {
+   "name": "Abdoul Ouattara",
+   "position": "Defence",
+   "dateOfBirth": "2005-10-22",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Jack Taylor",
+   "position": "Midfield",
+   "dateOfBirth": "1998-06-23",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Azor Matusiwa",
+   "position": "Midfield",
+   "dateOfBirth": "1998-04-28",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Exequiel Palacios",
+   "position": "Midfield",
+   "dateOfBirth": "1998-10-05",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Saša Lukić",
+   "position": "Midfield",
+   "dateOfBirth": "1996-08-13",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Florentino",
+   "position": "Midfield",
+   "dateOfBirth": "1999-08-19",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Marcelino Núñez",
+   "position": "Midfield",
+   "dateOfBirth": "2000-03-01",
+   "nationality": "Chile"
+  },
+  {
+   "name": "Anis Mehmeti",
+   "position": "Midfield",
+   "dateOfBirth": "2001-01-09",
+   "nationality": "Albania"
+  },
+  {
+   "name": "Julio Enciso",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-23",
+   "nationality": "Paraguay"
+  },
+  {
+   "name": "Jack Clarke",
+   "position": "Offence",
+   "dateOfBirth": "2000-11-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Chuba Akpom",
+   "position": "Offence",
+   "dateOfBirth": "1995-10-09",
+   "nationality": "England"
+  },
+  {
+   "name": "Daizen Maeda",
+   "position": "Offence",
+   "dateOfBirth": "1997-10-20",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Zian Flemming",
+   "position": "Offence",
+   "dateOfBirth": "1998-08-01",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jaden Philogene-Bidace",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-08",
+   "nationality": "England"
+  },
+  {
+   "name": "Emersonn",
+   "position": "Offence",
+   "dateOfBirth": "2004-07-16",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Kasey McAteer",
+   "position": "Offence",
+   "dateOfBirth": "2001-11-22",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Abdul Issahaku",
+   "position": "Offence",
+   "dateOfBirth": "2004-03-08",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Sindre Egeli",
+   "position": "Offence",
+   "dateOfBirth": "2006-06-21",
+   "nationality": "Norway"
+  }
+ ]
+}

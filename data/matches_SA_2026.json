@@ -8800,11 +8800,11 @@
   },
   "id": 558508,
   "utcDate": "2026-12-05T19:45:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T01:32:02Z",
+  "lastUpdated": "2026-12-05T20:33:15Z",
   "homeTeam": {
    "id": 113,
    "name": "SSC Napoli",
@@ -8820,11 +8820,11 @@
    "crest": "https://crests.football-data.org/5890.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "halfTime": {
     "home": null,
