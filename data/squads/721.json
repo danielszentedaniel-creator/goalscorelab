@@ -1,0 +1,203 @@
+{
+ "id": 721,
+ "name": "RB Leipzig",
+ "venue": "Red Bull Arena",
+ "founded": 2009,
+ "clubColors": "White / Red",
+ "area": "Germany",
+ "coach": "Martín Demichelis",
+ "squad": [
+  {
+   "name": "Ørjan Nyland",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-09-10",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Leopold Zingerle",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-04-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Maarten Vandevoordt",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-02-26",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Benjamin Henrichs",
+   "position": "Defence",
+   "dateOfBirth": "1997-02-23",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ridle Baku",
+   "position": "Defence",
+   "dateOfBirth": "1998-04-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lukas Klostermann",
+   "position": "Defence",
+   "dateOfBirth": "1996-06-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Willi Orban",
+   "position": "Defence",
+   "dateOfBirth": "1992-11-03",
+   "nationality": "Hungary"
+  },
+  {
+   "name": "David Raum",
+   "position": "Defence",
+   "dateOfBirth": "1998-04-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Castello Lukeba",
+   "position": "Defence",
+   "dateOfBirth": "2002-12-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Maxime Estève",
+   "position": "Defence",
+   "dateOfBirth": "2002-05-26",
+   "nationality": "France"
+  },
+  {
+   "name": "Max Finkgräfe",
+   "position": "Defence",
+   "dateOfBirth": "2004-03-27",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Abdoul Koné",
+   "position": "Defence",
+   "dateOfBirth": "2005-04-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Christoph Baumgartner",
+   "position": "Midfield",
+   "dateOfBirth": "1999-08-01",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Nicolas  Seiwald",
+   "position": "Midfield",
+   "dateOfBirth": "2001-05-04",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Rocco Reitz",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-29",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Neil El Aynaoui",
+   "position": "Midfield",
+   "dateOfBirth": "2001-07-02",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Ezechiel Banzuzi",
+   "position": "Midfield",
+   "dateOfBirth": "2005-02-16",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Arthur Vermeeren",
+   "position": "Midfield",
+   "dateOfBirth": "2005-02-07",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Brajan Gruda",
+   "position": "Midfield",
+   "dateOfBirth": "2004-05-31",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Assan Ouédraogo",
+   "position": "Midfield",
+   "dateOfBirth": "2006-05-09",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Andrija Maksimović",
+   "position": "Midfield",
+   "dateOfBirth": "2007-06-05",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Viggo Gebel",
+   "position": "Midfield",
+   "dateOfBirth": "2007-11-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Benno Kaltefleiter",
+   "position": "Midfield",
+   "dateOfBirth": "2008-02-14",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Christopher Nkunku",
+   "position": "Offence",
+   "dateOfBirth": "1997-11-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Johan Bakayoko",
+   "position": "Offence",
+   "dateOfBirth": "2003-04-20",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Antonio Nusa",
+   "position": "Offence",
+   "dateOfBirth": "2005-04-17",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Romulo Cruz",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-08",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Marc Guiu",
+   "position": "Offence",
+   "dateOfBirth": "2006-01-04",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Tidiam Gomis",
+   "position": "Offence",
+   "dateOfBirth": "2006-08-08",
+   "nationality": "France"
+  },
+  {
+   "name": "Samba Konaté",
+   "position": "Offence",
+   "dateOfBirth": "2009-02-27",
+   "nationality": "France"
+  },
+  {
+   "name": "Suleman Sani",
+   "position": "Offence",
+   "dateOfBirth": "2006-09-01",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Toni Langsteiner",
+   "position": null,
+   "dateOfBirth": "2008-08-04",
+   "nationality": "Germany"
+  }
+ ]
+}

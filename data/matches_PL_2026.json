@@ -8866,11 +8866,11 @@
   },
   "id": 560673,
   "utcDate": "2026-12-05T16:35:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T17:51:38Z",
+  "lastUpdated": "2026-12-05T18:38:35Z",
   "homeTeam": {
    "id": 66,
    "name": "Manchester United FC",
@@ -8890,7 +8890,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 3,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
     "home": 3,
@@ -8936,7 +8936,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T17:51:07Z",
+  "lastUpdated": "2026-12-05T18:39:06Z",
   "homeTeam": {
    "id": 351,
    "name": "Nottingham Forest FC",
@@ -8959,8 +8959,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -9032,7 +9032,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 23568,
+    "name": "Jarred Gillett",
+    "type": "REFEREE",
+    "nationality": "Australia"
+   }
+  ]
  },
  {
   "area": {

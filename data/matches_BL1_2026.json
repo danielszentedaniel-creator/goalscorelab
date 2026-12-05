@@ -6964,11 +6964,11 @@
   },
   "id": 565878,
   "utcDate": "2026-12-05T17:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T00:20:28Z",
+  "lastUpdated": "2026-12-05T18:25:47Z",
   "homeTeam": {
    "id": 19,
    "name": "Eintracht Frankfurt",
@@ -6984,15 +6984,15 @@
    "crest": "https://crests.football-data.org/12.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {

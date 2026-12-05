@@ -1,0 +1,155 @@
+{
+ "id": 5335,
+ "name": "Real Racing Club de Santander",
+ "venue": "Campos de Sport de El Sardinero",
+ "founded": 1913,
+ "clubColors": "White / Black / Green",
+ "area": "Spain",
+ "coach": "José Alberto López",
+ "squad": [
+  {
+   "name": "Julen Agirrezabala",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-12-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Simon Eriksson",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-04-24",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "José Manuel",
+   "position": "Defence",
+   "dateOfBirth": "1998-07-19",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aaron Martín",
+   "position": "Defence",
+   "dateOfBirth": "1997-04-22",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pablo Ramon",
+   "position": "Defence",
+   "dateOfBirth": "2001-06-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pablo García",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Álvaro Mantilla",
+   "position": "Defence",
+   "dateOfBirth": "2000-05-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jeanuel Belocian",
+   "position": "Defence",
+   "dateOfBirth": "2005-02-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Facundo González",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-06",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Pedro Felipe",
+   "position": "Defence",
+   "dateOfBirth": "2004-05-23",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Salinas",
+   "position": "Defence",
+   "dateOfBirth": "2007-04-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Canales",
+   "position": "Midfield",
+   "dateOfBirth": "1991-02-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "André Almeida",
+   "position": "Midfield",
+   "dateOfBirth": "2000-05-30",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Iván Martín",
+   "position": "Midfield",
+   "dateOfBirth": "1999-02-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Íñigo Sainz Maza",
+   "position": "Midfield",
+   "dateOfBirth": "1998-06-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Matteo Prati",
+   "position": "Midfield",
+   "dateOfBirth": "2003-12-28",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Maguette Gueye",
+   "position": "Midfield",
+   "dateOfBirth": "2002-12-30",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Andrés Martín",
+   "position": "Offence",
+   "dateOfBirth": "1999-07-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Asier Villalibre",
+   "position": "Offence",
+   "dateOfBirth": "1997-09-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Iñigo Vicente",
+   "position": "Offence",
+   "dateOfBirth": "1998-01-06",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Giorgi Guliashvili",
+   "position": "Offence",
+   "dateOfBirth": "2001-09-05",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Arana",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Yassir Zabiri",
+   "position": "Offence",
+   "dateOfBirth": "2005-02-23",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Iker Luque",
+   "position": "Offence",
+   "dateOfBirth": "2005-06-05",
+   "nationality": "Spain"
+  }
+ ]
+}

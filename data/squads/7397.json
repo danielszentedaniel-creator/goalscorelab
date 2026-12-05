@@ -1,0 +1,209 @@
+{
+ "id": 7397,
+ "name": "Como 1907",
+ "venue": "Stadio Giuseppe Sinigaglia",
+ "founded": 1907,
+ "clubColors": "Sky Blue / White",
+ "area": "Italy",
+ "coach": "Fàbregas",
+ "squad": [
+  {
+   "name": "Mauro Vigorito",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-05-22",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Jean Butez",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-06-08",
+   "nationality": "France"
+  },
+  {
+   "name": "Robert Sánchez",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-11-18",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Edoardo Goldaniga",
+   "position": "Defence",
+   "dateOfBirth": "1993-11-02",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Trevoh Chalobah",
+   "position": "Defence",
+   "dateOfBirth": "1999-07-05",
+   "nationality": "England"
+  },
+  {
+   "name": "Marc-Oliver Kempf",
+   "position": "Defence",
+   "dateOfBirth": "1995-01-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Alberto Dossena",
+   "position": "Defence",
+   "dateOfBirth": "1998-10-13",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Ivan Smolčić",
+   "position": "Defence",
+   "dateOfBirth": "2000-08-17",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Yan Couto",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-03",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Kaiki",
+   "position": "Defence",
+   "dateOfBirth": "2002-03-08",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Alex Valle",
+   "position": "Defence",
+   "dateOfBirth": "2004-04-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Willy Kambwala",
+   "position": "Defence",
+   "dateOfBirth": "2004-08-25",
+   "nationality": "DR Congo"
+  },
+  {
+   "name": "Jacobo Ramón",
+   "position": "Defence",
+   "dateOfBirth": "2005-06-06",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Luca Mazzitelli",
+   "position": "Midfield",
+   "dateOfBirth": "1995-11-15",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Luis Milla",
+   "position": "Midfield",
+   "dateOfBirth": "1994-10-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Maxence Caqueret",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Samuele Ricci",
+   "position": "Midfield",
+   "dateOfBirth": "2001-08-21",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lucas Da Cunha",
+   "position": "Midfield",
+   "dateOfBirth": "2001-06-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Martin Baturina",
+   "position": "Midfield",
+   "dateOfBirth": "2003-02-16",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Maximo Perrone",
+   "position": "Midfield",
+   "dateOfBirth": "2003-01-07",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Nico Paz",
+   "position": "Midfield",
+   "dateOfBirth": "2004-09-08",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Adrian Lahdo",
+   "position": "Midfield",
+   "dateOfBirth": "2007-12-26",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Mattia Liberali",
+   "position": "Midfield",
+   "dateOfBirth": "2007-04-06",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Moise Kean",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-28",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Anastasios Douvikas",
+   "position": "Offence",
+   "dateOfBirth": "1999-08-02",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Suliman Mustapha",
+   "position": "Offence",
+   "dateOfBirth": "2001-05-24",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Jayden Addai",
+   "position": "Offence",
+   "dateOfBirth": "2005-08-26",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Assane Diao",
+   "position": "Offence",
+   "dateOfBirth": "2005-09-07",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Jesús Rodríguez",
+   "position": "Offence",
+   "dateOfBirth": "2005-11-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Cristian Mazzara",
+   "position": null,
+   "dateOfBirth": "2007-01-19",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Kevin Fustini",
+   "position": null,
+   "dateOfBirth": "2009-07-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Federico Grilli",
+   "position": null,
+   "dateOfBirth": "2007-04-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lorenzo Ginelli",
+   "position": null,
+   "dateOfBirth": "2009-07-24",
+   "nationality": "Italy"
+  }
+ ]
+}

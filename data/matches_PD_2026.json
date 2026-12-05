@@ -9411,7 +9411,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T17:52:11Z",
+  "lastUpdated": "2026-12-05T18:39:06Z",
   "homeTeam": {
    "id": 94,
    "name": "Villarreal CF",
@@ -9434,8 +9434,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -9507,7 +9507,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 207080,
+    "name": "José Sánchez Martínez",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {

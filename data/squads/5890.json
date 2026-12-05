@@ -1,0 +1,215 @@
+{
+ "id": 5890,
+ "name": "US Lecce",
+ "venue": "Stadio Comunale Via Del Mare",
+ "founded": 1908,
+ "clubColors": "Yellow / Red / Navy Blue",
+ "area": "Italy",
+ "coach": "Eusebio Di Francesco",
+ "squad": [
+  {
+   "name": "Marco Bleve",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-10-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Wladimiro Falcone",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-04-12",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Alexandru Borbei",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-06-27",
+   "nationality": "Romania"
+  },
+  {
+   "name": "Plamen Penev",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2008-04-22",
+   "nationality": "Bulgaria"
+  },
+  {
+   "name": "Antonino Gallo",
+   "position": "Defence",
+   "dateOfBirth": "2000-01-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Gaby Jean",
+   "position": "Defence",
+   "dateOfBirth": "2000-02-19",
+   "nationality": "France"
+  },
+  {
+   "name": "Corrie Ndaba",
+   "position": "Defence",
+   "dateOfBirth": "1999-12-25",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Jamil Siebert",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Danilo Veiga",
+   "position": "Defence",
+   "dateOfBirth": "2002-09-25",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Ali Dembele",
+   "position": "Defence",
+   "dateOfBirth": "2004-01-05",
+   "nationality": "France"
+  },
+  {
+   "name": "Sebastian Esposito",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-21",
+   "nationality": "Australia"
+  },
+  {
+   "name": "Kialonda Gaspar",
+   "position": "Defence",
+   "dateOfBirth": "1997-09-27",
+   "nationality": "Angola"
+  },
+  {
+   "name": "Tiago Gabriel",
+   "position": "Defence",
+   "dateOfBirth": "2004-12-26",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Elijah Scott",
+   "position": "Defence",
+   "dateOfBirth": "2006-02-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Vernon Addo",
+   "position": "Defence",
+   "dateOfBirth": "2005-05-24",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Marlon Ubani",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-26",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lassana Coulibaly",
+   "position": "Midfield",
+   "dateOfBirth": "1996-04-10",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Youssef Maleh",
+   "position": "Midfield",
+   "dateOfBirth": "1998-08-22",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Ivan Ilić",
+   "position": "Midfield",
+   "dateOfBirth": "2001-03-17",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Omri Gandelman",
+   "position": "Midfield",
+   "dateOfBirth": "2000-05-16",
+   "nationality": "Israel"
+  },
+  {
+   "name": "Mohamed Kaba",
+   "position": "Midfield",
+   "dateOfBirth": "2001-10-27",
+   "nationality": "France"
+  },
+  {
+   "name": "Sadik Fofana",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-16",
+   "nationality": "Togo"
+  },
+  {
+   "name": "Oumar Ngom",
+   "position": "Midfield",
+   "dateOfBirth": "2004-03-09",
+   "nationality": "Mauritania"
+  },
+  {
+   "name": "Medon Berisha",
+   "position": "Midfield",
+   "dateOfBirth": "2003-10-21",
+   "nationality": "Albania"
+  },
+  {
+   "name": "Olaf Gorter",
+   "position": "Midfield",
+   "dateOfBirth": "2005-01-31",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Niko Kovač",
+   "position": "Midfield",
+   "dateOfBirth": "2005-04-08",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Willem Geubbels",
+   "position": "Offence",
+   "dateOfBirth": "2001-08-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Santiago Pierotti",
+   "position": "Offence",
+   "dateOfBirth": "2001-04-03",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Nikola Štulić",
+   "position": "Offence",
+   "dateOfBirth": "2001-09-08",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Joel Monteiro",
+   "position": "Offence",
+   "dateOfBirth": "1999-08-05",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Konan N'Dri",
+   "position": "Offence",
+   "dateOfBirth": "2000-10-27",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Miloš Jović",
+   "position": "Offence",
+   "dateOfBirth": "2006-05-22",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Hjalte Laerke",
+   "position": "Offence",
+   "dateOfBirth": "2007-04-23",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Paco Esteban",
+   "position": "Offence",
+   "dateOfBirth": "2006-05-02",
+   "nationality": "Spain"
+  }
+ ]
+}
