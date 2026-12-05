@@ -1,0 +1,161 @@
+{
+ "id": 67,
+ "name": "Newcastle United FC",
+ "venue": "St. James' Park",
+ "founded": 1881,
+ "clubColors": "Black / White",
+ "area": "England",
+ "coach": "Matthias Jaissle",
+ "squad": [
+  {
+   "name": "Nick Pope",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-04-19",
+   "nationality": "England"
+  },
+  {
+   "name": "Mark Gillespie",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-03-27",
+   "nationality": "England"
+  },
+  {
+   "name": "Lukáš Horníček",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-07-13",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Ewen Jaouen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2005-12-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Fabian Schär",
+   "position": "Defence",
+   "dateOfBirth": "1991-12-20",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Dan Burn",
+   "position": "Defence",
+   "dateOfBirth": "1992-05-09",
+   "nationality": "England"
+  },
+  {
+   "name": "Sven Botman",
+   "position": "Defence",
+   "dateOfBirth": "2000-01-12",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Amar Dedić",
+   "position": "Defence",
+   "dateOfBirth": "2002-08-18",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Malick Thiaw",
+   "position": "Defence",
+   "dateOfBirth": "2001-08-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Valentino Livramento",
+   "position": "Defence",
+   "dateOfBirth": "2002-11-12",
+   "nationality": "England"
+  },
+  {
+   "name": "Lewis Hall",
+   "position": "Defence",
+   "dateOfBirth": "2004-09-08",
+   "nationality": "England"
+  },
+  {
+   "name": "Joe Willock",
+   "position": "Midfield",
+   "dateOfBirth": "1999-08-20",
+   "nationality": "England"
+  },
+  {
+   "name": "Joelinton",
+   "position": "Midfield",
+   "dateOfBirth": "1996-08-14",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Jacob Ramsey",
+   "position": "Midfield",
+   "dateOfBirth": "2001-05-28",
+   "nationality": "England"
+  },
+  {
+   "name": "Nico Gonzalez",
+   "position": "Midfield",
+   "dateOfBirth": "2002-01-03",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Lewis Miley",
+   "position": "Midfield",
+   "dateOfBirth": "2006-05-01",
+   "nationality": "England"
+  },
+  {
+   "name": "Sean Steur",
+   "position": "Midfield",
+   "dateOfBirth": "2008-01-11",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Aladji Bamba",
+   "position": "Midfield",
+   "dateOfBirth": "2006-07-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Yoane Wissa",
+   "position": "Offence",
+   "dateOfBirth": "1996-09-03",
+   "nationality": "Congo DR"
+  },
+  {
+   "name": "Jacob Murphy",
+   "position": "Offence",
+   "dateOfBirth": "1995-02-24",
+   "nationality": "England"
+  },
+  {
+   "name": "Harvey Barnes",
+   "position": "Offence",
+   "dateOfBirth": "1997-12-09",
+   "nationality": "England"
+  },
+  {
+   "name": "Anthony Elanga",
+   "position": "Offence",
+   "dateOfBirth": "2002-04-27",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "William Osula",
+   "position": "Offence",
+   "dateOfBirth": "2003-08-04",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Matias Fernandez-Pardo",
+   "position": "Offence",
+   "dateOfBirth": "2005-02-03",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Bazoumana Touré",
+   "position": "Offence",
+   "dateOfBirth": "2006-03-02",
+   "nationality": "Ivory Coast"
+  }
+ ]
+}

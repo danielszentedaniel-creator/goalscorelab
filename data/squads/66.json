@@ -1,0 +1,191 @@
+{
+ "id": 66,
+ "name": "Manchester United FC",
+ "venue": "Old Trafford",
+ "founded": 1878,
+ "clubColors": "Red / White",
+ "area": "England",
+ "coach": "Michael Carrick",
+ "squad": [
+  {
+   "name": "Karl Darlow",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-10-08",
+   "nationality": "Wales"
+  },
+  {
+   "name": "Tom Heaton",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1986-04-15",
+   "nationality": "England"
+  },
+  {
+   "name": "Senne Lammens",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-07-07",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Dermot Mee",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-11-20",
+   "nationality": "Northern Ireland"
+  },
+  {
+   "name": "Harry Maguire",
+   "position": "Defence",
+   "dateOfBirth": "1993-03-05",
+   "nationality": "England"
+  },
+  {
+   "name": "Matthijs de Ligt",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-12",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Noussair Mazraoui",
+   "position": "Defence",
+   "dateOfBirth": "1997-11-14",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Luke Shaw",
+   "position": "Defence",
+   "dateOfBirth": "1995-07-12",
+   "nationality": "England"
+  },
+  {
+   "name": "Diogo Dalot",
+   "position": "Defence",
+   "dateOfBirth": "1999-03-18",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Lisandro Martínez",
+   "position": "Defence",
+   "dateOfBirth": "1998-01-18",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Leny Yoro",
+   "position": "Defence",
+   "dateOfBirth": "2005-11-13",
+   "nationality": "France"
+  },
+  {
+   "name": "Harry Amass",
+   "position": "Defence",
+   "dateOfBirth": "2007-03-16",
+   "nationality": "England"
+  },
+  {
+   "name": "Ayden Heaven",
+   "position": "Defence",
+   "dateOfBirth": "2006-09-22",
+   "nationality": "England"
+  },
+  {
+   "name": "Bruno Fernandes",
+   "position": "Midfield",
+   "dateOfBirth": "1994-09-08",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Youri Tielemans",
+   "position": "Midfield",
+   "dateOfBirth": "1997-05-07",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Mason Mount",
+   "position": "Midfield",
+   "dateOfBirth": "1999-01-10",
+   "nationality": "England"
+  },
+  {
+   "name": "Manuel Ugarte",
+   "position": "Midfield",
+   "dateOfBirth": "2001-04-11",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Andrey Santos",
+   "position": "Midfield",
+   "dateOfBirth": "2004-05-03",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Carlos Baleba",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-03",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Kobbie Mainoo",
+   "position": "Midfield",
+   "dateOfBirth": "2005-04-19",
+   "nationality": "England"
+  },
+  {
+   "name": "Tyler Fletcher",
+   "position": "Midfield",
+   "dateOfBirth": "2007-03-19",
+   "nationality": "England"
+  },
+  {
+   "name": "Marcus Rashford",
+   "position": "Offence",
+   "dateOfBirth": "1997-10-31",
+   "nationality": "England"
+  },
+  {
+   "name": "Bryan Mbeumo",
+   "position": "Offence",
+   "dateOfBirth": "1999-08-07",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Matheus Cunha",
+   "position": "Offence",
+   "dateOfBirth": "1999-05-27",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Joshua Zirkzee",
+   "position": "Offence",
+   "dateOfBirth": "2001-05-22",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Benjamin Šeško",
+   "position": "Offence",
+   "dateOfBirth": "2003-05-31",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Amad Diallo",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-11",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Patrick Dorgu",
+   "position": "Offence",
+   "dateOfBirth": "2004-10-26",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Shea Lacey",
+   "position": "Offence",
+   "dateOfBirth": "2007-04-14",
+   "nationality": "England"
+  },
+  {
+   "name": "Daniel Armer",
+   "position": null,
+   "dateOfBirth": "2007-10-22",
+   "nationality": "England"
+  }
+ ]
+}

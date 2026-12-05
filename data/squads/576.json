@@ -1,0 +1,191 @@
+{
+ "id": 576,
+ "name": "RC Strasbourg Alsace",
+ "venue": "Stade de la Meinau",
+ "founded": 1906,
+ "clubColors": "Blue / White",
+ "area": "France",
+ "coach": "Hugo Oliveira",
+ "squad": [
+  {
+   "name": "Filip Jörgensen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-04-16",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Miłosz Piekutowski",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-05-08",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Ismaël Doukouré",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-24",
+   "nationality": "France"
+  },
+  {
+   "name": "Andrew Omobamidele",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-23",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Abakar Sylla",
+   "position": "Defence",
+   "dateOfBirth": "2002-12-25",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Mateo Del Blanco",
+   "position": "Defence",
+   "dateOfBirth": "2003-10-31",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Lucas Høgsberg",
+   "position": "Defence",
+   "dateOfBirth": "2006-06-23",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Jeyland Mitchell",
+   "position": "Defence",
+   "dateOfBirth": "2004-09-29",
+   "nationality": "Costa Rica"
+  },
+  {
+   "name": "Karim Coulibaly",
+   "position": "Defence",
+   "dateOfBirth": "2007-05-23",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Genesis Antwi",
+   "position": "Defence",
+   "dateOfBirth": "2007-05-11",
+   "nationality": "England"
+  },
+  {
+   "name": "Gio Reyna",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-13",
+   "nationality": "USA"
+  },
+  {
+   "name": "Dario Essugo",
+   "position": "Midfield",
+   "dateOfBirth": "2005-03-14",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Pape Diop",
+   "position": "Midfield",
+   "dateOfBirth": "2003-09-04",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Maximillian Oyedele",
+   "position": "Midfield",
+   "dateOfBirth": "2004-11-07",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Samir El Mourabet",
+   "position": "Midfield",
+   "dateOfBirth": "2005-10-06",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Benjamin Brantlind",
+   "position": "Midfield",
+   "dateOfBirth": "2008-08-15",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Omari Kellyman",
+   "position": "Midfield",
+   "dateOfBirth": "2005-09-15",
+   "nationality": "England"
+  },
+  {
+   "name": "Diogo Lobão",
+   "position": "Midfield",
+   "dateOfBirth": "2006-01-20",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Sebastian Nanasi",
+   "position": "Offence",
+   "dateOfBirth": "2002-05-16",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Sekou Mara",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Deivid Washington",
+   "position": "Offence",
+   "dateOfBirth": "2005-06-05",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Joaquín Panichelli",
+   "position": "Offence",
+   "dateOfBirth": "2002-10-07",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Martial Godo",
+   "position": "Offence",
+   "dateOfBirth": "2003-03-14",
+   "nationality": "England"
+  },
+  {
+   "name": "Conrad Harder",
+   "position": "Offence",
+   "dateOfBirth": "2005-04-07",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Samuel Amo-Ameyaw",
+   "position": "Offence",
+   "dateOfBirth": "2006-07-18",
+   "nationality": "England"
+  },
+  {
+   "name": "Fabio Baldé",
+   "position": "Offence",
+   "dateOfBirth": "2005-07-20",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Oso",
+   "position": "Offence",
+   "dateOfBirth": "2003-07-09",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Gessime Yassine",
+   "position": "Offence",
+   "dateOfBirth": "2005-11-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Yaya Diemé",
+   "position": "Offence",
+   "dateOfBirth": "2007-10-16",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Jacobo Ortega",
+   "position": "Offence",
+   "dateOfBirth": "2006-05-29",
+   "nationality": "Spain"
+  }
+ ]
+}

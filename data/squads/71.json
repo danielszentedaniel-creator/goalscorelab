@@ -1,0 +1,185 @@
+{
+ "id": 71,
+ "name": "Sunderland AFC",
+ "venue": "Stadium of Light",
+ "founded": 1879,
+ "clubColors": "Red / White",
+ "area": "England",
+ "coach": "Regis Le Bris",
+ "squad": [
+  {
+   "name": "Simon Moore",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-05-19",
+   "nationality": "England"
+  },
+  {
+   "name": "Robin Roefs",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-01-17",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Melker Ellborg",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-05-22",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Thomas Meunier",
+   "position": "Defence",
+   "dateOfBirth": "1991-09-12",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Luke O'Nien",
+   "position": "Defence",
+   "dateOfBirth": "1994-11-21",
+   "nationality": "England"
+  },
+  {
+   "name": "Kevin Danso",
+   "position": "Defence",
+   "dateOfBirth": "1998-09-19",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Nordi Mukiele",
+   "position": "Defence",
+   "dateOfBirth": "1997-11-01",
+   "nationality": "France"
+  },
+  {
+   "name": "Reinildo",
+   "position": "Defence",
+   "dateOfBirth": "1994-01-21",
+   "nationality": "Mozambique"
+  },
+  {
+   "name": "Omar Alderete",
+   "position": "Defence",
+   "dateOfBirth": "1996-12-26",
+   "nationality": "Paraguay"
+  },
+  {
+   "name": "Trai Hume",
+   "position": "Defence",
+   "dateOfBirth": "2002-03-18",
+   "nationality": "Northern Ireland"
+  },
+  {
+   "name": "Daniel Ballard",
+   "position": "Defence",
+   "dateOfBirth": "1999-09-22",
+   "nationality": "Northern Ireland"
+  },
+  {
+   "name": "Aji Alese",
+   "position": "Defence",
+   "dateOfBirth": "2001-01-17",
+   "nationality": "England"
+  },
+  {
+   "name": "Dayann Methalie",
+   "position": "Defence",
+   "dateOfBirth": "2006-02-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Granit Xhaka",
+   "position": "Midfield",
+   "dateOfBirth": "1992-09-27",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Alan Browne",
+   "position": "Midfield",
+   "dateOfBirth": "1995-04-15",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Enzo Le Fée",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Habib Diarra",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-03",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Noah Sadiki",
+   "position": "Midfield",
+   "dateOfBirth": "2004-12-17",
+   "nationality": "Congo DR"
+  },
+  {
+   "name": "Chris Rigg",
+   "position": "Midfield",
+   "dateOfBirth": "2007-06-18",
+   "nationality": "England"
+  },
+  {
+   "name": "Jules Ahoka",
+   "position": "Midfield",
+   "dateOfBirth": "2005-12-17",
+   "nationality": "DR Congo"
+  },
+  {
+   "name": "Wilson Isidor",
+   "position": "Offence",
+   "dateOfBirth": "2000-08-27",
+   "nationality": "Haiti"
+  },
+  {
+   "name": "Brian Brobbey",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-01",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Abdoullah Ba",
+   "position": "Offence",
+   "dateOfBirth": "2003-07-31",
+   "nationality": "France"
+  },
+  {
+   "name": "Romaine Mundle",
+   "position": "Offence",
+   "dateOfBirth": "2003-04-24",
+   "nationality": "England"
+  },
+  {
+   "name": "Malick Fofana",
+   "position": "Offence",
+   "dateOfBirth": "2005-03-31",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Nilson Angulo",
+   "position": "Offence",
+   "dateOfBirth": "2003-06-19",
+   "nationality": "Ecuador"
+  },
+  {
+   "name": "Chemsdine Talbi",
+   "position": "Offence",
+   "dateOfBirth": "2005-05-09",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Jocelin Bi",
+   "position": "Offence",
+   "dateOfBirth": "2005-02-09",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Joe Cowan",
+   "position": null,
+   "dateOfBirth": "2008-09-12",
+   "nationality": "England"
+  }
+ ]
+}
