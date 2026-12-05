@@ -1,0 +1,188 @@
+[
+ {
+  "type": "TOTAL",
+  "group": null,
+  "table": [
+   {
+    "position": 1,
+    "team": {
+     "id": 1002036376,
+     "name": "Debreceni VSC",
+     "shortName": "Debreceni VSC"
+    },
+    "playedGames": 16,
+    "won": 8,
+    "draw": 5,
+    "lost": 3,
+    "goalsFor": 34,
+    "goalsAgainst": 22,
+    "points": 29
+   },
+   {
+    "position": 2,
+    "team": {
+     "id": 1000554785,
+     "name": "Ferencvárosi TC",
+     "shortName": "Ferencvárosi TC"
+    },
+    "playedGames": 15,
+    "won": 8,
+    "draw": 5,
+    "lost": 2,
+    "goalsFor": 25,
+    "goalsAgainst": 13,
+    "points": 29
+   },
+   {
+    "position": 3,
+    "team": {
+     "id": 1002044886,
+     "name": "Gyori ETO FC",
+     "shortName": "Gyori ETO FC"
+    },
+    "playedGames": 15,
+    "won": 7,
+    "draw": 6,
+    "lost": 2,
+    "goalsFor": 27,
+    "goalsAgainst": 18,
+    "points": 27
+   },
+   {
+    "position": 4,
+    "team": {
+     "id": 1001919789,
+     "name": "Ujpest",
+     "shortName": "Ujpest"
+    },
+    "playedGames": 16,
+    "won": 7,
+    "draw": 4,
+    "lost": 5,
+    "goalsFor": 26,
+    "goalsAgainst": 23,
+    "points": 25
+   },
+   {
+    "position": 5,
+    "team": {
+     "id": 1002035525,
+     "name": "Puskás Akadémia",
+     "shortName": "Puskás Akadémia"
+    },
+    "playedGames": 15,
+    "won": 8,
+    "draw": 1,
+    "lost": 6,
+    "goalsFor": 22,
+    "goalsAgainst": 20,
+    "points": 25
+   },
+   {
+    "position": 6,
+    "team": {
+     "id": 1002034674,
+     "name": "Paks",
+     "shortName": "Paks"
+    },
+    "playedGames": 16,
+    "won": 6,
+    "draw": 3,
+    "lost": 7,
+    "goalsFor": 29,
+    "goalsAgainst": 29,
+    "points": 21
+   },
+   {
+    "position": 7,
+    "team": {
+     "id": 1000575209,
+     "name": "Vasas SC",
+     "shortName": "Vasas SC"
+    },
+    "playedGames": 15,
+    "won": 5,
+    "draw": 5,
+    "lost": 5,
+    "goalsFor": 22,
+    "goalsAgainst": 20,
+    "points": 20
+   },
+   {
+    "position": 8,
+    "team": {
+     "id": 1000490960,
+     "name": "Budapest Honved",
+     "shortName": "Budapest Honved"
+    },
+    "playedGames": 15,
+    "won": 4,
+    "draw": 5,
+    "lost": 6,
+    "goalsFor": 19,
+    "goalsAgainst": 23,
+    "points": 17
+   },
+   {
+    "position": 9,
+    "team": {
+     "id": 1002038078,
+     "name": "Kisvárda",
+     "shortName": "Kisvárda"
+    },
+    "playedGames": 16,
+    "won": 3,
+    "draw": 7,
+    "lost": 6,
+    "goalsFor": 15,
+    "goalsAgainst": 19,
+    "points": 16
+   },
+   {
+    "position": 10,
+    "team": {
+     "id": 1002039780,
+     "name": "MTK Budapest",
+     "shortName": "MTK Budapest"
+    },
+    "playedGames": 16,
+    "won": 4,
+    "draw": 4,
+    "lost": 8,
+    "goalsFor": 22,
+    "goalsAgainst": 35,
+    "points": 16
+   },
+   {
+    "position": 11,
+    "team": {
+     "id": 1002045737,
+     "name": "Nyíregyháza",
+     "shortName": "Nyíregyháza"
+    },
+    "playedGames": 16,
+    "won": 4,
+    "draw": 3,
+    "lost": 9,
+    "goalsFor": 22,
+    "goalsAgainst": 33,
+    "points": 15
+   },
+   {
+    "position": 12,
+    "team": {
+     "id": 1002055098,
+     "name": "Zalaegerszegi TE",
+     "shortName": "Zalaegerszegi TE"
+    },
+    "playedGames": 15,
+    "won": 4,
+    "draw": 2,
+    "lost": 9,
+    "goalsFor": 17,
+    "goalsAgainst": 25,
+    "points": 14
+   }
+  ]
+ }
+]

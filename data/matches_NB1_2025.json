@@ -1,0 +1,5150 @@
+[
+ {
+  "id": 2174694803,
+  "utcDate": "2026-05-16T15:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 33,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174693952,
+  "utcDate": "2026-05-16T15:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 33,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174693101,
+  "utcDate": "2026-05-16T15:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 33,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174692250,
+  "utcDate": "2026-05-16T15:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 33,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174696505,
+  "utcDate": "2026-05-15T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 33,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174695654,
+  "utcDate": "2026-05-15T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 33,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174690548,
+  "utcDate": "2026-05-03T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 32,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 5
+   }
+  }
+ },
+ {
+  "id": 2174689697,
+  "utcDate": "2026-05-03T11:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 32,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 5,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174687144,
+  "utcDate": "2026-05-02T17:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 32,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 4,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174687995,
+  "utcDate": "2026-05-02T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 32,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174688846,
+  "utcDate": "2026-05-02T11:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 32,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174691399,
+  "utcDate": "2026-05-01T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 32,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174682038,
+  "utcDate": "2026-04-26T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 31,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174682889,
+  "utcDate": "2026-04-26T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 31,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174685442,
+  "utcDate": "2026-04-25T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 31,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174686293,
+  "utcDate": "2026-04-25T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 31,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174684591,
+  "utcDate": "2026-04-25T12:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 31,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174683740,
+  "utcDate": "2026-04-24T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 31,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174677783,
+  "utcDate": "2026-04-19T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 30,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174679485,
+  "utcDate": "2026-04-19T12:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 30,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174676932,
+  "utcDate": "2026-04-18T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 30,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 5
+   }
+  }
+ },
+ {
+  "id": 2174678634,
+  "utcDate": "2026-04-18T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 30,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174681187,
+  "utcDate": "2026-04-18T12:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 30,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 4,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174680336,
+  "utcDate": "2026-04-17T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 30,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 7,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174658210,
+  "utcDate": "2026-04-14T16:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 26,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174673528,
+  "utcDate": "2026-04-13T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174675230,
+  "utcDate": "2026-04-11T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174674379,
+  "utcDate": "2026-04-11T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174672677,
+  "utcDate": "2026-04-11T13:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174671826,
+  "utcDate": "2026-04-10T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174676081,
+  "utcDate": "2026-04-10T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 4
+   }
+  }
+ },
+ {
+  "id": 2174668422,
+  "utcDate": "2026-04-05T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 28,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174666720,
+  "utcDate": "2026-04-05T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 28,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174667571,
+  "utcDate": "2026-04-05T12:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 28,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174670124,
+  "utcDate": "2026-04-04T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 28,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174669273,
+  "utcDate": "2026-04-04T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 28,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 5,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174670975,
+  "utcDate": "2026-04-04T12:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 28,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174662465,
+  "utcDate": "2026-03-22T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 27,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174661614,
+  "utcDate": "2026-03-22T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 27,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174665018,
+  "utcDate": "2026-03-22T13:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 27,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174665869,
+  "utcDate": "2026-03-21T15:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 27,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174664167,
+  "utcDate": "2026-03-21T13:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 27,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174663316,
+  "utcDate": "2026-03-20T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 27,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174656508,
+  "utcDate": "2026-03-14T18:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 26,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174659912,
+  "utcDate": "2026-03-14T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 26,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174660763,
+  "utcDate": "2026-03-14T13:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 26,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174659061,
+  "utcDate": "2026-03-13T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 26,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174657359,
+  "utcDate": "2026-03-13T16:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 26,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 4
+   }
+  }
+ },
+ {
+  "id": 2174653955,
+  "utcDate": "2026-03-08T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 25,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174651402,
+  "utcDate": "2026-03-08T16:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 25,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174653104,
+  "utcDate": "2026-03-08T12:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 25,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174654806,
+  "utcDate": "2026-03-07T18:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 25,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174655657,
+  "utcDate": "2026-03-07T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 25,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174652253,
+  "utcDate": "2026-03-06T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 25,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174647998,
+  "utcDate": "2026-03-01T17:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 24,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174650551,
+  "utcDate": "2026-03-01T15:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 24,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174648849,
+  "utcDate": "2026-02-28T18:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 24,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174647147,
+  "utcDate": "2026-02-28T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 24,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174649700,
+  "utcDate": "2026-02-28T13:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 24,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174646296,
+  "utcDate": "2026-02-27T19:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 24,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174642041,
+  "utcDate": "2026-02-23T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 23,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174643743,
+  "utcDate": "2026-02-22T16:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 23,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 4
+   }
+  }
+ },
+ {
+  "id": 2174645445,
+  "utcDate": "2026-02-22T13:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 23,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174644594,
+  "utcDate": "2026-02-21T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 23,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174641190,
+  "utcDate": "2026-02-21T15:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 23,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174642892,
+  "utcDate": "2026-02-21T13:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 23,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174636084,
+  "utcDate": "2026-02-15T16:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 22,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174636935,
+  "utcDate": "2026-02-15T14:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 22,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 4
+   }
+  }
+ },
+ {
+  "id": 2174638637,
+  "utcDate": "2026-02-14T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 22,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174640339,
+  "utcDate": "2026-02-14T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 22,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174637786,
+  "utcDate": "2026-02-14T13:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 22,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174639488,
+  "utcDate": "2026-02-13T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 22,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174634382,
+  "utcDate": "2026-02-08T16:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 21,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 4,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174635233,
+  "utcDate": "2026-02-08T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 21,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174632680,
+  "utcDate": "2026-02-07T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 21,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174630978,
+  "utcDate": "2026-02-07T13:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 21,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174631829,
+  "utcDate": "2026-02-07T11:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 21,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174633531,
+  "utcDate": "2026-02-06T16:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 21,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174630127,
+  "utcDate": "2026-02-01T18:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 20,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174628425,
+  "utcDate": "2026-02-01T14:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 20,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174625872,
+  "utcDate": "2026-02-01T11:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 20,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174629276,
+  "utcDate": "2026-01-31T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 20,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174626723,
+  "utcDate": "2026-01-31T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 20,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174627574,
+  "utcDate": "2026-01-31T12:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 20,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174621617,
+  "utcDate": "2026-01-25T17:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 19,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174622468,
+  "utcDate": "2026-01-25T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 19,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174620766,
+  "utcDate": "2026-01-25T12:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 19,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174625021,
+  "utcDate": "2026-01-24T18:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 19,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174623319,
+  "utcDate": "2026-01-24T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 19,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174624170,
+  "utcDate": "2026-01-24T11:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 19,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174615660,
+  "utcDate": "2025-12-21T16:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 18,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174619064,
+  "utcDate": "2025-12-21T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 18,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174617362,
+  "utcDate": "2025-12-20T17:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 18,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174618213,
+  "utcDate": "2025-12-20T14:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 18,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174619915,
+  "utcDate": "2025-12-20T12:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 18,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174616511,
+  "utcDate": "2025-12-19T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 18,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174612256,
+  "utcDate": "2025-12-14T17:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 17,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174610554,
+  "utcDate": "2025-12-14T13:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 17,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174611405,
+  "utcDate": "2025-12-14T11:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 17,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174613107,
+  "utcDate": "2025-12-13T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 17,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 4
+   }
+  }
+ },
+ {
+  "id": 2174614809,
+  "utcDate": "2025-12-13T15:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 17,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174613958,
+  "utcDate": "2025-12-13T13:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 17,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174609703,
+  "utcDate": "2025-12-07T18:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 16,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174607150,
+  "utcDate": "2025-12-07T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 16,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174608001,
+  "utcDate": "2025-12-07T12:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 16,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174608852,
+  "utcDate": "2025-12-06T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 16,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174605448,
+  "utcDate": "2025-12-06T13:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 16,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174606299,
+  "utcDate": "2025-12-06T11:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 16,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174550133,
+  "utcDate": "2025-12-04T17:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 5,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174549282,
+  "utcDate": "2025-12-03T17:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 5,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174603746,
+  "utcDate": "2025-11-30T18:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 15,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174601193,
+  "utcDate": "2025-11-30T12:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 15,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174602044,
+  "utcDate": "2025-11-29T15:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 15,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174600342,
+  "utcDate": "2025-11-29T13:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 15,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174604597,
+  "utcDate": "2025-11-29T11:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 15,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174602895,
+  "utcDate": "2025-11-28T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 15,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174596087,
+  "utcDate": "2025-11-23T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 14,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 4,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174598640,
+  "utcDate": "2025-11-23T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 14,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174596938,
+  "utcDate": "2025-11-22T18:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 14,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174595236,
+  "utcDate": "2025-11-22T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 14,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174599491,
+  "utcDate": "2025-11-22T13:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 14,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174597789,
+  "utcDate": "2025-11-21T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 14,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174591832,
+  "utcDate": "2025-11-09T16:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 13,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174590130,
+  "utcDate": "2025-11-09T14:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 13,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174590981,
+  "utcDate": "2025-11-09T11:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 13,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174592683,
+  "utcDate": "2025-11-08T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 13,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 5,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174594385,
+  "utcDate": "2025-11-08T13:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 13,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174593534,
+  "utcDate": "2025-11-08T11:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 13,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174585024,
+  "utcDate": "2025-11-02T17:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 12,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174585875,
+  "utcDate": "2025-11-02T14:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 12,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174586726,
+  "utcDate": "2025-11-01T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 12,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 4,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174587577,
+  "utcDate": "2025-11-01T14:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 12,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2204399809,
+  "utcDate": "2025-11-01T12:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 12,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174588428,
+  "utcDate": "2025-10-31T19:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 12,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174581620,
+  "utcDate": "2025-10-26T16:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 11,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174579918,
+  "utcDate": "2025-10-26T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 11,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 5,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174582471,
+  "utcDate": "2025-10-26T11:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 11,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174583322,
+  "utcDate": "2025-10-25T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 11,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174580769,
+  "utcDate": "2025-10-25T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 11,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174584173,
+  "utcDate": "2025-10-25T12:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 11,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174578216,
+  "utcDate": "2025-10-19T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 10,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174579067,
+  "utcDate": "2025-10-19T13:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 10,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174575663,
+  "utcDate": "2025-10-19T11:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 10,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174574812,
+  "utcDate": "2025-10-18T18:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 10,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174577365,
+  "utcDate": "2025-10-18T14:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 10,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174576514,
+  "utcDate": "2025-10-18T12:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 10,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 5,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174572259,
+  "utcDate": "2025-10-05T17:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 9,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174570557,
+  "utcDate": "2025-10-05T14:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 9,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174569706,
+  "utcDate": "2025-10-04T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 9,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174573961,
+  "utcDate": "2025-10-04T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 9,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174573110,
+  "utcDate": "2025-10-04T12:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 9,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174571408,
+  "utcDate": "2025-10-03T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 9,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174565451,
+  "utcDate": "2025-09-28T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 8,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174566302,
+  "utcDate": "2025-09-28T12:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 8,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 4,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174567153,
+  "utcDate": "2025-09-27T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 8,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174564600,
+  "utcDate": "2025-09-27T15:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 8,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174568855,
+  "utcDate": "2025-09-27T13:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 8,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 5,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174568004,
+  "utcDate": "2025-09-26T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 8,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174562047,
+  "utcDate": "2025-09-21T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 7,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174561196,
+  "utcDate": "2025-09-21T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 7,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174563749,
+  "utcDate": "2025-09-20T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 7,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174560345,
+  "utcDate": "2025-09-20T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 7,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174562898,
+  "utcDate": "2025-09-20T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 7,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174559494,
+  "utcDate": "2025-09-19T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 7,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174554388,
+  "utcDate": "2025-08-31T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 6,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174556090,
+  "utcDate": "2025-08-31T15:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 6,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174557792,
+  "utcDate": "2025-08-30T17:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 6,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174555239,
+  "utcDate": "2025-08-30T15:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 6,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174558643,
+  "utcDate": "2025-08-30T12:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 6,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174556941,
+  "utcDate": "2025-08-29T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 6,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174550984,
+  "utcDate": "2025-08-24T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 5,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174551835,
+  "utcDate": "2025-08-23T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 5,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 4
+   }
+  }
+ },
+ {
+  "id": 2174553537,
+  "utcDate": "2025-08-23T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 5,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 4
+   }
+  }
+ },
+ {
+  "id": 2174552686,
+  "utcDate": "2025-08-22T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 5,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174547580,
+  "utcDate": "2025-08-17T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 4,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174546729,
+  "utcDate": "2025-08-17T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 4,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 7
+   }
+  }
+ },
+ {
+  "id": 2174544176,
+  "utcDate": "2025-08-17T13:30:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 4,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174545878,
+  "utcDate": "2025-08-16T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 4,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174545027,
+  "utcDate": "2025-08-16T16:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 4,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174548431,
+  "utcDate": "2025-08-15T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 4,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174542474,
+  "utcDate": "2025-08-10T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 3,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174543325,
+  "utcDate": "2025-08-10T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 3,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174539921,
+  "utcDate": "2025-08-10T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 3,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174541623,
+  "utcDate": "2025-08-09T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 3,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 4
+   }
+  }
+ },
+ {
+  "id": 2174540772,
+  "utcDate": "2025-08-09T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 3,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 5,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174539070,
+  "utcDate": "2025-08-08T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 3,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174536517,
+  "utcDate": "2025-08-03T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 2,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174538219,
+  "utcDate": "2025-08-03T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 2,
+  "homeTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174537368,
+  "utcDate": "2025-08-03T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 2,
+  "homeTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 5
+   }
+  }
+ },
+ {
+  "id": 2174535666,
+  "utcDate": "2025-08-02T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 2,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174534815,
+  "utcDate": "2025-08-02T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 2,
+  "homeTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ },
+ {
+  "id": 2174533964,
+  "utcDate": "2025-08-01T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 2,
+  "homeTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ },
+ {
+  "id": 2174528858,
+  "utcDate": "2025-07-27T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 1,
+  "homeTeam": {
+   "id": 1002051694,
+   "name": "Kazincbarcikai",
+   "shortName": "Kazincbarcikai",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174531411,
+  "utcDate": "2025-07-27T16:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 1,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174530560,
+  "utcDate": "2025-07-27T14:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 1,
+  "homeTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174529709,
+  "utcDate": "2025-07-26T18:15:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 1,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ },
+ {
+  "id": 2174533113,
+  "utcDate": "2025-07-26T15:45:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 1,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 3
+   }
+  }
+ },
+ {
+  "id": 2174532262,
+  "utcDate": "2025-07-25T18:00:00Z",
+  "status": "FINISHED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 1,
+  "homeTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002037227,
+   "name": "Diósgyőri VTK",
+   "shortName": "Diósgyőri VTK",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": 3,
+    "away": 1
+   }
+  }
+ }
+]

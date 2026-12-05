@@ -32,14 +32,14 @@
      "tla": "MCI",
      "crest": "https://crests.football-data.org/65.png"
     },
-    "playedGames": 13,
-    "form": "W,D,D,L,L",
+    "playedGames": 14,
+    "form": "D,W,D,D,L",
     "won": 8,
-    "draw": 2,
+    "draw": 3,
     "lost": 3,
-    "points": 26,
-    "goalsFor": 26,
-    "goalsAgainst": 16,
+    "points": 27,
+    "goalsFor": 27,
+    "goalsAgainst": 17,
     "goalDifference": 10
    },
    {
@@ -102,6 +102,25 @@
    {
     "position": 6,
     "team": {
+     "id": 402,
+     "name": "Brentford FC",
+     "shortName": "Brentford",
+     "tla": "BRE",
+     "crest": "https://crests.football-data.org/402.png"
+    },
+    "playedGames": 14,
+    "form": "D,D,W,W,L",
+    "won": 5,
+    "draw": 7,
+    "lost": 2,
+    "points": 22,
+    "goalsFor": 26,
+    "goalsAgainst": 13,
+    "goalDifference": 13
+   },
+   {
+    "position": 7,
+    "team": {
      "id": 61,
      "name": "Chelsea FC",
      "shortName": "Chelsea",
@@ -119,7 +138,7 @@
     "goalDifference": 3
    },
    {
-    "position": 7,
+    "position": 8,
     "team": {
      "id": 1044,
      "name": "AFC Bournemouth",
@@ -136,25 +155,6 @@
     "goalsFor": 20,
     "goalsAgainst": 17,
     "goalDifference": 3
-   },
-   {
-    "position": 8,
-    "team": {
-     "id": 402,
-     "name": "Brentford FC",
-     "shortName": "Brentford",
-     "tla": "BRE",
-     "crest": "https://crests.football-data.org/402.png"
-    },
-    "playedGames": 13,
-    "form": "D,W,W,L,W",
-    "won": 5,
-    "draw": 6,
-    "lost": 2,
-    "points": 21,
-    "goalsFor": 25,
-    "goalsAgainst": 12,
-    "goalDifference": 13
    },
    {
     "position": 9,
@@ -451,6 +451,25 @@
    {
     "position": 4,
     "team": {
+     "id": 402,
+     "name": "Brentford FC",
+     "shortName": "Brentford",
+     "tla": "BRE",
+     "crest": "https://crests.football-data.org/402.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 4,
+    "draw": 3,
+    "lost": 1,
+    "points": 15,
+    "goalsFor": 16,
+    "goalsAgainst": 5,
+    "goalDifference": 11
+   },
+   {
+    "position": 5,
+    "team": {
      "id": 341,
      "name": "Leeds United FC",
      "shortName": "Leeds United",
@@ -466,25 +485,6 @@
     "goalsFor": 12,
     "goalsAgainst": 4,
     "goalDifference": 8
-   },
-   {
-    "position": 5,
-    "team": {
-     "id": 402,
-     "name": "Brentford FC",
-     "shortName": "Brentford",
-     "tla": "BRE",
-     "crest": "https://crests.football-data.org/402.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 4,
-    "draw": 2,
-    "lost": 1,
-    "points": 14,
-    "goalsFor": 15,
-    "goalsAgainst": 4,
-    "goalDifference": 11
    },
    {
     "position": 6,
@@ -819,6 +819,25 @@
    {
     "position": 3,
     "team": {
+     "id": 65,
+     "name": "Manchester City FC",
+     "shortName": "Man City",
+     "tla": "MCI",
+     "crest": "https://crests.football-data.org/65.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 3,
+    "draw": 2,
+    "lost": 2,
+    "points": 11,
+    "goalsFor": 13,
+    "goalsAgainst": 9,
+    "goalDifference": 4
+   },
+   {
+    "position": 4,
+    "team": {
      "id": 397,
      "name": "Brighton & Hove Albion FC",
      "shortName": "Brighton Hove",
@@ -834,25 +853,6 @@
     "goalsFor": 11,
     "goalsAgainst": 8,
     "goalDifference": 3
-   },
-   {
-    "position": 4,
-    "team": {
-     "id": 65,
-     "name": "Manchester City FC",
-     "shortName": "Man City",
-     "tla": "MCI",
-     "crest": "https://crests.football-data.org/65.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 3,
-    "draw": 1,
-    "lost": 2,
-    "points": 10,
-    "goalsFor": 12,
-    "goalsAgainst": 8,
-    "goalDifference": 4
    },
    {
     "position": 5,

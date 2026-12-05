@@ -8800,11 +8800,11 @@
   },
   "id": 558508,
   "utcDate": "2026-12-05T19:45:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T21:24:27Z",
+  "lastUpdated": "2026-12-05T21:43:38Z",
   "homeTeam": {
    "id": 113,
    "name": "SSC Napoli",
