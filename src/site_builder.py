@@ -23,7 +23,7 @@ E = html.escape
 
 LEAGUE_SLUG = {"PL": "premier-league", "CL": "champions-league", "PD": "la-liga", "SA": "serie-a",
                "BL1": "bundesliga", "FL1": "ligue-1", "DED": "eredivisie", "PPL": "primeira-liga",
-               "ELC": "championship", "BSA": "brasileirao"}
+               "ELC": "championship", "BSA": "brasileirao", "NB1": "nb-i"}
 
 PATHS = {
     "hu": {"home": "/", "teams": "/csapatok/", "team": "/csapat/{}/", "method": "/hogyan-szamolunk/", "match": "/meccs/{}/",
@@ -53,7 +53,7 @@ T = {
         "no_upcoming": "Nincs kiírt meccs.", "W": "GY", "D": "D", "L": "V",
         "home": "Hazai", "draw": "Döntetlen", "away": "Vendég", "vs": "–",
         "team_desc": "{t}: forma, gólátlagok, következő meccsek statisztikai előrejelzéssel és szezonvégi esélyek.",
-        "teams_title": "Csapatok", "teams_desc": "Az összes követett csapat: Premier League, Bajnokok Ligája, La Liga, Serie A, Bundesliga, Ligue 1.",
+        "teams_title": "Csapatok", "teams_desc": "Az összes követett csapat bajnokságonként.",
         "notfound": "Ez az oldal nem található.", "back": "Vissza a főoldalra",
         "months": ["jan.", "febr.", "márc.", "ápr.", "máj.", "jún.", "júl.", "aug.", "szept.", "okt.", "nov.", "dec."],
         "loading": "Betöltés…",
@@ -93,7 +93,7 @@ T = {
         "no_upcoming": "No scheduled matches.", "W": "W", "D": "D", "L": "L",
         "home": "Home", "draw": "Draw", "away": "Away", "vs": "–",
         "team_desc": "{t}: form, goal averages, upcoming matches with statistical forecasts and season-end chances.",
-        "teams_title": "Teams", "teams_desc": "All tracked teams: Premier League, Champions League, La Liga, Serie A, Bundesliga, Ligue 1.",
+        "teams_title": "Teams", "teams_desc": "All tracked teams by competition.",
         "notfound": "Page not found.", "back": "Back to the home page",
         "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
         "loading": "Loading…",
@@ -788,7 +788,7 @@ ABOUT = {
 <h1>Rólunk</h1>
 <div class="prose" style="margin-top:16px">
 <p>A GoalScoreLab mögött egy focirajongó áll, aki szereti egy helyen, egyben átlátni a dolgokat. Az eredmények, a tabellák, a forma és az esélyek általában szét vannak szórva több oldalon. Ez az oldal azért készült, hogy mindez egy helyen, áttekinthetően legyen elérhető.</p>
-<p>Az oldal hat sorozatot követ: a Premier League-et, a Bajnokok Ligáját, a La Ligát, a Serie A-t, a Bundesligát és a Ligue 1-et. Minden meccsre statisztikai előrejelzés készül, és a szezon végéig hátralévő meccsek alapján a végső helyezések esélyeit is kiszámoljuk.</p>
+<p>Az oldal a legnépszerűbb bajnokságokat követi: a Premier League-et, a Bajnokok Ligáját, a La Ligát, a Serie A-t, a Bundesligát, a Ligue 1-et és az NB I-et. Minden meccsre statisztikai előrejelzés készül, és a szezon végéig hátralévő meccsek alapján a végső helyezések esélyeit is kiszámoljuk.</p>
 <h2>Amire figyelünk</h2>
 <ul>
 <li><b>Átláthatóság:</b> a <a href="/hogyan-szamolunk/">Hogyan számolunk?</a> oldalon közérthetően leírjuk a módszert.</li>
@@ -802,7 +802,7 @@ ABOUT = {
 <h1>About</h1>
 <div class="prose" style="margin-top:16px">
 <p>GoalScoreLab is made by a football fan who likes to see everything together, in one place. Results, tables, form and probabilities are usually scattered across many sites – this site brings them together in one clear view.</p>
-<p>It follows six competitions: the Premier League, the Champions League, La Liga, Serie A, the Bundesliga and Ligue 1. Every match gets a statistical forecast, and the remaining fixtures are simulated to estimate how the season will end.</p>
+<p>It follows the most popular competitions: the Premier League, the Champions League, La Liga, Serie A, the Bundesliga, Ligue 1 and Hungary's NB I. Every match gets a statistical forecast, and the remaining fixtures are simulated to estimate how the season will end.</p>
 <h2>What we care about</h2>
 <ul>
 <li><b>Transparency:</b> the <a href="/en/methodology/">How it works</a> page explains the method in plain language.</li>

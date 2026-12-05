@@ -44,6 +44,10 @@ Egy fájlt úgy módosíthatsz, hogy megnyitod a GitHubon, és a ceruza ikonra k
 
 ---
 
+## NB I (Highlightly API)
+
+Az NB I adatai a Highlightly ingyenes BASIC csomagjából jönnek (napi 100 lekérés). A kulcsot `HIGHLIGHTLY_API_KEY` néven kell a GitHub titkos beállításai közé tenni, és az update.yml `env:` részében is szerepelnie kell. A program takarékosan bánik a kerettel: a teljes frissítés legfeljebb 3 óránként fut, meccs idején kb. 20 percenként. Ha a kulcs hiányzik, vagy az adat nem érhető el, az oldal NB I nélkül fut tovább. Az állapotot és az esetleges hibát a `data/hl_state.json` mutatja.
+
 ## 1. Google Search Console (hogy a Google megtalálja az oldalt)
 
 1. Nyisd meg a https://search.google.com/search-console oldalt, és jelentkezz be a Google-fiókoddal.

@@ -111,6 +111,11 @@ def main():
     model_now = now.replace(hour=0, minute=0, second=0, microsecond=0)
     season_start = f"{current_season(now)}-07-01"
     matches = load_matches()
+    # Csak azok a sorozatok jelenjenek meg, amelyekhez van adat (pl. NB I kulcs nélkül rejtve marad)
+    present = {m["comp"] for m in matches}
+    for code in list(COMPETITIONS):
+        if code not in present:
+            del COMPETITIONS[code]
     finished = [m for m in matches if m["status"] == "FINISHED" and m["hg"] is not None]
 
     # Paraméterhangolás negyedévente (visszamérés alapján; csak javító változás kerül be)

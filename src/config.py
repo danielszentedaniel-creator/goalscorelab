@@ -15,7 +15,7 @@ SITE_NAME = "GoalScoreLab"
 BASE_URL = "https://goalscorelab.com"   # saját domain, perjel nélkül
 
 # Süti nélküli látogatottságmérés (elég az egyiket kitölteni, üresen kikapcsolva)
-GOATCOUNTER_CODE = "goalscorelab"          # pl. "goalscorelab"  ->  goalscorelab.goatcounter.com
+GOATCOUNTER_CODE = ""          # pl. "goalscorelab"  ->  goalscorelab.goatcounter.com
 CLOUDFLARE_ANALYTICS_TOKEN = ""  # a Cloudflare Web Analytics "token" értéke
 
 # Telegram: a kulcsok a GitHub titkos beállításai közé kerülnek (lásd README)
@@ -34,7 +34,10 @@ COMPETITIONS = {
     "SA": {"hu": "Serie A", "en": "Serie A"},
     "BL1": {"hu": "Bundesliga", "en": "Bundesliga"},
     "FL1": {"hu": "Ligue 1", "en": "Ligue 1"},
+    "NB1": {"hu": "NB I", "en": "NB I"},   # Highlightly API-ból (HIGHLIGHTLY_API_KEY); nélküle rejtve marad
 }
+# Ezek nem a football-data.org-ról jönnek
+EXTERNAL_COMPETITIONS = {"NB1"}
 
 # Szezon-előrejelzés: tabellazónák (kulcs, első hely, utolsó hely) sorozatonként
 ZONES = {
@@ -44,6 +47,7 @@ ZONES = {
     "SA": [("title", 1, 1), ("top4", 1, 4), ("releg", 18, 20)],
     "BL1": [("title", 1, 1), ("top4", 1, 4), ("releg", 17, 18)],
     "FL1": [("title", 1, 1), ("top3", 1, 3), ("releg", 17, 18)],
+    "NB1": [("title", 1, 1), ("top3", 1, 3), ("releg", 11, 12)],
 }
 SEASON_SIMULATIONS = 4000
 

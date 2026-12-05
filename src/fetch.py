@@ -5,7 +5,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-from config import (API_BASE, API_KEY, COMPETITIONS, DATA_DIR, SCORERS_MAX_AGE_HOURS, SQUAD_MAX_AGE_DAYS,
+from config import (API_BASE, API_KEY, COMPETITIONS, DATA_DIR, EXTERNAL_COMPETITIONS, SCORERS_MAX_AGE_HOURS, SQUAD_MAX_AGE_DAYS,
                     SQUADS_PER_RUN)
 
 
@@ -53,6 +53,8 @@ def fetch_all():
         raise SystemExit("Hiányzik a FOOTBALL_DATA_API_KEY környezeti változó.")
     season = current_season()
     for code in COMPETITIONS:
+        if code in EXTERNAL_COMPETITIONS:
+            continue
         # aktuális szezon: mindig frissítjük
         m = _get(f"/competitions/{code}/matches?season={season}")
         if m is not None:
@@ -66,6 +68,11 @@ def fetch_all():
             pm = _get(f"/competitions/{code}/matches?season={season - 1}")
             _save(prev.name, pm.get("matches", []) if pm else [])
         time.sleep(2)  # kis szünet; a pontos lassítást a válaszfejlécek vezérlik
+    try:
+        import fetch_highlightly
+        fetch_highlightly.fetch(season)
+    except Exception as exc:
+        print("NB I kihagyva:", exc)
     try:
         fetch_players(season)
     except Exception as exc:  # a játékosadat nem kötelező: hiba esetén az oldal nélküle frissül
@@ -82,6 +89,8 @@ def fetch_players(season):
     if flag.exists() and _age_hours(flag) < 24 * 7:
         return  # az ingyenes csomag nem adta – hetente egyszer próbáljuk újra
     for code in COMPETITIONS:
+        if code in EXTERNAL_COMPETITIONS:
+            continue
         path = DATA_DIR / f"scorers_{code}.json"
         if _age_hours(path) >= SCORERS_MAX_AGE_HOURS:
             sc = _get(f"/competitions/{code}/scorers?season={season}&limit=30")

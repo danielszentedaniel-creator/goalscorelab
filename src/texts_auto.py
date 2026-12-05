@@ -5,7 +5,7 @@ A mondatok a számoktól függően változnak (esélyes, kiegyenlített, gólgaz
 """
 
 
-NO_ARTICLE = {"La Liga", "Serie A", "Ligue 1", "Eredivisie", "Primeira Liga", "Brasileirão"}
+NO_ARTICLE = {"La Liga", "Serie A", "Ligue 1", "Eredivisie", "Primeira Liga", "Brasileirão", "NB I"}
 
 
 def the(comp):
