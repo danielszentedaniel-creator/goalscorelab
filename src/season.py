@@ -6,7 +6,7 @@ Eredmény csapatonként: várható pontszám és az egyes tabellazónák esélye
 import math
 import random
 
-from config import SEASON_SIMULATIONS, ZONES
+from config import GAMES_PER_PAIR, SEASON_SIMULATIONS, ZONES
 
 
 def _poisson(rng, lam):
@@ -26,9 +26,13 @@ def simulate(code, season_matches, model):
     teams, names = set(), {}
     pts, gd, gf = {}, {}, {}
     remaining = []
+    pair_count = {}
     for m in season_matches:
         if m.get("stage") not in (None, "REGULAR_SEASON", "LEAGUE_STAGE"):
             continue  # csak a bajnoki / ligaszakasz számít a tabellába
+        if m["status"] != "CANCELLED":
+            key = frozenset((m["home"], m["away"]))
+            pair_count[key] = pair_count.get(key, 0) + 1
         for t, n in ((m["home"], m["home_name"]), (m["away"], m["away_name"])):
             teams.add(t); names[t] = n
             pts.setdefault(t, 0); gd.setdefault(t, 0); gf.setdefault(t, 0)
@@ -40,6 +44,16 @@ def simulate(code, season_matches, model):
             else: pts[h] += 1; pts[a] += 1
         elif m["status"] not in ("CANCELLED",):
             remaining.append((m["home"], m["away"], *model.expected(m["home"], m["away"])))
+    # Még ki nem írt meccsek (pl. az NB I harmadik köre): semleges pályán számoljuk őket
+    unscheduled = 0
+    gpp = GAMES_PER_PAIR.get(code)
+    if gpp and len(teams) >= 4:
+        tl = sorted(teams)
+        for i, h in enumerate(tl):
+            for a in tl[i + 1:]:
+                for _ in range(max(0, gpp - pair_count.get(frozenset((h, a)), 0))):
+                    remaining.append((h, a, *model.expected(h, a, neutral=True)))
+                    unscheduled += 1
     if not teams or not remaining:
         return None
 
@@ -65,4 +79,4 @@ def simulate(code, season_matches, model):
     rows = [{"id": t, "team": names[t], "pts_now": pts[t], "pts_exp": round(total_pts[t] / n_sim, 1),
              "zones": [round(z / n_sim, 3) for z in zone_hits[t]]} for t in teams]
     rows.sort(key=lambda r: -r["pts_exp"])
-    return {"zones": [z[0] for z in zones], "remaining": len(remaining), "simulations": n_sim, "rows": rows}
+    return {"zones": [z[0] for z in zones], "remaining": len(remaining), "unscheduled": unscheduled, "simulations": n_sim, "rows": rows}

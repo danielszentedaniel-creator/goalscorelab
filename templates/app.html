@@ -27,6 +27,7 @@ aside{display:none}
 .chips button.on{border-color:var(--pitch);color:var(--ink);background:rgba(92,196,0,.12)}
 .more{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;color:var(--pitch);text-decoration:none}
 .more:hover{text-decoration:underline}
+.card.feat{border-color:rgba(92,196,0,.45)}.fstar{color:var(--pitch);font-weight:700}
 .team a,td.t a{text-decoration:underline;text-decoration-color:rgba(92,196,0,.35);text-underline-offset:3px}
 .side h3{font:600 14px "Barlow Condensed",sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:4px 2px 8px}
 .side .tablewrap{margin-bottom:16px}.side table{font-size:12.5px}.side td,.side th{padding:6px 3px}
@@ -135,6 +136,7 @@ const I = {
     th:["#","Csapat","M","GY","D","V","GK","P"], noTable:"Nincs tabella.",
     seasonEnd:"szezonvégi előrejelzés", pts:"Pont", exp:"Várh.",
     zones:{title:"Bajnok",top4:"Top 4",top3:"Top 3",releg:"Kiesés",top8:"Top 8",advance:"Továbbjutás"},
+    unschedNote:u=>`A hátralévő meccsek közül ${u} párosítását és helyszínét még nem tették közzé. Ezeket a modell semleges pályán számolja, amíg ki nem írják őket, ezért az esélyek kicsit bizonytalanabbak.`,
     simNote:(r,n)=>`A hátralévő ${r} meccset a modell ${n}-szer játssza le. A százalék azt mutatja, a lejátszások hány százalékában végzett a csapat az adott helyen. A „Pont” a jelenlegi, a „Várh.” a várható szezonvégi pontszám.`,
     noForecast:"Ehhez a sorozathoz nincs szezon-előrejelzés.", allComps:"Összes sorozat", noEval:"Még nincs kiértékelt előrejelzés.",
     acc:["eltalált kimenetel (1/X/2)","pontos végeredmény","kiértékelt meccs","Brier-pontszám (kisebb = jobb, a véletlenszerű becslés ≈ 0,67)"],
@@ -142,7 +144,7 @@ const I = {
     disclaimer:"Az előrejelzések statisztikai becslések, nem fogadási ajánlások.",
     links:[["Csapatok","/csapatok/"],["Hogyan számolunk?","/hogyan-szamolunk/"]], team:"/csapat/", homeUrl:"/", locale:"hu-HU",
     days:{all:"Mind",today:"Ma",tomorrow:"Holnap",weekend:"Hétvége"}, noDay:"Erre a napra nincs meccs.",
-    details:"Részletek", match:"/meccs/", accLive:"Élesben", accLiveNote:"A kezdés előtt rögzített, befagyasztott előrejelzések. Ez a modell valódi teljesítménye.",
+    details:"Részletek", featDetails:"Kiemelt elemzés", featB:"Kiemelt", match:"/meccs/", accLive:"Élesben", accLiveNote:"A kezdés előtt rögzített, befagyasztott előrejelzések. Ez a modell valódi teljesítménye.",
     accBack:"Összes kiértékelt", accBackNote:"Az élesek mellett a korábbi meccsekre utólag számolt (visszamenőleges) előrejelzések is, mindig csak az adott meccs előtti adatokból.",
     accLiveEmpty:"Az éles előrejelzések kiértékelése az első lejátszott meccsek után jelenik meg.",
     sideTable:"Tabella", sideSeason:"Szezonvégi esélyek", sideAcc:"Pontosság élesben",
@@ -164,6 +166,7 @@ const I = {
     th:["#","Team","P","W","D","L","GD","Pts"], noTable:"No table.",
     seasonEnd:"season-end forecast", pts:"Pts", exp:"Exp.",
     zones:{title:"Champion",top4:"Top 4",top3:"Top 3",releg:"Relegation",top8:"Top 8",advance:"Qualify"},
+    unschedNote:u=>`The data source has not yet published the fixtures and venues of ${u} remaining matches. Until it does, the model counts them as played on neutral ground, so these chances are a little less certain.`,
     simNote:(r,n)=>`The model plays out the remaining ${r} matches ${n} times. Each percentage shows how often the team finished in that zone. “Pts” is the current total, “Exp.” the expected final total.`,
     noForecast:"No season forecast for this competition.", allComps:"All competitions", noEval:"No evaluated forecasts yet.",
     acc:["correct outcome (1/X/2)","exact score","matches evaluated","Brier score (lower = better, random ≈ 0.67)"],
@@ -171,7 +174,7 @@ const I = {
     disclaimer:"Forecasts are statistical estimates, not betting advice.",
     links:[["Teams","/en/teams/"],["How it works","/en/methodology/"]], team:"/en/team/", homeUrl:"/en/", locale:"en-GB",
     days:{all:"All",today:"Today",tomorrow:"Tomorrow",weekend:"Weekend"}, noDay:"No matches on this day.",
-    details:"Details", match:"/en/match/", accLive:"Live", accLiveNote:"Forecasts recorded and frozen before kick-off. This is the model's real performance.",
+    details:"Details", featDetails:"In-depth analysis", featB:"Featured", match:"/en/match/", accLive:"Live", accLiveNote:"Forecasts recorded and frozen before kick-off. This is the model's real performance.",
     accBack:"All evaluated", accBackNote:"Live forecasts plus back-tested ones calculated afterwards for earlier matches, always using only data from before each match.",
     accLiveEmpty:"Live accuracy appears after the first matches have been played.",
     sideTable:"Table", sideSeason:"Season-end chances", sideAcc:"Live accuracy",
@@ -259,13 +262,14 @@ function card(m){
   const status = isLive ? `<span class="badge">${I.liveB}</span>` : fin ? `${I.ended} · ${esc(date)}` :
                  m.status==="POSTPONED" ? I.postponed : `${esc(date)} ${esc(time)}`;
   const score = (isLive||fin) && m.hg!=null ? `<div class="score">${Number(m.hg)} – ${Number(m.ag)}</div>` : `<div class="score time">${esc(time)}</div>`;
-  return `<div class="card ${isLive?"live":""}">
-    <div class="top"><span>${esc(cname(m.comp))}${sub}</span><span>${status}</span></div>
+  const ft = m.featured && m.slug;
+  return `<div class="card ${isLive?"live":""} ${ft?"feat":""}">
+    <div class="top"><span>${ft?`<span class="fstar">★ ${I.featB}</span> · `:""}${esc(cname(m.comp))}${sub}</span><span>${status}</span></div>
     <div class="row">
       <div class="team"><span>${tlink(m.home_slug, m.home_name)}</span></div>
       ${score}
       <div class="team r"><span>${tlink(m.away_slug, m.away_name)}</span></div>
-    </div>${tip(m, fin)}${m.slug ? `<a class="more" href="${I.match}${encodeURIComponent(m.slug)}/">${I.details} →</a>` : ""}</div>`;
+    </div>${tip(m, fin)}${m.slug ? `<a class="more" href="${I.match}${encodeURIComponent(m.slug)}/">${ft?I.featDetails:I.details} →</a>` : ""}</div>`;
 }
 
 function asideView(){
@@ -326,7 +330,7 @@ function forecastView(){
     ${f.rows.map(r=>`<tr><td class="t">${tlink(r.slug, r.team)}</td><td>${Number(r.pts_now)}</td><td><b>${dec(r.pts_exp,1)}</b></td>
       ${r.zones.map((v,i)=>cell(v, f.zones[i]==="releg")).join("")}</tr>`).join("")}
     </tbody></table></div>
-    <p class="note">${I.simNote(f.remaining, f.simulations.toLocaleString(I.locale))}</p>`;
+    <p class="note">${I.simNote(f.remaining, f.simulations.toLocaleString(I.locale))}</p>${f.unscheduled ? `<p class="note">${I.unschedNote(Number(f.unscheduled))}</p>` : ""}`;
   }).join("");
   return out || `<div class="empty">${I.noForecast}</div>`;
 }

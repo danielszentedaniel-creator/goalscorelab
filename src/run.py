@@ -122,7 +122,10 @@ def main():
     import tuning
     if "--no-tune" not in sys.argv and tuning.needs_tuning():
         print("Paraméterhangolás...")
-        tuning.tune(matches, budget_s=420, log=lambda *_: None)
+        try:
+            tuning.tune(matches, budget_s=420, log=lambda *_: None)
+        except Exception as exc:  # hangolási hiba esetén a korábbi paraméterekkel megyünk tovább
+            print("Hangolás kihagyva:", exc)
 
     model = PoissonModel().fit(finished, model_now)
     ridx = rest_days_index(matches)
@@ -265,6 +268,21 @@ def main():
         day[today] = {str(r["id"]): [r["pts_exp"]] + r["zones"] for r in f["rows"]}
     write_if_changed(fh_path, json.dumps(fhist, ensure_ascii=False, separators=(",", ":")))
 
+    # Kiemelt meccsek (rangadók, derbik, kiesési csaták, BL-kieséses meccsek) – a döntés végleges
+    import featured as featured_mod
+    pos_by_comp = {}
+    for code in COMPETITIONS:
+        for g in load_json(DATA_DIR / f"standings_{code}.json", [])[:1]:
+            pos_by_comp[code] = {r["team"]["id"]: (r["position"], r["points"]) for r in g.get("table", [])}
+    zones_by_comp = {code: {r["id"]: dict(zip(f["zones"], r["zones"])) for r in f["rows"]} for code, f in forecast.items()}
+    cl_teams = {t for m in matches if m["comp"] == "CL" and m["date"] >= season_start for t in (m["home"], m["away"])}
+    ranked = sorted((t for t in cl_teams if t in model.att), key=lambda t: -model.att[t] / model.dfn.get(t, 1.0))
+    strength_rank = {t: i + 1 for i, t in enumerate(ranked)}
+    feat_path = DATA_DIR / "featured.json"
+    featured = load_json(feat_path, {})
+    featured_mod.update(matches, featured, now, pos_by_comp, zones_by_comp, strength_rank, hist)
+    write_if_changed(feat_path, json.dumps(featured, ensure_ascii=False, indent=0, sort_keys=True))
+
     # Meccsoldalak címe (slug): hazai-vendeg-datum, csak az időablakon belüli meccsekhez
     # A már elkészült meccsoldalak címe megmarad (archívum), így a régi linkek sem törnek el
     slug_path = DATA_DIR / "match_slugs.json"
@@ -291,6 +309,9 @@ def main():
             item["away_slug"] = teams[m["away"]]["slug"]
             item["prediction"] = hist.get(m["id"])
             item["slug"] = m.get("slug")
+            f = featured.get(str(m["id"]))
+            if f and f.get("on") and m.get("slug"):
+                item["featured"] = f["why"] or ["big"]
             shown.append(item)
 
     payload = {"competitions": COMPETITIONS, "matches": shown, "standings": standings,
@@ -327,13 +348,16 @@ def main():
     import site_builder
     n = site_builder.build(payload=payload, matches=matches, teams=teams, model=model,
                            hist=hist, fhist=fhist, season_start=season_start, now=now,
-                           scorers=scorers, squads=squads)
+                           scorers=scorers, squads=squads, featured=featured)
     print("Statikus oldalak módosítva:", n)
 
     # Telegram (csak élesben)
     if not offline and "--demo" not in sys.argv:
-        import telegram
-        telegram.maybe_post(matches, hist, teams, now)
+        try:
+            import telegram
+            telegram.maybe_post(matches, hist, teams, now)
+        except Exception as exc:  # a Telegram-poszt nem kötelező: hiba esetén az oldal ettől még frissül
+            print("Telegram kihagyva:", exc)
 
 
 if __name__ == "__main__":

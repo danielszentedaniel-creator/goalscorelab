@@ -19,6 +19,13 @@ def az(n):
     return "az" if t[0] == "5" or (t[0] == "1" and len(t) in (1, 4, 7)) else "a"
 
 
+def art(name, cap=False):
+    """Magyar névelő név előtt: 'a Premier League', de 'az NB I' (kiejtve: en-bé)."""
+    t = str(name).strip()
+    w = "az" if t[:1].lower() in "aáeéiíoóöőuúüű" or t.startswith(("NB", "SZ")) else "a"
+    return w.capitalize() if cap else w
+
+
 def _pct(x):
     return f"{round(x * 100)}%"
 
@@ -167,7 +174,7 @@ def team_summary(lang, i):
     s = []
     if lang == "hu":
         if i.get("pos"):
-            s.append(f"{n} a {i['comp']} tabelláján jelenleg {az(i['pos'])} {i['pos']}. helyen áll {i['pts']} ponttal.")
+            s.append(f"{n} {art(i['comp'])} {i['comp']} tabelláján jelenleg {az(i['pos'])} {i['pos']}. helyen áll {i['pts']} ponttal.")
         if i.get("form"):
             s.append(f"A csapat {_form_mood(i['form'], lang)}: az utolsó {len(i['form'])} meccsén {_form_words(i['form'], lang)}.")
         if i.get("att") is not None:

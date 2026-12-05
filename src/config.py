@@ -15,7 +15,7 @@ SITE_NAME = "GoalScoreLab"
 BASE_URL = "https://goalscorelab.com"   # saját domain, perjel nélkül
 
 # Süti nélküli látogatottságmérés (elég az egyiket kitölteni, üresen kikapcsolva)
-GOATCOUNTER_CODE = ""          # pl. "goalscorelab"  ->  goalscorelab.goatcounter.com
+GOATCOUNTER_CODE = "goalscorelab"          # pl. "goalscorelab"  ->  goalscorelab.goatcounter.com
 CLOUDFLARE_ANALYTICS_TOKEN = ""  # a Cloudflare Web Analytics "token" értéke
 
 # Telegram: a kulcsok a GitHub titkos beállításai közé kerülnek (lásd README)
@@ -49,6 +49,45 @@ ZONES = {
     "FL1": [("title", 1, 1), ("top3", 1, 3), ("releg", 17, 18)],
     "NB1": [("title", 1, 1), ("top3", 1, 3), ("releg", 11, 12)],
 }
+# Derbik és klasszikus rangadók (a nevek a javított csapatnevek). (hazai/vendég sorrend mindegy)
+DERBIES = [
+    ("Arsenal", "Tottenham", "észak-londoni derbi", "North London derby"),
+    ("Liverpool", "Everton", "Merseyside-derbi", "Merseyside derby"),
+    ("Man City", "Man United", "manchesteri derbi", "Manchester derby"),
+    ("Liverpool", "Man United", "északnyugati rangadó", "North-West derby"),
+    ("Newcastle", "Sunderland", "Tyne–Wear-derbi", "Tyne–Wear derby"),
+    ("Arsenal", "Chelsea", "londoni derbi", "London derby"),
+    ("Chelsea", "Tottenham", "londoni derbi", "London derby"),
+    ("Real Madrid", "Barcelona", "El Clásico", "El Clásico"),
+    ("Real Madrid", "Atlético Madrid", "madridi derbi", "Madrid derby"),
+    ("Sevilla FC", "Real Betis", "sevillai derbi", "Seville derby"),
+    ("Athletic", "Real Sociedad", "baszk derbi", "Basque derby"),
+    ("Barcelona", "Espanyol", "barcelonai derbi", "Barcelona derby"),
+    ("Inter", "Milan", "milánói derbi", "Milan derby"),
+    ("Roma", "Lazio", "római derbi", "Rome derby"),
+    ("Juventus", "Torino", "torinói derbi", "Turin derby"),
+    ("Juventus", "Inter", "Derby d'Italia", "Derby d'Italia"),
+    ("Dortmund", "Schalke", "Revierderby", "Revierderby"),
+    ("Bayern", "Dortmund", "Der Klassiker", "Der Klassiker"),
+    ("HSV", "Bremen", "északi derbi", "Nordderby"),
+    ("1. FC Köln", "Gladbach", "rajnai derbi", "Rhine derby"),
+    ("PSG", "Marseille", "Le Classique", "Le Classique"),
+    ("Olympique Lyon", "Marseille", "Olympico", "Olympico"),
+    ("PSG", "Paris FC", "párizsi derbi", "Paris derby"),
+    ("Lille", "RC Lens", "északi derbi", "Derby du Nord"),
+    ("Nice", "Monaco", "Côte d'Azur-derbi", "Côte d'Azur derby"),
+    ("Ferencváros", "Újpest", "örökrangadó", "Budapest's eternal derby"),
+]
+# Bármely két budapesti csapat meccse fővárosi derbi
+CITY_DERBY_TEAMS = {"NB1": ({"Ferencváros", "Újpest", "MTK", "Honvéd", "Vasas"}, "fővárosi derbi", "Budapest derby")}
+FEATURED_PER_WEEK = 2          # bajnokságonként legfeljebb ennyi kiemelt meccs egy héten
+FEATURED_LOOKAHEAD_DAYS = 7    # ennyi nappal előre dől el, mely meccs kiemelt
+
+# Hányszor játszik egymással két csapat egy szezonban (ahol a sorsolás nem teljes előre).
+# NB I: 12 csapat, 33 forduló = mindenki mindenkivel háromszor. A még ki nem írt párosításokat
+# a szezon-szimuláció semleges pályán számolja, amíg az adatforrás nem közli őket.
+GAMES_PER_PAIR = {"NB1": 3}
+
 SEASON_SIMULATIONS = 4000
 
 # ---- Modell ----------------------------------------------------------------
@@ -70,6 +109,28 @@ NAME_FIXES = {
     "Atleti": "Atlético Madrid",
     "PSV": "PSV Eindhoven",
     "Wolverhampton": "Wolves",
+    # NB I (Highlightly-nevek -> megszokott magyar nevek)
+    "Gyori ETO FC": "Győri ETO",
+    "Gyori ETO": "Győri ETO",
+    "Ujpest": "Újpest",
+    "Ujpest FC": "Újpest",
+    "Budapest Honved": "Honvéd",
+    "Budapest Honvéd": "Honvéd",
+    "Ferencvárosi TC": "Ferencváros",
+    "Ferencvarosi TC": "Ferencváros",
+    "Debreceni VSC": "Debrecen",
+    "Zalaegerszegi TE": "ZTE",
+    "MTK Budapest": "MTK",
+    "Vasas SC": "Vasas",
+    "Kisvarda": "Kisvárda",
+    "Nyiregyhaza": "Nyíregyháza",
+    "Puskas Akademia": "Puskás Akadémia",
+    "Diosgyori VTK": "Diósgyőr",
+    "Diósgyőri VTK": "Diósgyőr",
+    "Kecskemeti TE": "Kecskemét",
+    "Kecskeméti TE": "Kecskemét",
+    "Fehervar FC": "Fehérvár",
+    "Fehérvár FC": "Fehérvár",
 }
 
 # Játékosadatok (keret, góllövők) – ha az ingyenes csomag nem adja, az oldal ezek nélkül működik

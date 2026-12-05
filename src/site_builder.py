@@ -10,11 +10,12 @@ Oldalak:  /                     főoldal (élő alkalmazás, előre kirajzolt ta
 import html
 import json
 import shutil
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from config import (BASE_URL, CLOUDFLARE_ANALYTICS_TOKEN, COMPETITIONS, GOATCOUNTER_CODE, ROOT,
                     SITE_DIR, SITE_NAME, TEMPLATE_DIR, ZONES)
+import texts_article
 import texts_auto
 
 TZ = ZoneInfo("Europe/Budapest")
@@ -60,6 +61,7 @@ T = {
         "squad": "Keret", "coach": "Vezetőedző", "age": "éves", "scorers": "Legjobb góllövők",
         "goals": "gól", "assists": "gólpassz", "pos_gk": "Kapusok", "pos_def": "Védők", "pos_mid": "Középpályások",
         "pos_fwd": "Támadók", "about": "Röviden", "preview": "Elemzés", "result": "Végeredmény",
+        "featured": "Kiemelt meccs", "analysis": "Kiemelt elemzés", "featured_list": "Kiemelt meccsek",
         "forecast": "Előrejelzés", "xg": "Várható gólok", "top_scores": "Legvalószínűbb végeredmények",
         "over25": "2,5 gól felett", "btts": "Mindkét csapat betalál", "h2h": "Egymás elleni meccsek",
         "key_players": "Kulcsjátékosok", "details": "Részletek", "venue": "Helyszín",
@@ -100,6 +102,7 @@ T = {
         "squad": "Squad", "coach": "Head coach", "age": "yrs", "scorers": "Top scorers",
         "goals": "goals", "assists": "assists", "pos_gk": "Goalkeepers", "pos_def": "Defenders", "pos_mid": "Midfielders",
         "pos_fwd": "Forwards", "about": "Summary", "preview": "Preview", "result": "Final score",
+        "featured": "Featured match", "analysis": "In-depth analysis", "featured_list": "Featured matches",
         "forecast": "Forecast", "xg": "Expected goals", "top_scores": "Most likely scores",
         "over25": "Over 2.5 goals", "btts": "Both teams to score", "h2h": "Head to head",
         "key_players": "Key players", "details": "Details", "venue": "Venue",
@@ -170,6 +173,11 @@ td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .teams{columns:2 220px;column-gap:24px}.teams li{list-style:none;padding:5px 0;break-inside:avoid}
 .prose p{margin:0 0 14px;max-width:68ch}.prose ul{margin:0 0 14px 20px;max-width:66ch}.prose li{margin:5px 0}
 .prose h2{margin-top:34px}
+.feat{display:inline-block;margin:10px 0 0;padding:4px 12px;border-radius:999px;background:rgba(92,196,0,.14);color:var(--pitch);font-weight:700;font-size:14px}
+.article h3{margin:22px 0 8px;font-size:18px}.article h3:first-child{margin-top:4px}
+table.cmp{width:100%;margin:4px 0 16px}table.cmp th{font-size:13px}table.cmp td:first-child{color:var(--muted)}
+.flist a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.flist a:last-child{border-bottom:0}.flist b{color:var(--pitch)}
 .chart{width:100%;height:auto;max-height:300px;display:block}
 .note{font-size:13px;color:var(--muted);margin-top:8px}
 footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
@@ -583,6 +591,82 @@ def teams_index(lang, ctx):
 
 
 # ---------------------------------------------------------------- meccsoldal
+def feature_blocks(lang, m, ctx, feat, info):
+    """Kiemelt meccs: cikkszerű elemzés adatai és szövege."""
+    import featured as featured_mod
+    from config import ZONES
+    t = T[lang]
+    matches, ss = ctx["matches"], ctx["season_start"]
+    fin = m["status"] == "FINISHED" and m["hg"] is not None
+    i = {"home": m["home_name"], "away": m["away_name"], "why": [w for w in feat.get("why", []) if w != "derby"],
+         "derby": featured_mod.derby_name(m["comp"], m["home_name"], m["away_name"]),
+         "pred": info.get("pred"), "result": info.get("result"),
+         "h_pos": info.get("h_pos"), "h_pts": info.get("h_pts"), "a_pos": info.get("a_pos"), "a_pts": info.get("a_pts"),
+         "zone_labels": t["zones"]}
+    if m["comp"] != "CL":
+        i["h_stats"] = texts_article.side_stats(matches, m["home"], m["comp"], ss, m["date"])
+        i["a_stats"] = texts_article.side_stats(matches, m["away"], m["comp"], ss, m["date"])
+        i["h_home"] = texts_article.side_stats(matches, m["home"], m["comp"], ss, m["date"], "home")
+        i["a_away"] = texts_article.side_stats(matches, m["away"], m["comp"], ss, m["date"], "away")
+    i["h_streak"] = texts_article.streak(matches, m["home"], m["date"])
+    i["a_streak"] = texts_article.streak(matches, m["away"], m["date"])
+    zones = ZONES.get(m["comp"], [])
+    fh = ctx["fhist"].get(m["comp"], {})
+    mday = fmt_iso_day(m["date"])
+    days = sorted(fh)
+    before = [d for d in days if d < mday]
+    # a tét: a meccs előtti utolsó szezon-előrejelzés szerint
+    if zones and m["comp"] != "CL":
+        snap = fh.get(before[-1]) if before else None
+        if not fin and ctx["forecast"].get(m["comp"]):
+            cur = {r["id"]: r["zones"] for r in ctx["forecast"][m["comp"]]["rows"]}
+            zh, za = cur.get(m["home"]), cur.get(m["away"])
+        elif snap:
+            zh = (snap.get(str(m["home"])) or [None])[1:] or None
+            za = (snap.get(str(m["away"])) or [None])[1:] or None
+        else:
+            zh = za = None
+        if zh and za:
+            i["h_zones"] = {k: v for (k, _, _), v in zip(zones, zh)}
+            i["a_zones"] = {k: v for (k, _, _), v in zip(zones, za)}
+        if fin and before:
+            after = [d for d in days if d >= mday]
+            if after:
+                b, a = fh[before[-1]], fh[after[0]]
+                for side, tid in (("h", m["home"]), ("a", m["away"])):
+                    vb, va = b.get(str(tid)), a.get(str(tid))
+                    if vb and va:
+                        k = max(range(len(zones)), key=lambda j: abs(va[j + 1] - vb[j + 1]))
+                        i[f"{side}_move"] = (t["zones"].get(zones[k][0], zones[k][0]), vb[k + 1], va[k + 1])
+    # góllövők: a két legjobb csapatonként, a csapat bajnoki góljainak arányával
+    for side, tid in (("h", m["home"]), ("a", m["away"])):
+        rows = [r for r in ctx["scorers"].get(tid, []) if r["comp"] == m["comp"] and r["goals"] >= 2]
+        rows = sorted(rows, key=lambda r: (-r["goals"], -(r.get("assists") or 0)))[:2]
+        gf = (i.get(f"{side}_stats") or {}).get("gf")
+        i[f"{side}_scorers"] = [dict(r, share=(r["goals"] / gf if gf else None)) for r in rows]
+    return texts_article.feature_article(lang, i)
+
+
+def fmt_iso_day(iso):
+    return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ).date().isoformat()
+
+
+def render_blocks(blocks, t):
+    out = f'<h2>{E(t["analysis"])}</h2><div class="card prose article">'
+    for kind, val in blocks:
+        if kind == "h":
+            out += f"<h3>{E(val)}</h3>"
+        elif kind == "p":
+            out += f"<p>{E(val)}</p>"
+        elif kind == "table":
+            head, *rows = val
+            out += ('<div style="overflow-x:auto"><table class="cmp"><thead><tr>' + "".join(
+                f'<th{" class=r" if j else ""}>{E(c)}</th>' for j, c in enumerate(head)) + "</tr></thead><tbody>" +
+                "".join("<tr>" + "".join(f'<td{" class=r" if j else ""}>{E(c)}</td>' for j, c in enumerate(r)) + "</tr>"
+                        for r in rows) + "</tbody></table></div>")
+    return out + f'<p class="note">{E(t["generated"])}</p></div>'
+
+
 def match_page(lang, m, ctx):
     t = T[lang]
     hist, model, matches, slugs = ctx["hist"], ctx["model"], ctx["matches"], ctx["slugs"]
@@ -628,6 +712,8 @@ def match_page(lang, m, ctx):
     if fin:
         info["result"] = (m["hg"], m["ag"])
     paras = texts_auto.match_preview(lang, info)
+    feat = ctx["featured"].get(m["id"])
+    article = feature_blocks(lang, m, ctx, feat, info) if feat else []
 
     # oldal
     centre = f'{m["hg"]}–{m["ag"]}' if (fin or live) and m["hg"] is not None else fmt_date(m["date"], lang).split(" ")[-1]
@@ -635,8 +721,12 @@ def match_page(lang, m, ctx):
             f'<h1 style="font-size:30px;margin-top:6px">{E(H)} – {E(A)}</h1>'
             f'<div class="vs"><div class="t">{team_link(hs, H, lang)}</div><div class="s">{E(centre)}</div>'
             f'<div class="t r">{team_link(as_, A, lang)}</div></div>')
+    if feat:
+        body += f'<p class="feat">★ {E(t["featured"])}</p>'
     if live:
         body += f'<p class="note">{E(t["live_note"])}</p>'
+    if article and fin:
+        body += render_blocks(article, t)
     if p and not p.get("void"):
         body += (f'<h2>{E(t["forecast"])}</h2><div class="card"><div class="mt"><span>{E(t["forecast"])}: '
                  f'<b style="color:var(--ink)">{E(p["score"])}</b></span><span>{E(t["xg"])}: '
@@ -655,6 +745,8 @@ def match_page(lang, m, ctx):
         body += f'<p class="note">{E(t["backfilled"] if p.get("backfilled") else t["frozen"]) if fin or live else ""}</p></div>'
     body += (f'<h2>{E(t["preview"])}</h2><div class="card prose">' + "".join(f"<p>{E(x)}</p>" for x in paras) +
              f'<p class="note">{E(t["generated"])} <a href="{PATHS[lang]["method"]}">{E(t["method"])}</a></p></div>')
+    if article and not fin:
+        body += render_blocks(article, t)
     # forma
     rows = ""
     for tid, nm, sl in ((m["home"], H, hs), (m["away"], A, as_)):
@@ -681,15 +773,25 @@ def match_page(lang, m, ctx):
              "superEvent": {"@type": "SportsEvent", "name": comp}}
     if m.get("venue"):
         event["location"] = {"@type": "Place", "name": m["venue"]}
-    jsonld = {"@context": "https://schema.org", "@graph": [event, {"@type": "BreadcrumbList", "itemListElement": [
+    graph_extra = []
+    if article:
+        graph_extra.append({"@type": "Article", "headline": f"{H} – {A}: " + ("elemzés" if lang == "hu" else "match analysis"),
+                            "datePublished": feat.get("decided"), "dateModified": ctx["now"].date().isoformat(),
+                            "inLanguage": lang, "about": {"@type": "SportsEvent", "name": f"{H} – {A}"},
+                            "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
+                            "publisher": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
+                            "mainEntityOfPage": BASE_URL + p_self})
+    jsonld = {"@context": "https://schema.org", "@graph": [event] + graph_extra + [{"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": SITE_NAME, "item": BASE_URL + PATHS[lang]["home"]},
         {"@type": "ListItem", "position": 2, "name": comp, "item": BASE_URL + PATHS[lang]["home"]},
         {"@type": "ListItem", "position": 3, "name": f"{H} – {A}", "item": BASE_URL + p_self}]}]}
     d = fmt_date(m["date"], lang, False)
     if lang == "hu":
-        title = f"{H} – {A} {'eredmény' if fin else 'előrejelzés'} ({d}) | {SITE_NAME}"
+        kind = ("eredmény és elemzés" if fin else "elemzés és előrejelzés") if article else ("eredmény" if fin else "előrejelzés")
+        title = f"{H} – {A} {kind} ({d}) | {SITE_NAME}"
     else:
-        title = f"{H} vs {A} {'result' if fin else 'prediction'} ({d}) | {SITE_NAME}"
+        kind = ("result and analysis" if fin else "preview and prediction") if article else ("result" if fin else "prediction")
+        title = f"{H} vs {A} {kind} ({d}) | {SITE_NAME}"
     thin = not p and not fin
     return page(lang, title, t["match_desc"].format(h=H, a=A, d=d), p_self, p_alt, body, "home", jsonld, noindex=thin)
 
@@ -712,8 +814,8 @@ def league_page(lang, code, ctx):
         a, b = rows[0], rows[1]
         gap = a["pts"] - b["pts"]
         if lang == "hu":
-            intro.append(f'A {cname} élén {a["team"]} áll {a["pts"]} ponttal, {gap} ponttal megelőzve {b["team"]} csapatát.'
-                         if gap else f'A {cname} élén {a["team"]} és {b["team"]} holtversenyben áll, {a["pts"]} ponttal.')
+            intro.append(f'{texts_auto.art(cname, True)} {cname} élén {a["team"]} áll {a["pts"]} ponttal, {gap} ponttal megelőzve {b["team"]} csapatát.'
+                         if gap else f'{texts_auto.art(cname, True)} {cname} élén {a["team"]} és {b["team"]} holtversenyben áll, {a["pts"]} ponttal.')
         else:
             intro.append(f'{a["team"]} lead {texts_auto.the(cname)} on {a["pts"]} points, {gap} clear of {b["team"]}.'
                          if gap else f'{a["team"]} and {b["team"]} are level at the top of {texts_auto.the(cname)} on {a["pts"]} points.')
@@ -733,6 +835,14 @@ def league_page(lang, code, ctx):
                 intro.append(f'A kiesés legnagyobb esélyesei: {names}.' if lang == "hu" else f'Most at risk of relegation: {names}.')
     if intro:
         body += f'<div class="card" style="margin-top:16px"><p>{E(" ".join(intro))}</p></div>'
+    # kiemelt meccsek (a következők és az elmúlt hét)
+    lo = (ctx["now"] - timedelta(days=7)).isoformat()
+    fl = [x for x in ms if x["id"] in ctx["featured"] and x.get("slug") and x.get("page_active") and x["date"] >= lo[:19]]
+    if fl:
+        body += f'<h2>{E(t["featured_list"])}</h2><div class="card flist">' + "".join(
+            match_link(x, lang, f'<span>{E(x["home_name"])} – {E(x["away_name"])}</span>'
+                       f'<b>{E(str(x["hg"]) + "–" + str(x["ag"])) if x["status"] == "FINISHED" and x["hg"] is not None else fmt_date(x["date"], lang)}</b>')
+            for x in fl[:6]) + "</div>"
     # következő meccsek
     if up:
         body += f'<h2>{E(t["upcoming_round"])}</h2>'
@@ -759,6 +869,12 @@ def league_page(lang, code, ctx):
                  "".join(f'<tr><td>{team_link(r.get("slug"), r["team"], lang)}</td><td class="r">{num(r["pts_exp"], lang, 1)}</td>' +
                          "".join(f'<td class="r">{pct(v)}</td>' for v in r["zones"]) + "</tr>" for r in f["rows"]) +
                  "</tbody></table></div>")
+        if f.get("unscheduled"):
+            u = f["unscheduled"]
+            body += ('<p class="note">' + E(f"A hátralévő meccsek közül {u} párosítását és helyszínét még nem tették közzé. "
+                     "Ezeket a modell semleges pályán számolja, amíg ki nem írják őket, ezért az esélyek kicsit bizonytalanabbak."
+                     if lang == "hu" else f"The fixtures and venues of {u} remaining matches have not been published yet. "
+                     "Until they are, the model counts them as played on neutral ground, so these chances are a little less certain.") + "</p>")
     # góllövők
     sc = [dict(r, name=f'{r["name"]} ({ctx["teams"].get(tid, {}).get("name", "")})') for tid, lst in ctx["scorers"].items()
           for r in lst if r["comp"] == code]
@@ -893,14 +1009,15 @@ def copy_static():
     return n
 
 
-def build(payload, matches, teams, model, hist, fhist, season_start, now, scorers=None, squads=None):
+def build(payload, matches, teams, model, hist, fhist, season_start, now, scorers=None, squads=None, featured=None):
     from run import load_json, write_if_changed
     from model import rest_days_index
     active = {tid: t for tid, t in teams.items() if t["comps"]}
     ctx = {"matches": matches, "hist": hist, "model": model, "forecast": payload["forecast"],
            "standings": payload["standings"], "fhist": fhist, "season_start": season_start,
            "teams": active, "slugs": {tid: t["slug"] for tid, t in teams.items()},
-           "scorers": scorers or {}, "squads": squads or {}, "now": now, "ridx": rest_days_index(matches)}
+           "scorers": scorers or {}, "squads": squads or {}, "now": now, "ridx": rest_days_index(matches),
+           "featured": {int(k): v for k, v in (featured or {}).items() if v.get("on")}}
     changed = copy_static()
     today = now.astimezone(TZ).date().isoformat()
     lm_path = ROOT / "data" / "lastmod.json"
@@ -947,6 +1064,17 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
     for m in matches:
         if m.get("slug") and m["slug"] not in active_slugs and (SITE_DIR / "meccs" / m["slug"] / "index.html").exists():
             sitemap_items.append((PATHS["hu"]["match"].format(m["slug"]), PATHS["en"]["match"].format(m["slug"])))
+    # elavult csapatoldalak törlése (pl. névjavítás után megváltozott URL); a 404-oldal irányít tovább
+    known = {t["slug"] for t in teams.values()}
+    for base in (SITE_DIR / PATHS["hu"]["team"].format("x").strip("/").rsplit("/", 1)[0],
+                 SITE_DIR / PATHS["en"]["team"].format("x").strip("/").rsplit("/", 1)[0]):
+        if base.is_dir():
+            for d in base.iterdir():
+                if d.is_dir() and d.name not in known and set(p.name for p in d.iterdir()) <= {"index.html"}:
+                    for f in d.iterdir():
+                        f.unlink()
+                    d.rmdir()
+                    changed += 1
     changed += write_if_changed(SITE_DIR / "404.html", not_found())
     write_if_changed(lm_path, json.dumps(lastmod, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
 

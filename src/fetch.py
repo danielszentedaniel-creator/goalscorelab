@@ -22,9 +22,15 @@ def _throttle(headers):
         time.sleep(int(reset) + 1)
 
 
-def _get(path):
+class AuthError(Exception):
+    """Hibás vagy lejárt API-kulcs: ezt nem nyeljük le, hogy kiderüljön."""
+
+
+def _get(path, attempts=4):
+    """Lekérés újrapróbálással. Átmeneti hibánál (5xx, hálózat, időtúllépés) vár és újra próbálja."""
     req = urllib.request.Request(API_BASE + path, headers={"X-Auth-Token": API_KEY})
-    for attempt in range(3):
+    last = None
+    for attempt in range(attempts):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 data = json.load(r)
@@ -34,13 +40,18 @@ def _get(path):
             if e.code == 429:            # túl sok kérés – megvárjuk a keret újratöltődését
                 reset = e.headers.get("X-RequestCounter-Reset")
                 time.sleep(int(reset) + 1 if reset and reset.isdigit() else 15 * (attempt + 1))
+                last = e
                 continue
             if e.code in (403, 404):     # a csomag nem tartalmazza
                 return None
-            raise
-        except urllib.error.URLError:
-            time.sleep(5)
-    raise RuntimeError(f"Nem sikerült lekérni: {path}")
+            if e.code in (400, 401):
+                raise AuthError(f"Az API elutasította a kérést ({e.code}): {path}")
+            last = e                     # 5xx és egyéb: átmeneti szerverhiba
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, ValueError) as e:
+            last = e                     # hálózati hiba, időtúllépés vagy csonka válasz
+        if attempt < attempts - 1:
+            time.sleep(5 * (attempt + 1))  # 5, 10, 15 mp
+    raise RuntimeError(f"Nem sikerült lekérni: {path} ({last})")
 
 
 def _save(name, obj):
@@ -48,26 +59,42 @@ def _save(name, obj):
     (DATA_DIR / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def _fetch_competition(code, season):
+    # aktuális szezon: mindig frissítjük
+    m = _get(f"/competitions/{code}/matches?season={season}")
+    if m is not None:
+        _save(f"matches_{code}_{season}.json", m.get("matches", []))
+    s = _get(f"/competitions/{code}/standings?season={season}")
+    if s is not None:
+        _save(f"standings_{code}.json", s.get("standings", []))
+    # előző szezon: csak egyszer (több tanulóadat a modellnek)
+    prev = DATA_DIR / f"matches_{code}_{season - 1}.json"
+    if not prev.exists():
+        pm = _get(f"/competitions/{code}/matches?season={season - 1}")
+        _save(prev.name, pm.get("matches", []) if pm else [])
+
+
 def fetch_all():
     if not API_KEY:
         raise SystemExit("Hiányzik a FOOTBALL_DATA_API_KEY környezeti változó.")
     season = current_season()
+    failed = []
     for code in COMPETITIONS:
         if code in EXTERNAL_COMPETITIONS:
             continue
-        # aktuális szezon: mindig frissítjük
-        m = _get(f"/competitions/{code}/matches?season={season}")
-        if m is not None:
-            _save(f"matches_{code}_{season}.json", m.get("matches", []))
-        s = _get(f"/competitions/{code}/standings?season={season}")
-        if s is not None:
-            _save(f"standings_{code}.json", s.get("standings", []))
-        # előző szezon: csak egyszer (több tanulóadat a modellnek)
-        prev = DATA_DIR / f"matches_{code}_{season - 1}.json"
-        if not prev.exists():
-            pm = _get(f"/competitions/{code}/matches?season={season - 1}")
-            _save(prev.name, pm.get("matches", []) if pm else [])
+        if len(failed) >= 2:  # a szolgáltató láthatóan nem elérhető: a többit sem erőltetjük, a mentett adat marad
+            failed.append(code)
+            continue
+        try:
+            _fetch_competition(code, season)
+        except AuthError:
+            raise
+        except Exception as exc:  # egy bajnokság hibája ne állítsa le a futást: a legutóbbi mentett adat marad
+            failed.append(code)
+            print(f"{code} most nem frissült, a legutóbbi mentett adattal megyünk tovább:", exc)
         time.sleep(2)  # kis szünet; a pontos lassítást a válaszfejlécek vezérlik
+    if failed:
+        print("Kimaradt bajnokságok ebben a körben:", ", ".join(failed))
     try:
         import fetch_highlightly
         fetch_highlightly.fetch(season)
