@@ -1,0 +1,161 @@
+{
+ "id": 5,
+ "name": "FC Bayern München",
+ "venue": "Allianz Arena",
+ "founded": 1900,
+ "clubColors": "Red / White / Blue",
+ "area": "Germany",
+ "coach": "Vincent Kompany",
+ "squad": [
+  {
+   "name": "Manuel Neuer",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1986-03-27",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Sven Ulreich",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1988-08-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jonas Urbig",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-08-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jonathan Tah",
+   "position": "Defence",
+   "dateOfBirth": "1996-02-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Dayot Upamecano",
+   "position": "Defence",
+   "dateOfBirth": "1998-10-27",
+   "nationality": "France"
+  },
+  {
+   "name": "Konrad Laimer",
+   "position": "Defence",
+   "dateOfBirth": "1997-05-27",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Alphonso Davies",
+   "position": "Defence",
+   "dateOfBirth": "2000-11-02",
+   "nationality": "Canada"
+  },
+  {
+   "name": "Hiroki Ito",
+   "position": "Defence",
+   "dateOfBirth": "1999-05-12",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Sacha Boey",
+   "position": "Defence",
+   "dateOfBirth": "2000-09-13",
+   "nationality": "France"
+  },
+  {
+   "name": "Josip Stanišić",
+   "position": "Defence",
+   "dateOfBirth": "2000-04-02",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Min-Jae Kim",
+   "position": "Defence",
+   "dateOfBirth": "1996-11-15",
+   "nationality": "South Korea"
+  },
+  {
+   "name": "Nathaniel Brown",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-16",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Joshua Kimmich",
+   "position": "Midfield",
+   "dateOfBirth": "1995-02-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ismael Saibari",
+   "position": "Midfield",
+   "dateOfBirth": "2001-01-28",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Jamal Musiala",
+   "position": "Midfield",
+   "dateOfBirth": "2003-02-26",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Tom Bischof",
+   "position": "Midfield",
+   "dateOfBirth": "2005-06-28",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Aleksandar Pavlović",
+   "position": "Midfield",
+   "dateOfBirth": "2004-05-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Lennart Karl",
+   "position": "Midfield",
+   "dateOfBirth": "2008-02-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "David Daiber",
+   "position": "Midfield",
+   "dateOfBirth": "2007-01-10",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Bara Ndiaye",
+   "position": "Midfield",
+   "dateOfBirth": "2007-12-31",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Serge Gnabry",
+   "position": "Offence",
+   "dateOfBirth": "1995-07-14",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Harry Kane",
+   "position": "Offence",
+   "dateOfBirth": "1993-07-28",
+   "nationality": "England"
+  },
+  {
+   "name": "Luis Díaz",
+   "position": "Offence",
+   "dateOfBirth": "1997-01-13",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Michael Olise",
+   "position": "Offence",
+   "dateOfBirth": "2001-12-12",
+   "nationality": "France"
+  },
+  {
+   "name": "David Podar-Stiube",
+   "position": null,
+   "dateOfBirth": "2010-05-31",
+   "nationality": "Italy"
+  }
+ ]
+}

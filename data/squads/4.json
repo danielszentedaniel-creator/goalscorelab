@@ -1,0 +1,185 @@
+{
+ "id": 4,
+ "name": "Borussia Dortmund",
+ "venue": "Signal Iduna Park",
+ "founded": 1909,
+ "clubColors": "Black / Yellow",
+ "area": "Germany",
+ "coach": "Niko Kovać",
+ "squad": [
+  {
+   "name": "Gregor Kobel",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-12-06",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Patrick Drewes",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-02-04",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Alexander Meyer",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-04-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Silas Ostrzinski",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-11-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Waldemar Anton",
+   "position": "Defence",
+   "dateOfBirth": "1996-07-20",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Emre Can",
+   "position": "Defence",
+   "dateOfBirth": "1994-01-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ramy Bensebaini",
+   "position": "Defence",
+   "dateOfBirth": "1995-04-16",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Julian Ryerson",
+   "position": "Defence",
+   "dateOfBirth": "1997-11-17",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Nico Schlotterbeck",
+   "position": "Defence",
+   "dateOfBirth": "1999-12-01",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Daniel Svensson",
+   "position": "Defence",
+   "dateOfBirth": "2002-02-12",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Kouakou Gadou",
+   "position": "Defence",
+   "dateOfBirth": "2007-01-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Filippo Mané",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-08",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Kaua Prates",
+   "position": "Defence",
+   "dateOfBirth": "2008-08-12",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Luca Reggiani",
+   "position": "Defence",
+   "dateOfBirth": "2008-01-09",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Marcel Sabitzer",
+   "position": "Midfield",
+   "dateOfBirth": "1994-03-17",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Joey Veerman",
+   "position": "Midfield",
+   "dateOfBirth": "1998-11-19",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Felix Kalu Nmecha",
+   "position": "Midfield",
+   "dateOfBirth": "2000-10-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Carney Chukwuemeka",
+   "position": "Midfield",
+   "dateOfBirth": "2003-10-20",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Jobe Bellingham",
+   "position": "Midfield",
+   "dateOfBirth": "2005-09-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Ethan Nwaneri",
+   "position": "Midfield",
+   "dateOfBirth": "2007-03-21",
+   "nationality": "England"
+  },
+  {
+   "name": "Konstantinos Karetsas",
+   "position": "Midfield",
+   "dateOfBirth": "2007-11-19",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Justin Lerma",
+   "position": "Midfield",
+   "dateOfBirth": "2008-05-05",
+   "nationality": "Ecuador"
+  },
+  {
+   "name": "Mussa Kaba",
+   "position": "Midfield",
+   "dateOfBirth": "2008-11-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Enzo dos Santos",
+   "position": "Midfield",
+   "dateOfBirth": "2009-01-28",
+   "nationality": "Luxembourg"
+  },
+  {
+   "name": "Sehrou Guirassy",
+   "position": "Offence",
+   "dateOfBirth": "1996-03-12",
+   "nationality": "Guinea"
+  },
+  {
+   "name": "Fábio Silva",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-19",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Maximilian Beier",
+   "position": "Offence",
+   "dateOfBirth": "2002-10-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Samuele Inácio",
+   "position": "Offence",
+   "dateOfBirth": "2008-04-02",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Mathis Albert",
+   "position": "Offence",
+   "dateOfBirth": "2009-05-21",
+   "nationality": "USA"
+  }
+ ]
+}

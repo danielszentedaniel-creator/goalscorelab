@@ -1,0 +1,173 @@
+{
+ "id": 6,
+ "name": "FC Schalke 04",
+ "venue": "Veltins-Arena",
+ "founded": 1904,
+ "clubColors": "Blue / White",
+ "area": "Germany",
+ "coach": "Miron Muslic",
+ "squad": [
+  {
+   "name": "Kevin Müller",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-03-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Loris Karius",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-06-22",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Johannes Siebeking",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-03-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Robin Gosens",
+   "position": "Defence",
+   "dateOfBirth": "1994-07-05",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Maximilian Wöber",
+   "position": "Defence",
+   "dateOfBirth": "1998-02-04",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Timo Becker",
+   "position": "Defence",
+   "dateOfBirth": "1997-03-25",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Nikola Katić",
+   "position": "Defence",
+   "dateOfBirth": "1996-10-10",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Hasan Kuruçay",
+   "position": "Defence",
+   "dateOfBirth": "1997-08-31",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Adrian Gantenbein",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-18",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Vitalie Becker",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-03",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mertcan Ayhan",
+   "position": "Defence",
+   "dateOfBirth": "2006-09-08",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Kenan Karaman",
+   "position": "Midfield",
+   "dateOfBirth": "1994-03-05",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Janik Bachmann",
+   "position": "Midfield",
+   "dateOfBirth": "1996-05-06",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Finn Porath",
+   "position": "Midfield",
+   "dateOfBirth": "1997-02-23",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Dejan Ljubicic",
+   "position": "Midfield",
+   "dateOfBirth": "1997-10-08",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Ron Schallenberg",
+   "position": "Midfield",
+   "dateOfBirth": "1998-10-06",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Dina Ebimbe",
+   "position": "Midfield",
+   "dateOfBirth": "2000-11-21",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Satoshi Tanaka",
+   "position": "Midfield",
+   "dateOfBirth": "2002-08-13",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Adil Aouchiche",
+   "position": "Midfield",
+   "dateOfBirth": "2002-07-15",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Soufiane El-Faouzi",
+   "position": "Midfield",
+   "dateOfBirth": "2002-07-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Luca Vozar",
+   "position": "Midfield",
+   "dateOfBirth": "2007-05-06",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Bryan Lasme",
+   "position": "Offence",
+   "dateOfBirth": "1998-11-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Edin Džeko",
+   "position": "Offence",
+   "dateOfBirth": "1986-03-17",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Hwang Heechan",
+   "position": "Offence",
+   "dateOfBirth": "1996-01-26",
+   "nationality": "South Korea"
+  },
+  {
+   "name": "Moussa Sylla",
+   "position": "Offence",
+   "dateOfBirth": "1999-11-25",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Chikwubuike Adamu",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-06",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Emil Højlund",
+   "position": "Offence",
+   "dateOfBirth": "2005-01-04",
+   "nationality": "Denmark"
+  }
+ ]
+}

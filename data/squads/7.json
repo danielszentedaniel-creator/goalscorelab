@@ -1,0 +1,185 @@
+{
+ "id": 7,
+ "name": "Hamburger SV",
+ "venue": "Volksparkstadion",
+ "founded": 1887,
+ "clubColors": "White / Red / Blue",
+ "area": "Germany",
+ "coach": "Merlin Polzin",
+ "squad": [
+  {
+   "name": "Daniel Fernandes",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-11-13",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Sander Tangvik",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-11-29",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Elias Lahti",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2009-01-09",
+   "nationality": "Finland"
+  },
+  {
+   "name": "Fernando Dickes",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2007-10-13",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jordan Torunarigha",
+   "position": "Defence",
+   "dateOfBirth": "1997-08-07",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Sebastiaan Bornauw",
+   "position": "Defence",
+   "dateOfBirth": "1999-03-22",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Miro Muheim",
+   "position": "Defence",
+   "dateOfBirth": "1998-03-24",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Nicolás Capaldo",
+   "position": "Defence",
+   "dateOfBirth": "1997-09-14",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Warmed Omari",
+   "position": "Defence",
+   "dateOfBirth": "2000-04-23",
+   "nationality": "Comoros"
+  },
+  {
+   "name": "Daniel Elfadli",
+   "position": "Defence",
+   "dateOfBirth": "1997-04-06",
+   "nationality": "Libya"
+  },
+  {
+   "name": "David Wolfe",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-23",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Joel Agyekum",
+   "position": "Defence",
+   "dateOfBirth": "2005-03-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Zakaria El Ouahdi",
+   "position": "Defence",
+   "dateOfBirth": "2001-12-31",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Shafiq Nandja",
+   "position": "Defence",
+   "dateOfBirth": "2007-01-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Louis Lemke",
+   "position": "Defence",
+   "dateOfBirth": "2009-10-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Bakery Jatta",
+   "position": "Midfield",
+   "dateOfBirth": "1998-06-06",
+   "nationality": "Gambia"
+  },
+  {
+   "name": "Albert Sambi Lokonga",
+   "position": "Midfield",
+   "dateOfBirth": "1999-10-22",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Fabio Vieira",
+   "position": "Midfield",
+   "dateOfBirth": "2000-05-30",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Immanuel Pherai",
+   "position": "Midfield",
+   "dateOfBirth": "2001-04-25",
+   "nationality": "Suriname"
+  },
+  {
+   "name": "Albert Gronbaek Erlykke",
+   "position": "Midfield",
+   "dateOfBirth": "2001-05-23",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Nicolai Remberg",
+   "position": "Midfield",
+   "dateOfBirth": "2000-06-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Bilal Nadir",
+   "position": "Midfield",
+   "dateOfBirth": "2003-11-28",
+   "nationality": "France"
+  },
+  {
+   "name": "Martin Adeline",
+   "position": "Midfield",
+   "dateOfBirth": "2003-12-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Kofi Amoako",
+   "position": "Midfield",
+   "dateOfBirth": "2005-05-06",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Yussuf Poulsen",
+   "position": "Offence",
+   "dateOfBirth": "1994-06-16",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Patson Daka",
+   "position": "Offence",
+   "dateOfBirth": "1998-10-09",
+   "nationality": "Zambia"
+  },
+  {
+   "name": "Terem Moffi",
+   "position": "Offence",
+   "dateOfBirth": "1999-05-25",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Otto Stange",
+   "position": "Offence",
+   "dateOfBirth": "2007-02-09",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Alexander Røssing-Lelesiit",
+   "position": "Offence",
+   "dateOfBirth": "2007-01-20",
+   "nationality": "Norway"
+  }
+ ]
+}
