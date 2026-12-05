@@ -9341,11 +9341,11 @@
   },
   "id": 564777,
   "utcDate": "2026-12-05T15:15:00Z",
-  "status": "PAUSED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:07:39Z",
+  "lastUpdated": "2026-12-05T16:32:43Z",
   "homeTeam": {
    "id": 87,
    "name": "Rayo Vallecano de Madrid",

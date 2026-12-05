@@ -6634,11 +6634,11 @@
   },
   "id": 565875,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:22:35Z",
+  "lastUpdated": "2026-12-05T16:33:15Z",
   "homeTeam": {
    "id": 28,
    "name": "1. FC Union Berlin",
@@ -6654,11 +6654,11 @@
    "crest": "https://crests.football-data.org/7.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 1
+    "away": 2
    },
    "halfTime": {
     "home": 1,
@@ -6700,11 +6700,11 @@
   },
   "id": 565877,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:22:35Z",
+  "lastUpdated": "2026-12-05T16:30:03Z",
   "homeTeam": {
    "id": 3,
    "name": "Bayer 04 Leverkusen",
@@ -6723,7 +6723,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 2,
+    "home": 3,
     "away": 1
    },
    "halfTime": {
@@ -6766,11 +6766,11 @@
   },
   "id": 565879,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:23:07Z",
+  "lastUpdated": "2026-12-05T16:31:07Z",
   "homeTeam": {
    "id": 721,
    "name": "RB Leipzig",
@@ -6832,11 +6832,11 @@
   },
   "id": 565881,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:23:06Z",
+  "lastUpdated": "2026-12-05T16:31:39Z",
   "homeTeam": {
    "id": 17,
    "name": "SC Freiburg",
@@ -6898,11 +6898,11 @@
   },
   "id": 565883,
   "utcDate": "2026-12-05T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T16:23:07Z",
+  "lastUpdated": "2026-12-05T16:27:23Z",
   "homeTeam": {
    "id": 16,
    "name": "FC Augsburg",
@@ -6921,7 +6921,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "halfTime": {

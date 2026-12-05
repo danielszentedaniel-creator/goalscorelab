@@ -1,0 +1,173 @@
+{
+ "id": 107,
+ "name": "Genoa CFC",
+ "venue": "Stadio Comunale Luigi Ferraris",
+ "founded": 1893,
+ "clubColors": "Red / Navy Blue",
+ "area": "Italy",
+ "coach": "Daniele De Rossi",
+ "squad": [
+  {
+   "name": "Justin Bijlow",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-01-22",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Daniele Sommariva",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-07-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Franz Stolz",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-02-14",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Stefano Sabelli",
+   "position": "Defence",
+   "dateOfBirth": "1993-01-13",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Johan Vásquez",
+   "position": "Defence",
+   "dateOfBirth": "1998-10-22",
+   "nationality": "Mexico"
+  },
+  {
+   "name": "Leo Østigård",
+   "position": "Defence",
+   "dateOfBirth": "1999-11-28",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Cody Drameh",
+   "position": "Defence",
+   "dateOfBirth": "2001-12-08",
+   "nationality": "England"
+  },
+  {
+   "name": "Mario Mitaj",
+   "position": "Defence",
+   "dateOfBirth": "2003-08-06",
+   "nationality": "Albania"
+  },
+  {
+   "name": "Sebastian Otoa",
+   "position": "Defence",
+   "dateOfBirth": "2004-05-13",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Alessandro Marcandalli",
+   "position": "Defence",
+   "dateOfBirth": "2002-10-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "David Puczka",
+   "position": "Defence",
+   "dateOfBirth": "2005-01-26",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Mamedi Doucouré",
+   "position": "Defence",
+   "dateOfBirth": "2007-01-19",
+   "nationality": "France"
+  },
+  {
+   "name": "Marcelo Vaz",
+   "position": "Defence",
+   "dateOfBirth": "2007-07-31",
+   "nationality": "Guinea-Bissau"
+  },
+  {
+   "name": "Djibril Sow",
+   "position": "Midfield",
+   "dateOfBirth": "1997-02-06",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Morten Frendrup",
+   "position": "Midfield",
+   "dateOfBirth": "2001-04-07",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Tommaso Baldanzi",
+   "position": "Midfield",
+   "dateOfBirth": "2003-03-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Mikael Egill Ellertsson",
+   "position": "Midfield",
+   "dateOfBirth": "2002-03-11",
+   "nationality": "Iceland"
+  },
+  {
+   "name": "Alexsandro Amorim",
+   "position": "Midfield",
+   "dateOfBirth": "2005-05-18",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Ethan Meichtry",
+   "position": "Midfield",
+   "dateOfBirth": "2005-07-08",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Samuel Wiafe",
+   "position": "Midfield",
+   "dateOfBirth": "2008-06-22",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Hamed Traoré",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-16",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Milutin Osmajić",
+   "position": "Offence",
+   "dateOfBirth": "1999-07-25",
+   "nationality": "Montenegro"
+  },
+  {
+   "name": "Junior Messias",
+   "position": "Offence",
+   "dateOfBirth": "1991-05-13",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Lorenzo Colombo",
+   "position": "Offence",
+   "dateOfBirth": "2002-03-08",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Vitor Oliveira",
+   "position": "Offence",
+   "dateOfBirth": "2000-03-15",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Elias Havel",
+   "position": "Offence",
+   "dateOfBirth": "2003-04-16",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Lorenzo Venturino",
+   "position": "Offence",
+   "dateOfBirth": "2006-06-22",
+   "nationality": "Italy"
+  }
+ ]
+}

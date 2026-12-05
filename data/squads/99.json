@@ -1,0 +1,167 @@
+{
+ "id": 99,
+ "name": "ACF Fiorentina",
+ "venue": "Stadio Artemio Franchi",
+ "founded": 1926,
+ "clubColors": "Purple / White",
+ "area": "Italy",
+ "coach": "Fabio Grosso",
+ "squad": [
+  {
+   "name": "Luca Lezzerini",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-03-24",
+   "nationality": "Italy"
+  },
+  {
+   "name": "David De Gea",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-11-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Oliver Christensen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-03-22",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Luca Ranieri",
+   "position": "Defence",
+   "dateOfBirth": "1999-04-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Marin Pongračić",
+   "position": "Defence",
+   "dateOfBirth": "1997-09-11",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Dodô",
+   "position": "Defence",
+   "dateOfBirth": "1998-11-17",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "João Mário Lopes",
+   "position": "Defence",
+   "dateOfBirth": "2000-01-03",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Fabiano Parisi",
+   "position": "Defence",
+   "dateOfBirth": "2000-11-09",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Radu Drăgușin",
+   "position": "Defence",
+   "dateOfBirth": "2002-02-03",
+   "nationality": "Romania"
+  },
+  {
+   "name": "Viery",
+   "position": "Defence",
+   "dateOfBirth": "2005-01-02",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Álex Jiménez",
+   "position": "Defence",
+   "dateOfBirth": "2005-05-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Víctor Valdepeñas",
+   "position": "Defence",
+   "dateOfBirth": "2006-10-20",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Antonín Barák",
+   "position": "Midfield",
+   "dateOfBirth": "1994-12-03",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Nicolò Fagioli",
+   "position": "Midfield",
+   "dateOfBirth": "2001-02-12",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Marco Brescianini",
+   "position": "Midfield",
+   "dateOfBirth": "2000-01-20",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Arthur Atta",
+   "position": "Midfield",
+   "dateOfBirth": "2003-01-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Cher Ndour",
+   "position": "Midfield",
+   "dateOfBirth": "2004-07-27",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Christ Ravynel Inao Oulaï",
+   "position": "Midfield",
+   "dateOfBirth": "2006-04-06",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Riccardo Sottil",
+   "position": "Offence",
+   "dateOfBirth": "1999-06-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Pedro Gonçalves",
+   "position": "Offence",
+   "dateOfBirth": "1998-06-28",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Beto",
+   "position": "Offence",
+   "dateOfBirth": "1998-01-31",
+   "nationality": "Guinea-Bissau"
+  },
+  {
+   "name": "Mateo Pellegrino",
+   "position": "Offence",
+   "dateOfBirth": "2001-10-22",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Wilfried Gnonto",
+   "position": "Offence",
+   "dateOfBirth": "2003-11-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Alieu Njie",
+   "position": "Offence",
+   "dateOfBirth": "2005-05-14",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Franco Mastantuono",
+   "position": "Offence",
+   "dateOfBirth": "2007-08-14",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Dennis Beldenti",
+   "position": null,
+   "dateOfBirth": "2010-05-18",
+   "nationality": "Italy"
+  }
+ ]
+}

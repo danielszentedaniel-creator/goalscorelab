@@ -1,0 +1,197 @@
+{
+ "id": 104,
+ "name": "Cagliari Calcio",
+ "venue": "Sardegna Arena",
+ "founded": 1920,
+ "clubColors": "Red / Navy Blue / White",
+ "area": "Italy",
+ "coach": "Fabio Pisacane",
+ "squad": [
+  {
+   "name": "Boris Radunović",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-05-26",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Elia Caprile",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-08-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Alen Sherri",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-12-15",
+   "nationality": "Albania"
+  },
+  {
+   "name": "Yerry Mina",
+   "position": "Defence",
+   "dateOfBirth": "1994-09-23",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Yukinari Sugawara",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-28",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Zé Pedro Figueiredo",
+   "position": "Defence",
+   "dateOfBirth": "1997-06-06",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Giuseppe Aurelio",
+   "position": "Defence",
+   "dateOfBirth": "2000-03-22",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Adam Obert",
+   "position": "Defence",
+   "dateOfBirth": "2002-08-23",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Raphael Kofler",
+   "position": "Defence",
+   "dateOfBirth": "2005-04-26",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Juan Martín Rodriguez",
+   "position": "Defence",
+   "dateOfBirth": "2005-05-30",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Riyad Idrissi",
+   "position": "Defence",
+   "dateOfBirth": "2005-06-13",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Alessandro Deiola",
+   "position": "Midfield",
+   "dateOfBirth": "1995-08-01",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Roberto Gagliardini",
+   "position": "Midfield",
+   "dateOfBirth": "1994-04-07",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Harry Winks",
+   "position": "Midfield",
+   "dateOfBirth": "1996-02-02",
+   "nationality": "England"
+  },
+  {
+   "name": "Daniel Maldini",
+   "position": "Midfield",
+   "dateOfBirth": "2001-10-11",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Jacopo Fazzini",
+   "position": "Midfield",
+   "dateOfBirth": "2003-03-16",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Yanis Massolin",
+   "position": "Midfield",
+   "dateOfBirth": "2002-09-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Michel Adopo",
+   "position": "Midfield",
+   "dateOfBirth": "2000-07-19",
+   "nationality": "France"
+  },
+  {
+   "name": "Alessandro Romano",
+   "position": "Midfield",
+   "dateOfBirth": "2006-06-17",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Joseph Liteta",
+   "position": "Midfield",
+   "dateOfBirth": "2006-02-22",
+   "nationality": "Zambia"
+  },
+  {
+   "name": "Nicola Grandu",
+   "position": "Midfield",
+   "dateOfBirth": "2006-07-15",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Ivan Sulev",
+   "position": "Midfield",
+   "dateOfBirth": "2006-09-11",
+   "nationality": "Bulgaria"
+  },
+  {
+   "name": "Mbala N'Zola",
+   "position": "Offence",
+   "dateOfBirth": "1996-08-18",
+   "nationality": "Angola"
+  },
+  {
+   "name": "Mattia Felici",
+   "position": "Offence",
+   "dateOfBirth": "2001-04-17",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Gennaro Borrelli",
+   "position": "Offence",
+   "dateOfBirth": "2000-03-10",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Riccardo Ciervo",
+   "position": "Offence",
+   "dateOfBirth": "2002-04-01",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Kevin Carlos",
+   "position": "Offence",
+   "dateOfBirth": "2001-04-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Alieu Fadera",
+   "position": "Offence",
+   "dateOfBirth": "2001-11-03",
+   "nationality": "Gambia"
+  },
+  {
+   "name": "Kingstone Mutandwa",
+   "position": "Offence",
+   "dateOfBirth": "2003-01-05",
+   "nationality": "Zambia"
+  },
+  {
+   "name": "Yael Trepy",
+   "position": "Offence",
+   "dateOfBirth": "2006-05-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Paul Mendy",
+   "position": "Offence",
+   "dateOfBirth": "2007-01-13",
+   "nationality": "Senegal"
+  }
+ ]
+}
