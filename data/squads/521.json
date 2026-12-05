@@ -1,0 +1,179 @@
+{
+ "id": 521,
+ "name": "Lille OSC",
+ "venue": "Stade Pierre-Mauroy",
+ "founded": 1944,
+ "clubColors": "White / Red",
+ "area": "France",
+ "coach": "Davide Ancelotti",
+ "squad": [
+  {
+   "name": "Arnaud Bodart",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-03-11",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Berke Özer",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-05-25",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Orlando Gill",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-06-11",
+   "nationality": "Paraguay"
+  },
+  {
+   "name": "Romain Perraud",
+   "position": "Defence",
+   "dateOfBirth": "1997-09-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Calvin Verdonk",
+   "position": "Defence",
+   "dateOfBirth": "1997-04-26",
+   "nationality": "Indonesia"
+  },
+  {
+   "name": "Nianzou Kouassi",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Alexsandro Ribeiro",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-09",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Tiago Santos",
+   "position": "Defence",
+   "dateOfBirth": "2002-07-23",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-10",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Loun Srdanovic",
+   "position": "Defence",
+   "dateOfBirth": "2006-08-04",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Isaac Cossier",
+   "position": "Defence",
+   "dateOfBirth": "2006-11-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Nabil Bentaleb",
+   "position": "Midfield",
+   "dateOfBirth": "1994-11-24",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Benjamin André",
+   "position": "Midfield",
+   "dateOfBirth": "1990-08-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Hákon Arnar Haraldsson",
+   "position": "Midfield",
+   "dateOfBirth": "2003-04-10",
+   "nationality": "Iceland"
+  },
+  {
+   "name": "Maurits Kjærgaard",
+   "position": "Midfield",
+   "dateOfBirth": "2003-06-26",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Ngal'ayel Mukau",
+   "position": "Midfield",
+   "dateOfBirth": "2004-11-03",
+   "nationality": "Congo DR"
+  },
+  {
+   "name": "Mohamed Bayo",
+   "position": "Offence",
+   "dateOfBirth": "1993-09-15",
+   "nationality": "Guinea"
+  },
+  {
+   "name": "Gaëtan Perrin",
+   "position": "Offence",
+   "dateOfBirth": "1996-06-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Olivier Giroud",
+   "position": "Offence",
+   "dateOfBirth": "1986-09-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Osame Sahraoui",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-11",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Ayase Ueda",
+   "position": "Offence",
+   "dateOfBirth": "1998-08-28",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Tiago Fonseca Morais",
+   "position": "Offence",
+   "dateOfBirth": "2003-09-03",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Dilane Bakwa",
+   "position": "Offence",
+   "dateOfBirth": "2002-08-26",
+   "nationality": "France"
+  },
+  {
+   "name": "Basar Onal",
+   "position": "Offence",
+   "dateOfBirth": "2004-07-06",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Ethan Mbappé",
+   "position": "Offence",
+   "dateOfBirth": "2006-12-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Hamza Igamane",
+   "position": "Offence",
+   "dateOfBirth": "2002-11-02",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Soriba Diaoune",
+   "position": "Offence",
+   "dateOfBirth": "2007-08-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Yéli Traoré",
+   "position": null,
+   "dateOfBirth": "2007-06-02",
+   "nationality": "France"
+  }
+ ]
+}

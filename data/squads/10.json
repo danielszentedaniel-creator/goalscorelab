@@ -1,0 +1,191 @@
+{
+ "id": 10,
+ "name": "VfB Stuttgart",
+ "venue": "Mercedes-Benz Arena",
+ "founded": 1893,
+ "clubColors": "White / Red",
+ "area": "Germany",
+ "coach": "Sebastian Hoeneß",
+ "squad": [
+  {
+   "name": "Fabian Bredlow",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-03-02",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Marius Funk",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-01-01",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Stefan Drljača",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-04-20",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Dennis Seimen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2005-12-01",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Dan-Axel Zagadou",
+   "position": "Defence",
+   "dateOfBirth": "1999-06-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Josha Vagnoman",
+   "position": "Defence",
+   "dateOfBirth": "2000-12-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Maximilian Mittelstädt",
+   "position": "Defence",
+   "dateOfBirth": "1997-03-18",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Julian Chabot",
+   "position": "Defence",
+   "dateOfBirth": "1998-02-12",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Leonidas Stergiou",
+   "position": "Defence",
+   "dateOfBirth": "2002-03-03",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Lorenz Assignon",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Ramon Hendriks",
+   "position": "Defence",
+   "dateOfBirth": "2001-07-18",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Ameen Al Dakhil",
+   "position": "Defence",
+   "dateOfBirth": "2002-03-06",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Luca Jaquez",
+   "position": "Defence",
+   "dateOfBirth": "2003-06-02",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Finn Jeltsch",
+   "position": "Defence",
+   "dateOfBirth": "2006-07-17",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Nikolas Nartey",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-22",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Grischa Prömel",
+   "position": "Midfield",
+   "dateOfBirth": "1995-01-09",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Atakan Karazor",
+   "position": "Midfield",
+   "dateOfBirth": "1996-10-13",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Angelo Stiller",
+   "position": "Midfield",
+   "dateOfBirth": "2001-04-04",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Bilal El Khannouss",
+   "position": "Midfield",
+   "dateOfBirth": "2005-05-09",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Jarzinho Malanga",
+   "position": "Midfield",
+   "dateOfBirth": "2006-07-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ertugrul Yigit",
+   "position": "Midfield",
+   "dateOfBirth": "2009-01-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Chris Führich",
+   "position": "Offence",
+   "dateOfBirth": "1998-01-09",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Deniz Undav",
+   "position": "Offence",
+   "dateOfBirth": "1996-07-19",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Ermedin Demirovic",
+   "position": "Offence",
+   "dateOfBirth": "1998-03-25",
+   "nationality": "Bosnia-Herzegovina"
+  },
+  {
+   "name": "Jamie Leweling",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-26",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Tiago Tomás",
+   "position": "Offence",
+   "dateOfBirth": "2002-06-16",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Dzenan Pejcinovic",
+   "position": "Offence",
+   "dateOfBirth": "2005-02-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Badredine Bouanani",
+   "position": "Offence",
+   "dateOfBirth": "2004-12-08",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Leo Sauer",
+   "position": "Offence",
+   "dateOfBirth": "2005-12-16",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Jeremy",
+   "position": "Offence",
+   "dateOfBirth": "2005-03-19",
+   "nationality": "Ecuador"
+  }
+ ]
+}

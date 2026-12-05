@@ -1,0 +1,221 @@
+{
+ "id": 519,
+ "name": "AJ Auxerre",
+ "venue": "Stade de l'Abbé Deschamps",
+ "founded": 1905,
+ "clubColors": "White / Blue",
+ "area": "France",
+ "coach": "William Still",
+ "squad": [
+  {
+   "name": "Paul Nardi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-05-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Mamadou Diop",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-01-03",
+   "nationality": "Mauritania"
+  },
+  {
+   "name": "Louis Mezerette",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2006-08-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Francisco Sierralta",
+   "position": "Defence",
+   "dateOfBirth": "1997-05-06",
+   "nationality": "Chile"
+  },
+  {
+   "name": "Axel Tuanzebe",
+   "position": "Defence",
+   "dateOfBirth": "1997-11-14",
+   "nationality": "Congo DR"
+  },
+  {
+   "name": "Bryan Okoh",
+   "position": "Defence",
+   "dateOfBirth": "2003-05-16",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Sinaly Diomandé",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-09",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Marvin Senaya",
+   "position": "Defence",
+   "dateOfBirth": "2001-01-28",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Fredrik Oppegard",
+   "position": "Defence",
+   "dateOfBirth": "2002-08-07",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Lamine Sy",
+   "position": "Defence",
+   "dateOfBirth": "2002-08-10",
+   "nationality": "France"
+  },
+  {
+   "name": "Clement Akpa",
+   "position": "Defence",
+   "dateOfBirth": "2001-11-24",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Christ Makosso",
+   "position": "Defence",
+   "dateOfBirth": "2004-05-09",
+   "nationality": "Congo"
+  },
+  {
+   "name": "Sekou Fofana",
+   "position": "Defence",
+   "dateOfBirth": "2003-03-25",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Telli Siwe",
+   "position": "Defence",
+   "dateOfBirth": "2004-12-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Elikya Legros",
+   "position": "Defence",
+   "dateOfBirth": "2008-06-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Alvin Petit Dol",
+   "position": "Defence",
+   "dateOfBirth": "2006-11-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Assane Dioussé",
+   "position": "Midfield",
+   "dateOfBirth": "1997-09-20",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Romain Faivre",
+   "position": "Midfield",
+   "dateOfBirth": "1998-07-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Naouirou Ahamada",
+   "position": "Midfield",
+   "dateOfBirth": "2002-03-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Kevin Danois",
+   "position": "Midfield",
+   "dateOfBirth": "2004-06-28",
+   "nationality": "France"
+  },
+  {
+   "name": "Pierre Ekwah",
+   "position": "Midfield",
+   "dateOfBirth": "2002-01-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Arthur Piedfort",
+   "position": "Midfield",
+   "dateOfBirth": "2005-02-01",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Tidiane Devernois",
+   "position": "Midfield",
+   "dateOfBirth": "2007-10-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Lamfia Dioubaté",
+   "position": "Midfield",
+   "dateOfBirth": "2007-07-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Daniel Namaso",
+   "position": "Offence",
+   "dateOfBirth": "2000-08-28",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Eros Maddy",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-05",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Cameron Archer",
+   "position": "Offence",
+   "dateOfBirth": "2001-07-21",
+   "nationality": "England"
+  },
+  {
+   "name": "Josué Casimir",
+   "position": "Offence",
+   "dateOfBirth": "2001-09-24",
+   "nationality": "Haiti"
+  },
+  {
+   "name": "Lasso Coulibaly",
+   "position": "Offence",
+   "dateOfBirth": "2002-10-19",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Rémy Labeau Lascary",
+   "position": "Offence",
+   "dateOfBirth": "2003-03-03",
+   "nationality": "Guadeloupe"
+  },
+  {
+   "name": "Rayan Mandengue",
+   "position": "Offence",
+   "dateOfBirth": "2006-01-06",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Aristide Zossou",
+   "position": "Offence",
+   "dateOfBirth": "2005-06-14",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Xiangxin Wei",
+   "position": "Offence",
+   "dateOfBirth": "2008-03-05",
+   "nationality": "China PR"
+  },
+  {
+   "name": "Ryan Rodin",
+   "position": "Offence",
+   "dateOfBirth": "2006-03-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Youssef Khoudda",
+   "position": null,
+   "dateOfBirth": "2007-04-20",
+   "nationality": "Morocco"
+  }
+ ]
+}
