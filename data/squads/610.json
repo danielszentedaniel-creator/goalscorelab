@@ -1,0 +1,203 @@
+{
+ "id": 610,
+ "name": "Galatasaray SK",
+ "venue": "Türk Telekom Arena",
+ "founded": 1905,
+ "clubColors": "Red / Yellow",
+ "area": "Turkey",
+ "coach": "Okan Buruk",
+ "squad": [
+  {
+   "name": "Uğurcan Çakır",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-04-05",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Günay Güvenç",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-07-25",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Jankat Yilmaz",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-08-16",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Arda Yılmaz",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2008-02-13",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Ismail Jakobs",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-17",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Davinson Sánchez",
+   "position": "Defence",
+   "dateOfBirth": "1996-06-12",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Kaan Ayhan",
+   "position": "Defence",
+   "dateOfBirth": "1994-11-10",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Roland Sallai",
+   "position": "Defence",
+   "dateOfBirth": "1997-05-22",
+   "nationality": "Hungary"
+  },
+  {
+   "name": "Abdülkerim Bardakcı",
+   "position": "Defence",
+   "dateOfBirth": "1994-09-07",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Wilfried Singo",
+   "position": "Defence",
+   "dateOfBirth": "2000-12-25",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Kazımcan Karataş",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-16",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Evren Eren Elmalı",
+   "position": "Defence",
+   "dateOfBirth": "2000-07-07",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "El Chadaille Bitshiabu",
+   "position": "Defence",
+   "dateOfBirth": "2005-05-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Arda Unyay",
+   "position": "Defence",
+   "dateOfBirth": "2007-01-18",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Lucas Torreira",
+   "position": "Midfield",
+   "dateOfBirth": "1996-02-11",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Ilkay Gündogan",
+   "position": "Midfield",
+   "dateOfBirth": "1990-10-24",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mario Lemina",
+   "position": "Midfield",
+   "dateOfBirth": "1993-09-01",
+   "nationality": "Gabon"
+  },
+  {
+   "name": "İlhami Siraçhan Nas",
+   "position": "Midfield",
+   "dateOfBirth": "2002-06-20",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Chimuanya Ugochukwu",
+   "position": "Midfield",
+   "dateOfBirth": "2004-03-26",
+   "nationality": "France"
+  },
+  {
+   "name": "Gabriel Sara",
+   "position": "Midfield",
+   "dateOfBirth": "1999-06-26",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Eyup Aydin",
+   "position": "Midfield",
+   "dateOfBirth": "2004-08-02",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Aleksey Batrakov",
+   "position": "Midfield",
+   "dateOfBirth": "2005-06-09",
+   "nationality": "Russia"
+  },
+  {
+   "name": "Renato Nhaga",
+   "position": "Midfield",
+   "dateOfBirth": "2007-03-27",
+   "nationality": "Guinea-Bissau"
+  },
+  {
+   "name": "Leroy Sané",
+   "position": "Offence",
+   "dateOfBirth": "1996-01-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Victor Osimhen",
+   "position": "Offence",
+   "dateOfBirth": "1998-12-29",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Rafael Leão",
+   "position": "Offence",
+   "dateOfBirth": "1999-06-10",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Yunus Akgün",
+   "position": "Offence",
+   "dateOfBirth": "2000-07-07",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Baris Yilmaz",
+   "position": "Offence",
+   "dateOfBirth": "2000-05-23",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Deniz Gul",
+   "position": "Offence",
+   "dateOfBirth": "2004-07-02",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Berat Luş",
+   "position": "Offence",
+   "dateOfBirth": "2007-04-20",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Can Güner",
+   "position": "Offence",
+   "dateOfBirth": "2008-01-07",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Ada Yüzgeç",
+   "position": "Offence",
+   "dateOfBirth": "2009-04-03",
+   "nationality": "Turkey"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": 98,
+ "name": "AC Milan",
+ "venue": "Stadio Giuseppe Meazza",
+ "founded": 1899,
+ "clubColors": "Red / Black",
+ "area": "Italy",
+ "coach": "Ruben Amorim",
+ "squad": [
+  {
+   "name": "Pietro Terracciano",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-03-08",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Mike Maignan",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1995-07-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Lorenzo Torriani",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2005-01-31",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Matteo Gabbia",
+   "position": "Defence",
+   "dateOfBirth": "1999-10-21",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Fikayo Tomori",
+   "position": "Defence",
+   "dateOfBirth": "1997-12-19",
+   "nationality": "England"
+  },
+  {
+   "name": "Pervis Estupiñán",
+   "position": "Defence",
+   "dateOfBirth": "1998-01-21",
+   "nationality": "Ecuador"
+  },
+  {
+   "name": "Strahinja Pavlović",
+   "position": "Defence",
+   "dateOfBirth": "2001-05-24",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Filippo Terracciano",
+   "position": "Defence",
+   "dateOfBirth": "2003-02-08",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Koni De Winter",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-12",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Gila",
+   "position": "Defence",
+   "dateOfBirth": "2000-08-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Davide Bartesaghi",
+   "position": "Defence",
+   "dateOfBirth": "2005-12-29",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Sankhoun Diawara",
+   "position": "Defence",
+   "dateOfBirth": "2006-01-13",
+   "nationality": "France"
+  },
+  {
+   "name": "Luka Modrić",
+   "position": "Midfield",
+   "dateOfBirth": "1985-09-09",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Adrien Rabiot",
+   "position": "Midfield",
+   "dateOfBirth": "1995-04-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Ruben Loftus-Cheek",
+   "position": "Midfield",
+   "dateOfBirth": "1996-01-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Alexis Saelemaekers",
+   "position": "Midfield",
+   "dateOfBirth": "1999-06-27",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Ardon Jasari",
+   "position": "Midfield",
+   "dateOfBirth": "2002-07-30",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Yunus Musah",
+   "position": "Midfield",
+   "dateOfBirth": "2002-11-29",
+   "nationality": "USA"
+  },
+  {
+   "name": "Warren Bondo",
+   "position": "Midfield",
+   "dateOfBirth": "2003-09-15",
+   "nationality": "France"
+  },
+  {
+   "name": "Diego Moreira",
+   "position": "Midfield",
+   "dateOfBirth": "2004-08-06",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Alphadjo Cisse",
+   "position": "Midfield",
+   "dateOfBirth": "2006-10-22",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Christian Comotto",
+   "position": "Midfield",
+   "dateOfBirth": "2008-04-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Christian Pulisic",
+   "position": "Offence",
+   "dateOfBirth": "1998-09-18",
+   "nationality": "USA"
+  },
+  {
+   "name": "Samuel Chukwueze",
+   "position": "Offence",
+   "dateOfBirth": "1999-05-22",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Gonçalo Ramos",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-20",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Omari Hutchinson",
+   "position": "Offence",
+   "dateOfBirth": "2003-10-29",
+   "nationality": "England"
+  },
+  {
+   "name": "Francesco Camarda",
+   "position": "Offence",
+   "dateOfBirth": "2008-03-10",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Fabio Pandolfi",
+   "position": null,
+   "dateOfBirth": "2008-05-24",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lorenzo Ossola",
+   "position": null,
+   "dateOfBirth": "2007-02-13",
+   "nationality": "Italy"
+  },
+  {
+   "name": "El Hadji Cissé",
+   "position": null,
+   "dateOfBirth": "2008-01-05",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Luca Menon",
+   "position": null,
+   "dateOfBirth": "2009-03-07",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nirash Perera",
+   "position": null,
+   "dateOfBirth": "2007-01-02",
+   "nationality": "Italy"
+  }
+ ]
+}

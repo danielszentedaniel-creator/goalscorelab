@@ -6638,7 +6638,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T15:20:11Z",
+  "lastUpdated": "2026-12-05T16:12:59Z",
   "homeTeam": {
    "id": 28,
    "name": "1. FC Union Berlin",
@@ -6661,8 +6661,8 @@
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -6704,7 +6704,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T15:19:38Z",
+  "lastUpdated": "2026-12-05T16:12:59Z",
   "homeTeam": {
    "id": 3,
    "name": "Bayer 04 Leverkusen",
@@ -6720,15 +6720,15 @@
    "crest": "https://crests.football-data.org/18.png"
   },
   "score": {
-   "winner": "AWAY_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
@@ -6770,7 +6770,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T15:19:39Z",
+  "lastUpdated": "2026-12-05T16:13:31Z",
   "homeTeam": {
    "id": 721,
    "name": "RB Leipzig",
@@ -6793,8 +6793,8 @@
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -6836,7 +6836,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T15:20:11Z",
+  "lastUpdated": "2026-12-05T16:12:59Z",
   "homeTeam": {
    "id": 17,
    "name": "SC Freiburg",
@@ -6859,8 +6859,8 @@
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -6902,7 +6902,7 @@
   "matchday": 12,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-05T15:19:39Z",
+  "lastUpdated": "2026-12-05T16:13:31Z",
   "homeTeam": {
    "id": 16,
    "name": "FC Augsburg",
@@ -6918,15 +6918,15 @@
    "crest": "https://crests.football-data.org/1.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {

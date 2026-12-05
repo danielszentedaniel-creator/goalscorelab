@@ -1,0 +1,161 @@
+{
+ "id": 94,
+ "name": "Villarreal CF",
+ "venue": "Estadio de la Cerámica",
+ "founded": 1923,
+ "clubColors": "Yellow / Blue",
+ "area": "Spain",
+ "coach": "Inigo Perez",
+ "squad": [
+  {
+   "name": "Péter Gulácsi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-05-06",
+   "nationality": "Hungary"
+  },
+  {
+   "name": "Luiz Lúcio Reis Júnior",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-01-14",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Ruben Gomez",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-01-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Logan Costa",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-01",
+   "nationality": "Cape Verde Islands"
+  },
+  {
+   "name": "Juan Foyth",
+   "position": "Defence",
+   "dateOfBirth": "1998-01-12",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Alex Freeman",
+   "position": "Defence",
+   "dateOfBirth": "2004-08-09",
+   "nationality": "USA"
+  },
+  {
+   "name": "Renato Veiga",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-29",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Sergi Cardona",
+   "position": "Defence",
+   "dateOfBirth": "1999-07-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Carlos Romero",
+   "position": "Defence",
+   "dateOfBirth": "2001-10-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Santiago Mouriño",
+   "position": "Defence",
+   "dateOfBirth": "2002-02-13",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Pau Navarro",
+   "position": "Defence",
+   "dateOfBirth": "2005-04-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pape Gueye",
+   "position": "Midfield",
+   "dateOfBirth": "1999-01-24",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Santiago Comesaña",
+   "position": "Midfield",
+   "dateOfBirth": "1996-10-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nathan-Dylan Saliba",
+   "position": "Midfield",
+   "dateOfBirth": "2004-02-07",
+   "nationality": "Canada"
+  },
+  {
+   "name": "Alassane Diatta",
+   "position": "Midfield",
+   "dateOfBirth": "2005-05-14",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Carlos Macià",
+   "position": "Midfield",
+   "dateOfBirth": "2008-09-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ayoze Pérez",
+   "position": "Offence",
+   "dateOfBirth": "1993-07-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nicolas Pépé",
+   "position": "Offence",
+   "dateOfBirth": "1995-05-29",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Gerard Moreno",
+   "position": "Offence",
+   "dateOfBirth": "1992-04-07",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Tajon Buchanan",
+   "position": "Offence",
+   "dateOfBirth": "1999-02-08",
+   "nationality": "Canada"
+  },
+  {
+   "name": "Georges Mikautadze",
+   "position": "Offence",
+   "dateOfBirth": "2000-10-31",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Alberto Moleiro",
+   "position": "Offence",
+   "dateOfBirth": "2003-09-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ilias Akhomach",
+   "position": "Offence",
+   "dateOfBirth": "2004-04-16",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Tani Oluwaseyi",
+   "position": "Offence",
+   "dateOfBirth": "2000-05-15",
+   "nationality": "Canada"
+  },
+  {
+   "name": "Sergio Barrera",
+   "position": null,
+   "dateOfBirth": "2007-01-17",
+   "nationality": "Spain"
+  }
+ ]
+}

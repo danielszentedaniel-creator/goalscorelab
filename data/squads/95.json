@@ -1,0 +1,179 @@
+{
+ "id": 95,
+ "name": "Valencia CF",
+ "venue": "Estadio de Mestalla",
+ "founded": 1919,
+ "clubColors": "White / Orange / Black",
+ "area": "Spain",
+ "coach": "Carlos Corberán",
+ "squad": [
+  {
+   "name": "Cristian",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-03-21",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Stole Dimitrievski",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1993-12-25",
+   "nationality": "North Macedonia"
+  },
+  {
+   "name": "Kayne van Oevelen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-08-08",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Mouctar Diakhaby",
+   "position": "Defence",
+   "dateOfBirth": "1996-12-19",
+   "nationality": "Guinea"
+  },
+  {
+   "name": "Dimitri Foulquier",
+   "position": "Defence",
+   "dateOfBirth": "1993-03-23",
+   "nationality": "Guadeloupe"
+  },
+  {
+   "name": "Gaya",
+   "position": "Defence",
+   "dateOfBirth": "1995-05-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Pablo Maffeo",
+   "position": "Defence",
+   "dateOfBirth": "1997-07-12",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Justin de Haas",
+   "position": "Defence",
+   "dateOfBirth": "2000-02-01",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Arnau Martinez",
+   "position": "Defence",
+   "dateOfBirth": "2003-04-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Jesus Vazquez Alcalde",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Copete",
+   "position": "Defence",
+   "dateOfBirth": "1999-10-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Cesar Tarrega",
+   "position": "Defence",
+   "dateOfBirth": "2002-02-26",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Iker Córdoba",
+   "position": "Defence",
+   "dateOfBirth": "2005-11-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Filip Ugrinic",
+   "position": "Midfield",
+   "dateOfBirth": "1999-01-05",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Pepelu",
+   "position": "Midfield",
+   "dateOfBirth": "1998-08-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Guido Rodríguez",
+   "position": "Midfield",
+   "dateOfBirth": "1994-04-12",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Harvey Elliott",
+   "position": "Midfield",
+   "dateOfBirth": "2003-04-04",
+   "nationality": "England"
+  },
+  {
+   "name": "Javier Guerra",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aliou Dieng",
+   "position": "Midfield",
+   "dateOfBirth": "1997-10-16",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Sergi Canós",
+   "position": "Offence",
+   "dateOfBirth": "1997-02-02",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Umar Sadiq",
+   "position": "Offence",
+   "dateOfBirth": "1997-02-02",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Arnaut Danjuma",
+   "position": "Offence",
+   "dateOfBirth": "1997-01-31",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Hugo Duro",
+   "position": "Offence",
+   "dateOfBirth": "1999-11-10",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Dani Raba",
+   "position": "Offence",
+   "dateOfBirth": "1995-10-29",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Luis Rioja",
+   "position": "Offence",
+   "dateOfBirth": "1993-10-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Diego López",
+   "position": "Offence",
+   "dateOfBirth": "2002-05-13",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Ryunosuke Sato",
+   "position": "Offence",
+   "dateOfBirth": "2006-10-16",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Rodrigo Gamón",
+   "position": null,
+   "dateOfBirth": "2008-07-04",
+   "nationality": "Spain"
+  }
+ ]
+}
