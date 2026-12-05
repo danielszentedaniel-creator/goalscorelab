@@ -1,0 +1,161 @@
+{
+ "id": 1045,
+ "name": "Paris FC",
+ "venue": "Stade Sébastien Charléty",
+ "founded": 1969,
+ "clubColors": "Navy Blue / Sky Blue",
+ "area": "France",
+ "coach": "Liam Rosenior",
+ "squad": [
+  {
+   "name": "Kevin Trapp",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-07-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Obed Nkambadio",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-02-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Hamari Traoré",
+   "position": "Defence",
+   "dateOfBirth": "1992-01-27",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Thibault De Smet",
+   "position": "Defence",
+   "dateOfBirth": "1998-06-05",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Samir Chergui",
+   "position": "Defence",
+   "dateOfBirth": "1999-02-06",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Otavio Ataide",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-21",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Mamadou Mbow",
+   "position": "Defence",
+   "dateOfBirth": "2000-03-08",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Yoan Kore",
+   "position": "Defence",
+   "dateOfBirth": "2004-11-16",
+   "nationality": "France"
+  },
+  {
+   "name": "Diego Coppola",
+   "position": "Defence",
+   "dateOfBirth": "2003-12-28",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nhoa Sangui",
+   "position": "Defence",
+   "dateOfBirth": "2006-02-27",
+   "nationality": "France"
+  },
+  {
+   "name": "Vincent Marchetti",
+   "position": "Midfield",
+   "dateOfBirth": "1997-07-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Maxime López",
+   "position": "Midfield",
+   "dateOfBirth": "1997-12-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Pierre Lees Melou",
+   "position": "Midfield",
+   "dateOfBirth": "1993-05-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Adama Camara",
+   "position": "Midfield",
+   "dateOfBirth": "1996-10-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Patrick Zabi",
+   "position": "Midfield",
+   "dateOfBirth": "2006-09-24",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Rudy Matondo",
+   "position": "Midfield",
+   "dateOfBirth": "2008-03-13",
+   "nationality": "France"
+  },
+  {
+   "name": "Lassine Sinayoko",
+   "position": "Offence",
+   "dateOfBirth": "1999-12-08",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Moses Simon",
+   "position": "Offence",
+   "dateOfBirth": "1995-07-12",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Jonathan Ikoné",
+   "position": "Offence",
+   "dateOfBirth": "1998-05-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Jean-Philippe Krasso",
+   "position": "Offence",
+   "dateOfBirth": "1997-07-17",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Ilan Kebbal",
+   "position": "Offence",
+   "dateOfBirth": "1998-07-10",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Pablo Pagis",
+   "position": "Offence",
+   "dateOfBirth": "2002-12-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Luca Koleosho",
+   "position": "Offence",
+   "dateOfBirth": "2004-09-15",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Omar Sissoko",
+   "position": "Offence",
+   "dateOfBirth": "2006-08-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Ibrahim Meïté",
+   "position": null,
+   "dateOfBirth": "2004-07-26",
+   "nationality": "France"
+  }
+ ]
+}

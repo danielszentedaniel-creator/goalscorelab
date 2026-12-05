@@ -1,0 +1,191 @@
+{
+ "id": 535,
+ "name": "Le Mans FC",
+ "venue": "MMArena",
+ "founded": 1985,
+ "clubColors": "Red / Yellow",
+ "area": "France",
+ "coach": "Patrick Videira",
+ "squad": [
+  {
+   "name": "Nicolas Kocik",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-08-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Ewan Hatfout",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-04-01",
+   "nationality": "France"
+  },
+  {
+   "name": "Augustin Delbecque",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-02-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Lucas Buadés",
+   "position": "Defence",
+   "dateOfBirth": "1997-12-28",
+   "nationality": "France"
+  },
+  {
+   "name": "Samuel Yohou",
+   "position": "Defence",
+   "dateOfBirth": "1991-08-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Djibril Sidibé",
+   "position": "Defence",
+   "dateOfBirth": "1992-07-29",
+   "nationality": "France"
+  },
+  {
+   "name": "Yasser Larouci",
+   "position": "Defence",
+   "dateOfBirth": "2001-01-01",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Raúl Torrente",
+   "position": "Defence",
+   "dateOfBirth": "2001-09-11",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Harold Voyer",
+   "position": "Defence",
+   "dateOfBirth": "1997-03-26",
+   "nationality": "Martinique"
+  },
+  {
+   "name": "Lucas Calodat",
+   "position": "Defence",
+   "dateOfBirth": "2002-02-06",
+   "nationality": "France"
+  },
+  {
+   "name": "Rayan Bamba",
+   "position": "Defence",
+   "dateOfBirth": "2004-05-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Théo Eyoum",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Noa Boisse",
+   "position": "Defence",
+   "dateOfBirth": "2006-01-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Edwin Quarshie",
+   "position": "Midfield",
+   "dateOfBirth": "1995-10-25",
+   "nationality": "France"
+  },
+  {
+   "name": "Alexandre Lauray",
+   "position": "Midfield",
+   "dateOfBirth": "1997-03-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Jean Vercruysse",
+   "position": "Midfield",
+   "dateOfBirth": "2000-07-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Milan Robin",
+   "position": "Midfield",
+   "dateOfBirth": "1999-11-24",
+   "nationality": "France"
+  },
+  {
+   "name": "Martin Rossignol",
+   "position": "Midfield",
+   "dateOfBirth": "2003-11-03",
+   "nationality": "France"
+  },
+  {
+   "name": "Lucas Bretelle",
+   "position": "Midfield",
+   "dateOfBirth": "2002-04-17",
+   "nationality": "France"
+  },
+  {
+   "name": "Adil Bourabaa",
+   "position": "Midfield",
+   "dateOfBirth": "2005-03-09",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Habib Diallo",
+   "position": "Offence",
+   "dateOfBirth": "1995-06-18",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Antoine Rabillard",
+   "position": "Offence",
+   "dateOfBirth": "1995-09-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Dame Guèye",
+   "position": "Offence",
+   "dateOfBirth": "1995-08-12",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Louis Mafouta",
+   "position": "Offence",
+   "dateOfBirth": "1994-07-02",
+   "nationality": "Central African Republic"
+  },
+  {
+   "name": "Erwan Colas",
+   "position": "Offence",
+   "dateOfBirth": "1997-04-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Bilal Brahimi",
+   "position": "Offence",
+   "dateOfBirth": "2000-03-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Enzo Vagner",
+   "position": "Offence",
+   "dateOfBirth": "2006-07-28",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "William Harhouz",
+   "position": "Offence",
+   "dateOfBirth": "1999-12-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Adnane Kharroubi",
+   "position": null,
+   "dateOfBirth": "2006-08-03",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Lenny Videira",
+   "position": null,
+   "dateOfBirth": "2006-07-05",
+   "nationality": "France"
+  }
+ ]
+}

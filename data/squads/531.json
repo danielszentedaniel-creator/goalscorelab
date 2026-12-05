@@ -1,0 +1,179 @@
+{
+ "id": 531,
+ "name": "ES Troyes AC",
+ "venue": "Stade de l'Aube",
+ "founded": 1986,
+ "clubColors": "Blue / White",
+ "area": "France",
+ "coach": "Stéphane Dumont",
+ "squad": [
+  {
+   "name": "Zacharie Boucher",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-03-07",
+   "nationality": "France"
+  },
+  {
+   "name": "Hillel Konaté",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-12-28",
+   "nationality": "Burkina Faso"
+  },
+  {
+   "name": "Patrick Beach",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-08-06",
+   "nationality": "Australia"
+  },
+  {
+   "name": "Adrien Monfray",
+   "position": "Defence",
+   "dateOfBirth": "1990-12-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Paolo Gozzi Iweru",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Ismaëlben Boura",
+   "position": "Defence",
+   "dateOfBirth": "2000-08-14",
+   "nationality": "Comoros"
+  },
+  {
+   "name": "Lucas Maronnier",
+   "position": "Defence",
+   "dateOfBirth": "2000-03-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Michel Diaz",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-23",
+   "nationality": "France"
+  },
+  {
+   "name": "Yvann Titi",
+   "position": "Defence",
+   "dateOfBirth": "2006-05-05",
+   "nationality": "France"
+  },
+  {
+   "name": "Tom Akpakoun",
+   "position": "Defence",
+   "dateOfBirth": "2005-04-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Anis Ouzenadji",
+   "position": "Defence",
+   "dateOfBirth": "2006-11-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Alexandre Phliponeau",
+   "position": "Midfield",
+   "dateOfBirth": "2000-01-26",
+   "nationality": "France"
+  },
+  {
+   "name": "Iron Gomis",
+   "position": "Midfield",
+   "dateOfBirth": "1999-11-08",
+   "nationality": "France"
+  },
+  {
+   "name": "Antoine Mille",
+   "position": "Midfield",
+   "dateOfBirth": "1997-08-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Karim Dermane",
+   "position": "Midfield",
+   "dateOfBirth": "2003-12-26",
+   "nationality": "Togo"
+  },
+  {
+   "name": "Mouhamed Diop",
+   "position": "Midfield",
+   "dateOfBirth": "2000-09-30",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Hugo Picard",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-09",
+   "nationality": "France"
+  },
+  {
+   "name": "Roman Murcy",
+   "position": "Midfield",
+   "dateOfBirth": "2006-02-23",
+   "nationality": "France"
+  },
+  {
+   "name": "Renaud Ripart",
+   "position": "Offence",
+   "dateOfBirth": "1993-03-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Timothée Nkada",
+   "position": "Offence",
+   "dateOfBirth": "1999-07-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Kandet Diawara",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-10",
+   "nationality": "Guinea"
+  },
+  {
+   "name": "Jérémy Le Douaron",
+   "position": "Offence",
+   "dateOfBirth": "1998-04-21",
+   "nationality": "France"
+  },
+  {
+   "name": "Ibrahim Traoré",
+   "position": "Offence",
+   "dateOfBirth": "2006-03-12",
+   "nationality": "France"
+  },
+  {
+   "name": "Merwan Ifnaoui",
+   "position": "Offence",
+   "dateOfBirth": "1998-10-22",
+   "nationality": "France"
+  },
+  {
+   "name": "Amadou Diakite",
+   "position": "Offence",
+   "dateOfBirth": "2005-05-31",
+   "nationality": "France"
+  },
+  {
+   "name": "Elijah Olaniyi Odede",
+   "position": "Offence",
+   "dateOfBirth": "2007-01-12",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Lassana Simakha",
+   "position": null,
+   "dateOfBirth": "2007-04-12",
+   "nationality": "France"
+  },
+  {
+   "name": "Enisio Carneiro",
+   "position": null,
+   "dateOfBirth": "2007-07-17",
+   "nationality": "France"
+  }
+ ]
+}
