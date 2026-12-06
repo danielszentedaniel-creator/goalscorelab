@@ -1,5 +1,47 @@
 [
 {
+"id": "swing-SA-5911-2026-12-07",
+"date": "2026-12-06T23:36+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+5911
+],
+"hu": "Monza kiesési esélye 23%-ról 7%-ra csökkent.",
+"en": "Monza's relegation risk has fallen from 23% to 7%.",
+"link": {
+"t": "monza"
+}
+},
+{
+"id": "swing-SA-5890-2026-12-07",
+"date": "2026-12-06T23:36+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+5890
+],
+"hu": "Lecce kiesési esélye 61%-ról 42%-ra csökkent.",
+"en": "Lecce's relegation risk has fallen from 61% to 42%.",
+"link": {
+"t": "lecce"
+}
+},
+{
+"id": "swing-SA-115-2026-12-07",
+"date": "2026-12-06T23:36+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+115
+],
+"hu": "Udinese kiesési esélye 31%-ról 45%-ra nőtt.",
+"en": "Udinese's relegation risk has risen from 31% to 45%.",
+"link": {
+"t": "udinese"
+}
+},
+{
 "id": "fres-564771",
 "date": "2026-12-06T22:00+00:00",
 "type": "featured",
