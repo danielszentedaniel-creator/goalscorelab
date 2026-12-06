@@ -9543,7 +9543,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T13:30:19Z",
+  "lastUpdated": "2026-12-06T14:24:43Z",
   "homeTeam": {
    "id": 79,
    "name": "CA Osasuna",
@@ -9562,12 +9562,12 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {

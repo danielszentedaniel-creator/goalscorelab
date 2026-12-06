@@ -5,6 +5,8 @@
 "558482": "frosinone-lazio-2026-12-18",
 "558484": "fiorentina-bologna-2026-12-20",
 "558486": "lecce-inter-2026-12-18",
+"558487": "torino-cagliari-2026-12-20",
+"558488": "venezia-fc-monza-2026-12-20",
 "558489": "napoli-milan-2026-12-13",
 "558490": "como-1907-bologna-2026-12-12",
 "558491": "udinese-frosinone-2026-12-11",
@@ -132,8 +134,11 @@
 "560690": "liverpool-leeds-united-2026-12-12",
 "560691": "fulham-brentford-2026-12-12",
 "560692": "leeds-united-fulham-2026-12-19",
+"560693": "brighton-ipswich-town-2026-12-20",
+"560694": "nottingham-forest-everton-2026-12-20",
 "560695": "brentford-newcastle-2026-12-19",
 "560696": "man-city-hull-city-2026-12-19",
+"560697": "sunderland-crystal-palace-2026-12-20",
 "560698": "bournemouth-coventry-city-2026-12-19",
 "560700": "liverpool-tottenham-2026-12-19",
 "564698": "rayo-vallecano-athletic-2026-12-09",
@@ -289,6 +294,7 @@
 "2327817786": "zalaegerszegi-te-budapest-honved-2026-12-13",
 "2327818637": "debreceni-vsc-paks-2026-12-19",
 "2327819488": "honved-gyori-eto-2026-12-20",
+"2327820339": "kisvarda-mtk-2026-12-20",
 "2327821190": "nyiregyhaza-vasas-sc-2026-12-19",
 "2327822892": "ujpest-ferencvarosi-tc-2026-12-19"
 }
