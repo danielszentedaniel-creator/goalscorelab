@@ -178,6 +178,25 @@
    {
     "position": 10,
     "team": {
+     "id": 719,
+     "name": "SV 07 Elversberg",
+     "shortName": "Elversberg",
+     "tla": "ELV",
+     "crest": "https://crests.football-data.org/719.png"
+    },
+    "playedGames": 12,
+    "form": "W,L,L,L,W",
+    "won": 5,
+    "draw": 1,
+    "lost": 6,
+    "points": 16,
+    "goalsFor": 22,
+    "goalsAgainst": 26,
+    "goalDifference": -4
+   },
+   {
+    "position": 11,
+    "team": {
      "id": 7,
      "name": "Hamburger SV",
      "shortName": "HSV",
@@ -195,7 +214,7 @@
     "goalDifference": -13
    },
    {
-    "position": 11,
+    "position": 12,
     "team": {
      "id": 10,
      "name": "VfB Stuttgart",
@@ -203,18 +222,18 @@
      "tla": "VFB",
      "crest": "https://crests.football-data.org/10.png"
     },
-    "playedGames": 11,
-    "form": "D,D,W,W,L",
+    "playedGames": 12,
+    "form": "L,D,D,W,W",
     "won": 4,
     "draw": 2,
-    "lost": 5,
+    "lost": 6,
     "points": 14,
-    "goalsFor": 17,
-    "goalsAgainst": 17,
-    "goalDifference": 0
+    "goalsFor": 19,
+    "goalsAgainst": 22,
+    "goalDifference": -3
    },
    {
-    "position": 12,
+    "position": 13,
     "team": {
      "id": 29,
      "name": "SC Paderborn 07",
@@ -233,7 +252,7 @@
     "goalDifference": -1
    },
    {
-    "position": 13,
+    "position": 14,
     "team": {
      "id": 1,
      "name": "1. FC Köln",
@@ -252,7 +271,7 @@
     "goalDifference": -1
    },
    {
-    "position": 14,
+    "position": 15,
     "team": {
      "id": 2,
      "name": "TSG 1899 Hoffenheim",
@@ -269,25 +288,6 @@
     "goalsFor": 17,
     "goalsAgainst": 23,
     "goalDifference": -6
-   },
-   {
-    "position": 15,
-    "team": {
-     "id": 719,
-     "name": "SV 07 Elversberg",
-     "shortName": "Elversberg",
-     "tla": "ELV",
-     "crest": "https://crests.football-data.org/719.png"
-    },
-    "playedGames": 11,
-    "form": "L,L,L,W,L",
-    "won": 4,
-    "draw": 1,
-    "lost": 6,
-    "points": 13,
-    "goalsFor": 17,
-    "goalsAgainst": 24,
-    "goalDifference": -7
    },
    {
     "position": 16,
@@ -489,6 +489,25 @@
    {
     "position": 8,
     "team": {
+     "id": 719,
+     "name": "SV 07 Elversberg",
+     "shortName": "Elversberg",
+     "tla": "ELV",
+     "crest": "https://crests.football-data.org/719.png"
+    },
+    "playedGames": 6,
+    "form": "",
+    "won": 4,
+    "draw": 0,
+    "lost": 2,
+    "points": 12,
+    "goalsFor": 17,
+    "goalsAgainst": 11,
+    "goalDifference": 6
+   },
+   {
+    "position": 9,
+    "team": {
      "id": 16,
      "name": "FC Augsburg",
      "shortName": "Augsburg",
@@ -506,7 +525,7 @@
     "goalDifference": 6
    },
    {
-    "position": 9,
+    "position": 10,
     "team": {
      "id": 1,
      "name": "1. FC Köln",
@@ -525,7 +544,7 @@
     "goalDifference": 6
    },
    {
-    "position": 10,
+    "position": 11,
     "team": {
      "id": 29,
      "name": "SC Paderborn 07",
@@ -544,7 +563,7 @@
     "goalDifference": 7
    },
    {
-    "position": 11,
+    "position": 12,
     "team": {
      "id": 7,
      "name": "Hamburger SV",
@@ -561,25 +580,6 @@
     "goalsFor": 6,
     "goalsAgainst": 7,
     "goalDifference": -1
-   },
-   {
-    "position": 12,
-    "team": {
-     "id": 719,
-     "name": "SV 07 Elversberg",
-     "shortName": "Elversberg",
-     "tla": "ELV",
-     "crest": "https://crests.football-data.org/719.png"
-    },
-    "playedGames": 5,
-    "form": "",
-    "won": 3,
-    "draw": 0,
-    "lost": 2,
-    "points": 9,
-    "goalsFor": 12,
-    "goalsAgainst": 9,
-    "goalDifference": 3
    },
    {
     "position": 13,
@@ -800,25 +800,6 @@
    {
     "position": 6,
     "team": {
-     "id": 10,
-     "name": "VfB Stuttgart",
-     "shortName": "Stuttgart",
-     "tla": "VFB",
-     "crest": "https://crests.football-data.org/10.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 2,
-    "draw": 1,
-    "lost": 3,
-    "points": 7,
-    "goalsFor": 8,
-    "goalsAgainst": 10,
-    "goalDifference": -2
-   },
-   {
-    "position": 7,
-    "team": {
      "id": 721,
      "name": "RB Leipzig",
      "shortName": "RB Leipzig",
@@ -834,6 +815,25 @@
     "goalsFor": 11,
     "goalsAgainst": 14,
     "goalDifference": -3
+   },
+   {
+    "position": 7,
+    "team": {
+     "id": 10,
+     "name": "VfB Stuttgart",
+     "shortName": "Stuttgart",
+     "tla": "VFB",
+     "crest": "https://crests.football-data.org/10.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 2,
+    "draw": 1,
+    "lost": 4,
+    "points": 7,
+    "goalsFor": 10,
+    "goalsAgainst": 15,
+    "goalDifference": -5
    },
    {
     "position": 8,

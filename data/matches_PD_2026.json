@@ -9675,7 +9675,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T18:23:38Z",
+  "lastUpdated": "2026-12-06T19:25:31Z",
   "homeTeam": {
    "id": 82,
    "name": "Getafe CF",
@@ -9691,15 +9691,15 @@
    "crest": "https://crests.football-data.org/95.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 3
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {

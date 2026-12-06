@@ -1,5 +1,48 @@
 [
 {
+"id": "rout-SA-471-2026-12-06",
+"date": "2026-12-06T19:28+00:00",
+"type": "table",
+"comp": "SA",
+"teams": [
+471
+],
+"hu": "Sassuolo kikerült a kiesőzónából, jelenleg a 17. helyen áll.",
+"en": "Sassuolo have climbed out of the relegation zone (17th).",
+"link": {
+"t": "sassuolo"
+}
+},
+{
+"id": "rin-SA-115-2026-12-06",
+"date": "2026-12-06T19:28+00:00",
+"type": "table",
+"comp": "SA",
+"teams": [
+115
+],
+"hu": "Udinese kiesőhelyre csúszott, jelenleg a 18. helyen áll.",
+"en": "Udinese have dropped into the relegation zone (18th).",
+"link": {
+"t": "udinese"
+}
+},
+{
+"id": "fres-560672",
+"date": "2026-12-06T18:30+00:00",
+"type": "featured",
+"comp": "PL",
+"teams": [
+73,
+57
+],
+"hu": "Véget ért a kiemelt meccs (észak-londoni derbi): Tottenham – Arsenal 1–1. A modell előrejelzése nem jött be (előrejelzés: 0-1).",
+"en": "Featured match (North London derby) finished: Tottenham 1–1 Arsenal. The model got it wrong (forecast: 0-1).",
+"link": {
+"m": "tottenham-arsenal-2026-12-06"
+}
+},
+{
 "id": "swing-PL-71-2026-12-06",
 "date": "2026-12-06T16:54+00:00",
 "type": "forecast",
