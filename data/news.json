@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-FL1-533-2026-12-06",
+"date": "2026-12-06T06:43+00:00",
+"type": "forecast",
+"comp": "FL1",
+"teams": [
+533
+],
+"hu": "Le Havre kiesési esélye 76%-ról 87%-ra nőtt.",
+"en": "Le Havre's relegation risk has risen from 76% to 87%.",
+"link": {
+"t": "le-havre"
+}
+},
+{
 "id": "swing-SA-7397-2026-12-06",
 "date": "2026-12-06T01:43+00:00",
 "type": "forecast",
