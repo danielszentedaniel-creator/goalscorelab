@@ -7580,7 +7580,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 76682,
+    "name": "Geoffrey Kubler",
+    "type": "REFEREE",
+    "nationality": "France"
+   }
+  ]
  },
  {
   "area": {

@@ -1,5 +1,21 @@
 [
 {
+"id": "fpre-558498",
+"date": "2026-12-06T12:21+00:00",
+"type": "preview",
+"comp": "SA",
+"teams": [
+110,
+100
+],
+"hu": "Kiemelt meccs érkezik – római derbi: Lazio – Roma (dec. 13. 12:30). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up – the Rome derby: Lazio vs Roma (13 Dec, 12:30). Full preview on the match page.",
+"link": {
+"m": "lazio-roma-2026-12-13",
+"kick": "2026-12-13T11:30:00+00:00"
+}
+},
+{
 "id": "swing-FL1-533-2026-12-06",
 "date": "2026-12-06T06:43+00:00",
 "type": "forecast",
