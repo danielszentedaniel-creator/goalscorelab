@@ -70,16 +70,31 @@
      "name": "Puskás Akadémia",
      "shortName": "Puskás Akadémia"
     },
-    "playedGames": 15,
+    "playedGames": 16,
     "won": 8,
     "draw": 1,
-    "lost": 6,
-    "goalsFor": 22,
-    "goalsAgainst": 20,
+    "lost": 7,
+    "goalsFor": 24,
+    "goalsAgainst": 24,
     "points": 25
    },
    {
     "position": 6,
+    "team": {
+     "id": 1000575209,
+     "name": "Vasas SC",
+     "shortName": "Vasas SC"
+    },
+    "playedGames": 16,
+    "won": 6,
+    "draw": 5,
+    "lost": 5,
+    "goalsFor": 26,
+    "goalsAgainst": 22,
+    "points": 23
+   },
+   {
+    "position": 7,
     "team": {
      "id": 1002034674,
      "name": "Paks",
@@ -92,21 +107,6 @@
     "goalsFor": 29,
     "goalsAgainst": 29,
     "points": 21
-   },
-   {
-    "position": 7,
-    "team": {
-     "id": 1000575209,
-     "name": "Vasas SC",
-     "shortName": "Vasas SC"
-    },
-    "playedGames": 15,
-    "won": 5,
-    "draw": 5,
-    "lost": 5,
-    "goalsFor": 22,
-    "goalsAgainst": 20,
-    "points": 20
    },
    {
     "position": 8,

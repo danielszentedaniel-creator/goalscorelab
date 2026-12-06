@@ -9200,7 +9200,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T17:22:51Z",
+  "lastUpdated": "2026-12-06T18:21:31Z",
   "homeTeam": {
    "id": 73,
    "name": "Tottenham Hotspur FC",
@@ -9216,11 +9216,11 @@
    "crest": "https://crests.football-data.org/57.png"
   },
   "score": {
-   "winner": "HOME_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
     "home": 1,
