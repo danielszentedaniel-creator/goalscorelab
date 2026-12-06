@@ -1,5 +1,63 @@
 [
 {
+"id": "swing-PL-71-2026-12-06",
+"date": "2026-12-06T16:54+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+71
+],
+"hu": "Sunderland kiesési esélye 55%-ról 40%-ra csökkent.",
+"en": "Sunderland's relegation risk has fallen from 55% to 40%.",
+"link": {
+"t": "sunderland"
+}
+},
+{
+"id": "lead-BL1-4-2026-12-06",
+"date": "2026-12-06T16:54+00:00",
+"type": "leader",
+"comp": "BL1",
+"teams": [
+4
+],
+"hu": "Új éllovas: Dortmund került a tabella élére (27 pont).",
+"en": "New leaders: Dortmund have gone top of the table (27 points).",
+"link": {
+"t": "dortmund"
+}
+},
+{
+"id": "fres-565876",
+"date": "2026-12-06T16:30+00:00",
+"type": "featured",
+"comp": "BL1",
+"teams": [
+6,
+4
+],
+"hu": "Véget ért a kiemelt meccs (Revierderby): Schalke – Dortmund 0–1. A modell előrejelzése bejött (előrejelzés: 0-1).",
+"en": "Featured match (Revierderby) finished: Schalke 0–1 Dortmund. The model got it right (forecast: 0-1).",
+"link": {
+"m": "schalke-dortmund-2026-12-06"
+}
+},
+{
+"id": "fres-560675",
+"date": "2026-12-06T16:00+00:00",
+"type": "featured",
+"comp": "PL",
+"teams": [
+67,
+71
+],
+"hu": "Véget ért a kiemelt meccs (Tyne–Wear-derbi): Newcastle – Sunderland 0–1. A modell előrejelzése nem jött be (előrejelzés: 2-1).",
+"en": "Featured match (Tyne–Wear derby) finished: Newcastle 0–1 Sunderland. The model got it wrong (forecast: 2-1).",
+"link": {
+"m": "newcastle-sunderland-2026-12-06"
+}
+},
+{
 "id": "swing-PD-79-2026-12-06",
 "date": "2026-12-06T15:16+00:00",
 "type": "forecast",

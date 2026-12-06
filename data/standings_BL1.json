@@ -7,6 +7,25 @@
    {
     "position": 1,
     "team": {
+     "id": 4,
+     "name": "Borussia Dortmund",
+     "shortName": "Dortmund",
+     "tla": "BVB",
+     "crest": "https://crests.football-data.org/4.png"
+    },
+    "playedGames": 12,
+    "form": "W,L,W,W,D",
+    "won": 8,
+    "draw": 3,
+    "lost": 1,
+    "points": 27,
+    "goalsFor": 19,
+    "goalsAgainst": 9,
+    "goalDifference": 10
+   },
+   {
+    "position": 2,
+    "team": {
      "id": 5,
      "name": "FC Bayern München",
      "shortName": "Bayern",
@@ -24,7 +43,7 @@
     "goalDifference": 21
    },
    {
-    "position": 2,
+    "position": 3,
     "team": {
      "id": 3,
      "name": "Bayer 04 Leverkusen",
@@ -43,7 +62,7 @@
     "goalDifference": 10
    },
    {
-    "position": 3,
+    "position": 4,
     "team": {
      "id": 17,
      "name": "SC Freiburg",
@@ -60,25 +79,6 @@
     "goalsFor": 24,
     "goalsAgainst": 13,
     "goalDifference": 11
-   },
-   {
-    "position": 4,
-    "team": {
-     "id": 4,
-     "name": "Borussia Dortmund",
-     "shortName": "Dortmund",
-     "tla": "BVB",
-     "crest": "https://crests.football-data.org/4.png"
-    },
-    "playedGames": 11,
-    "form": "L,W,W,D,W",
-    "won": 7,
-    "draw": 3,
-    "lost": 1,
-    "points": 24,
-    "goalsFor": 18,
-    "goalsAgainst": 9,
-    "goalDifference": 9
    },
    {
     "position": 5,
@@ -298,15 +298,15 @@
      "tla": "S04",
      "crest": "https://crests.football-data.org/6.png"
     },
-    "playedGames": 11,
-    "form": "L,D,L,L,D",
+    "playedGames": 12,
+    "form": "L,L,D,L,L",
     "won": 1,
     "draw": 4,
-    "lost": 6,
+    "lost": 7,
     "points": 7,
     "goalsFor": 6,
-    "goalsAgainst": 19,
-    "goalDifference": -13
+    "goalsAgainst": 20,
+    "goalDifference": -14
    },
    {
     "position": 17,
@@ -666,15 +666,15 @@
      "tla": "S04",
      "crest": "https://crests.football-data.org/6.png"
     },
-    "playedGames": 5,
+    "playedGames": 6,
     "form": "",
     "won": 0,
     "draw": 3,
-    "lost": 2,
+    "lost": 3,
     "points": 3,
     "goalsFor": 0,
-    "goalsAgainst": 3,
-    "goalDifference": -3
+    "goalsAgainst": 4,
+    "goalDifference": -4
    },
    {
     "position": 18,
@@ -705,6 +705,25 @@
    {
     "position": 1,
     "team": {
+     "id": 4,
+     "name": "Borussia Dortmund",
+     "shortName": "Dortmund",
+     "tla": "BVB",
+     "crest": "https://crests.football-data.org/4.png"
+    },
+    "playedGames": 6,
+    "form": "",
+    "won": 4,
+    "draw": 2,
+    "lost": 0,
+    "points": 14,
+    "goalsFor": 8,
+    "goalsAgainst": 4,
+    "goalDifference": 4
+   },
+   {
+    "position": 2,
+    "team": {
      "id": 15,
      "name": "1. FSV Mainz 05",
      "shortName": "Mainz",
@@ -722,7 +741,7 @@
     "goalDifference": 4
    },
    {
-    "position": 2,
+    "position": 3,
     "team": {
      "id": 5,
      "name": "FC Bayern München",
@@ -739,25 +758,6 @@
     "goalsFor": 9,
     "goalsAgainst": 5,
     "goalDifference": 4
-   },
-   {
-    "position": 3,
-    "team": {
-     "id": 4,
-     "name": "Borussia Dortmund",
-     "shortName": "Dortmund",
-     "tla": "BVB",
-     "crest": "https://crests.football-data.org/4.png"
-    },
-    "playedGames": 5,
-    "form": "",
-    "won": 3,
-    "draw": 2,
-    "lost": 0,
-    "points": 11,
-    "goalsFor": 7,
-    "goalsAgainst": 4,
-    "goalDifference": 3
    },
    {
     "position": 4,

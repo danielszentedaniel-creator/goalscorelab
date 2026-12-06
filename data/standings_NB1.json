@@ -40,13 +40,13 @@
      "name": "Gyori ETO FC",
      "shortName": "Gyori ETO FC"
     },
-    "playedGames": 15,
+    "playedGames": 16,
     "won": 7,
-    "draw": 6,
+    "draw": 7,
     "lost": 2,
-    "goalsFor": 27,
-    "goalsAgainst": 18,
-    "points": 27
+    "goalsFor": 29,
+    "goalsAgainst": 20,
+    "points": 28
    },
    {
     "position": 4,
@@ -156,6 +156,21 @@
    {
     "position": 11,
     "team": {
+     "id": 1002055098,
+     "name": "Zalaegerszegi TE",
+     "shortName": "Zalaegerszegi TE"
+    },
+    "playedGames": 16,
+    "won": 4,
+    "draw": 3,
+    "lost": 9,
+    "goalsFor": 19,
+    "goalsAgainst": 27,
+    "points": 15
+   },
+   {
+    "position": 12,
+    "team": {
      "id": 1002045737,
      "name": "Nyíregyháza",
      "shortName": "Nyíregyháza"
@@ -167,21 +182,6 @@
     "goalsFor": 22,
     "goalsAgainst": 33,
     "points": 15
-   },
-   {
-    "position": 12,
-    "team": {
-     "id": 1002055098,
-     "name": "Zalaegerszegi TE",
-     "shortName": "Zalaegerszegi TE"
-    },
-    "playedGames": 15,
-    "won": 4,
-    "draw": 2,
-    "lost": 9,
-    "goalsFor": 17,
-    "goalsAgainst": 25,
-    "points": 14
    }
   ]
  }
