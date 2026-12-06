@@ -36,7 +36,7 @@ PATHS = {
 T = {
     "hu": {
         "matches": "Meccsek", "teams": "Csapatok", "method": "Hogyan számolunk?", "switch": "English",
-        "news": "Hírek", "news_title": "Aktualitások – focihírek számokban", "news_h1": "Aktualitások",
+        "method_short": "Módszer", "news": "Hírek", "news_title": "Aktualitások – focihírek számokban", "news_h1": "Aktualitások",
         "news_desc": "Friss focihírek a statisztikák nyelvén: meglepetések, éllovasváltások, sorozatok és nagy változások a szezonvégi esélyekben.",
         "news_intro": "Rövid hírek, amelyeket a GoalScoreLab programja ír automatikusan az eredményekből, a tabellákból és az előrejelzésekből. Minden szám a saját adatainkból származik.",
         "team_news": "Hírek a csapatról", "more": "Tovább",
@@ -84,7 +84,7 @@ T = {
     "en": {
         "matches": "Matches", "teams": "Teams", "method": "How it works", "switch": "Magyar",
         "tagline": "Football results and statistical forecasts",
-        "news": "News", "news_title": "Football news in numbers", "news_h1": "News",
+        "method_short": "Method", "news": "News", "news_title": "Football news in numbers", "news_h1": "News",
         "news_desc": "Football news told through statistics: upsets, new leaders, streaks and big swings in season-end chances.",
         "news_intro": "Short news items written automatically by GoalScoreLab from results, tables and forecasts. Every number comes from our own data.",
         "team_news": "Team news", "more": "More",
@@ -133,6 +133,15 @@ T = {
 ATTRIBUTION = "Football data provided by the Football-Data.org API"
 
 
+def comps_for(lang):
+    """A sorozatok sorrendje: a magyar oldalon az NB I áll elöl."""
+    codes = list(COMPETITIONS)
+    if lang == "hu" and "NB1" in codes:
+        codes.remove("NB1")
+        codes.insert(0, "NB1")
+    return codes
+
+
 def attribution(lang):
     """Adatforrások megnevezése (az NB I adatai a Highlightlytól jönnek)."""
     extra = ""
@@ -140,41 +149,80 @@ def attribution(lang):
         extra = " · " + ("NB I adatok: Highlightly" if lang == "hu" else "NB I data: Highlightly")
     return ATTRIBUTION + extra
 
-LOGO = '<img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196" class="logoimg">' 
+LOGO = '<img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196">'
+
+# Közös fejléc: a főoldal és a többi oldal pontosan ugyanezt használja, így váltáskor semmi nem ugrik
+HEADER_CSS = """
+html{scrollbar-gutter:stable}
+.site{border-bottom:1px solid var(--line);background:var(--bg)}
+.site .hin{max-width:1240px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) 20px 12px;display:flex;align-items:center;gap:28px}
+.site .logo{flex:none;line-height:0}.site .logo img{height:50px;width:auto;display:block}
+.site .mnav{display:flex;gap:4px;flex:1 1 auto;min-width:0}
+.site .mnav a{padding:8px 13px;border-radius:10px;color:var(--muted);font:500 14.5px/1.2 Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.site .mnav a:hover{color:var(--ink);text-decoration:none}
+.site .mnav a.on{background:var(--panel2);color:var(--ink);font-weight:600}
+.site .mnav .sm{display:none}
+.site .langsw{margin-left:auto}
+@media(max-width:760px){.site .hin{flex-wrap:wrap;gap:6px 12px;padding:calc(10px + env(safe-area-inset-top)) 14px 0}
+  .site .logo img{height:38px}
+  .site .mnav{order:3;flex:1 0 100%;gap:0;overflow-x:auto;scrollbar-width:none;margin:0 -6px}
+  .site .mnav::-webkit-scrollbar{display:none}
+  .site .mnav a{border-radius:0;background:none;padding:10px 9px 12px;font-size:14px}
+  .site .mnav a.on{background:none;box-shadow:inset 0 -2px var(--pitch)}
+  .site .mnav .lg{display:none}.site .mnav .sm{display:inline}}
+"""
+
+NAV_ITEMS = (("home", "matches", None), ("news", "news", None), ("teams", "teams", None), ("method", "method", "method_short"))
+
+
+def site_header(lang, active, hu_path, en_path):
+    t, p = T[lang], PATHS[lang]
+    links = ""
+    for k, lbl, short in NAV_ITEMS:
+        txt = (f'<span class="lg">{E(t[lbl])}</span><span class="sm">{E(t[short])}</span>' if short else E(t[lbl]))
+        links += f'<a href="{p[k]}"{" class=on aria-current=page" if active == k else ""}>{txt}</a>'
+    return (f'<header class="site"><div class="hin"><a class="logo" href="{p["home"]}" aria-label="GoalScoreLab">{LOGO}</a>'
+            f'<nav class="mnav" aria-label="{"Fő menü" if lang == "hu" else "Main menu"}">{links}</nav>'
+            f'{lang_switch(lang, hu_path, en_path)}</div></header>')
+
+
+def badge_html(team, small=False):
+    b = (team or {}).get("badge")
+    if not b:
+        return ""
+    return (f'<span class="bdg{" sm" if small else ""}" aria-hidden="true" style="background:{b[1]};color:{b[2]}">{E(b[0])}</span>')
 
 CSS = """
-:root{--bg:#0d1411;--panel:#16201b;--panel2:#1d2a23;--line:#273830;--ink:#eef3ef;--muted:#8fa69a;
---pitch:#5cc400;--draw:#c9b458;--away:#5aa9e6;--bad:#e5675e}
+:root{--bg:#080d0b;--panel:#0f1813;--panel2:#17231d;--line:#1c2a23;--ink:#eef3ef;--muted:#9fb3a8;
+--pitch:#7ad63a;--draw:#c9b458;--dbar:#6d7a73;--away:#4aa3f0;--bad:#e5675e}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--pitch);text-decoration:none}a:hover{text-decoration:underline}
-.top{border-bottom:1px solid var(--line);padding:calc(12px + env(safe-area-inset-top)) 16px 12px}
-.top .in{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:block;line-height:0}.brand:hover{text-decoration:none}
-.logoimg{width:240px;height:auto}
-@media(max-width:520px){.logoimg{width:170px}}
-.tlink{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(92,196,0,.45);text-underline-offset:3px}
+.tlink{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(122,214,58,.45);text-underline-offset:3px}
 .tlink:hover{color:var(--pitch)}
 .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:600}
 .scores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}
-.scores div{background:var(--panel2);border-radius:8px;padding:8px 4px;text-align:center}
+.scores div{background:var(--panel2);border-radius:12px;padding:10px 4px;text-align:center}
 .scores b{display:block;font:700 20px/1 "Barlow Condensed",sans-serif}.scores span{font-size:12px;color:var(--muted)}
 .vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;margin:16px 0 6px;
-  padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+  padding:20px 22px;background:radial-gradient(120% 140% at 0% 0%,#15291c 0%,var(--panel) 60%);border:1px solid #24372d;border-radius:22px}
+.vs .t{display:flex;align-items:center;gap:12px}.vs .t.r{justify-content:flex-end}
+.bdg{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;font:700 12px Inter,sans-serif;letter-spacing:.3px}
+.bdg.sm{width:28px;height:28px;border-radius:8px;font-size:9.5px}
 .vs .t{font:700 26px/1.1 "Barlow Condensed",sans-serif;overflow-wrap:anywhere}.vs .t.r{text-align:right}
+.vs .t a{color:var(--ink);text-decoration:none}.vs .t a:hover{color:var(--pitch)}
 .vs .s{font:700 36px/1 "Barlow Condensed",sans-serif;color:var(--pitch);white-space:nowrap;text-align:center;padding:0 4px}
-@media(max-width:520px){.vs{gap:10px;padding:14px 12px}.vs .t{font-size:21px}.vs .t.long{font-size:17px}.vs .s{font-size:28px}}
+@media(max-width:520px){.vs{gap:10px;padding:16px 12px}.vs .t{font-size:20px;flex-direction:column;gap:6px;text-align:center}.vs .t.r{flex-direction:column;justify-content:center;text-align:center}
+  .vs .t.long{font-size:17px}.vs .s{font-size:28px}.bdg{width:36px;height:36px}.vs .t.r .bdg{order:-1}}
 .sq{columns:2 240px;column-gap:24px;font-size:14px}.sq li{list-style:none;padding:4px 0;break-inside:avoid}
 .sq li span{color:var(--muted);font-size:12px}
 .sqh{font:600 13px Inter,sans-serif;color:var(--muted);margin:12px 0 4px;column-span:all}
-.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}.nav a{color:var(--muted)}.nav a.on{color:var(--ink)}
-@media(max-width:420px){.nav{gap:10px;font-size:13px}}
-main{max-width:760px;margin:0 auto;padding:22px 16px 40px}
+main{max-width:820px;margin:0 auto;padding:28px 20px 48px}
 h1{font:700 40px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-wrap:balance}
 h2{font:600 20px/1.2 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.6px;text-transform:uppercase;
 color:var(--muted);margin:30px 0 10px}
 .sub{color:var(--muted);margin-top:6px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
 .stat .v{font:700 30px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--pitch)}
 .stat .l{font-size:13px;color:var(--muted);margin-top:6px}
@@ -188,15 +236,15 @@ th{font:600 12px "Barlow Condensed",sans-serif;letter-spacing:.6px;text-transfor
 td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .res{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;font-weight:700;font-size:12px}
 .res.W{background:var(--pitch);color:#06210f}.res.D{background:var(--draw);color:#211c06}.res.L{background:var(--bad);color:#250705}
-.bar{display:flex;height:20px;border-radius:6px;overflow:hidden;font:600 11px Inter,sans-serif;color:#0b140f;margin-top:8px}
-.bar div{display:grid;place-items:center;white-space:nowrap}
-.bar .h{background:var(--pitch)}.bar .d{background:var(--draw)}.bar .a{background:var(--away)}
-.legend{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:3px}
+.bar{display:flex;gap:3px;height:8px;border-radius:999px;overflow:hidden;margin-top:12px}
+.bar .h{background:var(--pitch)}.bar .d{background:var(--dbar)}.bar .a{background:var(--away)}
+.legend{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend b{color:var(--ink);font-size:15px;margin-right:4px}.legend .pk{color:var(--ink)}.legend .pk b{color:var(--pitch)}
 .mt{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
 .teams{columns:2 220px;column-gap:24px}.teams li{list-style:none;padding:5px 0;break-inside:avoid}
 .prose p{margin:0 0 14px;max-width:68ch}.prose ul{margin:0 0 14px 20px;max-width:66ch}.prose li{margin:5px 0}
 .prose h2{margin-top:34px}
-.feat{display:inline-block;margin:10px 0 0;padding:4px 12px;border-radius:999px;background:rgba(92,196,0,.14);color:var(--pitch);font-weight:700;font-size:14px}
+.feat{display:inline-block;margin:10px 0 0;padding:4px 12px;border-radius:999px;background:rgba(122,214,58,.14);color:var(--pitch);font-weight:700;font-size:13px;letter-spacing:.4px;text-transform:uppercase}
 .article h3{margin:22px 0 8px;font-size:18px}.article h3:first-child{margin-top:4px}
 table.cmp{width:100%;margin:4px 0 16px}table.cmp th{font-size:13px}table.cmp td:first-child{color:var(--muted)}
 .flist a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
@@ -207,7 +255,7 @@ table.cmp{width:100%;margin:4px 0 16px}table.cmp th{font-size:13px}table.cmp td:
 .news .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--pitch)}
 .chart{width:100%;height:auto;max-height:300px;display:block}
 .note{font-size:13px;color:var(--muted);margin-top:8px}
-footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+footer{max-width:820px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 footer a{color:var(--muted);text-decoration:underline}
 @media(max-width:520px){h1{font-size:32px}.zrow{grid-template-columns:90px 1fr 46px}}
 """
@@ -305,26 +353,19 @@ def lang_switch(lang, hu_path, en_path):
 def page(lang, title, desc, path, alt_path, body, active="", jsonld=None, noindex=False, og=None):
     t = T[lang]
     p = PATHS[lang]
-    nav = "".join(
-        f'<a href="{p[k]}" class="{"on" if active == k else ""}">{E(t[lbl])}</a>'
-        for k, lbl in (("home", "matches"), ("news", "news"), ("teams", "teams"), ("method", "method")))
     hu_path, en_path = (path, alt_path) if lang == "hu" else (alt_path, path)
-    switch = lang_switch(lang, hu_path, en_path)
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     league_links = " · ".join(f'<a href="{p["league"].format(LEAGUE_SLUG.get(c, c.lower()))}">{E(comp_name(c, lang))}</a>'
-                              for c in COMPETITIONS)
+                              for c in comps_for(lang))
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
 {head(lang, title, desc, path, alt_path, '<meta name="robots" content="noindex,follow">' if noindex else "", og)}
-<style>{CSS}{LANGSW_CSS}</style>
+<style>{CSS}{LANGSW_CSS}{HEADER_CSS}</style>
 {ld}
 </head>
 <body>
-<header class="top"><div class="in">
-<a class="brand" href="{p['home']}">{LOGO}</a>
-<nav class="nav">{nav}</nav>{switch}
-</div></header>
+{site_header(lang, active, hu_path, en_path)}
 <main>
 {body}
 </main>
@@ -337,9 +378,10 @@ def page(lang, title, desc, path, alt_path, body, active="", jsonld=None, noinde
 
 def prob_bar(p, lang):
     t = T[lang]
-    seg = lambda cls, v: f'<div class="{cls}" style="width:{max(v * 100, 4):.1f}%">{pct(v) if v >= 0.09 else ""}</div>'
-    return (f'<div class="bar">{seg("h", p["p_home"])}{seg("d", p["p_draw"])}{seg("a", p["p_away"])}</div>'
-            f'<div class="legend"><span>{t["home"]}</span><span>{t["draw"]}</span><span>{t["away"]}</span></div>')
+    seg = lambda cls, v: f'<div class="{cls}" style="width:{max(v * 100, 3):.1f}%"></div>'
+    lab = lambda k, v, txt: f'<span{" class=pk" if p.get("pick") == k else ""}><b>{pct(v)}</b>{E(txt)}</span>'
+    return (f'<div class="bar" aria-hidden="true">{seg("h", p["p_home"])}{seg("d", p["p_draw"])}{seg("a", p["p_away"])}</div>'
+            f'<div class="legend">{lab("1", p["p_home"], t["home"])}{lab("X", p["p_draw"], t["draw"])}{lab("2", p["p_away"], t["away"])}</div>')
 
 
 def team_link(slug, name, lang):
@@ -476,7 +518,7 @@ def team_page(lang, team, ctx):
 
     comps = sorted(team["comps"], key=lambda c: list(COMPETITIONS).index(c))
     sub = " · ".join(E(comp_name(c, lang)) for c in comps)
-    body = f'<h1>{E(name)}</h1><p class="sub">{sub}</p>'
+    body = f'<h1 style="display:flex;align-items:center;gap:14px">{badge_html(team)}<span>{E(name)}</span></h1><p class="sub">{sub}</p>'
 
     # Automatikus összefoglaló (a fő bajnokság alapján)
     league = next((c for c in comps if c != "CL"), comps[0] if comps else None)
@@ -647,7 +689,7 @@ def news_page(lang, ctx):
 def teams_index(lang, ctx):
     t = T[lang]
     body = f'<h1>{E(t["teams_title"])}</h1><p class="sub">{E(t["teams_desc"])}</p>'
-    for c in COMPETITIONS:
+    for c in comps_for(lang):
         rows = [r for g in ctx["standings"].get(c, []) for r in g["rows"] if r.get("slug")]
         if not rows:
             rows = sorted(({"team": tm["name"], "slug": tm["slug"]} for tm in ctx["teams"].values() if c in tm["comps"]),
@@ -790,8 +832,8 @@ def match_page(lang, m, ctx):
     centre = f'{m["hg"]}–{m["ag"]}' if (fin or live) and m["hg"] is not None else fmt_date(m["date"], lang).split(" ")[-1]
     body = (f'<p class="sub">{E(comp)}{" · " + E(rnd) if rnd else ""} · {fmt_date(m["date"], lang)}</p>'
             f'<h1 style="font-size:30px;margin-top:6px">{E(H)} – {E(A)}</h1>'
-            f'<div class="vs"><div class="t{" long" if max(map(len, H.split())) > 9 else ""}">{team_link(hs, H, lang)}</div><div class="s">{E(centre)}</div>'
-            f'<div class="t r{" long" if max(map(len, A.split())) > 9 else ""}">{team_link(as_, A, lang)}</div></div>')
+            f'<div class="vs"><div class="t{" long" if max(map(len, H.split())) > 9 else ""}">{badge_html(ctx["teams"].get(m["home"]))}{team_link(hs, H, lang)}</div><div class="s">{E(centre)}</div>'
+            f'<div class="t r{" long" if max(map(len, A.split())) > 9 else ""}">{team_link(as_, A, lang)}{badge_html(ctx["teams"].get(m["away"]))}</div></div>')
     if feat:
         body += f'<p class="feat">★ {E(t["featured"])}</p>'
     if live:
@@ -1042,7 +1084,7 @@ def prerender(lang, payload):
 
 def app_footer(lang):
     t, p = T[lang], PATHS[lang]
-    leagues = "".join(f'<a href="{p["league"].format(LEAGUE_SLUG.get(c, c.lower()))}">{E(comp_name(c, lang))}</a>' for c in COMPETITIONS)
+    leagues = "".join(f'<a href="{p["league"].format(LEAGUE_SLUG.get(c, c.lower()))}">{E(comp_name(c, lang))}</a>' for c in comps_for(lang))
     return (f'{attribution(lang)} · {E(t["disclaimer"])}<div class="links" style="flex-wrap:wrap">{leagues}</div>'
             f'<div class="links"><a href="{p["teams"]}">{E(t["teams"])}</a><a href="{p["method"]}">{E(t["method"])}</a>'
             f'<a href="{p["about"]}">{E(t["about_nav"])}</a></div>')
@@ -1063,12 +1105,10 @@ def app_page(lang, payload):
     return (tpl.replace("{{LANG}}", lang)
                .replace("{{HEAD}}", head(lang, title, desc, p["home"], alt, extra))
                .replace("{{PRERENDER}}", prerender(lang, payload))
-               .replace("{{LANGSW}}", lang_switch(lang, PATHS["hu"]["home"], PATHS["en"]["home"]))
                .replace("{{LANGSW_CSS}}", LANGSW_CSS)
                .replace("{{FOOTER}}", app_footer(lang))
-               .replace("{{SITENAV}}", "".join(
-                   f'<a href="{PATHS[lang][k]}"{" class=on" if k == "home" else ""}>{E(T[lang][lbl])}</a>'
-                   for k, lbl in (("home", "matches"), ("news", "news"), ("teams", "teams"), ("method", "method")))))
+               .replace("{{HEADER_CSS}}", HEADER_CSS)
+               .replace("{{HEADER}}", site_header(lang, "home", PATHS["hu"]["home"], PATHS["en"]["home"])))
 
 
 # ---------------------------------------------------------------- összeállítás

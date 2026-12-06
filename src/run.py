@@ -60,6 +60,7 @@ def normalize(raw, code):
         "home_name": fix_name(ht.get("shortName") or ht.get("name")),
         "away_name": fix_name(at.get("shortName") or at.get("name")),
         "home_full": ht.get("name"), "away_full": at.get("name"),
+        "home_tla": ht.get("tla"), "away_tla": at.get("tla"),
         "venue": raw.get("venue"),
         "hg": ft.get("home"), "ag": ft.get("away"),
     }
@@ -76,6 +77,15 @@ def load_matches():
     return sorted(out.values(), key=lambda x: x["date"])
 
 
+def comp_order(lang):
+    """A sorozatok sorrendje: a magyar oldalon az NB I áll elöl."""
+    codes = list(COMPETITIONS)
+    if lang == "hu" and "NB1" in codes:
+        codes.remove("NB1")
+        codes.insert(0, "NB1")
+    return codes
+
+
 def outcome(hg, ag):
     return "1" if hg > ag else "2" if hg < ag else "X"
 
@@ -90,6 +100,13 @@ def build_teams(matches, season_start):
                 t["comps"].add(m["comp"])
                 t["name"] = m[f"{side}_name"]  # a legfrissebb név
                 t["full"] = m.get(f"{side}_full") or t["name"]
+            if m.get(f"{side}_tla"):
+                t["tla"] = m[f"{side}_tla"]
+    # csapatmonogram: rövidítés + klubszínek (a keretadatokból, ha már letöltöttük)
+    import badges
+    for t in teams.values():
+        sq = load_json(DATA_DIR / "squads" / f'{t["id"]}.json', {}) or {}
+        t["badge"] = badges.badge(t["name"], t.get("tla"), sq.get("clubColors"))
     used = {}
     for t in sorted(teams.values(), key=lambda t: t["id"]):
         s = slugify(t["name"])
@@ -328,7 +345,9 @@ def main():
 
     payload = {"competitions": COMPETITIONS, "matches": shown, "standings": standings,
                "stats": stats, "stats_live": stats_live, "miss_stats": miss_stats, "forecast": forecast,
-               "streaks": streaks, "buckets": buckets, "news": news_list[:40]}
+               "streaks": streaks, "buckets": buckets, "news": news_list[:40],
+               "badges": {t["slug"]: list(t["badge"]) for t in teams.values() if t["comps"]},
+               "order": {lg: comp_order(lg) for lg in ("hu", "en")}}
     if "--demo" in sys.argv:
         payload["demo"] = True
     out = SITE_DIR / "data.json"
