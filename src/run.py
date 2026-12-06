@@ -297,6 +297,18 @@ def main():
             m["slug"] = slug_map[m["id"]]
     write_if_changed(slug_path, json.dumps({str(k): v for k, v in sorted(slug_map.items())}, ensure_ascii=False, indent=0))
 
+    # Aktualitások (a program által írt rövid hírek)
+    import news as news_mod
+    news_path, nstate_path = DATA_DIR / "news.json", DATA_DIR / "news_state.json"
+    news_list, nstate = load_json(news_path, []), load_json(nstate_path, {})
+    try:
+        news_mod.update(news_list, nstate, matches, hist, {int(k): v for k, v in featured.items() if v.get("on")},
+                        pos_by_comp, fhist, teams, now, today)
+    except Exception as exc:  # a hírrovat nem kötelező: hiba esetén a többi rész frissül
+        print("Hírek kihagyva:", exc)
+    write_if_changed(news_path, json.dumps(news_list, ensure_ascii=False, indent=0))
+    write_if_changed(nstate_path, json.dumps(nstate, ensure_ascii=False, sort_keys=True))
+
     # Főoldal adatai
     lo, hi = now - timedelta(days=SHOW_PAST_DAYS), now + timedelta(days=SHOW_FUTURE_DAYS)
     shown = []
@@ -316,7 +328,7 @@ def main():
 
     payload = {"competitions": COMPETITIONS, "matches": shown, "standings": standings,
                "stats": stats, "stats_live": stats_live, "miss_stats": miss_stats, "forecast": forecast,
-               "streaks": streaks, "buckets": buckets}
+               "streaks": streaks, "buckets": buckets, "news": news_list[:40]}
     if "--demo" in sys.argv:
         payload["demo"] = True
     out = SITE_DIR / "data.json"
@@ -348,7 +360,7 @@ def main():
     import site_builder
     n = site_builder.build(payload=payload, matches=matches, teams=teams, model=model,
                            hist=hist, fhist=fhist, season_start=season_start, now=now,
-                           scorers=scorers, squads=squads, featured=featured)
+                           scorers=scorers, squads=squads, featured=featured, news=news_list)
     print("Statikus oldalak módosítva:", n)
 
     # Telegram (csak élesben)

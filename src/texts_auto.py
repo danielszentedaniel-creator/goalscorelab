@@ -57,8 +57,9 @@ def _form_mood(form, lang):
            "have been inconsistent" if share >= .35 else "are out of form"
 
 
-def match_preview(lang, i):
-    """i: a meccs adatai (lásd site_builder.match_page). Visszaad: bekezdések listája."""
+def match_preview(lang, i, labeled=False):
+    """i: a meccs adatai (lásd site_builder.match_page). Visszaad: bekezdések listája
+    (labeled=True esetén (kulcs, bekezdés) párok: intro, table, goals, h2h, pred, result)."""
     H, A = i["home"], i["away"]
     p = i.get("pred")
     out = []
@@ -72,7 +73,7 @@ def match_preview(lang, i):
         s = f"{H} {'hosted' if i.get('result') else 'host'} {A} on {i['when']} in {the(i['comp'])}{' (' + i['round'] + ')' if i['round'] else ''}."
         if i.get("venue"):
             s += f" Venue: {i['venue']}."
-    out.append(s)
+    out.append(("intro", s))
 
     # 2. tabella és forma
     parts = []
@@ -94,18 +95,18 @@ def match_preview(lang, i):
                 t += (" and " if pos else " ") + _form_mood(form, lang) + \
                      f", with {_form_words(form, lang)} in their last {len(form)}"
             parts.append(t + ".")
-    out.append(" ".join(parts))
+    out.append(("table", " ".join(parts)))
 
     # 3. gólátlagok
     if i.get("h_gf_home") is not None and i.get("a_gf_away") is not None:
         if lang == "hu":
-            out.append(f"Hazai pályán {H} lőtt gólátlaga {_dec(i['h_gf_home'], lang)}, kapott gólátlaga "
+            out.append(("goals", f"Hazai pályán {H} lőtt gólátlaga {_dec(i['h_gf_home'], lang)}, kapott gólátlaga "
                        f"{_dec(i['h_ga_home'], lang)} meccsenként. {A} idegenben {_dec(i['a_gf_away'], lang)} lőtt és "
-                       f"{_dec(i['a_ga_away'], lang)} kapott gólt átlagol.")
+                       f"{_dec(i['a_ga_away'], lang)} kapott gólt átlagol."))
         else:
-            out.append(f"At home {H} average {_dec(i['h_gf_home'], lang)} goals scored and {_dec(i['h_ga_home'], lang)} "
+            out.append(("goals", f"At home {H} average {_dec(i['h_gf_home'], lang)} goals scored and {_dec(i['h_ga_home'], lang)} "
                        f"conceded per game, while {A} average {_dec(i['a_gf_away'], lang)} scored and "
-                       f"{_dec(i['a_ga_away'], lang)} conceded on the road.")
+                       f"{_dec(i['a_ga_away'], lang)} conceded on the road."))
 
     # 4. egymás elleni
     h2h = i.get("h2h")
@@ -114,11 +115,11 @@ def match_preview(lang, i):
         dr = len(h2h) - hw - aw
         last = h2h[-1]
         if lang == "hu":
-            out.append(f"Az adatbázisunkban {len(h2h)} egymás elleni meccsük szerepel: {H} győzelme {hw}, {A} győzelme {aw}, "
-                       f"döntetlen {dr}. A legutóbbi összecsapás eredménye {last['score']} volt ({last['date']}).")
+            out.append(("h2h", f"Az adatbázisunkban {len(h2h)} egymás elleni meccsük szerepel: {H} győzelme {hw}, {A} győzelme {aw}, "
+                       f"döntetlen {dr}. A legutóbbi összecsapás eredménye {last['score']} volt ({last['date']})."))
         else:
-            out.append(f"Of the {len(h2h)} meetings in our database, {H} won {hw}, {A} won {aw} and {dr} ended level. "
-                       f"The most recent finished {last['score']} ({last['date']}).")
+            out.append(("h2h", f"Of the {len(h2h)} meetings in our database, {H} won {hw}, {A} won {aw} and {dr} ended level. "
+                       f"The most recent finished {last['score']} ({last['date']})."))
 
     # 5. előrejelzés
     if p:
@@ -150,7 +151,7 @@ def match_preview(lang, i):
                  f"the forecast score is {p['score']}.")
             if i.get("over25") is not None:
                 s += f" Chance of over 2.5 goals: {_pct(i['over25'])}; both teams to score: {_pct(i['btts'])}."
-        out.append(s)
+        out.append(("pred", s))
 
     # 6. lejátszott meccs összegzése
     if i.get("result"):
@@ -158,14 +159,14 @@ def match_preview(lang, i):
         if p and p.get("result"):
             ok = p["result"]["hit"]
             if lang == "hu":
-                out.append(f"Végeredmény: {H} {hg}–{ag} {A}. A modell {p['score']} eredményt várt, a kimenetelt "
-                           f"{'eltalálta' if ok else 'nem találta el'}{' – sőt a pontos eredményt is' if p['result']['exact'] else ''}.")
+                out.append(("result", f"Végeredmény: {H} {hg}–{ag} {A}. A modell {p['score']} eredményt várt, a kimenetelt "
+                           f"{'eltalálta' if ok else 'nem találta el'}{' – sőt a pontos eredményt is' if p['result']['exact'] else ''}."))
             else:
-                out.append(f"Final score: {H} {hg}–{ag} {A}. The model expected {p['score']} and "
-                           f"{'got the outcome right' if ok else 'missed the outcome'}{' – exact score included' if p['result']['exact'] else ''}.")
+                out.append(("result", f"Final score: {H} {hg}–{ag} {A}. The model expected {p['score']} and "
+                           f"{'got the outcome right' if ok else 'missed the outcome'}{' – exact score included' if p['result']['exact'] else ''}."))
         else:
-            out.append(f"{'Végeredmény' if lang == 'hu' else 'Final score'}: {H} {hg}–{ag} {A}.")
-    return out
+            out.append(("result", f"{'Végeredmény' if lang == 'hu' else 'Final score'}: {H} {hg}–{ag} {A}."))
+    return out if labeled else [x[1] for x in out]
 
 
 def team_summary(lang, i):

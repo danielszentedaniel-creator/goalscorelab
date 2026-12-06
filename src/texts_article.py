@@ -91,8 +91,10 @@ def _streak_text(name, st, lang, past=False):
     return None
 
 
-def feature_article(lang, i):
-    """i: lásd site_builder.match_page (featured ág). Visszaad: blokkok listája."""
+def feature_article(lang, i, pv=None):
+    """i: lásd site_builder.match_page (featured ág). pv: az általános elemzés bekezdései kulcs szerint
+    (intro, table, goals, h2h, pred) – ezekből egy folyó cikk lesz, ismétlés nélkül. Visszaad: blokkok listája."""
+    pv = pv or {}
     H, A = i["home"], i["away"]
     hu = lang == "hu"
     out = []
@@ -114,33 +116,33 @@ def feature_article(lang, i):
         sent = [REASON[lang]["big"]]
     out += [("h", ("Miért volt kiemelt ez a meccs?" if was else "Miért kiemelt ez a meccs?") if hu
              else ("Why this match stood out" if was else "Why this match stands out")), ("p", " ".join(sent))]
+    if pv.get("intro"):
+        out.append(("p", pv["intro"]))
 
     # 2. mi a tét
     past = i.get("result") is not None
     zh, za, labels = i.get("h_zones") or {}, i.get("a_zones") or {}, i.get("zone_labels") or {}
+    zp = []
     if zh and za:
-        parts = []
-        for name, z, pos, pts in ((H, zh, i.get("h_pos"), i.get("h_pts")), (A, za, i.get("a_pos"), i.get("a_pts"))):
+        for name, z in ((H, zh), (A, za)):
             bits = [f"{labels.get(k, k)}: {_pct(v)}" for k, v in z.items() if v >= .03]
             if hu:
-                if past:
-                    t = f"{name}" + (f" a meccs előtt {az(pos)} {pos}. helyen állt {pts} ponttal" if pos else "")
-                    t += (". A szezon végére adott esélyei ekkor: " + ", ".join(bits) if bits else ". A modell sem az élre, sem a kiesés közelébe nem várta")
-                else:
-                    t = f"{name}" + (f" most {az(pos)} {pos}. helyen áll {pts} ponttal" if pos else "")
-                    t += (". A szezon végére adott esélyei: " + ", ".join(bits) if bits else ". A modell sem az élre, sem a kiesés közelébe nem várja")
+                zp.append((f"{name} esélyei a szezon végére{' a meccs előtt' if past else ''}: " + ", ".join(bits) + ".") if bits else
+                          f"{name} esetében a modell sem az élre, sem a kiesés közelébe nem {'várta' if past else 'várja'} a csapatot.")
             else:
-                t = f"{name}" + (f" {'were' if past else 'are'} {_ord_en(pos)} on {pts} points{' before kick-off' if past else ''}" if pos else "")
-                t += (". Season-end chances" + (" at that point" if past else "") + ": " + ", ".join(bits) if bits
-                      else ". The model " + ("saw" if past else "sees") + " them settled in mid-table")
-            parts.append(t + ".")
-        out += [("h", ("Mi volt a tét?" if past else "Mi a tét?") if hu else ("What was at stake" if past else "What's at stake")),
-                ("p", " ".join(parts))]
-        if i.get("result") is None:
-            out.append(("p", "Az esélyeket a hátralévő meccsek több ezer lejátszásából számoljuk, így egy rangadó eredménye "
-                             "érezhetően megmozgathatja őket." if hu else
-                             "These chances come from simulating the rest of the season thousands of times, so a result "
-                             "in a game like this can shift them noticeably."))
+                zp.append((f"{name}'s season-end chances{' before the game' if past else ''}: " + ", ".join(bits) + ".") if bits else
+                          f"The model {'saw' if past else 'sees'} {name} settled in mid-table.")
+    if pv.get("table") or zp:
+        out.append(("h", ("Forma, tabella és tét" if hu else "Form, table and stakes")))
+        if pv.get("table"):
+            out.append(("p", pv["table"]))
+        if zp:
+            out.append(("p", " ".join(zp)))
+            if not past:
+                out.append(("p", "Az esélyeket a hátralévő meccsek több ezer lejátszásából számoljuk, így egy rangadó eredménye "
+                                 "érezhetően megmozgathatja őket." if hu else
+                                 "These chances come from simulating the rest of the season thousands of times, so a result "
+                                 "in a game like this can shift them noticeably."))
 
     # 3. a szezon számokban
     sh, sa = i.get("h_stats"), i.get("a_stats")
@@ -169,7 +171,12 @@ def feature_article(lang, i):
                 p += (f" At home {H} {'were' if past else 'are'} {hh['w']}–{hh['d']}–{hh['l']}; on the road {A} "
                       f"{'were' if past else 'are'} {aa['w']}–{aa['d']}–{aa['l']}.")
         out += [("h", ("A szezon számokban a meccs előtt" if past else "A szezon számokban") if hu
-                 else ("The season in numbers before the game" if past else "The season in numbers")), ("p", p), ("table", rows)]
+                 else ("The season in numbers before the game" if past else "The season in numbers"))]
+        if pv.get("goals"):
+            out.append(("p", pv["goals"]))
+        out += [("p", p), ("table", rows)]
+    if pv.get("h2h"):
+        out += [("h", "Egymás ellen" if hu else "Head to head"), ("p", pv["h2h"])]
 
     # 4. akikre figyelni kell
     ks = [(H, x) for x in i.get("h_scorers", [])] + [(A, x) for x in i.get("a_scorers", [])]
@@ -195,6 +202,11 @@ def feature_article(lang, i):
     if st:
         out += [("h", ("Sorozatok a meccs előtt" if past else "Sorozatok") if hu
                  else ("Streaks going into the game" if past else "Streaks")), ("p", " ".join(st))]
+
+    # modell
+    if pv.get("pred"):
+        out += [("h", ("Mire számított a modell?" if past else "Mire számít a modell?") if hu
+                 else ("What the model expected" if past else "What the model expects")), ("p", pv["pred"])]
 
     # 6. meccs után
     if i.get("result") is not None:

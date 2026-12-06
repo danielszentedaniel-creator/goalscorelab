@@ -41,6 +41,15 @@ nav button{flex:1;background:none;border:0;color:var(--muted);padding:10px 0 11p
   font:600 15px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-transform:uppercase;
   border-bottom:2px solid transparent;cursor:pointer}
 nav button.on{color:var(--ink);border-color:var(--pitch)}
+@media(max-width:520px){nav{overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+  nav button{flex:1 0 auto;padding:10px 2px 11px;font-size:13px;letter-spacing:0}}
+.side .note a{color:var(--pitch)}
+.news .nh{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted);margin-bottom:6px}
+.news .tag{font-weight:700;color:var(--pitch);text-transform:uppercase;letter-spacing:.4px;font-size:11px}
+.news.upset .tag{color:#e8b04a}.news.table .tag,.news.leader .tag{color:#5aa9e6}
+.news p{margin:0;line-height:1.45}
+.sidenews{display:block;color:inherit;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+.sidenews:hover p{color:var(--pitch)}
 main{max-width:640px;margin:0 auto;padding:12px 12px 40px}
 .demo{background:#2a2414;border:1px solid #5b4c1d;color:#e8d79a;border-radius:10px;
   padding:9px 12px;font-size:12.5px;margin-bottom:12px}
@@ -114,6 +123,7 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
   <div class="comps" id="comps"></div>
   <nav id="tabs">
     <button data-t="m" class="on"></button>
+    <button data-t="n"></button>
     <button data-t="s"></button>
     <button data-t="f"></button>
     <button data-t="a"></button>
@@ -126,7 +136,10 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 {
 const LANG = document.documentElement.lang === "en" ? "en" : "hu";
 const I = {
-  hu: {tabs:["Meccsek","Tabella","Szezon","Pontosság"], all:"Összes", updated:"Utolsó változás", switch:"EN",
+  hu: {tabs:["Meccsek","Hírek","Tabella","Szezon","Pontosság"],
+    newsT:{upset:"Meglepetés",featured:"Kiemelt",preview:"Kiemelt",leader:"Éllovas",table:"Tabella",forecast:"Esélyek",streak:"Sorozat",weekly:"Heti összefoglaló"},
+    noNews:"Még nincs hír ebben a kategóriában.", allNews:"Összes hír", more:"Tovább", sideNews:"Friss hírek", newsPath:"/aktualitasok/", teamP:"/csapat/",
+    newsNote:"A híreket a GoalScoreLab programja írja automatikusan az eredményekből, a tabellákból és az előrejelzésekből.", all:"Összes", updated:"Utolsó változás", switch:"EN",
     demo:"Előnézet <b>kitalált mintaadatokkal</b>. A csapatnevek valódiak, az eredmények szimuláltak.",
     noData:"Az adatok nem tölthetők be.", noMatch:"Nincs meccs a kiválasztott időszakban.", live:"Élő", liveNote:"Az élő állás néhány percet késhet, mert az oldal kb. 10 percenként frissül.", played:"Lejátszott meccsek",
     round:n=>n+". forduló", liveB:"ÉLŐ", ended:"Vége", postponed:"Elhalasztva",
@@ -156,7 +169,10 @@ const I = {
     bkLabels:{"70+":"70% felett","55-70":"55–70%","45-55":"45–55%","0-45":"45% alatt"},
     bkNote:"Minél magabiztosabb a modell, annál gyakrabban jön be az előrejelzés. A 45% alatti, szoros meccseken szinte pénzfeldobás.",
     missTitle:"Mi volt a tévedések oka?", missNote:"A nem eltalált meccsek típus szerint. A döntetlenek és a szoros meccsek a foci véletlenszerűségéből adódnak, nem a modell hibájából."},
-  en: {tabs:["Matches","Table","Season","Accuracy"], all:"All", updated:"Last change", switch:"HU",
+  en: {tabs:["Matches","News","Table","Season","Accuracy"],
+    newsT:{upset:"Upset",featured:"Featured",preview:"Featured",leader:"New leader",table:"Table",forecast:"Chances",streak:"Streak",weekly:"Weekly round-up"},
+    noNews:"No news in this category yet.", allNews:"All news", more:"More", sideNews:"Latest news", newsPath:"/en/news/", teamP:"/en/team/",
+    newsNote:"News items are written automatically by GoalScoreLab from results, tables and forecasts.", all:"All", updated:"Last change", switch:"HU",
     demo:"Preview with <b>made-up sample data</b>. Team names are real, results are simulated.",
     noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", liveNote:"Live scores may be a few minutes behind, as the site updates about every 10 minutes.", played:"Recent results",
     round:n=>"Matchday "+n, liveB:"LIVE", ended:"FT", postponed:"Postponed",
@@ -229,7 +245,7 @@ function render(){
   document.getElementById("comps").innerHTML = comps.map(([c,n]) =>
     `<button data-c="${esc(c)}" class="${c===S.comp?"on":""}">${esc(n)}</button>`).join("");
   const demo = d.demo ? `<div class="demo">${I.demo}</div>` : "";
-  const html = S.tab==="m" ? matchesView() : S.tab==="s" ? standingsView() : S.tab==="f" ? forecastView() : accuracyView();
+  const html = S.tab==="m" ? matchesView() : S.tab==="n" ? newsView() : S.tab==="s" ? standingsView() : S.tab==="f" ? forecastView() : accuracyView();
   document.getElementById("main").innerHTML = demo + html;
   document.getElementById("aside").innerHTML = asideView();
 }
@@ -272,9 +288,39 @@ function card(m){
     </div>${tip(m, fin)}${m.slug ? `<a class="more" href="${I.match}${encodeURIComponent(m.slug)}/">${ft?I.featDetails:I.details} →</a>` : ""}</div>`;
 }
 
+function newsItems(){
+  return (S.data.news||[]).filter(n => S.comp==="ALL" || n.comp===S.comp || !n.comp);
+}
+function newsLink(n){
+  if(!n.link) return "";
+  if(n.link.m) return `${I.match}${encodeURIComponent(n.link.m)}/`;
+  if(n.link.t) return `${I.teamP}${encodeURIComponent(n.link.t)}/`;
+  return "";
+}
+function newsItem(n, short){
+  const d = new Date(n.date);
+  const when = d.toLocaleDateString(I.locale,{timeZone:TZ,month:"short",day:"numeric"});
+  const href = newsLink(n);
+  const txt = esc(n[LANG]||n.hu);
+  return `<div class="news ${esc(n.type)}"><div class="nh"><span class="tag">${esc(I.newsT[n.type]||"")}</span>`+
+    `<span>${n.comp?esc(cname(n.comp))+" · ":""}${esc(when)}</span></div>`+
+    `<p>${txt}</p>${href && !short ? `<a class="more" href="${href}">${I.more} →</a>` : ""}</div>`;
+}
+function newsView(){
+  const items = newsItems().slice(0,30);
+  if(!items.length) return `<div class="empty">${I.noNews}</div>`;
+  return items.map(n => `<div class="card">${newsItem(n)}</div>`).join("") +
+    `<p class="note">${I.newsNote} <a href="${I.newsPath}">${I.allNews} →</a></p>`;
+}
+
 function asideView(){
   const code = S.comp==="ALL" ? Object.keys(S.data.competitions)[0] : S.comp;
   let out = `<div class="box side">`;
+  const nw = newsItems().slice(0,3);
+  if(nw.length && S.tab!=="n"){
+    out += `<h3>${I.sideNews}</h3>` + nw.map(n => { const h = newsLink(n); return h ? `<a class="sidenews" href="${h}">${newsItem(n, true)}</a>` : newsItem(n, true); }).join("") +
+      `<p class="note"><a href="${I.newsPath}">${I.allNews} →</a></p>`;
+  }
   const g = (S.data.standings[code]||[])[0];
   if(g){
     out += `<h3>${esc(cname(code))} · ${I.sideTable}</h3><div class="tablewrap"><table><thead><tr>${[0,1,2,7].map(i=>`<th${i===1?' style="text-align:left"':""}>${I.th[i]}</th>`).join("")}</tr></thead><tbody>` +

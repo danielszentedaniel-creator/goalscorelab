@@ -28,14 +28,20 @@ LEAGUE_SLUG = {"PL": "premier-league", "CL": "champions-league", "PD": "la-liga"
 
 PATHS = {
     "hu": {"home": "/", "teams": "/csapatok/", "team": "/csapat/{}/", "method": "/hogyan-szamolunk/", "match": "/meccs/{}/",
-           "league": "/bajnoksag/{}/", "about": "/rolunk/"},
+           "league": "/bajnoksag/{}/", "about": "/rolunk/", "news": "/aktualitasok/"},
     "en": {"home": "/en/", "teams": "/en/teams/", "team": "/en/team/{}/", "method": "/en/methodology/", "match": "/en/match/{}/",
-           "league": "/en/league/{}/", "about": "/en/about/"},
+           "league": "/en/league/{}/", "about": "/en/about/", "news": "/en/news/"},
 }
 
 T = {
     "hu": {
         "matches": "Meccsek", "teams": "Csapatok", "method": "Hogyan számolunk?", "switch": "English",
+        "news": "Hírek", "news_title": "Aktualitások – focihírek számokban", "news_h1": "Aktualitások",
+        "news_desc": "Friss focihírek a statisztikák nyelvén: meglepetések, éllovasváltások, sorozatok és nagy változások a szezonvégi esélyekben.",
+        "news_intro": "Rövid hírek, amelyeket a GoalScoreLab programja ír automatikusan az eredményekből, a tabellákból és az előrejelzésekből. Minden szám a saját adatainkból származik.",
+        "team_news": "Hírek a csapatról", "more": "Tovább",
+        "news_types": {"upset": "Meglepetés", "featured": "Kiemelt", "preview": "Kiemelt", "leader": "Éllovas", "table": "Tabella",
+                       "forecast": "Esélyek", "streak": "Sorozat", "weekly": "Heti összefoglaló"},
         "tagline": "Focieredmények és statisztikai előrejelzések",
         "disclaimer": "Az előrejelzések statisztikai becslések, nem fogadási ajánlások.",
         "zones": {"title": "Bajnok", "top4": "Top 4", "top3": "Top 3", "releg": "Kiesés",
@@ -78,6 +84,12 @@ T = {
     "en": {
         "matches": "Matches", "teams": "Teams", "method": "How it works", "switch": "Magyar",
         "tagline": "Football results and statistical forecasts",
+        "news": "News", "news_title": "Football news in numbers", "news_h1": "News",
+        "news_desc": "Football news told through statistics: upsets, new leaders, streaks and big swings in season-end chances.",
+        "news_intro": "Short news items written automatically by GoalScoreLab from results, tables and forecasts. Every number comes from our own data.",
+        "team_news": "Team news", "more": "More",
+        "news_types": {"upset": "Upset", "featured": "Featured", "preview": "Featured", "leader": "New leader", "table": "Table",
+                       "forecast": "Chances", "streak": "Streak", "weekly": "Weekly round-up"},
         "disclaimer": "Forecasts are statistical estimates, not betting advice.",
         "zones": {"title": "Champion", "top4": "Top 4", "top3": "Top 3", "releg": "Relegation",
                   "top8": "Top 8", "advance": "Qualify"},
@@ -120,6 +132,14 @@ T = {
 
 ATTRIBUTION = "Football data provided by the Football-Data.org API"
 
+
+def attribution(lang):
+    """Adatforrások megnevezése (az NB I adatai a Highlightlytól jönnek)."""
+    extra = ""
+    if "NB1" in COMPETITIONS:
+        extra = " · " + ("NB I adatok: Highlightly" if lang == "hu" else "NB I data: Highlightly")
+    return ATTRIBUTION + extra
+
 LOGO = '<img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196" class="logoimg">' 
 
 CSS = """
@@ -139,13 +159,16 @@ a{color:var(--pitch);text-decoration:none}a:hover{text-decoration:underline}
 .scores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}
 .scores div{background:var(--panel2);border-radius:8px;padding:8px 4px;text-align:center}
 .scores b{display:block;font:700 20px/1 "Barlow Condensed",sans-serif}.scores span{font-size:12px;color:var(--muted)}
-.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:14px 0 4px}
-.vs .t{font:700 26px/1.1 "Barlow Condensed",sans-serif}.vs .t.r{text-align:right}
-.vs .s{font:700 36px/1 "Barlow Condensed",sans-serif;color:var(--pitch);white-space:nowrap}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;margin:16px 0 6px;
+  padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.vs .t{font:700 26px/1.1 "Barlow Condensed",sans-serif;overflow-wrap:anywhere}.vs .t.r{text-align:right}
+.vs .s{font:700 36px/1 "Barlow Condensed",sans-serif;color:var(--pitch);white-space:nowrap;text-align:center;padding:0 4px}
+@media(max-width:520px){.vs{gap:10px;padding:14px 12px}.vs .t{font-size:21px}.vs .t.long{font-size:17px}.vs .s{font-size:28px}}
 .sq{columns:2 240px;column-gap:24px;font-size:14px}.sq li{list-style:none;padding:4px 0;break-inside:avoid}
 .sq li span{color:var(--muted);font-size:12px}
 .sqh{font:600 13px Inter,sans-serif;color:var(--muted);margin:12px 0 4px;column-span:all}
 .nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}.nav a{color:var(--muted)}.nav a.on{color:var(--ink)}
+@media(max-width:420px){.nav{gap:10px;font-size:13px}}
 main{max-width:760px;margin:0 auto;padding:22px 16px 40px}
 h1{font:700 40px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-wrap:balance}
 h2{font:600 20px/1.2 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.6px;text-transform:uppercase;
@@ -178,6 +201,10 @@ td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 table.cmp{width:100%;margin:4px 0 16px}table.cmp th{font-size:13px}table.cmp td:first-child{color:var(--muted)}
 .flist a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
 .flist a:last-child{border-bottom:0}.flist b{color:var(--pitch)}
+.news .nh{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted);margin-bottom:6px}
+.news .tag{font-weight:700;color:var(--pitch);text-transform:uppercase;letter-spacing:.4px;font-size:11px}
+.news.upset .tag{color:#e8b04a}.news.table .tag,.news.leader .tag{color:#5aa9e6}.news p{margin:0;line-height:1.5}
+.news .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--pitch)}
 .chart{width:100%;height:auto;max-height:300px;display:block}
 .note{font-size:13px;color:var(--muted);margin-top:8px}
 footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
@@ -222,7 +249,7 @@ def analytics():
     return out
 
 
-def head(lang, title, desc, path, alt_path, extra=""):
+def head(lang, title, desc, path, alt_path, extra="", og=None):
     alt_lang = "en" if lang == "hu" else "hu"
     hu_path, en_path = (path, alt_path) if lang == "hu" else (alt_path, path)
     return f"""<meta charset="utf-8">
@@ -241,7 +268,7 @@ def head(lang, title, desc, path, alt_path, extra=""):
 <meta property="og:locale" content="{'hu_HU' if lang == 'hu' else 'en_GB'}">
 <meta property="og:locale:alternate" content="{'en_GB' if lang == 'hu' else 'hu_HU'}">
 <meta name="theme-color" content="#0d1411">
-<meta property="og:image" content="{BASE_URL}/assets/og-image.png">
+<meta property="og:image" content="{BASE_URL}{og or "/assets/og-image.png"}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -275,12 +302,12 @@ def lang_switch(lang, hu_path, en_path):
     return f'<div class="langsw" role="group" aria-label="Nyelv / Language">{a("hu", hu_path, FLAG_HU)}{a("en", en_path, FLAG_EN)}</div>'
 
 
-def page(lang, title, desc, path, alt_path, body, active="", jsonld=None, noindex=False):
+def page(lang, title, desc, path, alt_path, body, active="", jsonld=None, noindex=False, og=None):
     t = T[lang]
     p = PATHS[lang]
     nav = "".join(
         f'<a href="{p[k]}" class="{"on" if active == k else ""}">{E(t[lbl])}</a>'
-        for k, lbl in (("home", "matches"), ("teams", "teams"), ("method", "method")))
+        for k, lbl in (("home", "matches"), ("news", "news"), ("teams", "teams"), ("method", "method")))
     hu_path, en_path = (path, alt_path) if lang == "hu" else (alt_path, path)
     switch = lang_switch(lang, hu_path, en_path)
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
@@ -289,7 +316,7 @@ def page(lang, title, desc, path, alt_path, body, active="", jsonld=None, noinde
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
-{head(lang, title, desc, path, alt_path, '<meta name="robots" content="noindex,follow">' if noindex else "")}
+{head(lang, title, desc, path, alt_path, '<meta name="robots" content="noindex,follow">' if noindex else "", og)}
 <style>{CSS}{LANGSW_CSS}</style>
 {ld}
 </head>
@@ -302,7 +329,7 @@ def page(lang, title, desc, path, alt_path, body, active="", jsonld=None, noinde
 {body}
 </main>
 <footer><p style="margin-bottom:8px">{E(t['leagues'])}: {league_links}</p>
-{ATTRIBUTION} · {E(t['disclaimer'])} · <a href="{p['method']}">{E(t['method'])}</a> · <a href="{p['about']}">{E(t['about_nav'])}</a></footer>
+{attribution(lang)} · {E(t['disclaimer'])} · <a href="{p['method']}">{E(t['method'])}</a> · <a href="{p['about']}">{E(t['about_nav'])}</a></footer>
 </body>
 </html>
 """
@@ -552,6 +579,9 @@ def team_page(lang, team, ctx):
         body += "</tbody></table></div>"
 
     # Játékosok
+    tn = [n for n in ctx["news"] if tid in (n.get("teams") or [])][:5]
+    if tn:
+        body += f'<h2>{E(t["team_news"])}</h2>' + news_html(lang, tn)
     body += scorers_html(lang, ctx["scorers"].get(tid, []))
     body += squad_html(lang, ctx["squads"].get(tid), ctx["now"])
 
@@ -574,6 +604,40 @@ def team_page(lang, team, ctx):
     return page(lang, title, t["team_desc"].format(t=name), p_self, p_alt, body, "teams", jsonld, noindex=thin)
 
 
+def news_link(n, lang):
+    lk = n.get("link") or {}
+    if lk.get("m"):
+        return PATHS[lang]["match"].format(lk["m"])
+    if lk.get("t"):
+        return PATHS[lang]["team"].format(lk["t"])
+    return None
+
+
+def news_html(lang, items, with_comp=True):
+    t = T[lang]
+    out = ""
+    for n in items:
+        href = news_link(n, lang)
+        when = fmt_date(n["date"], lang, False)
+        comp = (E(comp_name(n["comp"], lang)) + " · ") if with_comp and n.get("comp") in COMPETITIONS else ""
+        out += (f'<div class="card news {E(n["type"])}"><div class="nh"><span class="tag">{E(t["news_types"].get(n["type"], ""))}</span>'
+                f'<span>{comp}{E(when)}</span></div><p>{E(n.get(lang) or n["hu"])}</p>'
+                + (f'<a class="more" href="{href}">{E(t["more"])} →</a>' if href else "") + "</div>")
+    return out
+
+
+def news_page(lang, ctx):
+    t = T[lang]
+    items = ctx["news"][:150]
+    body = (f'<h1>{E(t["news_h1"])}</h1><p class="sub">{E(t["news_intro"])}</p>' +
+            (news_html(lang, items) if items else f'<div class="card"><p>{"Még nincs hír." if lang == "hu" else "No news yet."}</p></div>'))
+    p_self, p_alt = PATHS[lang]["news"], PATHS["en" if lang == "hu" else "hu"]["news"]
+    jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["news_title"], "url": BASE_URL + p_self,
+              "inLanguage": lang}
+    return page(lang, f'{t["news_title"]} | {SITE_NAME}', t["news_desc"], p_self, p_alt, body, "news", jsonld,
+                noindex=not items)
+
+
 def teams_index(lang, ctx):
     t = T[lang]
     body = f'<h1>{E(t["teams_title"])}</h1><p class="sub">{E(t["teams_desc"])}</p>'
@@ -591,7 +655,7 @@ def teams_index(lang, ctx):
 
 
 # ---------------------------------------------------------------- meccsoldal
-def feature_blocks(lang, m, ctx, feat, info):
+def feature_blocks(lang, m, ctx, feat, info, pv=None):
     """Kiemelt meccs: cikkszerű elemzés adatai és szövege."""
     import featured as featured_mod
     from config import ZONES
@@ -644,14 +708,14 @@ def feature_blocks(lang, m, ctx, feat, info):
         rows = sorted(rows, key=lambda r: (-r["goals"], -(r.get("assists") or 0)))[:2]
         gf = (i.get(f"{side}_stats") or {}).get("gf")
         i[f"{side}_scorers"] = [dict(r, share=(r["goals"] / gf if gf else None)) for r in rows]
-    return texts_article.feature_article(lang, i)
+    return texts_article.feature_article(lang, i, pv)
 
 
 def fmt_iso_day(iso):
     return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ).date().isoformat()
 
 
-def render_blocks(blocks, t):
+def render_blocks(blocks, t, lang):
     out = f'<h2>{E(t["analysis"])}</h2><div class="card prose article">'
     for kind, val in blocks:
         if kind == "h":
@@ -664,7 +728,7 @@ def render_blocks(blocks, t):
                 f'<th{" class=r" if j else ""}>{E(c)}</th>' for j, c in enumerate(head)) + "</tr></thead><tbody>" +
                 "".join("<tr>" + "".join(f'<td{" class=r" if j else ""}>{E(c)}</td>' for j, c in enumerate(r)) + "</tr>"
                         for r in rows) + "</tbody></table></div>")
-    return out + f'<p class="note">{E(t["generated"])}</p></div>'
+    return out + (f'<p class="note">{E(t["generated"])} <a href="{PATHS[lang]["method"]}">{E(t["method"])}</a></p></div>')
 
 
 def match_page(lang, m, ctx):
@@ -711,22 +775,23 @@ def match_page(lang, m, ctx):
         tops, info["over25"], info["btts"] = model.top_scores(m["home"], m["away"], 5, m.get("stage") == "FINAL", hr, ar)
     if fin:
         info["result"] = (m["hg"], m["ag"])
-    paras = texts_auto.match_preview(lang, info)
     feat = ctx["featured"].get(m["id"])
-    article = feature_blocks(lang, m, ctx, feat, info) if feat else []
+    pv = dict(texts_auto.match_preview(lang, info, labeled=True)) if feat else None
+    paras = texts_auto.match_preview(lang, info)
+    article = feature_blocks(lang, m, ctx, feat, info, pv) if feat else []
 
     # oldal
     centre = f'{m["hg"]}–{m["ag"]}' if (fin or live) and m["hg"] is not None else fmt_date(m["date"], lang).split(" ")[-1]
     body = (f'<p class="sub">{E(comp)}{" · " + E(rnd) if rnd else ""} · {fmt_date(m["date"], lang)}</p>'
             f'<h1 style="font-size:30px;margin-top:6px">{E(H)} – {E(A)}</h1>'
-            f'<div class="vs"><div class="t">{team_link(hs, H, lang)}</div><div class="s">{E(centre)}</div>'
-            f'<div class="t r">{team_link(as_, A, lang)}</div></div>')
+            f'<div class="vs"><div class="t{" long" if max(map(len, H.split())) > 9 else ""}">{team_link(hs, H, lang)}</div><div class="s">{E(centre)}</div>'
+            f'<div class="t r{" long" if max(map(len, A.split())) > 9 else ""}">{team_link(as_, A, lang)}</div></div>')
     if feat:
         body += f'<p class="feat">★ {E(t["featured"])}</p>'
     if live:
         body += f'<p class="note">{E(t["live_note"])}</p>'
     if article and fin:
-        body += render_blocks(article, t)
+        body += render_blocks(article, t, lang)
     if p and not p.get("void"):
         body += (f'<h2>{E(t["forecast"])}</h2><div class="card"><div class="mt"><span>{E(t["forecast"])}: '
                  f'<b style="color:var(--ink)">{E(p["score"])}</b></span><span>{E(t["xg"])}: '
@@ -743,10 +808,11 @@ def match_page(lang, m, ctx):
             body += (f'<p style="margin-top:12px"><b style="color:{"var(--pitch)" if ok else "var(--bad)"}">{verdict}</b>'
                      f'{" · " + E(texts_auto.miss_text(lang, p["miss"], H, A)) if not ok and p.get("miss") else ""}</p>')
         body += f'<p class="note">{E(t["backfilled"] if p.get("backfilled") else t["frozen"]) if fin or live else ""}</p></div>'
-    body += (f'<h2>{E(t["preview"])}</h2><div class="card prose">' + "".join(f"<p>{E(x)}</p>" for x in paras) +
-             f'<p class="note">{E(t["generated"])} <a href="{PATHS[lang]["method"]}">{E(t["method"])}</a></p></div>')
+    if not article:
+        body += (f'<h2>{E(t["preview"])}</h2><div class="card prose">' + "".join(f"<p>{E(x)}</p>" for x in paras) +
+                 f'<p class="note">{E(t["generated"])} <a href="{PATHS[lang]["method"]}">{E(t["method"])}</a></p></div>')
     if article and not fin:
-        body += render_blocks(article, t)
+        body += render_blocks(article, t, lang)
     # forma
     rows = ""
     for tid, nm, sl in ((m["home"], H, hs), (m["away"], A, as_)):
@@ -793,7 +859,8 @@ def match_page(lang, m, ctx):
         kind = ("result and analysis" if fin else "preview and prediction") if article else ("result" if fin else "prediction")
         title = f"{H} vs {A} {kind} ({d}) | {SITE_NAME}"
     thin = not p and not fin
-    return page(lang, title, t["match_desc"].format(h=H, a=A, d=d), p_self, p_alt, body, "home", jsonld, noindex=thin)
+    og = f'/og/{m["slug"]}.png' if m["slug"] in ctx.get("og", ()) else None
+    return page(lang, title, t["match_desc"].format(h=H, a=A, d=d), p_self, p_alt, body, "home", jsonld, noindex=thin, og=og)
 
 
 # ---------------------------------------------------------------- bajnokságoldal
@@ -969,7 +1036,7 @@ def prerender(lang, payload):
 def app_footer(lang):
     t, p = T[lang], PATHS[lang]
     leagues = "".join(f'<a href="{p["league"].format(LEAGUE_SLUG.get(c, c.lower()))}">{E(comp_name(c, lang))}</a>' for c in COMPETITIONS)
-    return (f'{ATTRIBUTION} · {E(t["disclaimer"])}<div class="links" style="flex-wrap:wrap">{leagues}</div>'
+    return (f'{attribution(lang)} · {E(t["disclaimer"])}<div class="links" style="flex-wrap:wrap">{leagues}</div>'
             f'<div class="links"><a href="{p["teams"]}">{E(t["teams"])}</a><a href="{p["method"]}">{E(t["method"])}</a>'
             f'<a href="{p["about"]}">{E(t["about_nav"])}</a></div>')
 
@@ -1009,7 +1076,7 @@ def copy_static():
     return n
 
 
-def build(payload, matches, teams, model, hist, fhist, season_start, now, scorers=None, squads=None, featured=None):
+def build(payload, matches, teams, model, hist, fhist, season_start, now, scorers=None, squads=None, featured=None, news=None):
     from run import load_json, write_if_changed
     from model import rest_days_index
     active = {tid: t for tid, t in teams.items() if t["comps"]}
@@ -1017,13 +1084,25 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
            "standings": payload["standings"], "fhist": fhist, "season_start": season_start,
            "teams": active, "slugs": {tid: t["slug"] for tid, t in teams.items()},
            "scorers": scorers or {}, "squads": squads or {}, "now": now, "ridx": rest_days_index(matches),
-           "featured": {int(k): v for k, v in (featured or {}).items() if v.get("on")}}
+           "featured": {int(k): v for k, v in (featured or {}).items() if v.get("on")}, "news": news or []}
     changed = copy_static()
+    # megosztási képek (nem kerülnek a repóba; Pillow nélkül kimaradnak)
+    ctx["og"] = set()
+    try:
+        import og_images
+        if og_images.AVAILABLE:
+            for m in matches:
+                if m.get("slug") and m.get("page_active"):
+                    og_images.render(m, hist.get(m["id"]), SITE_DIR / "og" / f'{m["slug"]}.png', m["id"] in ctx["featured"])
+                    ctx["og"].add(m["slug"])
+    except Exception as exc:  # a kép nem kötelező: hiba esetén az általános képet használjuk
+        print("Megosztási képek kihagyva:", exc)
+        ctx["og"] = set()
     today = now.astimezone(TZ).date().isoformat()
     lm_path = ROOT / "data" / "lastmod.json"
     lastmod = load_json(lm_path, {})
     pairs = []   # (hu_path, en_path, indexelhető?)
-    for kind in ("home", "teams", "method", "about"):
+    for kind in ("home", "news", "teams", "method", "about"):
         pairs.append((PATHS["hu"][kind], PATHS["en"][kind], kind))
     for c in COMPETITIONS:
         sl = LEAGUE_SLUG.get(c, c.lower())
@@ -1046,6 +1125,8 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
                 text = method_page(lang)
             elif kind == "about":
                 text = about_page(lang)
+            elif kind == "news":
+                text = news_page(lang, ctx)
             elif kind[0] == "league":
                 text = league_page(lang, kind[1], ctx)
             elif kind[0] == "team":
@@ -1064,6 +1145,14 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
     for m in matches:
         if m.get("slug") and m["slug"] not in active_slugs and (SITE_DIR / "meccs" / m["slug"] / "index.html").exists():
             sitemap_items.append((PATHS["hu"]["match"].format(m["slug"]), PATHS["en"]["match"].format(m["slug"])))
+            # archív oldal: a megosztási képe már nem készül el, ezért az általános képre állítjuk
+            for lg in ("hu", "en"):
+                f = SITE_DIR / PATHS[lg]["match"].format(m["slug"]).strip("/") / "index.html"
+                if f.exists():
+                    txt = f.read_text(encoding="utf-8")
+                    if f'/og/{m["slug"]}.png' in txt:
+                        f.write_text(txt.replace(f'/og/{m["slug"]}.png', "/assets/og-image.png"), encoding="utf-8")
+                        changed += 1
     # elavult csapatoldalak törlése (pl. névjavítás után megváltozott URL); a 404-oldal irányít tovább
     known = {t["slug"] for t in teams.values()}
     for base in (SITE_DIR / PATHS["hu"]["team"].format("x").strip("/").rsplit("/", 1)[0],
