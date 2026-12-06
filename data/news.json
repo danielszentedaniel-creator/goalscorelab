@@ -1,5 +1,19 @@
 [
 {
+"id": "wins-558505-98",
+"date": "2026-12-06T21:45+00:00",
+"type": "streak",
+"comp": "SA",
+"teams": [
+98
+],
+"hu": "Milan sorozatban 5 meccset nyert meg: legutóbb Parma ellen (1–0).",
+"en": "Milan have won 5 in a row, the latest against Parma (1–0).",
+"link": {
+"t": "milan"
+}
+},
+{
 "id": "swing-SA-115-2026-12-06",
 "date": "2026-12-06T20:20+00:00",
 "type": "forecast",
