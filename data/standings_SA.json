@@ -13,14 +13,14 @@
      "tla": "LAZ",
      "crest": "https://crests.football-data.org/110.png"
     },
-    "playedGames": 13,
-    "form": "W,W,D,W,W",
+    "playedGames": 14,
+    "form": "D,W,W,D,W",
     "won": 11,
-    "draw": 2,
+    "draw": 3,
     "lost": 0,
-    "points": 35,
-    "goalsFor": 30,
-    "goalsAgainst": 10,
+    "points": 36,
+    "goalsFor": 32,
+    "goalsAgainst": 12,
     "goalDifference": 20
    },
    {
@@ -184,14 +184,14 @@
      "tla": "ATA",
      "crest": "https://crests.football-data.org/102.png"
     },
-    "playedGames": 13,
-    "form": "W,D,W,L,D",
+    "playedGames": 14,
+    "form": "D,W,D,W,L",
     "won": 5,
-    "draw": 3,
+    "draw": 4,
     "lost": 5,
-    "points": 18,
-    "goalsFor": 23,
-    "goalsAgainst": 25,
+    "points": 19,
+    "goalsFor": 25,
+    "goalsAgainst": 27,
     "goalDifference": -2
    },
    {
@@ -451,6 +451,25 @@
    {
     "position": 4,
     "team": {
+     "id": 110,
+     "name": "SS Lazio",
+     "shortName": "Lazio",
+     "tla": "LAZ",
+     "crest": "https://crests.football-data.org/110.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 5,
+    "draw": 2,
+    "lost": 0,
+    "points": 17,
+    "goalsFor": 15,
+    "goalsAgainst": 7,
+    "goalDifference": 8
+   },
+   {
+    "position": 5,
+    "team": {
      "id": 7397,
      "name": "Como 1907",
      "shortName": "Como 1907",
@@ -466,25 +485,6 @@
     "goalsFor": 10,
     "goalsAgainst": 1,
     "goalDifference": 9
-   },
-   {
-    "position": 5,
-    "team": {
-     "id": 110,
-     "name": "SS Lazio",
-     "shortName": "Lazio",
-     "tla": "LAZ",
-     "crest": "https://crests.football-data.org/110.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 5,
-    "draw": 1,
-    "lost": 0,
-    "points": 16,
-    "goalsFor": 13,
-    "goalsAgainst": 5,
-    "goalDifference": 8
    },
    {
     "position": 6,
@@ -971,6 +971,25 @@
    {
     "position": 11,
     "team": {
+     "id": 102,
+     "name": "Atalanta BC",
+     "shortName": "Atalanta",
+     "tla": "ATA",
+     "crest": "https://crests.football-data.org/102.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 2,
+    "draw": 2,
+    "lost": 3,
+    "points": 8,
+    "goalsFor": 10,
+    "goalsAgainst": 12,
+    "goalDifference": -2
+   },
+   {
+    "position": 12,
+    "team": {
      "id": 109,
      "name": "Juventus FC",
      "shortName": "Juventus",
@@ -986,25 +1005,6 @@
     "goalsFor": 8,
     "goalsAgainst": 11,
     "goalDifference": -3
-   },
-   {
-    "position": 12,
-    "team": {
-     "id": 102,
-     "name": "Atalanta BC",
-     "shortName": "Atalanta",
-     "tla": "ATA",
-     "crest": "https://crests.football-data.org/102.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 2,
-    "draw": 1,
-    "lost": 3,
-    "points": 7,
-    "goalsFor": 8,
-    "goalsAgainst": 10,
-    "goalDifference": -2
    },
    {
     "position": 13,

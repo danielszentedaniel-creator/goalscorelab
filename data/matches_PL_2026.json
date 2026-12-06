@@ -9064,11 +9064,11 @@
   },
   "id": 560675,
   "utcDate": "2026-12-06T14:00:00Z",
-  "status": "PAUSED",
+  "status": "IN_PLAY",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T15:00:27Z",
+  "lastUpdated": "2026-12-06T16:02:18Z",
   "homeTeam": {
    "id": 67,
    "name": "Newcastle United FC",
@@ -9130,11 +9130,11 @@
   },
   "id": 560681,
   "utcDate": "2026-12-06T14:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T15:13:47Z",
+  "lastUpdated": "2026-12-06T15:59:07Z",
   "homeTeam": {
    "id": 62,
    "name": "Everton FC",
@@ -9153,8 +9153,8 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 1
+    "home": 2,
+    "away": 2
    },
    "halfTime": {
     "home": 1,

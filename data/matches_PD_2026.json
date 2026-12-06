@@ -9605,11 +9605,11 @@
   },
   "id": 564775,
   "utcDate": "2026-12-06T15:15:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T01:32:00Z",
+  "lastUpdated": "2026-12-06T16:02:19Z",
   "homeTeam": {
    "id": 77,
    "name": "Athletic Club",
@@ -9625,11 +9625,11 @@
    "crest": "https://crests.football-data.org/86.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -9705,7 +9705,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 215612,
+    "name": "Manuel Orellana Cid",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {
