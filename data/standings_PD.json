@@ -273,6 +273,25 @@
    {
     "position": 15,
     "team": {
+     "id": 95,
+     "name": "Valencia CF",
+     "shortName": "Valencia",
+     "tla": "VAL",
+     "crest": "https://crests.football-data.org/95.png"
+    },
+    "playedGames": 15,
+    "form": "W,D,W,L,W",
+    "won": 4,
+    "draw": 4,
+    "lost": 7,
+    "points": 16,
+    "goalsFor": 13,
+    "goalsAgainst": 21,
+    "goalDifference": -8
+   },
+   {
+    "position": 16,
+    "team": {
      "id": 558,
      "name": "RC Celta de Vigo",
      "shortName": "Celta",
@@ -290,25 +309,6 @@
     "goalDifference": -5
    },
    {
-    "position": 16,
-    "team": {
-     "id": 95,
-     "name": "Valencia CF",
-     "shortName": "Valencia",
-     "tla": "VAL",
-     "crest": "https://crests.football-data.org/95.png"
-    },
-    "playedGames": 14,
-    "form": "D,W,L,W,L",
-    "won": 3,
-    "draw": 4,
-    "lost": 7,
-    "points": 13,
-    "goalsFor": 10,
-    "goalsAgainst": 21,
-    "goalDifference": -11
-   },
-   {
     "position": 17,
     "team": {
      "id": 82,
@@ -317,15 +317,15 @@
      "tla": "GET",
      "crest": "https://crests.football-data.org/82.png"
     },
-    "playedGames": 14,
-    "form": "D,L,L,W,L",
+    "playedGames": 15,
+    "form": "L,D,L,L,W",
     "won": 3,
     "draw": 4,
-    "lost": 7,
+    "lost": 8,
     "points": 13,
     "goalsFor": 8,
-    "goalsAgainst": 21,
-    "goalDifference": -13
+    "goalsAgainst": 24,
+    "goalDifference": -16
    },
    {
     "position": 18,
@@ -590,15 +590,15 @@
      "tla": "GET",
      "crest": "https://crests.football-data.org/82.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 3,
     "draw": 3,
-    "lost": 1,
+    "lost": 2,
     "points": 12,
     "goalsFor": 8,
-    "goalsAgainst": 7,
-    "goalDifference": 1
+    "goalsAgainst": 10,
+    "goalDifference": -2
    },
    {
     "position": 12,
@@ -838,6 +838,25 @@
    {
     "position": 4,
     "team": {
+     "id": 95,
+     "name": "Valencia CF",
+     "shortName": "Valencia",
+     "tla": "VAL",
+     "crest": "https://crests.football-data.org/95.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 4,
+    "draw": 1,
+    "lost": 2,
+    "points": 13,
+    "goalsFor": 9,
+    "goalsAgainst": 6,
+    "goalDifference": 3
+   },
+   {
+    "position": 5,
+    "team": {
      "id": 90,
      "name": "Real Betis Balompié",
      "shortName": "Real Betis",
@@ -855,7 +874,7 @@
     "goalDifference": 1
    },
    {
-    "position": 5,
+    "position": 6,
     "team": {
      "id": 94,
      "name": "Villarreal CF",
@@ -874,7 +893,7 @@
     "goalDifference": 1
    },
    {
-    "position": 6,
+    "position": 7,
     "team": {
      "id": 80,
      "name": "RCD Espanyol de Barcelona",
@@ -893,7 +912,7 @@
     "goalDifference": 1
    },
    {
-    "position": 7,
+    "position": 8,
     "team": {
      "id": 559,
      "name": "Sevilla FC",
@@ -912,7 +931,7 @@
     "goalDifference": 0
    },
    {
-    "position": 8,
+    "position": 9,
     "team": {
      "id": 285,
      "name": "Elche CF",
@@ -929,25 +948,6 @@
     "goalsFor": 11,
     "goalsAgainst": 9,
     "goalDifference": 2
-   },
-   {
-    "position": 9,
-    "team": {
-     "id": 95,
-     "name": "Valencia CF",
-     "shortName": "Valencia",
-     "tla": "VAL",
-     "crest": "https://crests.football-data.org/95.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 3,
-    "draw": 1,
-    "lost": 2,
-    "points": 10,
-    "goalsFor": 6,
-    "goalsAgainst": 6,
-    "goalDifference": 0
    },
    {
     "position": 10,

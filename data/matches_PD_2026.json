@@ -9671,11 +9671,11 @@
   },
   "id": 564774,
   "utcDate": "2026-12-06T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T19:25:31Z",
+  "lastUpdated": "2026-12-06T19:31:55Z",
   "homeTeam": {
    "id": 82,
    "name": "Getafe CF",
@@ -9737,11 +9737,11 @@
   },
   "id": 564771,
   "utcDate": "2026-12-06T20:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T00:20:31Z",
+  "lastUpdated": "2026-12-06T20:17:46Z",
   "homeTeam": {
    "id": 78,
    "name": "Club Atlético de Madrid",
@@ -9757,11 +9757,11 @@
    "crest": "https://crests.football-data.org/90.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
     "home": null,

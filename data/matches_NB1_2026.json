@@ -1718,7 +1718,7 @@
  {
   "id": 2327809276,
   "utcDate": "2026-12-06T18:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "stage": "REGULAR_SEASON",
   "matchday": 16,
   "homeTeam": {

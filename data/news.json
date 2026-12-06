@@ -1,5 +1,121 @@
 [
 {
+"id": "swing-SA-115-2026-12-06",
+"date": "2026-12-06T20:20+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+115
+],
+"hu": "Udinese kiesési esélye 37%-ról 47%-ra nőtt.",
+"en": "Udinese's relegation risk has risen from 37% to 47%.",
+"link": {
+"t": "udinese"
+}
+},
+{
+"id": "swing-PD-95-2026-12-06",
+"date": "2026-12-06T20:20+00:00",
+"type": "forecast",
+"comp": "PD",
+"teams": [
+95
+],
+"hu": "Valencia kiesési esélye 30%-ról 16%-ra csökkent.",
+"en": "Valencia's relegation risk has fallen from 30% to 16%.",
+"link": {
+"t": "valencia"
+}
+},
+{
+"id": "swing-PD-82-2026-12-06",
+"date": "2026-12-06T20:20+00:00",
+"type": "forecast",
+"comp": "PD",
+"teams": [
+82
+],
+"hu": "Getafe kiesési esélye 38%-ról 55%-ra nőtt.",
+"en": "Getafe's relegation risk has risen from 38% to 55%.",
+"link": {
+"t": "getafe"
+}
+},
+{
+"id": "swing-NB1-1000554785-2026-12-06",
+"date": "2026-12-06T20:20+00:00",
+"type": "forecast",
+"comp": "NB1",
+"teams": [
+1000554785
+],
+"hu": "Ferencváros bajnoki esélye 65%-ról 76%-ra nőtt.",
+"en": "Ferencváros's title chance has risen from 65% to 76%.",
+"link": {
+"t": "ferencvaros"
+}
+},
+{
+"id": "swing-NB1-1000490960-2026-12-06",
+"date": "2026-12-06T20:20+00:00",
+"type": "forecast",
+"comp": "NB1",
+"teams": [
+1000490960
+],
+"hu": "Honvéd kiesési esélye 21%-ról 33%-ra nőtt.",
+"en": "Honvéd's relegation risk has risen from 21% to 33%.",
+"link": {
+"t": "honved"
+}
+},
+{
+"id": "fpre-559594",
+"date": "2026-12-06T20:20+00:00",
+"type": "preview",
+"comp": "FL1",
+"teams": [
+523,
+516
+],
+"hu": "Kiemelt meccs érkezik – Olympico: Olympique Lyon – Marseille (dec. 13. 20:45). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up – the Olympico: Olympique Lyon vs Marseille (13 Dec, 20:45). Full preview on the match page.",
+"link": {
+"m": "olympique-lyon-marseille-2026-12-13",
+"kick": "2026-12-13T19:45:00+00:00"
+}
+},
+{
+"id": "fres-2327809276",
+"date": "2026-12-06T20:00+00:00",
+"type": "featured",
+"comp": "NB1",
+"teams": [
+1000490960,
+1000554785
+],
+"hu": "Véget ért a kiemelt meccs (fővárosi derbi): Honvéd – Ferencváros 0–3. A modell előrejelzése bejött (előrejelzés: 0-1).",
+"en": "Featured match (Budapest derby) finished: Honvéd 0–3 Ferencváros. The model got it right (forecast: 0-1).",
+"link": {
+"m": "budapest-honved-ferencvarosi-tc-2026-12-06"
+}
+},
+{
+"id": "fres-564774",
+"date": "2026-12-06T19:30+00:00",
+"type": "featured",
+"comp": "PD",
+"teams": [
+82,
+95
+],
+"hu": "Véget ért a kiemelt meccs: Getafe – Valencia 0–3. A modell előrejelzése nem jött be (előrejelzés: 1-0).",
+"en": "Featured match finished: Getafe 0–3 Valencia. The model got it wrong (forecast: 1-0).",
+"link": {
+"m": "getafe-valencia-2026-12-06"
+}
+},
+{
 "id": "rout-SA-471-2026-12-06",
 "date": "2026-12-06T19:28+00:00",
 "type": "table",
