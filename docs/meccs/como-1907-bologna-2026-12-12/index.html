@@ -27,38 +27,36 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script data-goatcounter="https://goalscorelab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <style>
-:root{--bg:#0d1411;--panel:#16201b;--panel2:#1d2a23;--line:#273830;--ink:#eef3ef;--muted:#8fa69a;
---pitch:#5cc400;--draw:#c9b458;--away:#5aa9e6;--bad:#e5675e}
+:root{--bg:#080d0b;--panel:#0f1813;--panel2:#17231d;--line:#1c2a23;--ink:#eef3ef;--muted:#9fb3a8;
+--pitch:#7ad63a;--draw:#c9b458;--dbar:#6d7a73;--away:#4aa3f0;--bad:#e5675e}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--pitch);text-decoration:none}a:hover{text-decoration:underline}
-.top{border-bottom:1px solid var(--line);padding:calc(12px + env(safe-area-inset-top)) 16px 12px}
-.top .in{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:block;line-height:0}.brand:hover{text-decoration:none}
-.logoimg{width:240px;height:auto}
-@media(max-width:520px){.logoimg{width:170px}}
-.tlink{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(92,196,0,.45);text-underline-offset:3px}
+.tlink{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(122,214,58,.45);text-underline-offset:3px}
 .tlink:hover{color:var(--pitch)}
 .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:600}
 .scores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}
-.scores div{background:var(--panel2);border-radius:8px;padding:8px 4px;text-align:center}
+.scores div{background:var(--panel2);border-radius:12px;padding:10px 4px;text-align:center}
 .scores b{display:block;font:700 20px/1 "Barlow Condensed",sans-serif}.scores span{font-size:12px;color:var(--muted)}
 .vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;margin:16px 0 6px;
-  padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+  padding:20px 22px;background:radial-gradient(120% 140% at 0% 0%,#15291c 0%,var(--panel) 60%);border:1px solid #24372d;border-radius:22px}
+.vs .t{display:flex;align-items:center;gap:12px}.vs .t.r{justify-content:flex-end}
+.bdg{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;font:700 12px Inter,sans-serif;letter-spacing:.3px}
+.bdg.sm{width:28px;height:28px;border-radius:8px;font-size:9.5px}
 .vs .t{font:700 26px/1.1 "Barlow Condensed",sans-serif;overflow-wrap:anywhere}.vs .t.r{text-align:right}
+.vs .t a{color:var(--ink);text-decoration:none}.vs .t a:hover{color:var(--pitch)}
 .vs .s{font:700 36px/1 "Barlow Condensed",sans-serif;color:var(--pitch);white-space:nowrap;text-align:center;padding:0 4px}
-@media(max-width:520px){.vs{gap:10px;padding:14px 12px}.vs .t{font-size:21px}.vs .t.long{font-size:17px}.vs .s{font-size:28px}}
+@media(max-width:520px){.vs{gap:10px;padding:16px 12px}.vs .t{font-size:20px;flex-direction:column;gap:6px;text-align:center}.vs .t.r{flex-direction:column;justify-content:center;text-align:center}
+  .vs .t.long{font-size:17px}.vs .s{font-size:28px}.bdg{width:36px;height:36px}.vs .t.r .bdg{order:-1}}
 .sq{columns:2 240px;column-gap:24px;font-size:14px}.sq li{list-style:none;padding:4px 0;break-inside:avoid}
 .sq li span{color:var(--muted);font-size:12px}
 .sqh{font:600 13px Inter,sans-serif;color:var(--muted);margin:12px 0 4px;column-span:all}
-.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}.nav a{color:var(--muted)}.nav a.on{color:var(--ink)}
-@media(max-width:420px){.nav{gap:10px;font-size:13px}}
-main{max-width:760px;margin:0 auto;padding:22px 16px 40px}
+main{max-width:820px;margin:0 auto;padding:28px 20px 48px}
 h1{font:700 40px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-wrap:balance}
 h2{font:600 20px/1.2 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.6px;text-transform:uppercase;
 color:var(--muted);margin:30px 0 10px}
 .sub{color:var(--muted);margin-top:6px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
 .stat .v{font:700 30px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--pitch)}
 .stat .l{font-size:13px;color:var(--muted);margin-top:6px}
@@ -72,15 +70,15 @@ th{font:600 12px "Barlow Condensed",sans-serif;letter-spacing:.6px;text-transfor
 td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .res{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;font-weight:700;font-size:12px}
 .res.W{background:var(--pitch);color:#06210f}.res.D{background:var(--draw);color:#211c06}.res.L{background:var(--bad);color:#250705}
-.bar{display:flex;height:20px;border-radius:6px;overflow:hidden;font:600 11px Inter,sans-serif;color:#0b140f;margin-top:8px}
-.bar div{display:grid;place-items:center;white-space:nowrap}
-.bar .h{background:var(--pitch)}.bar .d{background:var(--draw)}.bar .a{background:var(--away)}
-.legend{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:3px}
+.bar{display:flex;gap:3px;height:8px;border-radius:999px;overflow:hidden;margin-top:12px}
+.bar .h{background:var(--pitch)}.bar .d{background:var(--dbar)}.bar .a{background:var(--away)}
+.legend{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend b{color:var(--ink);font-size:15px;margin-right:4px}.legend .pk{color:var(--ink)}.legend .pk b{color:var(--pitch)}
 .mt{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
 .teams{columns:2 220px;column-gap:24px}.teams li{list-style:none;padding:5px 0;break-inside:avoid}
 .prose p{margin:0 0 14px;max-width:68ch}.prose ul{margin:0 0 14px 20px;max-width:66ch}.prose li{margin:5px 0}
 .prose h2{margin-top:34px}
-.feat{display:inline-block;margin:10px 0 0;padding:4px 12px;border-radius:999px;background:rgba(92,196,0,.14);color:var(--pitch);font-weight:700;font-size:14px}
+.feat{display:inline-block;margin:10px 0 0;padding:4px 12px;border-radius:999px;background:rgba(122,214,58,.14);color:var(--pitch);font-weight:700;font-size:13px;letter-spacing:.4px;text-transform:uppercase}
 .article h3{margin:22px 0 8px;font-size:18px}.article h3:first-child{margin-top:4px}
 table.cmp{width:100%;margin:4px 0 16px}table.cmp th{font-size:13px}table.cmp td:first-child{color:var(--muted)}
 .flist a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
@@ -91,21 +89,36 @@ table.cmp{width:100%;margin:4px 0 16px}table.cmp th{font-size:13px}table.cmp td:
 .news .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--pitch)}
 .chart{width:100%;height:auto;max-height:300px;display:block}
 .note{font-size:13px;color:var(--muted);margin-top:8px}
-footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+footer{max-width:820px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 footer a{color:var(--muted);text-decoration:underline}
 @media(max-width:520px){h1{font-size:32px}.zrow{grid-template-columns:90px 1fr 46px}}
-.langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}.langsw a{display:flex;align-items:center;gap:6px;padding:5px 10px;font:600 12px Inter,sans-serif;color:var(--muted);text-decoration:none;min-height:30px}.langsw a svg{border-radius:2px;flex:none}.langsw a.on{background:var(--panel2);color:var(--ink);box-shadow:inset 0 -2px var(--pitch)}.langsw a:not(.on):hover{color:var(--ink)}@media(max-width:520px){.langsw a{padding:5px 8px}.langsw a span{display:none}}</style>
+.langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}.langsw a{display:flex;align-items:center;gap:6px;padding:5px 10px;font:600 12px Inter,sans-serif;color:var(--muted);text-decoration:none;min-height:30px}.langsw a svg{border-radius:2px;flex:none}.langsw a.on{background:var(--panel2);color:var(--ink);box-shadow:inset 0 -2px var(--pitch)}.langsw a:not(.on):hover{color:var(--ink)}@media(max-width:520px){.langsw a{padding:5px 8px}.langsw a span{display:none}}
+html{scrollbar-gutter:stable}
+.site{border-bottom:1px solid var(--line);background:var(--bg)}
+.site .hin{max-width:1240px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) 20px 12px;display:flex;align-items:center;gap:28px}
+.site .logo{flex:none;line-height:0}.site .logo img{height:50px;width:auto;display:block}
+.site .mnav{display:flex;gap:4px;flex:1 1 auto;min-width:0}
+.site .mnav a{padding:8px 13px;border-radius:10px;color:var(--muted);font:500 14.5px/1.2 Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.site .mnav a:hover{color:var(--ink);text-decoration:none}
+.site .mnav a.on{background:var(--panel2);color:var(--ink);font-weight:600}
+.site .mnav .sm{display:none}
+.site .langsw{margin-left:auto}
+@media(max-width:760px){.site .hin{flex-wrap:wrap;gap:6px 12px;padding:calc(10px + env(safe-area-inset-top)) 14px 0}
+  .site .logo img{height:38px}
+  .site .mnav{order:3;flex:1 0 100%;gap:0;overflow-x:auto;scrollbar-width:none;margin:0 -6px}
+  .site .mnav::-webkit-scrollbar{display:none}
+  .site .mnav a{border-radius:0;background:none;padding:10px 9px 12px;font-size:14px}
+  .site .mnav a.on{background:none;box-shadow:inset 0 -2px var(--pitch)}
+  .site .mnav .lg{display:none}.site .mnav .sm{display:inline}}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SportsEvent", "name": "Como 1907 – Bologna", "sport": "Soccer", "startDate": "2026-12-12T19:45:00Z", "eventStatus": "https://schema.org/EventScheduled", "url": "https://goalscorelab.com/meccs/como-1907-bologna-2026-12-12/", "homeTeam": {"@type": "SportsTeam", "name": "Como 1907"}, "awayTeam": {"@type": "SportsTeam", "name": "Bologna"}, "competitor": [{"@type": "SportsTeam", "name": "Como 1907"}, {"@type": "SportsTeam", "name": "Bologna"}], "superEvent": {"@type": "SportsEvent", "name": "Serie A"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GoalScoreLab", "item": "https://goalscorelab.com/"}, {"@type": "ListItem", "position": 2, "name": "Serie A", "item": "https://goalscorelab.com/"}, {"@type": "ListItem", "position": 3, "name": "Como 1907 – Bologna", "item": "https://goalscorelab.com/meccs/como-1907-bologna-2026-12-12/"}]}]}</script>
 </head>
 <body>
-<header class="top"><div class="in">
-<a class="brand" href="/"><img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196" class="logoimg"></a>
-<nav class="nav"><a href="/" class="on">Meccsek</a><a href="/aktualitasok/" class="">Hírek</a><a href="/csapatok/" class="">Csapatok</a><a href="/hogyan-szamolunk/" class="">Hogyan számolunk?</a></nav><div class="langsw" role="group" aria-label="Nyelv / Language"><a href="/meccs/como-1907-bologna-2026-12-12/" hreflang="hu" lang="hu" class="on" aria-current="true"><svg width="18" height="12" viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="4" fill="#fff"/><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg><span>HU</span></a><a href="/en/match/como-1907-bologna-2026-12-12/" hreflang="en" lang="en" class=""><svg width="18" height="12" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="12"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></a></div>
-</div></header>
+<header class="site"><div class="hin"><a class="logo" href="/" aria-label="GoalScoreLab"><img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196"></a><nav class="mnav" aria-label="Fő menü"><a href="/" class=on aria-current=page>Meccsek</a><a href="/aktualitasok/">Hírek</a><a href="/csapatok/">Csapatok</a><a href="/hogyan-szamolunk/"><span class="lg">Hogyan számolunk?</span><span class="sm">Módszer</span></a></nav><div class="langsw" role="group" aria-label="Nyelv / Language"><a href="/meccs/como-1907-bologna-2026-12-12/" hreflang="hu" lang="hu" class="on" aria-current="true"><svg width="18" height="12" viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="4" fill="#fff"/><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg><span>HU</span></a><a href="/en/match/como-1907-bologna-2026-12-12/" hreflang="en" lang="en" class=""><svg width="18" height="12" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="12"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></a></div></div></header>
 <main>
-<p class="sub">Serie A · 15. forduló · dec. 12. 20:45</p><h1 style="font-size:30px;margin-top:6px">Como 1907 – Bologna</h1><div class="vs"><div class="t"><a class="tlink" href="/csapat/como-1907/">Como 1907</a></div><div class="s">20:45</div><div class="t r"><a class="tlink" href="/csapat/bologna/">Bologna</a></div></div><h2>Előrejelzés</h2><div class="card"><div class="mt"><span>Előrejelzés: <b style="color:var(--ink)">1-0</b></span><span>Várható gólok: 1,77–0,88</span></div><div class="bar"><div class="h" style="width:57.5%">57%</div><div class="d" style="width:24.9%">25%</div><div class="a" style="width:17.5%">18%</div></div><div class="legend"><span>Hazai</span><span>Döntetlen</span><span>Vendég</span></div><p class="note" style="margin-top:14px">Legvalószínűbb végeredmények</p><div class="scores"><div><b>1-1</b><span>12%</span></div><div><b>1-0</b><span>12%</span></div><div><b>2-0</b><span>11%</span></div><div><b>2-1</b><span>10%</span></div><div><b>0-0</b><span>8%</span></div></div><div class="mt" style="margin-top:10px"><span>2,5 gól felett: <b style="color:var(--ink)">50%</b></span><span>Mindkét csapat betalál: <b style="color:var(--ink)">50%</b></span></div><p class="note">Az előrejelzés a legvalószínűbb kimenetelen (hazai / döntetlen / vendég) belül a legvalószínűbb eredmény, ezért eltérhet a lista első helyétől.</p><p class="note"></p></div><h2>Elemzés</h2><div class="card prose"><p>Como 1907 és Bologna csap össze: dec. 12. 20:45, Serie A, 15. forduló.</p><p>Como 1907 jelenleg az 5. helyen áll 29 ponttal, és jó formában van: az utolsó 5 meccsén 3 győzelem, 0 döntetlen és 2 vereség. Bologna jelenleg a 7. helyen áll 22 ponttal, és jó formában van: az utolsó 5 meccsén 3 győzelem, 2 döntetlen és 0 vereség.</p><p>Hazai pályán Como 1907 lőtt gólátlaga 2,1, kapott gólátlaga 0,3 meccsenként. Bologna idegenben 1,4 lőtt és 0,9 kapott gólt átlagol.</p><p>Az adatbázisunkban 2 egymás elleni meccsük szerepel: Como 1907 győzelme 0, Bologna győzelme 1, döntetlen 1. A legutóbbi összecsapás eredménye Como 1907 1–1 Bologna volt (jan. 10.).</p><p>A modell enyhén Como 1907 felé billen (57%). Átlagos gólszám várható: a várható gólok száma 1,77–0,88, a legvalószínűbb végeredmény 1-0. 2,5 gól feletti meccs esélye 50%, annak esélye, hogy mindkét csapat betalál: 50%.</p><p class="note">Ezt az elemzést a GoalScoreLab programja automatikusan készítette a meccsadatokból. <a href="/hogyan-szamolunk/">Hogyan számolunk?</a></p></div><h2>Forma – utolsó 5 meccs</h2><div class="card"><table><tbody><tr><td><a class="tlink" href="/csapat/como-1907/">Como 1907</a></td><td class="r"><span class="res L" style="margin-left:4px">V</span><span class="res W" style="margin-left:4px">GY</span><span class="res W" style="margin-left:4px">GY</span><span class="res W" style="margin-left:4px">GY</span><span class="res L" style="margin-left:4px">V</span></td></tr><tr><td><a class="tlink" href="/csapat/bologna/">Bologna</a></td><td class="r"><span class="res W" style="margin-left:4px">GY</span><span class="res W" style="margin-left:4px">GY</span><span class="res D" style="margin-left:4px">D</span><span class="res D" style="margin-left:4px">D</span><span class="res W" style="margin-left:4px">GY</span></td></tr></tbody></table></div><h2>Egymás elleni meccsek</h2><div class="card"><table><tbody><tr><td>jan. 10.<div class="note" style="margin:0">Serie A</div></td><td class="r">Como 1907 1–1 Bologna</td></tr><tr><td>aug. 30.<div class="note" style="margin:0">Serie A</div></td><td class="r">Bologna 1–0 Como 1907</td></tr></tbody></table></div><h2>Kulcsjátékosok</h2><div class="card"><table><tbody><tr><td>Anastasios Douvikas (Como 1907)<div class="note" style="margin:0">Serie A</div></td><td class="r"><b>7</b> gól</td><td class="r">0 gólpassz</td></tr><tr><td>Anastasios Douvikas (Como 1907)<div class="note" style="margin:0">Bajnokok Ligája</div></td><td class="r"><b>6</b> gól</td><td class="r">1 gólpassz</td></tr></tbody></table></div>
+<p class="sub">Serie A · 15. forduló · dec. 12. 20:45</p><h1 style="font-size:30px;margin-top:6px">Como 1907 – Bologna</h1><div class="vs"><div class="t"><span class="bdg" aria-hidden="true" style="background:#6cabdd;color:#111111">COM</span><a class="tlink" href="/csapat/como-1907/">Como 1907</a></div><div class="s">20:45</div><div class="t r"><a class="tlink" href="/csapat/bologna/">Bologna</a><span class="bdg" aria-hidden="true" style="background:#d7192d;color:#f4f4f4">BOL</span></div></div><h2>Előrejelzés</h2><div class="card"><div class="mt"><span>Előrejelzés: <b style="color:var(--ink)">1-0</b></span><span>Várható gólok: 1,79–0,87</span></div><div class="bar" aria-hidden="true"><div class="h" style="width:58.4%"></div><div class="d" style="width:24.6%"></div><div class="a" style="width:16.9%"></div></div><div class="legend"><span class=pk><b>58%</b>Hazai</span><span><b>25%</b>Döntetlen</span><span><b>17%</b>Vendég</span></div><p class="note" style="margin-top:14px">Legvalószínűbb végeredmények</p><div class="scores"><div><b>1-1</b><span>12%</span></div><div><b>1-0</b><span>12%</span></div><div><b>2-0</b><span>11%</span></div><div><b>2-1</b><span>10%</span></div><div><b>0-0</b><span>8%</span></div></div><div class="mt" style="margin-top:10px"><span>2,5 gól felett: <b style="color:var(--ink)">50%</b></span><span>Mindkét csapat betalál: <b style="color:var(--ink)">49%</b></span></div><p class="note">Az előrejelzés a legvalószínűbb kimenetelen (hazai / döntetlen / vendég) belül a legvalószínűbb eredmény, ezért eltérhet a lista első helyétől.</p><p class="note"></p></div><h2>Elemzés</h2><div class="card prose"><p>Como 1907 és Bologna csap össze: dec. 12. 20:45, Serie A, 15. forduló.</p><p>Como 1907 jelenleg az 5. helyen áll 29 ponttal, és remek formában van: az utolsó 5 meccsén 4 győzelem, 0 döntetlen és 1 vereség. Bologna jelenleg a 7. helyen áll 22 ponttal, és jó formában van: az utolsó 5 meccsén 3 győzelem, 2 döntetlen és 0 vereség.</p><p>Hazai pályán Como 1907 lőtt gólátlaga 2,1, kapott gólátlaga 0,3 meccsenként. Bologna idegenben 1,4 lőtt és 0,9 kapott gólt átlagol.</p><p>Az adatbázisunkban 2 egymás elleni meccsük szerepel: Como 1907 győzelme 0, Bologna győzelme 1, döntetlen 1. A legutóbbi összecsapás eredménye Como 1907 1–1 Bologna volt (jan. 10.).</p><p>A modell enyhén Como 1907 felé billen (58%). Átlagos gólszám várható: a várható gólok száma 1,79–0,87, a legvalószínűbb végeredmény 1-0. 2,5 gól feletti meccs esélye 50%, annak esélye, hogy mindkét csapat betalál: 49%.</p><p class="note">Ezt az elemzést a GoalScoreLab programja automatikusan készítette a meccsadatokból. <a href="/hogyan-szamolunk/">Hogyan számolunk?</a></p></div><h2>Forma – utolsó 5 meccs</h2><div class="card"><table><tbody><tr><td><a class="tlink" href="/csapat/como-1907/">Como 1907</a></td><td class="r"><span class="res W" style="margin-left:4px">GY</span><span class="res L" style="margin-left:4px">V</span><span class="res W" style="margin-left:4px">GY</span><span class="res W" style="margin-left:4px">GY</span><span class="res W" style="margin-left:4px">GY</span></td></tr><tr><td><a class="tlink" href="/csapat/bologna/">Bologna</a></td><td class="r"><span class="res W" style="margin-left:4px">GY</span><span class="res W" style="margin-left:4px">GY</span><span class="res D" style="margin-left:4px">D</span><span class="res D" style="margin-left:4px">D</span><span class="res W" style="margin-left:4px">GY</span></td></tr></tbody></table></div><h2>Egymás elleni meccsek</h2><div class="card"><table><tbody><tr><td>jan. 10.<div class="note" style="margin:0">Serie A</div></td><td class="r">Como 1907 1–1 Bologna</td></tr><tr><td>aug. 30.<div class="note" style="margin:0">Serie A</div></td><td class="r">Bologna 1–0 Como 1907</td></tr></tbody></table></div><h2>Kulcsjátékosok</h2><div class="card"><table><tbody><tr><td>Anastasios Douvikas (Como 1907)<div class="note" style="margin:0">Serie A</div></td><td class="r"><b>7</b> gól</td><td class="r">0 gólpassz</td></tr><tr><td>Anastasios Douvikas (Como 1907)<div class="note" style="margin:0">Bajnokok Ligája</div></td><td class="r"><b>6</b> gól</td><td class="r">1 gólpassz</td></tr></tbody></table></div>
 </main>
-<footer><p style="margin-bottom:8px">Bajnokságok: <a href="/bajnoksag/premier-league/">Premier League</a> · <a href="/bajnoksag/champions-league/">Bajnokok Ligája</a> · <a href="/bajnoksag/la-liga/">La Liga</a> · <a href="/bajnoksag/serie-a/">Serie A</a> · <a href="/bajnoksag/bundesliga/">Bundesliga</a> · <a href="/bajnoksag/ligue-1/">Ligue 1</a> · <a href="/bajnoksag/nb-i/">NB I</a></p>
+<footer><p style="margin-bottom:8px">Bajnokságok: <a href="/bajnoksag/nb-i/">NB I</a> · <a href="/bajnoksag/premier-league/">Premier League</a> · <a href="/bajnoksag/champions-league/">Bajnokok Ligája</a> · <a href="/bajnoksag/la-liga/">La Liga</a> · <a href="/bajnoksag/serie-a/">Serie A</a> · <a href="/bajnoksag/bundesliga/">Bundesliga</a> · <a href="/bajnoksag/ligue-1/">Ligue 1</a></p>
 Football data provided by the Football-Data.org API · NB I adatok: Highlightly · Az előrejelzések statisztikai becslések, nem fogadási ajánlások. · <a href="/hogyan-szamolunk/">Hogyan számolunk?</a> · <a href="/rolunk/">Rólunk</a></footer>
 </body>
 </html>

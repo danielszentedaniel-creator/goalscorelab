@@ -28,73 +28,89 @@
 <script data-goatcounter="https://goalscorelab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GoalScoreLab", "url": "https://goalscorelab.com/en/", "inLanguage": "en"}</script>
 <style>
 :root{
-  --bg:#0d1411;--panel:#16201b;--panel2:#1d2a23;--line:#273830;
-  --ink:#eef3ef;--muted:#8fa69a;--pitch:#5cc400;--home:#5cc400;--draw:#c9b458;--away:#5aa9e6;
+  --bg:#080d0b;--panel:#0f1813;--panel2:#17231d;--line:#1c2a23;
+  --ink:#eef3ef;--muted:#9fb3a8;--pitch:#7ad63a;--home:#7ad63a;--draw:#c9b458;--dbar:#6d7a73;--away:#4aa3f0;
   --live:#ff5a4e;--bad:#e5675e;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;
   -webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
-header{padding:calc(10px + env(safe-area-inset-top)) 16px 0}
-.stick{position:sticky;top:0;z-index:5;background:rgba(13,20,17,.94);backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line);padding:0 16px}
-.brand{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:1100px;margin:0 auto}
-.logo{display:block;line-height:0}.logo img{width:260px;height:auto}
-.stick .in{max-width:1100px;margin:0 auto}
-.wrap{max-width:1100px;margin:0 auto}
+.stick{position:sticky;top:0;z-index:5;background:rgba(8,13,11,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);padding:0 20px}
+.stick .in{max-width:1240px;margin:0 auto;padding:12px 0}
+.trow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
+.wrap{max-width:1240px;margin:0 auto}
 aside{display:none}
-@media(min-width:1100px){.wrap{display:grid;grid-template-columns:minmax(0,640px) 400px;gap:28px;justify-content:center;padding:0 16px}
-  aside{display:block;padding:12px 0 40px}aside .box{position:static}main{margin:0;max-width:none}}
-.chips{display:flex;gap:6px;margin:14px 0 2px;flex-wrap:wrap}
-.chips button{border:1px solid var(--line);background:none;color:var(--muted);padding:5px 12px;border-radius:999px;
-  font:500 12.5px Inter,sans-serif;cursor:pointer;min-height:32px}
-.chips button.on{border-color:var(--pitch);color:var(--ink);background:rgba(92,196,0,.12)}
+@media(min-width:1100px){.wrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;padding:0 20px}
+  aside{display:block;padding:20px 0 40px}.wrap main{margin:0;max-width:none;padding:20px 0 40px}}
+.chips{display:flex;gap:6px;margin:4px 0 4px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:none;color:var(--muted);padding:6px 14px;border-radius:999px;
+  font:500 12.5px Inter,sans-serif;cursor:pointer;min-height:34px}
+.chips button.on{border-color:var(--panel2);color:var(--ink);background:var(--panel2)}
 .more{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;color:var(--pitch);text-decoration:none}
 .more:hover{text-decoration:underline}
-.card.feat{border-color:rgba(92,196,0,.45)}.fstar{color:var(--pitch);font-weight:700}
-.team a,td.t a{text-decoration:underline;text-decoration-color:rgba(92,196,0,.35);text-underline-offset:3px}
-.side h3{font:600 14px "Barlow Condensed",sans-serif;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:4px 2px 8px}
+.card.feat{border-color:#2c4a35}.fstar{color:var(--pitch);font-weight:700}
+.bdg{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;font:700 9.5px Inter,sans-serif;letter-spacing:.2px}
+.hero{border-radius:22px;border:1px solid #24372d;background:radial-gradient(120% 140% at 0% 0%,#17301f 0%,#0f1a15 58%);padding:20px 22px;margin:4px 0 18px}
+.hero .ht{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--muted)}
+.hero .ht .fstar{color:var(--pitch)}
+.hero .hrow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:14px;margin-top:14px}
+.hero .ht2{display:flex;align-items:center;gap:12px;min-width:0;font:700 28px/1 "Barlow Condensed",sans-serif}
+.hero .ht2.r{justify-content:flex-end;text-align:right}
+.hero .ht2 a{color:var(--ink);text-decoration:none}.hero .ht2 a:hover{color:var(--pitch)}
+.hero .bdg{width:46px;height:46px;border-radius:14px;font-size:13px}
+.hero .hs{font:700 34px/1 "Barlow Condensed",sans-serif;color:var(--pitch);text-align:center}
+.hero .hs small{display:block;font:500 11.5px Inter,sans-serif;color:var(--muted);margin-top:4px}
+.hero .bar{height:10px}.hero .legend{font-size:13px}.hero .legend b{font-size:18px}
+.hero .hf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;font-size:13px;color:var(--muted)}
+.hero .hf b{color:var(--ink)}
+.btn{display:inline-block;padding:10px 16px;border-radius:12px;background:var(--pitch);color:#0a1a07!important;font-weight:700;font-size:14px;text-decoration:none!important;white-space:nowrap}
+@media(max-width:560px){.hero{padding:16px}.hero .ht2{flex-direction:column;gap:6px;font-size:20px;text-align:center}.hero .ht2.r{flex-direction:column-reverse;justify-content:center;text-align:center}
+  .hero .hs{font-size:28px}.hero .bdg{width:40px;height:40px}.hero .hf{flex-direction:column;align-items:stretch;text-align:center}}
+.side h3{font:700 15px "Barlow Condensed",sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.side .sbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:16px}
+.side .sbox .tablewrap{background:none;border:0;padding:0;margin:0}.side .sbox .stats{margin:0}
+.side .sbox .stat{background:none;border:0;padding:4px 0}
 .side .tablewrap{margin-bottom:16px}.side table{font-size:12.5px}.side td,.side th{padding:6px 3px}
-.upd{font-size:11.5px;color:var(--muted);text-align:right}
-.comps{display:flex;gap:6px;margin:12px 0 10px;overflow-x:auto;scrollbar-width:none}
-.comps button{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--muted);
-  padding:6px 12px;border-radius:999px;font:500 13px Inter,sans-serif;cursor:pointer}
-.comps button.on{background:var(--pitch);color:#06210f;border-color:var(--pitch)}
-nav{display:flex}
-nav button{flex:1;background:none;border:0;color:var(--muted);padding:10px 0 11px;
-  font:600 15px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-transform:uppercase;
-  border-bottom:2px solid transparent;cursor:pointer}
-nav button.on{color:var(--ink);border-color:var(--pitch)}
-@media(max-width:520px){nav{overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
-  nav button{flex:1 0 auto;padding:10px 2px 11px;font-size:13px;letter-spacing:0}}
+.upd{font-size:11.5px;color:var(--muted);text-align:right;white-space:nowrap}
+.comps{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.comps::-webkit-scrollbar{display:none}
+.comps button{flex:none;border:1px solid #22332a;background:transparent;color:#b9c9c0;
+  padding:7px 15px;border-radius:999px;font:500 13px Inter,sans-serif;cursor:pointer}
+.comps button.on{background:var(--ink);color:#0a120e;border-color:var(--ink);font-weight:600}
+.seg{display:inline-flex;padding:4px;border-radius:14px;background:#101914;border:1px solid var(--line)}
+.seg button{background:none;border:0;color:var(--muted);padding:8px 16px;border-radius:10px;font:500 13px Inter,sans-serif;cursor:pointer}
+.seg button.on{background:#1d2b24;color:var(--ink);font-weight:600}
+@media(max-width:560px){.trow{flex-direction:column-reverse;align-items:stretch;gap:8px}.upd{text-align:left}
+  .seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.seg button{padding:8px 0;font-size:12.5px}}
 .side .note a{color:var(--pitch)}
 .news .nh{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted);margin-bottom:6px}
 .news .tag{font-weight:700;color:var(--pitch);text-transform:uppercase;letter-spacing:.4px;font-size:11px}
 .news.upset .tag{color:#e8b04a}.news.table .tag,.news.leader .tag{color:#5aa9e6}
 .news p{margin:0;line-height:1.45}
 .sidenews{display:block;color:inherit;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+.sidenews:first-of-type{padding-top:0}
 .sidenews:hover p{color:var(--pitch)}
-main{max-width:640px;margin:0 auto;padding:12px 12px 40px}
+main{max-width:680px;margin:0 auto;padding:16px 14px 40px}
 .demo{background:#2a2414;border:1px solid #5b4c1d;color:#e8d79a;border-radius:10px;
   padding:9px 12px;font-size:12.5px;margin-bottom:12px}
 .day{font:600 14px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.8px;text-transform:uppercase;
   color:var(--muted);margin:18px 4px 8px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:12px}
 .card.live{border-color:rgba(255,90,78,.55);box-shadow:0 0 0 1px rgba(255,90,78,.2) inset}
 .top{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-bottom:8px}
 .badge{color:var(--live);font-weight:600;display:inline-flex;align-items:center;gap:5px}
 .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--live);animation:p 1.4s infinite}
 @keyframes p{50%{opacity:.25}}
-.row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
-.team{display:flex;align-items:center;gap:8px;min-width:0;font-weight:500}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px}
+.team{display:flex;align-items:center;gap:10px;min-width:0;font-weight:600;font-size:15.5px}
 .team.r{flex-direction:row-reverse;text-align:right}
 .team span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .crest{width:26px;height:26px;flex:none;border-radius:50%;background:var(--panel2);display:grid;place-items:center;
   font:700 11px "Barlow Condensed","Arial Narrow",sans-serif;color:var(--muted);overflow:hidden}
 .crest img{width:100%;height:100%;object-fit:contain}
 .score{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;min-width:62px;text-align:center;letter-spacing:1px}
-.score.time{font-size:19px;color:var(--muted)}
-.tip{margin-top:11px;padding-top:10px;border-top:1px dashed var(--line)}
+.score.time{font-size:21px;color:#c9d6cf}
+.tip{margin-top:12px}
 .tiphead{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin-bottom:6px}
 .tiphead b{color:var(--ink);font-weight:600}
 .res{font-weight:600;font-size:11.5px;padding:2px 8px;border-radius:999px}
@@ -104,11 +120,10 @@ main{max-width:640px;margin:0 auto;padding:12px 12px 40px}
 .res{white-space:nowrap}
 .why{margin-top:6px;font-size:12px;color:var(--muted)}
 .why::before{content:"↳ ";color:var(--bad)}
-.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;font:600 11.5px Inter;color:#0b140f}
-.bar div{display:grid;place-items:center;min-width:0;white-space:nowrap}
-.bar .h{background:var(--home)}.bar .d{background:var(--draw)}.bar .a{background:var(--away)}
-.bar .pick{box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
-.legend{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px}
+.bar{display:flex;gap:3px;height:8px;border-radius:999px;overflow:hidden}
+.bar .h{background:var(--home)}.bar .d{background:var(--dbar)}.bar .a{background:var(--away)}
+.legend{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:7px}
+.legend b{color:var(--ink);font-size:14px;margin-right:4px}.legend .pk{color:var(--ink)}.legend .pk b{color:var(--pitch)}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th{font:600 12px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);
   text-align:center;padding:8px 4px;border-bottom:1px solid var(--line)}
@@ -117,9 +132,9 @@ td.t{text-align:left;display:flex;align-items:center;gap:8px}
 td.t .crest{width:20px;height:20px;font-size:9px}
 td.pts{font-weight:700}
 tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
-.tablewrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px 8px}
+.tablewrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:6px 12px}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px}
 .stat .v{font:700 34px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--pitch)}
 .stat .l{font-size:12px;color:var(--muted);margin-top:6px}
 .note{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.55}
@@ -130,41 +145,53 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 .pc span{position:relative;z-index:1}
 .zbad i{background:var(--bad)}.zgood i{background:var(--pitch)}
 .foot{font-size:11px;color:var(--muted);text-align:center;margin-top:26px}
-.hr{display:flex;align-items:center;gap:10px}
-@media(max-width:520px){.logo img{width:150px}.upd{font-size:10.5px;line-height:1.25;max-width:92px}.upd .lbl{display:block}}
 .langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}.langsw a{display:flex;align-items:center;gap:6px;padding:5px 10px;font:600 12px Inter,sans-serif;color:var(--muted);text-decoration:none;min-height:30px}.langsw a svg{border-radius:2px;flex:none}.langsw a.on{background:var(--panel2);color:var(--ink);box-shadow:inset 0 -2px var(--pitch)}.langsw a:not(.on):hover{color:var(--ink)}@media(max-width:520px){.langsw a{padding:5px 8px}.langsw a span{display:none}}
+
+html{scrollbar-gutter:stable}
+.site{border-bottom:1px solid var(--line);background:var(--bg)}
+.site .hin{max-width:1240px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) 20px 12px;display:flex;align-items:center;gap:28px}
+.site .logo{flex:none;line-height:0}.site .logo img{height:50px;width:auto;display:block}
+.site .mnav{display:flex;gap:4px;flex:1 1 auto;min-width:0}
+.site .mnav a{padding:8px 13px;border-radius:10px;color:var(--muted);font:500 14.5px/1.2 Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.site .mnav a:hover{color:var(--ink);text-decoration:none}
+.site .mnav a.on{background:var(--panel2);color:var(--ink);font-weight:600}
+.site .mnav .sm{display:none}
+.site .langsw{margin-left:auto}
+@media(max-width:760px){.site .hin{flex-wrap:wrap;gap:6px 12px;padding:calc(10px + env(safe-area-inset-top)) 14px 0}
+  .site .logo img{height:38px}
+  .site .mnav{order:3;flex:1 0 100%;gap:0;overflow-x:auto;scrollbar-width:none;margin:0 -6px}
+  .site .mnav::-webkit-scrollbar{display:none}
+  .site .mnav a{border-radius:0;background:none;padding:10px 9px 12px;font-size:14px}
+  .site .mnav a.on{background:none;box-shadow:inset 0 -2px var(--pitch)}
+  .site .mnav .lg{display:none}.site .mnav .sm{display:inline}}
+
 .team a,td.t a{color:inherit;text-decoration:none}.team a:hover,td.t a:hover{color:var(--pitch)}
-.sitenav{display:flex;gap:16px;flex-wrap:wrap;max-width:1100px;margin:10px auto 0;font-size:14px}
-.sitenav a{color:var(--muted);text-decoration:none}.sitenav a.on{color:var(--ink)}.sitenav a:hover{color:var(--ink)}
-@media(max-width:420px){.sitenav{gap:10px;font-size:13px}}
 .links{display:flex;justify-content:center;gap:16px;margin-top:10px;font-size:12.5px}
 .links a{color:var(--muted)}
 </style>
 </head>
 <body>
-<header>
-  <div class="brand"><a class="logo" href="/" id="home"><img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196"></a>
-    <div class="hr"><div class="upd" id="upd"></div><div class="langsw" role="group" aria-label="Nyelv / Language"><a href="/" hreflang="hu" lang="hu" class=""><svg width="18" height="12" viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="4" fill="#fff"/><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg><span>HU</span></a><a href="/en/" hreflang="en" lang="en" class="on" aria-current="true"><svg width="18" height="12" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="12"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></a></div></div></div>
-  <nav class="sitenav"><a href="/en/" class=on>Matches</a><a href="/en/news/">News</a><a href="/en/teams/">Teams</a><a href="/en/methodology/">How it works</a></nav>
-</header>
+<header class="site"><div class="hin"><a class="logo" href="/en/" aria-label="GoalScoreLab"><img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196"></a><nav class="mnav" aria-label="Main menu"><a href="/en/" class=on aria-current=page>Matches</a><a href="/en/news/">News</a><a href="/en/teams/">Teams</a><a href="/en/methodology/"><span class="lg">How it works</span><span class="sm">Method</span></a></nav><div class="langsw" role="group" aria-label="Nyelv / Language"><a href="/" hreflang="hu" lang="hu" class=""><svg width="18" height="12" viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="4" fill="#fff"/><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg><span>HU</span></a><a href="/en/" hreflang="en" lang="en" class="on" aria-current="true"><svg width="18" height="12" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="12"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></a></div></div></header>
 <div class="stick"><div class="in">
   <div class="comps" id="comps"></div>
-  <nav id="tabs">
-    <button data-t="m" class="on"></button>
-    <button data-t="n"></button>
-    <button data-t="s"></button>
-    <button data-t="f"></button>
-    <button data-t="a"></button>
-  </nav>
+  <div class="trow">
+    <nav id="tabs" class="seg" aria-label="Nézet">
+      <button data-t="m" class="on"></button>
+      <button data-t="s"></button>
+      <button data-t="f"></button>
+      <button data-t="a"></button>
+    </nav>
+    <div class="upd" id="upd"></div>
+  </div>
 </div></div>
-<div class="wrap"><main id="main"><h1 style="font:700 28px/1.1 'Barlow Condensed',sans-serif;margin:8px 4px 4px">Football results and statistical forecasts</h1><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 13:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/chelsea/">Chelsea</a></span></div><div class="score time"><a href="/en/match/chelsea-liverpool-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/liverpool/">Liverpool</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/man-united/">Man United</a></span></div><div class="score time"><a href="/en/match/man-united-coventry-city-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/coventry-city/">Coventry City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/leeds-united/">Leeds United</a></span></div><div class="score time"><a href="/en/match/leeds-united-ipswich-town-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/ipswich-town/">Ipswich Town</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/bournemouth/">Bournemouth</a></span></div><div class="score time"><a href="/en/match/bournemouth-hull-city-2026-12-05/">1-0</a></div><div class="team r"><span><a class="tlink" href="/en/team/hull-city/">Hull City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/aston-villa/">Aston Villa</a></span></div><div class="score time"><a href="/en/match/aston-villa-crystal-palace-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/crystal-palace/">Crystal Palace</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 18:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/nottingham-forest/">Nottingham Forest</a></span></div><div class="score time"><a href="/en/match/nottingham-forest-brighton-2026-12-05/">0-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/brighton/">Brighton</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 21:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/brentford/">Brentford</a></span></div><div class="score time"><a href="/en/match/brentford-man-city-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/man-city/">Man City</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>6 Dec 12:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/genoa/">Genoa</a></span></div><div class="score time"><a href="/en/match/genoa-torino-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/torino/">Torino</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>6 Dec 14:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/osasuna/">Osasuna</a></span></div><div class="score time"><a href="/en/match/osasuna-elche-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/elche/">Elche</a></span></div></div></div><div class="card"><div class="top"><span>NB I</span><span>6 Dec 14:15</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/zte/">ZTE</a></span></div><div class="score time"><a href="/en/match/zalaegerszegi-te-gyori-eto-fc-2026-12-06/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/gyori-eto/">Győri ETO</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>6 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/newcastle/">Newcastle</a></span></div><div class="score time"><a href="/en/match/newcastle-sunderland-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/sunderland/">Sunderland</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>6 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/everton/">Everton</a></span></div><div class="score time"><a href="/en/match/everton-fulham-2026-12-06/">1-0</a></div><div class="team r"><span><a class="tlink" href="/en/team/fulham/">Fulham</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>6 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/lazio/">Lazio</a></span></div><div class="score time"><a href="/en/match/lazio-atalanta-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/atalanta/">Atalanta</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>6 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/troyes/">Troyes</a></span></div><div class="score time"><a href="/en/match/troyes-olympique-lyon-2026-12-06/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/olympique-lyon/">Olympique Lyon</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>6 Dec 15:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/schalke/">Schalke</a></span></div><div class="score time"><a href="/en/match/schalke-dortmund-2026-12-06/">0-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/dortmund/">Dortmund</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>6 Dec 16:15</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/athletic/">Athletic</a></span></div><div class="score time"><a href="/en/match/athletic-real-madrid-2026-12-06/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/real-madrid/">Real Madrid</a></span></div></div></div><div class="card"><div class="top"><span>NB I</span><span>6 Dec 16:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/puskas-akademia/">Puskás Akadémia</a></span></div><div class="score time"><a href="/en/match/puskas-akademia-vasas-sc-2026-12-06/">0-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/vasas/">Vasas</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>6 Dec 17:15</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/stade-rennais/">Stade Rennais</a></span></div><div class="score time"><a href="/en/match/stade-rennais-brest-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/brest/">Brest</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>6 Dec 17:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/tottenham/">Tottenham</a></span></div><div class="score time"><a href="/en/match/tottenham-arsenal-2026-12-06/">0-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/arsenal/">Arsenal</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>6 Dec 17:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/elversberg/">Elversberg</a></span></div><div class="score time"><a href="/en/match/elversberg-stuttgart-2026-12-06/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/stuttgart/">Stuttgart</a></span></div></div></div></main><aside id="aside"></aside></div>
+<div class="wrap"><main id="main"><h1 style="font:700 28px/1.1 'Barlow Condensed',sans-serif;margin:8px 4px 4px">Football results and statistical forecasts</h1><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 13:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/chelsea/">Chelsea</a></span></div><div class="score time"><a href="/en/match/chelsea-liverpool-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/liverpool/">Liverpool</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>5 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/monza/">Monza</a></span></div><div class="score time"><a href="/en/match/monza-como-1907-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/como-1907/">Como 1907</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/man-united/">Man United</a></span></div><div class="score time"><a href="/en/match/man-united-coventry-city-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/coventry-city/">Coventry City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/leeds-united/">Leeds United</a></span></div><div class="score time"><a href="/en/match/leeds-united-ipswich-town-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/ipswich-town/">Ipswich Town</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/bournemouth/">Bournemouth</a></span></div><div class="score time"><a href="/en/match/bournemouth-hull-city-2026-12-05/">1-0</a></div><div class="team r"><span><a class="tlink" href="/en/team/hull-city/">Hull City</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 16:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/aston-villa/">Aston Villa</a></span></div><div class="score time"><a href="/en/match/aston-villa-crystal-palace-2026-12-05/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/crystal-palace/">Crystal Palace</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>5 Dec 18:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/frosinone/">Frosinone</a></span></div><div class="score time"><a href="/en/match/frosinone-inter-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/inter/">Inter</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 18:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/nottingham-forest/">Nottingham Forest</a></span></div><div class="score time"><a href="/en/match/nottingham-forest-brighton-2026-12-05/">0-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/brighton/">Brighton</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>5 Dec 20:45</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/napoli/">Napoli</a></span></div><div class="score time"><a href="/en/match/napoli-lecce-2026-12-05/">2-0</a></div><div class="team r"><span><a class="tlink" href="/en/team/lecce/">Lecce</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>5 Dec 21:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/brentford/">Brentford</a></span></div><div class="score time"><a href="/en/match/brentford-man-city-2026-12-05/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/man-city/">Man City</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>6 Dec 12:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/genoa/">Genoa</a></span></div><div class="score time"><a href="/en/match/genoa-torino-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/torino/">Torino</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>6 Dec 14:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/osasuna/">Osasuna</a></span></div><div class="score time"><a href="/en/match/osasuna-elche-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/elche/">Elche</a></span></div></div></div><div class="card"><div class="top"><span>NB I</span><span>6 Dec 14:15</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/zte/">ZTE</a></span></div><div class="score time"><a href="/en/match/zalaegerszegi-te-gyori-eto-fc-2026-12-06/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/gyori-eto/">Győri ETO</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>6 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/newcastle/">Newcastle</a></span></div><div class="score time"><a href="/en/match/newcastle-sunderland-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/sunderland/">Sunderland</a></span></div></div></div><div class="card"><div class="top"><span>Premier League</span><span>6 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/everton/">Everton</a></span></div><div class="score time"><a href="/en/match/everton-fulham-2026-12-06/">1-0</a></div><div class="team r"><span><a class="tlink" href="/en/team/fulham/">Fulham</a></span></div></div></div><div class="card"><div class="top"><span>Serie A</span><span>6 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/lazio/">Lazio</a></span></div><div class="score time"><a href="/en/match/lazio-atalanta-2026-12-06/">2-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/atalanta/">Atalanta</a></span></div></div></div><div class="card"><div class="top"><span>Ligue 1</span><span>6 Dec 15:00</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/troyes/">Troyes</a></span></div><div class="score time"><a href="/en/match/troyes-olympique-lyon-2026-12-06/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/olympique-lyon/">Olympique Lyon</a></span></div></div></div><div class="card"><div class="top"><span>Bundesliga</span><span>6 Dec 15:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/schalke/">Schalke</a></span></div><div class="score time"><a href="/en/match/schalke-dortmund-2026-12-06/">0-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/dortmund/">Dortmund</a></span></div></div></div><div class="card"><div class="top"><span>La Liga</span><span>6 Dec 16:15</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/athletic/">Athletic</a></span></div><div class="score time"><a href="/en/match/athletic-real-madrid-2026-12-06/">1-2</a></div><div class="team r"><span><a class="tlink" href="/en/team/real-madrid/">Real Madrid</a></span></div></div></div><div class="card"><div class="top"><span>NB I</span><span>6 Dec 16:30</span></div><div class="row"><div class="team"><span><a class="tlink" href="/en/team/puskas-akademia/">Puskás Akadémia</a></span></div><div class="score time"><a href="/en/match/puskas-akademia-vasas-sc-2026-12-06/">0-1</a></div><div class="team r"><span><a class="tlink" href="/en/team/vasas/">Vasas</a></span></div></div></div></main><aside id="aside"></aside></div>
 <div class="foot" id="foot">Football data provided by the Football-Data.org API · NB I data: Highlightly · Forecasts are statistical estimates, not betting advice.<div class="links" style="flex-wrap:wrap"><a href="/en/league/premier-league/">Premier League</a><a href="/en/league/champions-league/">Champions League</a><a href="/en/league/la-liga/">La Liga</a><a href="/en/league/serie-a/">Serie A</a><a href="/en/league/bundesliga/">Bundesliga</a><a href="/en/league/ligue-1/">Ligue 1</a><a href="/en/league/nb-i/">NB I</a></div><div class="links"><a href="/en/teams/">Teams</a><a href="/en/methodology/">How it works</a><a href="/en/about/">About</a></div></div>
 
 <script>
 {
 const LANG = document.documentElement.lang === "en" ? "en" : "hu";
 const I = {
-  hu: {tabs:["Meccsek","Hírek","Tabella","Szezon","Pontosság"],
+  hu: {tabs:["Meccsek","Tabella","Szezon","Pontosság"], kick:"Kezdés", analysis:"Elemzés",
     newsT:{upset:"Meglepetés",featured:"Kiemelt",preview:"Kiemelt",leader:"Éllovas",table:"Tabella",forecast:"Esélyek",streak:"Sorozat",weekly:"Heti összefoglaló"},
     noNews:"Még nincs hír ebben a kategóriában.", allNews:"Összes hír", more:"Tovább", sideNews:"Friss hírek", newsPath:"/aktualitasok/", teamP:"/csapat/",
     newsNote:"A híreket a GoalScoreLab programja írja automatikusan az eredményekből, a tabellákból és az előrejelzésekből.", all:"Összes", updated:"Utolsó változás", switch:"EN",
@@ -197,7 +224,7 @@ const I = {
     bkLabels:{"70+":"70% felett","55-70":"55–70%","45-55":"45–55%","0-45":"45% alatt"},
     bkNote:"Minél magabiztosabb a modell, annál gyakrabban jön be az előrejelzés. A 45% alatti, szoros meccseken szinte pénzfeldobás.",
     missTitle:"Mi volt a tévedések oka?", missNote:"A nem eltalált meccsek típus szerint. A döntetlenek és a szoros meccsek a foci véletlenszerűségéből adódnak, nem a modell hibájából."},
-  en: {tabs:["Matches","News","Table","Season","Accuracy"],
+  en: {tabs:["Matches","Table","Season","Accuracy"], kick:"Kick-off", analysis:"Preview",
     newsT:{upset:"Upset",featured:"Featured",preview:"Featured",leader:"New leader",table:"Table",forecast:"Chances",streak:"Streak",weekly:"Weekly round-up"},
     noNews:"No news in this category yet.", allNews:"All news", more:"More", sideNews:"Latest news", newsPath:"/en/news/", teamP:"/en/team/",
     newsNote:"News items are written automatically by GoalScoreLab from results, tables and forecasts.", all:"All", updated:"Last change", switch:"HU",
@@ -250,9 +277,10 @@ const pct = x => Math.round(x*100);
 const dec = (x,d) => LANG==="hu" ? x.toFixed(d).replace(".",",") : x.toFixed(d);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cname = c => { const v = S.data.competitions[c]; return v ? (typeof v === "string" ? v : v[LANG]) : c; };
+const order = () => (S.data.order && S.data.order[LANG]) || Object.keys(S.data.competitions);
+const bdg = (slug, cls) => { const b = (S.data.badges||{})[slug]; return b ? `<span class="bdg ${cls||""}" aria-hidden="true" style="background:${esc(b[1])};color:${esc(b[2])}">${esc(b[0])}</span>` : ""; };
 const tlink = (slug, name) => slug ? `<a href="${I.team}${encodeURIComponent(slug)}/">${esc(name)}</a>` : esc(name);
 
-document.getElementById("home").href = I.homeUrl;
 document.querySelectorAll("#tabs button").forEach((b,i) => b.textContent = I.tabs[i]);
 
 async function load(){
@@ -268,8 +296,8 @@ async function load(){
 function render(){
   const d = S.data;
   const u = d.updated_at ? new Date(d.updated_at) : null;
-  document.getElementById("upd").innerHTML = u ? `<span class="lbl">${I.updated}:</span> ` + esc(u.toLocaleString(I.locale,{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"})) : "";
-  const comps = [["ALL", I.all], ...Object.keys(d.competitions).map(c => [c, cname(c)])];
+  document.getElementById("upd").innerHTML = u ? `${I.updated}: ` + esc(u.toLocaleString(I.locale,{timeZone:TZ,month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"})) : "";
+  const comps = [["ALL", I.all], ...order().map(c => [c, cname(c)])];
   document.getElementById("comps").innerHTML = comps.map(([c,n]) =>
     `<button data-c="${esc(c)}" class="${c===S.comp?"on":""}">${esc(n)}</button>`).join("");
   const demo = d.demo ? `<div class="demo">${I.demo}</div>` : "";
@@ -284,9 +312,11 @@ function matchesView(){
   const ms = S.data.matches.filter(m => (S.comp==="ALL" || m.comp===S.comp) && dayOk(m));
   if(!ms.length) return chips + `<div class="empty">${S.day==="all" ? I.noMatch : I.noDay}</div>`;
   const live = ms.filter(m => LIVE.includes(m.status));
-  const up = ms.filter(m => !LIVE.includes(m.status) && m.status!=="FINISHED");
+  const heroM = S.day==="all" ? ms.find(m => m.featured && m.slug && m.prediction && (m.status==="SCHEDULED"||m.status==="TIMED")) : null;
+  const up = ms.filter(m => !LIVE.includes(m.status) && m.status!=="FINISHED" && m !== heroM);
   const done = ms.filter(m => m.status==="FINISHED").reverse();
-  let out = live.length ? `<div class="day">${I.live}</div><p class="note" style="margin:-4px 4px 10px">${I.liveNote}</p>` + live.map(card).join("") : "";
+  let out = heroM ? hero(heroM) : "";
+  out += live.length ? `<div class="day">${I.live}</div><p class="note" style="margin:-4px 4px 10px">${I.liveNote}</p>` + live.map(card).join("") : "";
   let last = "";
   for(const m of up.slice(0,60)){
     const day = new Date(m.date).toLocaleDateString(I.locale,{timeZone:TZ,weekday:"long",month:"long",day:"numeric"});
@@ -295,6 +325,28 @@ function matchesView(){
   }
   if(done.length) out += `<div class="day" style="margin-top:28px">${I.played}</div>` + done.slice(0,40).map(card).join("");
   return chips + out;
+}
+
+function legend(p){
+  const l = (k, v, txt) => `<span class="${p.pick===k?"pk":""}"><b>${pct(v)}%</b>${txt}</span>`;
+  return `<div class="bar" aria-hidden="true"><div class="h" style="width:${Math.max(p.p_home*100,3)}%"></div><div class="d" style="width:${Math.max(p.p_draw*100,3)}%"></div><div class="a" style="width:${Math.max(p.p_away*100,3)}%"></div></div>
+    <div class="legend">${l("1",p.p_home,I.home)}${l("X",p.p_draw,I.draw)}${l("2",p.p_away,I.away)}</div>`;
+}
+function hero(m){
+  const p = m.prediction, t = new Date(m.date);
+  const time = t.toLocaleTimeString(I.locale,{timeZone:TZ,hour:"2-digit",minute:"2-digit"});
+  const date = t.toLocaleDateString(I.locale,{timeZone:TZ,weekday:"long",month:"short",day:"numeric"});
+  const href = `${I.match}${encodeURIComponent(m.slug)}/`;
+  return `<section class="hero" aria-label="${I.featB}">
+    <div class="ht"><span class="fstar">★ ${I.featB}</span><span>${esc(cname(m.comp))}</span></div>
+    <div class="hrow">
+      <div class="ht2">${bdg(m.home_slug)}${tlink(m.home_slug, m.home_name)}</div>
+      <div class="hs">${esc(time)}<small>${esc(date)}</small></div>
+      <div class="ht2 r">${tlink(m.away_slug, m.away_name)}${bdg(m.away_slug)}</div>
+    </div>
+    <div style="margin-top:16px">${legend(p)}</div>
+    <div class="hf"><span>${I.forecast}: <b>${esc(p.score)}</b></span><a class="btn" href="${href}">${I.analysis} →</a></div>
+  </section>`;
 }
 
 function card(m){
@@ -310,9 +362,9 @@ function card(m){
   return `<div class="card ${isLive?"live":""} ${ft?"feat":""}">
     <div class="top"><span>${ft?`<span class="fstar">★ ${I.featB}</span> · `:""}${esc(cname(m.comp))}${sub}</span><span>${status}</span></div>
     <div class="row">
-      <div class="team"><span>${tlink(m.home_slug, m.home_name)}</span></div>
+      <div class="team">${bdg(m.home_slug)}<span>${tlink(m.home_slug, m.home_name)}</span></div>
       ${score}
-      <div class="team r"><span>${tlink(m.away_slug, m.away_name)}</span></div>
+      <div class="team r">${bdg(m.away_slug)}<span>${tlink(m.away_slug, m.away_name)}</span></div>
     </div>${tip(m, fin)}${m.slug ? `<a class="more" href="${I.match}${encodeURIComponent(m.slug)}/">${ft?I.featDetails:I.details} →</a>` : ""}</div>`;
 }
 
@@ -342,29 +394,29 @@ function newsView(){
 }
 
 function asideView(){
-  const code = S.comp==="ALL" ? Object.keys(S.data.competitions)[0] : S.comp;
-  let out = `<div class="box side">`;
+  const code = S.comp==="ALL" ? order()[0] : S.comp;
+  let out = `<div class="side">`;
   const nw = newsItems().slice(0,3);
-  if(nw.length && S.tab!=="n"){
-    out += `<h3>${I.sideNews}</h3>` + nw.map(n => { const h = newsLink(n); return h ? `<a class="sidenews" href="${h}">${newsItem(n, true)}</a>` : newsItem(n, true); }).join("") +
-      `<p class="note"><a href="${I.newsPath}">${I.allNews} →</a></p>`;
+  if(nw.length){
+    out += `<section class="sbox"><h3>${I.sideNews}</h3>` + nw.map(n => { const h = newsLink(n); return h ? `<a class="sidenews" href="${h}">${newsItem(n, true)}</a>` : newsItem(n, true); }).join("") +
+      `<p class="note" style="margin-top:10px"><a href="${I.newsPath}">${I.allNews} →</a></p></section>`;
   }
   const g = (S.data.standings[code]||[])[0];
   if(g){
-    out += `<h3>${esc(cname(code))} · ${I.sideTable}</h3><div class="tablewrap"><table><thead><tr>${[0,1,2,7].map(i=>`<th${i===1?' style="text-align:left"':""}>${I.th[i]}</th>`).join("")}</tr></thead><tbody>` +
-      g.rows.slice(0,20).map(r=>`<tr><td>${Number(r.pos)}</td><td class="t">${tlink(r.slug, r.team)}</td><td>${Number(r.p)}</td><td class="pts">${Number(r.pts)}</td></tr>`).join("") +
-      `</tbody></table></div>`;
+    out += `<section class="sbox"><h3>${esc(cname(code))} · ${I.sideTable}</h3><div class="tablewrap"><table><thead><tr>${[0,1,2,7].map(i=>`<th${i===1?' style="text-align:left"':""}>${I.th[i]}</th>`).join("")}</tr></thead><tbody>` +
+      g.rows.slice(0,12).map(r=>`<tr><td>${Number(r.pos)}</td><td class="t">${tlink(r.slug, r.team)}</td><td>${Number(r.p)}</td><td class="pts">${Number(r.pts)}</td></tr>`).join("") +
+      `</tbody></table></div></section>`;
   }
   const f = (S.data.forecast||{})[code];
   if(f){
-    out += `<h3>${I.sideSeason}</h3><div class="tablewrap"><table><thead><tr><th style="text-align:left">${I.th[1]}</th>${f.zones.slice(0,2).map(z=>`<th>${esc(I.zones[z]||z)}</th>`).join("")}</tr></thead><tbody>` +
+    out += `<section class="sbox"><h3>${I.sideSeason}</h3><div class="tablewrap"><table><thead><tr><th style="text-align:left">${I.th[1]}</th>${f.zones.slice(0,2).map(z=>`<th>${esc(I.zones[z]||z)}</th>`).join("")}</tr></thead><tbody>` +
       f.rows.slice(0,6).map(r=>`<tr><td class="t">${tlink(r.slug, r.team)}</td>${r.zones.slice(0,2).map(v=>`<td>${pct(v)}%</td>`).join("")}</tr>`).join("") +
-      `</tbody></table></div>`;
+      `</tbody></table></div></section>`;
   }
   const L = (S.data.stats_live||{})[S.comp] || (S.data.stats_live||{}).ALL;
   if(L && L.n){
-    out += `<h3>${I.sideAcc}</h3><div class="stats"><div class="stat"><div class="v">${pct(L.outcome_rate)}%</div><div class="l">${I.acc[0]}</div></div>
-      <div class="stat"><div class="v">${Number(L.n)}</div><div class="l">${I.acc[2]}</div></div></div>`;
+    out += `<section class="sbox"><h3>${I.sideAcc}</h3><div class="stats"><div class="stat"><div class="v">${pct(L.outcome_rate)}%</div><div class="l">${I.acc[0]}</div></div>
+      <div class="stat"><div class="v">${Number(L.n)}</div><div class="l">${I.acc[2]}</div></div></div></section>`;
   }
   return out + `</div>`;
 }
@@ -374,15 +426,13 @@ function tip(m, fin){
   let res = "";
   if(fin && p.result) res = p.result.exact ? `<span class="res ex">${I.exact}</span>` :
                             p.result.hit ? `<span class="res ok">${I.hit}</span>` : `<span class="res no">${I.miss}</span>`;
-  const seg = (cls, v, k) => `<div class="${cls} ${p.pick===k?"pick":""}" style="width:${Math.max(v*100,4)}%">${pct(v)>=9?pct(v)+"%":""}</div>`;
   return `<div class="tip">
     <div class="tiphead"><span>${I.forecast}: <b>${esc(p.score)}</b> · ${I.outcome[p.pick]||""}</span>${res || `<span>${I.rel}: ${esc(I.relv[p.reliability]||p.reliability)}</span>`}</div>
-    <div class="bar">${seg("h",p.p_home,"1")}${seg("d",p.p_draw,"X")}${seg("a",p.p_away,"2")}</div>
-    <div class="legend"><span>${I.home}</span><span>${I.draw}</span><span>${I.away}</span></div>${p.miss && fin ? `<div class="why">${esc(I.missType[p.miss.type]||"")}</div>` : ""}</div>`;
+    ${legend(p)}${p.miss && fin ? `<div class="why">${esc(I.missType[p.miss.type]||"")}</div>` : ""}</div>`;
 }
 
 function standingsView(){
-  const codes = S.comp==="ALL" ? Object.keys(S.data.competitions) : [S.comp];
+  const codes = S.comp==="ALL" ? order() : [S.comp];
   return codes.map(c => (S.data.standings[c]||[]).map(g => `
     <div class="day">${esc(cname(c))}${g.group? " · "+esc(g.group):""}</div>
     <div class="tablewrap"><table><thead><tr>${I.th.map((h,i)=>`<th${i===1?' style="text-align:left"':""}>${h}</th>`).join("")}</tr></thead><tbody>
@@ -391,7 +441,7 @@ function standingsView(){
 }
 
 function forecastView(){
-  const codes = S.comp==="ALL" ? Object.keys(S.data.competitions) : [S.comp];
+  const codes = S.comp==="ALL" ? order() : [S.comp];
   const out = codes.map(c => {
     const f = (S.data.forecast||{})[c]; if(!f) return "";
     const cell = (v, bad) => {

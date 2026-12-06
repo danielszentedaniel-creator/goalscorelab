@@ -1,5 +1,61 @@
 [
 {
+"id": "swing-SA-7397-2026-12-06",
+"date": "2026-12-06T01:43+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+7397
+],
+"hu": "Como 1907 esélye az első négy helyre 77%-ról 87%-ra nőtt.",
+"en": "Como 1907's top-4 chance has risen from 77% to 87%.",
+"link": {
+"t": "como-1907"
+}
+},
+{
+"id": "swing-SA-5911-2026-12-06",
+"date": "2026-12-06T01:43+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+5911
+],
+"hu": "Monza kiesési esélye 9%-ról 23%-ra nőtt.",
+"en": "Monza's relegation risk has risen from 9% to 23%.",
+"link": {
+"t": "monza"
+}
+},
+{
+"id": "swing-SA-5890-2026-12-06",
+"date": "2026-12-06T01:43+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+5890
+],
+"hu": "Lecce kiesési esélye 44%-ról 60%-ra nőtt.",
+"en": "Lecce's relegation risk has risen from 44% to 60%.",
+"link": {
+"t": "lecce"
+}
+},
+{
+"id": "swing-BL1-28-2026-12-06",
+"date": "2026-12-06T01:43+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+28
+],
+"hu": "Union Berlin kiesési esélye 52%-ról 62%-ra nőtt.",
+"en": "Union Berlin's relegation risk has risen from 52% to 62%.",
+"link": {
+"t": "union-berlin"
+}
+},
+{
 "id": "swing-PL-64-2026-12-06",
 "date": "2026-12-06T01:17+00:00",
 "type": "forecast",
