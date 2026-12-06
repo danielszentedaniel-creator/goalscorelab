@@ -1,8 +1,9 @@
 {
  "day": "2026-12-06",
- "used": 12,
+ "used": 13,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-06T11:29:30+00:00",
- "error": null
+ "error": null,
+ "last_live": "2026-12-06T13:33:01+00:00"
 }
