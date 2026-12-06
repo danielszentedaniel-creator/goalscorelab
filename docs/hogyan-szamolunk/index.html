@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hogyan számolunk? | GoalScoreLab</title>
-<meta name="description" content="A GoalScoreLab statisztikai modelljének közérthető leírása: Poisson-modell, szezon-szimuláció és nyilvános pontosságmérés.">
+<meta name="description" content="A GoalScoreLab statisztikai modelljének közérthető leírása: Poisson-modell, szezon-szimuláció, önellenőrzés és nyilvános pontosságmérés.">
 <link rel="canonical" href="https://goalscorelab.com/hogyan-szamolunk/">
 <link rel="alternate" hreflang="hu" href="https://goalscorelab.com/hogyan-szamolunk/">
 <link rel="alternate" hreflang="en" href="https://goalscorelab.com/en/methodology/">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GoalScoreLab">
 <meta property="og:title" content="Hogyan számolunk? | GoalScoreLab">
-<meta property="og:description" content="A GoalScoreLab statisztikai modelljének közérthető leírása: Poisson-modell, szezon-szimuláció és nyilvános pontosságmérés.">
+<meta property="og:description" content="A GoalScoreLab statisztikai modelljének közérthető leírása: Poisson-modell, szezon-szimuláció, önellenőrzés és nyilvános pontosságmérés.">
 <meta property="og:url" content="https://goalscorelab.com/hogyan-szamolunk/">
 <meta property="og:locale" content="hu_HU">
 <meta property="og:locale:alternate" content="en_GB">
@@ -108,29 +108,35 @@ footer a{color:var(--muted);text-decoration:underline}
 <p class="sub">Röviden: a csapatok eddigi góljaiból becsüljük meg, mennyi gól várható a következő meccseken, és ebből számolunk esélyeket.</p>
 <div class="prose">
 <h2>1. Támadóerő és védekezés</h2>
-<p>Minden csapatnak két száma van: egy <b>támadóerő</b> (mennyivel lő több gólt az átlagnál) és egy <b>védekezési gyengeség</b> (mennyivel kap többet az átlagnál). Az 1,00 jelenti az átlagos csapatot. Ezeket a számokat a modell az elmúlt két szezon összes követett meccséből tanulja meg.</p>
+<p>Minden csapatnak két száma van: egy <b>támadóerő</b> (mennyivel lő több gólt az átlagnál) és egy <b>védekezési gyengeség</b> (mennyivel kap többet az átlagnál). Az 1,00 jelenti az átlagos csapatot. Ezeket a számokat a modell az aktuális és az előző szezon összes követett meccséből tanulja meg.</p>
 <ul>
-<li><b>A friss meccsek többet számítanak.</b> Egy fél évvel korábbi meccs már csak fele akkora súllyal szól bele, így a modell követi a forma változását.</li>
-<li><b>A hazai pálya előnyét</b> is a modell méri, nem mi írjuk be kézzel.</li>
+<li><b>A friss meccsek többet számítanak.</b> Egy meccs súlya kb. másfél év alatt csökken a felére, így a modell követi a forma változását, de egy-két rossz eredmény miatt nem dobja el a csapatról addig tudottakat.</li>
+<li><b>A hazai pálya előnyét</b> a modell méri, nem mi írjuk be kézzel, és csapatonként is figyelembe veszi: akinek otthon tartósan jobban megy, annak nagyobb hazai előnyt számol.</li>
+<li><b>Fáradtság:</b> ha egy csapat 3 napon belül másodszor lép pályára, a modell kicsit rontja az esélyeit.</li>
 <li><b>Kevés adatnál óvatosság:</b> egy feljutott vagy ritkán szereplő csapatot a modell az átlag felé húz, amíg nincs róla elég adat.</li>
-<li><b>Bajnokságok között is tanul:</b> mivel a Bajnokok Ligájában különböző országok csapatai találkoznak, a modell a bajnokságok erősségét is össze tudja mérni.</li>
+<li><b>Bajnokságok között is tanul:</b> a Bajnokok Ligájában különböző országok csapatai találkoznak, így a modell a nagy bajnokságok erősségét össze tudja mérni. Az NB I-re ez nem érvényes, mert a követett BL-meccsek között nincs magyar csapat, ezért az NB I csapatait csak egymáshoz méri.</li>
 </ul>
 <h2>2. Egy meccs előrejelzése</h2>
 <p>A két csapat számaiból kijön, hány gól várható mindkét oldalon (pl. 1,6 és 1,1). Ebből a <b>Poisson-eloszlás</b> segítségével kiszámoljuk minden lehetséges végeredmény valószínűségét (0–0, 1–0, 2–1…). Az alacsony gólszámú eredményeket egy ismert korrekcióval (Dixon–Coles) pontosítjuk, mert a valóságban a 0–0 és az 1–1 kicsit gyakoribb, mint amit az egyszerű modell mondana.</p>
-<p>Az oldalon látható <b>hazai / döntetlen / vendég</b> esély ezeknek az összege, a „várható eredmény” pedig a legvalószínűbb pontos végeredmény.</p>
+<p>Az oldalon látható <b>hazai / döntetlen / vendég</b> esély ezeknek az összege. Az <b>előrejelzett eredmény</b> a legvalószínűbb kimenetelen (hazai, döntetlen vagy vendég) belül a legvalószínűbb pontos végeredmény, ezért eltérhet a „legvalószínűbb végeredmények” lista első helyétől.</p>
+<p>A <b>megbízhatóság</b> azt mutatja, mennyi adat van a két csapatról: magas, ha mindkettőnek legalább 15 követett meccse van, közepes 6–14 meccsnél, alacsony ennél kevesebbnél. Nem azt jelenti, hogy az előrejelzés biztosan bejön.</p>
 <h2>3. Szezonvégi esélyek</h2>
-<p>A bajnokság hátralévő összes meccsét a modell több ezerszer lejátssza a gépen. Ha egy csapat a lejátszások 74%-ában végzett az élen, akkor 74% a bajnoki esélye. Ugyanígy számoljuk a nemzetközi helyeket és a kiesést is.</p>
-<h2>4. Nyilvános pontosság</h2>
-<p>Minden előrejelzés <b>a meccs kezdésekor befagy</b>, utólag nem módosítható. A „Pontosság” fülön mindenki láthatja, hány százalékban talált a modell. Viszonyításképp: aki mindig a hazai csapatot jósolja, kb. 45%-ot ér el, a jó statisztikai modellek 50–55% körül teljesítenek. A pontos végeredmény 10% körüli aránya is jónak számít.</p>
-<p>A <b>Brier-pontszám</b> azt méri, mennyire voltak jók a megadott esélyek (nem csak a „győztes”). 0 lenne a tökéletes, a teljesen véletlenszerű becslés kb. 0,67.</p>
-<h2>5. Amit a modell nem tud</h2>
+<p>A bajnokság hátralévő összes meccsét a modell 4 000-szer lejátssza a gépen. Ha egy csapat a lejátszások 74%-ában végzett az élen, akkor 74% a bajnoki esélye. Ugyanígy számoljuk a nemzetközi helyeket és a kiesést is. Ha egy bajnokságban még nincs kiírva minden forduló (pl. az NB I harmadik körében), a hiányzó meccseket a modell semleges pályán számolja, amíg ki nem írják őket.</p>
+<h2>4. Önellenőrzés</h2>
+<p>A modell negyedévente visszaméri magát: az elmúlt meccseket hétről hétre újra „lejátssza” úgy, mintha nem tudná az eredményüket, és kipróbál más beállításokat (pl. milyen gyorsan felejtsen, mekkora legyen a hazai előny). Új beállítást csak akkor vesz át, ha az egy félretett, a hangoláshoz nem használt időszakon is bizonyítottan jobb előrejelzést ad.</p>
+<h2>5. Nyilvános pontosság</h2>
+<p>Minden előrejelzés <b>a meccs kezdésekor befagy</b>, utólag nem módosítható. A „Pontosság” fülön mindenki láthatja, hány százalékban talált a modell. Az „Élesben” rész csak a kezdés előtt rögzített előrejelzéseket tartalmazza. Az „Összes kiértékelt” részben a korábbi meccsekre utólag, de mindig csak az adott meccs előtti adatokból számolt előrejelzések is szerepelnek.</p>
+<p>Viszonyításképp: aki mindig a hazai csapatot jósolja, kb. 45%-ot ér el, a jó statisztikai modellek 50–55% körül teljesítenek. A pontos végeredmény 10% körüli aránya is jónak számít. A <b>Brier-pontszám</b> azt méri, mennyire voltak jók a megadott esélyek (nem csak a „győztes”). 0 lenne a tökéletes, a teljesen véletlenszerű becslés kb. 0,67.</p>
+<h2>6. Amit a modell nem tud</h2>
 <ul>
 <li>Nem ismeri a sérüléseket, eltiltásokat, edzőváltást vagy a csapatok motivációját.</li>
-<li>Nem lát xG-t, lövésszámot vagy játékosadatot, csak a végeredményeket.</li>
+<li>Nem lát xG-t, lövésszámot vagy játékosadatot, csak a végeredményeket és a meccsek időpontját.</li>
 <li>A foci nagyon véletlenszerű sport: egy 70%-os esély 10-ből 3 alkalommal nem jön be.</li>
 </ul>
+<h2>7. Szövegek és hírek</h2>
+<p>A meccselemzéseket, a kiemelt meccsek cikkeit és az Aktualitások rovat híreit a GoalScoreLab programja írja automatikusan, kizárólag a saját adatainkból (eredmények, tabellák, előrejelzések). Kitalált tényt nem tartalmaznak.</p>
 <h2>Adatok</h2>
-<p>Az eredmények a football-data.org-tól származnak, az oldal 10 percenként automatikusan frissül. Az előrejelzések statisztikai becslések, nem fogadási ajánlások.</p>
+<p>Az eredmények és tabellák forrása a football-data.org, az NB I adatai a Highlightlytól származnak. Az oldal a nap folyamán automatikusan frissül, általában 30–60 percenként, ezért egy élő meccs állása késhet. Az előrejelzések statisztikai becslések, nem fogadási ajánlások.</p>
 </div>
 </main>
 <footer><p style="margin-bottom:8px">Bajnokságok: <a href="/bajnoksag/premier-league/">Premier League</a> · <a href="/bajnoksag/champions-league/">Bajnokok Ligája</a> · <a href="/bajnoksag/la-liga/">La Liga</a> · <a href="/bajnoksag/serie-a/">Serie A</a> · <a href="/bajnoksag/bundesliga/">Bundesliga</a> · <a href="/bajnoksag/ligue-1/">Ligue 1</a> · <a href="/bajnoksag/nb-i/">NB I</a></p>

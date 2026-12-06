@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-PL-64-2026-12-06",
+"date": "2026-12-06T01:17+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+64
+],
+"hu": "Liverpool esélye az első négy helyre 57%-ról 69%-ra nőtt.",
+"en": "Liverpool's top-4 chance has risen from 57% to 69%.",
+"link": {
+"t": "liverpool"
+}
+},
+{
 "id": "swing-BL1-721-2026-12-06",
 "date": "2026-12-06T00:44+00:00",
 "type": "forecast",
