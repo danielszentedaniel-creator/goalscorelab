@@ -1,5 +1,33 @@
 [
 {
+"id": "swing-PD-79-2026-12-06",
+"date": "2026-12-06T15:16+00:00",
+"type": "forecast",
+"comp": "PD",
+"teams": [
+79
+],
+"hu": "Osasuna kiesési esélye 23%-ról 12%-ra csökkent.",
+"en": "Osasuna's relegation risk has fallen from 23% to 12%.",
+"link": {
+"t": "osasuna"
+}
+},
+{
+"id": "swing-PD-285-2026-12-06",
+"date": "2026-12-06T15:16+00:00",
+"type": "forecast",
+"comp": "PD",
+"teams": [
+285
+],
+"hu": "Elche kiesési esélye 24%-ról 34%-ra nőtt.",
+"en": "Elche's relegation risk has risen from 24% to 34%.",
+"link": {
+"t": "elche"
+}
+},
+{
 "id": "fpre-558498",
 "date": "2026-12-06T12:21+00:00",
 "type": "preview",

@@ -9064,11 +9064,11 @@
   },
   "id": 560675,
   "utcDate": "2026-12-06T14:00:00Z",
-  "status": "IN_PLAY",
+  "status": "PAUSED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T14:23:39Z",
+  "lastUpdated": "2026-12-06T15:00:27Z",
   "homeTeam": {
    "id": 67,
    "name": "Newcastle United FC",
@@ -9084,15 +9084,15 @@
    "crest": "https://crests.football-data.org/71.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
@@ -9134,7 +9134,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-06T14:23:39Z",
+  "lastUpdated": "2026-12-06T15:13:47Z",
   "homeTeam": {
    "id": 62,
    "name": "Everton FC",
@@ -9153,12 +9153,12 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -9230,7 +9230,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11605,
+    "name": "Michael Oliver",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
