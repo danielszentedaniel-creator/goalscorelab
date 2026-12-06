@@ -72,7 +72,7 @@ T = {
         "over25": "2,5 gól felett", "btts": "Mindkét csapat betalál", "h2h": "Egymás elleni meccsek",
         "key_players": "Kulcsjátékosok", "details": "Részletek", "venue": "Helyszín",
         "match_desc": "{h} – {a} ({d}): statisztikai előrejelzés, esélyek, forma, egymás elleni mérleg.",
-        "round": "{n}. forduló", "live_note": "A meccs folyamatban van. Az állás néhány percet késhet, mert az oldal kb. 10 percenként frissül.",
+        "round": "{n}. forduló", "live_note": "A meccs folyamatban van. Az állás késhet, mert az oldal általában 30–60 percenként frissül.",
         "frozen": "Az előrejelzés a kezdéskor befagyott, utólag nem módosult.",
         "about_nav": "Rólunk", "leagues": "Bajnokságok", "generated": "Ezt az elemzést a GoalScoreLab programja automatikusan készítette a meccsadatokból.",
         "season_matches": "Idei meccsek", "upcoming_round": "Következő meccsek", "recent": "Legutóbbi eredmények",
@@ -119,7 +119,7 @@ T = {
         "over25": "Over 2.5 goals", "btts": "Both teams to score", "h2h": "Head to head",
         "key_players": "Key players", "details": "Details", "venue": "Venue",
         "match_desc": "{h} vs {a} ({d}): statistical forecast, probabilities, form and head-to-head record.",
-        "round": "Matchday {n}", "live_note": "The match is in progress. The score may be a few minutes behind, as the site updates about every 10 minutes.",
+        "round": "Matchday {n}", "live_note": "The match is in progress. The score may lag behind, as the site usually updates every 30–60 minutes.",
         "frozen": "The forecast was frozen at kick-off and has not been changed since.",
         "about_nav": "About", "leagues": "Leagues", "generated": "This analysis was generated automatically by GoalScoreLab from match data.",
         "season_matches": "This season's matches", "upcoming_round": "Upcoming matches", "recent": "Recent results",
@@ -439,6 +439,11 @@ def squad_html(lang, sq, now):
     return out + "</ul></div>"
 
 
+def plural(word, n, lang):
+    """Angolban egyes szám 1-nél ('1 goal'); a magyarban a szám után mindig egyes szám áll."""
+    return word[:-1] if lang == "en" and n == 1 and word.endswith("s") else word
+
+
 def scorers_html(lang, rows, limit=5, title=None):
     t = T[lang]
     if not rows:
@@ -447,7 +452,8 @@ def scorers_html(lang, rows, limit=5, title=None):
     out = f'<h2>{E(title or t["scorers"])}</h2><div class="card"><table><tbody>'
     for r in rows:
         out += (f'<tr><td>{E(r["name"] or "")}<div class="note" style="margin:0">{E(comp_name(r["comp"], lang))}</div></td>'
-                f'<td class="r"><b>{r["goals"]}</b> {t["goals"]}</td><td class="r">{r["assists"]} {t["assists"]}</td></tr>')
+                f'<td class="r"><b>{r["goals"]}</b> {plural(t["goals"], r["goals"], lang)}</td>'
+                f'<td class="r">{r["assists"]} {plural(t["assists"], r["assists"], lang)}</td></tr>')
     return out + "</tbody></table></div>"
 
 
@@ -977,9 +983,9 @@ ABOUT = {
 <li><b>Átláthatóság:</b> a <a href="/hogyan-szamolunk/">Hogyan számolunk?</a> oldalon közérthetően leírjuk a módszert.</li>
 <li><b>Őszinteség:</b> minden előrejelzés a meccs kezdésekor befagy, és a „Pontosság” fülön bárki láthatja, milyen arányban talált a modell.</li>
 <li><b>Függetlenség:</b> az oldal nem fogadási oldal, nem ajánl fogadóirodát, és az előrejelzések statisztikai becslések, nem tanácsok.</li>
-<li><b>Frissesség:</b> az adatok 10 percenként automatikusan frissülnek.</li>
+<li><b>Frissesség:</b> az adatok a nap folyamán automatikusan frissülnek, általában 30–60 percenként.</li>
 </ul>
-<p>Az adatok forrása a football-data.org.</p>
+<p>Az adatok forrása a football-data.org, az NB I adatai a Highlightlytól származnak.</p>
 </div>"""),
     "en": ("About", "Who makes GoalScoreLab and why.", """
 <h1>About</h1>
@@ -991,9 +997,9 @@ ABOUT = {
 <li><b>Transparency:</b> the <a href="/en/methodology/">How it works</a> page explains the method in plain language.</li>
 <li><b>Honesty:</b> every forecast is frozen at kick-off, and anyone can check the hit rate on the “Accuracy” tab.</li>
 <li><b>Independence:</b> this is not a betting site, it recommends no bookmakers, and forecasts are statistical estimates, not advice.</li>
-<li><b>Freshness:</b> data updates automatically every 10 minutes.</li>
+<li><b>Freshness:</b> data updates automatically throughout the day, usually every 30–60 minutes.</li>
 </ul>
-<p>Data source: football-data.org.</p>
+<p>Data sources: football-data.org, and Highlightly for Hungary's NB I.</p>
 </div>"""),
 }
 
@@ -1003,10 +1009,11 @@ def about_page(lang):
     return page(lang, f"{title} | {SITE_NAME}", desc, PATHS[lang]["about"], PATHS["en" if lang == "hu" else "hu"]["about"], body)
 
 
-from texts_method import METHOD  # noqa: E402
+from texts_method import method as method_text  # noqa: E402
 
 def method_page(lang):
-    title, desc, body = METHOD[lang]
+    from model import load_params
+    title, desc, body = method_text(lang, load_params())
     alt = PATHS["en" if lang == "hu" else "hu"]["method"]
     return page(lang, f"{title} | {SITE_NAME}", desc, PATHS[lang]["method"], alt, body, "method")
 
@@ -1058,7 +1065,10 @@ def app_page(lang, payload):
                .replace("{{PRERENDER}}", prerender(lang, payload))
                .replace("{{LANGSW}}", lang_switch(lang, PATHS["hu"]["home"], PATHS["en"]["home"]))
                .replace("{{LANGSW_CSS}}", LANGSW_CSS)
-               .replace("{{FOOTER}}", app_footer(lang)))
+               .replace("{{FOOTER}}", app_footer(lang))
+               .replace("{{SITENAV}}", "".join(
+                   f'<a href="{PATHS[lang][k]}"{" class=on" if k == "home" else ""}>{E(T[lang][lbl])}</a>'
+                   for k, lbl in (("home", "matches"), ("news", "news"), ("teams", "teams"), ("method", "method")))))
 
 
 # ---------------------------------------------------------------- összeállítás

@@ -20,7 +20,7 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 0}
 .wrap{max-width:1100px;margin:0 auto}
 aside{display:none}
 @media(min-width:1100px){.wrap{display:grid;grid-template-columns:minmax(0,640px) 400px;gap:28px;justify-content:center;padding:0 16px}
-  aside{display:block;padding:12px 0 40px}aside .box{position:sticky;top:120px}main{margin:0;max-width:none}}
+  aside{display:block;padding:12px 0 40px}aside .box{position:static}main{margin:0;max-width:none}}
 .chips{display:flex;gap:6px;margin:14px 0 2px;flex-wrap:wrap}
 .chips button{border:1px solid var(--line);background:none;color:var(--muted);padding:5px 12px;border-radius:999px;
   font:500 12.5px Inter,sans-serif;cursor:pointer;min-height:32px}
@@ -110,6 +110,9 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 @media(max-width:520px){.logo img{width:150px}.upd{font-size:10.5px;line-height:1.25;max-width:92px}.upd .lbl{display:block}}
 {{LANGSW_CSS}}
 .team a,td.t a{color:inherit;text-decoration:none}.team a:hover,td.t a:hover{color:var(--pitch)}
+.sitenav{display:flex;gap:16px;flex-wrap:wrap;max-width:1100px;margin:10px auto 0;font-size:14px}
+.sitenav a{color:var(--muted);text-decoration:none}.sitenav a.on{color:var(--ink)}.sitenav a:hover{color:var(--ink)}
+@media(max-width:420px){.sitenav{gap:10px;font-size:13px}}
 .links{display:flex;justify-content:center;gap:16px;margin-top:10px;font-size:12.5px}
 .links a{color:var(--muted)}
 </style>
@@ -118,6 +121,7 @@ tr.cl td:first-child{box-shadow:inset 3px 0 var(--pitch)}
 <header>
   <div class="brand"><a class="logo" href="/" id="home"><img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196"></a>
     <div class="hr"><div class="upd" id="upd"></div>{{LANGSW}}</div></div>
+  <nav class="sitenav">{{SITENAV}}</nav>
 </header>
 <div class="stick"><div class="in">
   <div class="comps" id="comps"></div>
@@ -141,7 +145,7 @@ const I = {
     noNews:"Még nincs hír ebben a kategóriában.", allNews:"Összes hír", more:"Tovább", sideNews:"Friss hírek", newsPath:"/aktualitasok/", teamP:"/csapat/",
     newsNote:"A híreket a GoalScoreLab programja írja automatikusan az eredményekből, a tabellákból és az előrejelzésekből.", all:"Összes", updated:"Utolsó változás", switch:"EN",
     demo:"Előnézet <b>kitalált mintaadatokkal</b>. A csapatnevek valódiak, az eredmények szimuláltak.",
-    noData:"Az adatok nem tölthetők be.", noMatch:"Nincs meccs a kiválasztott időszakban.", live:"Élő", liveNote:"Az élő állás néhány percet késhet, mert az oldal kb. 10 percenként frissül.", played:"Lejátszott meccsek",
+    noData:"Az adatok nem tölthetők be.", noMatch:"Nincs meccs a kiválasztott időszakban.", live:"Élő", liveNote:"Az élő állás késhet, mert az oldal általában 30–60 percenként frissül.", played:"Lejátszott meccsek",
     round:n=>n+". forduló", liveB:"ÉLŐ", ended:"Vége", postponed:"Elhalasztva",
     forecast:"Előrejelzés", outcome:{"1":"hazai győzelem","X":"döntetlen","2":"vendéggyőzelem"}, rel:"Megbízhatóság",
     relv:{"magas":"magas","közepes":"közepes","alacsony":"alacsony"},
@@ -174,7 +178,7 @@ const I = {
     noNews:"No news in this category yet.", allNews:"All news", more:"More", sideNews:"Latest news", newsPath:"/en/news/", teamP:"/en/team/",
     newsNote:"News items are written automatically by GoalScoreLab from results, tables and forecasts.", all:"All", updated:"Last change", switch:"HU",
     demo:"Preview with <b>made-up sample data</b>. Team names are real, results are simulated.",
-    noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", liveNote:"Live scores may be a few minutes behind, as the site updates about every 10 minutes.", played:"Recent results",
+    noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", liveNote:"Live scores may lag behind, as the site usually updates every 30–60 minutes.", played:"Recent results",
     round:n=>"Matchday "+n, liveB:"LIVE", ended:"FT", postponed:"Postponed",
     forecast:"Forecast", outcome:{"1":"home win","X":"draw","2":"away win"}, rel:"Reliability",
     relv:{"magas":"high","közepes":"medium","alacsony":"low"},

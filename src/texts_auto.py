@@ -90,7 +90,7 @@ def match_preview(lang, i, labeled=False):
         else:
             t = f"{name}"
             if pos:
-                t += f" sit {pos}{'st' if pos % 10 == 1 and pos != 11 else 'nd' if pos % 10 == 2 and pos != 12 else 'rd' if pos % 10 == 3 and pos != 13 else 'th'} with {pts} points"
+                t += f" sit {pos}{'st' if pos % 10 == 1 and pos != 11 else 'nd' if pos % 10 == 2 and pos != 12 else 'rd' if pos % 10 == 3 and pos != 13 else 'th'} with {pts} point{'' if pts == 1 else 's'}"
             if form:
                 t += (" and " if pos else " ") + _form_mood(form, lang) + \
                      f", with {_form_words(form, lang)} in their last {len(form)}"
@@ -186,7 +186,7 @@ def team_summary(lang, i):
             s.append(i["zone_text"])
     else:
         if i.get("pos"):
-            s.append(f"{n} are currently {i['pos']}{'st' if i['pos'] % 10 == 1 and i['pos'] != 11 else 'nd' if i['pos'] % 10 == 2 and i['pos'] != 12 else 'rd' if i['pos'] % 10 == 3 and i['pos'] != 13 else 'th'} in {the(i['comp'])} with {i['pts']} points.")
+            s.append(f"{n} are currently {i['pos']}{'st' if i['pos'] % 10 == 1 and i['pos'] != 11 else 'nd' if i['pos'] % 10 == 2 and i['pos'] != 12 else 'rd' if i['pos'] % 10 == 3 and i['pos'] != 13 else 'th'} in {the(i['comp'])} with {i['pts']} point{'' if i['pts'] == 1 else 's'}.")
         if i.get("form"):
             s.append(f"{n} {_form_mood(i['form'], lang)}, with {_form_words(i['form'], lang)} in their last {len(i['form'])}.")
         if i.get("att") is not None:
