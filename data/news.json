@@ -1,5 +1,20 @@
 [
 {
+"id": "fres-564771",
+"date": "2026-12-06T22:00+00:00",
+"type": "featured",
+"comp": "PD",
+"teams": [
+78,
+90
+],
+"hu": "Véget ért a kiemelt meccs: Atlético Madrid – Real Betis 5–6. A modell előrejelzése nem jött be (előrejelzés: 2-1).",
+"en": "Featured match finished: Atlético Madrid 5–6 Real Betis. The model got it wrong (forecast: 2-1).",
+"link": {
+"m": "atletico-madrid-real-betis-2026-12-06"
+}
+},
+{
 "id": "wins-558505-98",
 "date": "2026-12-06T21:45+00:00",
 "type": "streak",

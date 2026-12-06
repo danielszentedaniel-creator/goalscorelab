@@ -51,15 +51,15 @@
      "tla": "ATL",
      "crest": "https://crests.football-data.org/78.png"
     },
-    "playedGames": 15,
-    "form": "L,W,W,L,W",
+    "playedGames": 16,
+    "form": "L,L,W,W,L",
     "won": 11,
     "draw": 1,
-    "lost": 3,
+    "lost": 4,
     "points": 34,
-    "goalsFor": 30,
-    "goalsAgainst": 14,
-    "goalDifference": 16
+    "goalsFor": 35,
+    "goalsAgainst": 20,
+    "goalDifference": 15
    },
    {
     "position": 4,
@@ -70,15 +70,15 @@
      "tla": "BET",
      "crest": "https://crests.football-data.org/90.png"
     },
-    "playedGames": 14,
-    "form": "L,D,W,W,D",
-    "won": 8,
+    "playedGames": 15,
+    "form": "W,L,D,W,W",
+    "won": 9,
     "draw": 3,
     "lost": 3,
-    "points": 27,
-    "goalsFor": 21,
-    "goalsAgainst": 17,
-    "goalDifference": 4
+    "points": 30,
+    "goalsFor": 27,
+    "goalsAgainst": 22,
+    "goalDifference": 5
    },
    {
     "position": 5,
@@ -514,15 +514,15 @@
      "tla": "ATL",
      "crest": "https://crests.football-data.org/78.png"
     },
-    "playedGames": 6,
+    "playedGames": 7,
     "form": "",
     "won": 4,
     "draw": 1,
-    "lost": 1,
+    "lost": 2,
     "points": 13,
-    "goalsFor": 12,
-    "goalsAgainst": 5,
-    "goalDifference": 7
+    "goalsFor": 17,
+    "goalsAgainst": 11,
+    "goalDifference": 6
    },
    {
     "position": 8,
@@ -838,6 +838,25 @@
    {
     "position": 4,
     "team": {
+     "id": 90,
+     "name": "Real Betis Balompié",
+     "shortName": "Real Betis",
+     "tla": "BET",
+     "crest": "https://crests.football-data.org/90.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 4,
+    "draw": 3,
+    "lost": 1,
+    "points": 15,
+    "goalsFor": 15,
+    "goalsAgainst": 13,
+    "goalDifference": 2
+   },
+   {
+    "position": 5,
+    "team": {
      "id": 95,
      "name": "Valencia CF",
      "shortName": "Valencia",
@@ -853,25 +872,6 @@
     "goalsFor": 9,
     "goalsAgainst": 6,
     "goalDifference": 3
-   },
-   {
-    "position": 5,
-    "team": {
-     "id": 90,
-     "name": "Real Betis Balompié",
-     "shortName": "Real Betis",
-     "tla": "BET",
-     "crest": "https://crests.football-data.org/90.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 3,
-    "draw": 3,
-    "lost": 1,
-    "points": 12,
-    "goalsFor": 9,
-    "goalsAgainst": 8,
-    "goalDifference": 1
    },
    {
     "position": 6,
