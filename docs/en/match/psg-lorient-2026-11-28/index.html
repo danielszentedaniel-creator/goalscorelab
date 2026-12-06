@@ -17,7 +17,7 @@
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="hu_HU">
 <meta name="theme-color" content="#0d1411">
-<meta property="og:image" content="https://goalscorelab.com/assets/og-image.png">
+<meta property="og:image" content="https://goalscorelab.com/og/psg-lorient-2026-11-28.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -43,13 +43,16 @@ a{color:var(--pitch);text-decoration:none}a:hover{text-decoration:underline}
 .scores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}
 .scores div{background:var(--panel2);border-radius:8px;padding:8px 4px;text-align:center}
 .scores b{display:block;font:700 20px/1 "Barlow Condensed",sans-serif}.scores span{font-size:12px;color:var(--muted)}
-.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:14px 0 4px}
-.vs .t{font:700 26px/1.1 "Barlow Condensed",sans-serif}.vs .t.r{text-align:right}
-.vs .s{font:700 36px/1 "Barlow Condensed",sans-serif;color:var(--pitch);white-space:nowrap}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;margin:16px 0 6px;
+  padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.vs .t{font:700 26px/1.1 "Barlow Condensed",sans-serif;overflow-wrap:anywhere}.vs .t.r{text-align:right}
+.vs .s{font:700 36px/1 "Barlow Condensed",sans-serif;color:var(--pitch);white-space:nowrap;text-align:center;padding:0 4px}
+@media(max-width:520px){.vs{gap:10px;padding:14px 12px}.vs .t{font-size:21px}.vs .t.long{font-size:17px}.vs .s{font-size:28px}}
 .sq{columns:2 240px;column-gap:24px;font-size:14px}.sq li{list-style:none;padding:4px 0;break-inside:avoid}
 .sq li span{color:var(--muted);font-size:12px}
 .sqh{font:600 13px Inter,sans-serif;color:var(--muted);margin:12px 0 4px;column-span:all}
 .nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}.nav a{color:var(--muted)}.nav a.on{color:var(--ink)}
+@media(max-width:420px){.nav{gap:10px;font-size:13px}}
 main{max-width:760px;margin:0 auto;padding:22px 16px 40px}
 h1{font:700 40px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.3px;text-wrap:balance}
 h2{font:600 20px/1.2 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.6px;text-transform:uppercase;
@@ -82,6 +85,10 @@ td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 table.cmp{width:100%;margin:4px 0 16px}table.cmp th{font-size:13px}table.cmp td:first-child{color:var(--muted)}
 .flist a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
 .flist a:last-child{border-bottom:0}.flist b{color:var(--pitch)}
+.news .nh{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted);margin-bottom:6px}
+.news .tag{font-weight:700;color:var(--pitch);text-transform:uppercase;letter-spacing:.4px;font-size:11px}
+.news.upset .tag{color:#e8b04a}.news.table .tag,.news.leader .tag{color:#5aa9e6}.news p{margin:0;line-height:1.5}
+.news .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--pitch)}
 .chart{width:100%;height:auto;max-height:300px;display:block}
 .note{font-size:13px;color:var(--muted);margin-top:8px}
 footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
@@ -93,12 +100,12 @@ footer a{color:var(--muted);text-decoration:underline}
 <body>
 <header class="top"><div class="in">
 <a class="brand" href="/en/"><img src="/assets/logo-dark.png" alt="GoalScoreLab" width="640" height="196" class="logoimg"></a>
-<nav class="nav"><a href="/en/" class="on">Matches</a><a href="/en/teams/" class="">Teams</a><a href="/en/methodology/" class="">How it works</a></nav><div class="langsw" role="group" aria-label="Nyelv / Language"><a href="/meccs/psg-lorient-2026-11-28/" hreflang="hu" lang="hu" class=""><svg width="18" height="12" viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="4" fill="#fff"/><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg><span>HU</span></a><a href="/en/match/psg-lorient-2026-11-28/" hreflang="en" lang="en" class="on" aria-current="true"><svg width="18" height="12" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="12"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></a></div>
+<nav class="nav"><a href="/en/" class="on">Matches</a><a href="/en/news/" class="">News</a><a href="/en/teams/" class="">Teams</a><a href="/en/methodology/" class="">How it works</a></nav><div class="langsw" role="group" aria-label="Nyelv / Language"><a href="/meccs/psg-lorient-2026-11-28/" hreflang="hu" lang="hu" class=""><svg width="18" height="12" viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="4" fill="#fff"/><rect width="6" height="1.34" fill="#CD2A3E"/><rect y="2.66" width="6" height="1.34" fill="#436F4D"/></svg><span>HU</span></a><a href="/en/match/psg-lorient-2026-11-28/" hreflang="en" lang="en" class="on" aria-current="true"><svg width="18" height="12" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="12"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></a></div>
 </div></header>
 <main>
 <p class="sub">Ligue 1 · Matchday 12 · 28 Nov 20:45</p><h1 style="font-size:30px;margin-top:6px">PSG – Lorient</h1><div class="vs"><div class="t"><a class="tlink" href="/en/team/psg/">PSG</a></div><div class="s">2–0</div><div class="t r"><a class="tlink" href="/en/team/lorient/">Lorient</a></div></div><h2>Forecast</h2><div class="card"><div class="mt"><span>Forecast: <b style="color:var(--ink)">2-0</b></span><span>Expected goals: 2.38–0.89</span></div><div class="bar"><div class="h" style="width:69.8%">70%</div><div class="d" style="width:18.5%">18%</div><div class="a" style="width:11.6%">12%</div></div><div class="legend"><span>Home</span><span>Draw</span><span>Away</span></div><p style="margin-top:12px"><b style="color:var(--pitch)">✓ Correct</b></p><p class="note">Back-test: this forecast was calculated afterwards, using only data from before the match.</p></div><h2>Preview</h2><div class="card prose"><p>PSG hosted Lorient on 28 Nov 20:45 in Ligue 1 (Matchday 12).</p><p>PSG sit 1st with 32 points and are in excellent form, with 4 wins, 1 draw and 0 defeats in their last 5. Lorient sit 9th with 19 points and have been inconsistent, with 2 wins, 2 draws and 1 defeat in their last 5.</p><p>At home PSG average 2.7 goals scored and 1.1 conceded per game, while Lorient average 0.8 scored and 0.4 conceded on the road.</p><p>Of the 2 meetings in our database, PSG won 0, Lorient won 0 and 2 ended level. The most recent finished PSG 2–2 Lorient (2 May).</p><p>The model makes PSG clear favourites (70%). Expected goals: 2.38–0.89, so a high-scoring game is likely; the forecast score is 2-0.</p><p>Final score: PSG 2–0 Lorient. The model expected 2-0 and got the outcome right – exact score included.</p><p class="note">This analysis was generated automatically by GoalScoreLab from match data. <a href="/en/methodology/">How it works</a></p></div><h2>Form – last 5 matches</h2><div class="card"><table><tbody><tr><td><a class="tlink" href="/en/team/psg/">PSG</a></td><td class="r"><span class="res W" style="margin-left:4px">W</span><span class="res W" style="margin-left:4px">W</span><span class="res W" style="margin-left:4px">W</span><span class="res W" style="margin-left:4px">W</span><span class="res D" style="margin-left:4px">D</span></td></tr><tr><td><a class="tlink" href="/en/team/lorient/">Lorient</a></td><td class="r"><span class="res W" style="margin-left:4px">W</span><span class="res D" style="margin-left:4px">D</span><span class="res L" style="margin-left:4px">L</span><span class="res W" style="margin-left:4px">W</span><span class="res D" style="margin-left:4px">D</span></td></tr></tbody></table></div><h2>Head to head</h2><div class="card"><table><tbody><tr><td>2 May<div class="note" style="margin:0">Ligue 1</div></td><td class="r">PSG 2–2 Lorient</td></tr><tr><td>29 Oct<div class="note" style="margin:0">Ligue 1</div></td><td class="r">Lorient 1–1 PSG</td></tr></tbody></table></div><h2>Key players</h2><div class="card"><table><tbody><tr><td>Ferrán Torres (PSG)<div class="note" style="margin:0">Ligue 1</div></td><td class="r"><b>6</b> goals</td><td class="r">1 assists</td></tr><tr><td>Ousmane Dembélé (PSG)<div class="note" style="margin:0">Champions League</div></td><td class="r"><b>4</b> goals</td><td class="r">3 assists</td></tr></tbody></table></div>
 </main>
 <footer><p style="margin-bottom:8px">Leagues: <a href="/en/league/premier-league/">Premier League</a> · <a href="/en/league/champions-league/">Champions League</a> · <a href="/en/league/la-liga/">La Liga</a> · <a href="/en/league/serie-a/">Serie A</a> · <a href="/en/league/bundesliga/">Bundesliga</a> · <a href="/en/league/ligue-1/">Ligue 1</a> · <a href="/en/league/nb-i/">NB I</a></p>
-Football data provided by the Football-Data.org API · Forecasts are statistical estimates, not betting advice. · <a href="/en/methodology/">How it works</a> · <a href="/en/about/">About</a></footer>
+Football data provided by the Football-Data.org API · NB I data: Highlightly · Forecasts are statistical estimates, not betting advice. · <a href="/en/methodology/">How it works</a> · <a href="/en/about/">About</a></footer>
 </body>
 </html>
