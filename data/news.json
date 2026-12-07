@@ -172,6 +172,21 @@
 }
 },
 {
+"id": "rep-564771",
+"date": "2026-12-06T22:00+00:00",
+"type": "report",
+"comp": "PD",
+"teams": [
+78,
+90
+],
+"hu": "Real Betis fordított Atlético Madrid ellen (6–5). Gólszerzők: Marc Pubill 6'; Giuliano Simeone Baldini 31'; Isco 39'; Abde Ezzalzouli 46', 90+9'; Cucho Hernández 51'; Nelson Deossa 55'; Alejandro Baena Rodríguez 64'; Jonathan David 67'; Alejandro Grimaldo 81' (11m); Troy Parrott 86'.",
+"en": "Real Betis come from behind to beat Atlético Madrid (6–5). Scorers: Marc Pubill 6'; Giuliano Simeone Baldini 31'; Isco 39'; Abde Ezzalzouli 46', 90+9'; Cucho Hernández 51'; Nelson Deossa 55'; Alejandro Baena Rodríguez 64'; Jonathan David 67'; Alejandro Grimaldo 81' (pen); Troy Parrott 86'.",
+"link": {
+"m": "atletico-madrid-real-betis-2026-12-06"
+}
+},
+{
 "id": "fres-564771",
 "date": "2026-12-06T22:00+00:00",
 "type": "featured",
@@ -287,6 +302,21 @@
 }
 },
 {
+"id": "rep-2327809276",
+"date": "2026-12-06T20:00+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1000490960,
+1000554785
+],
+"hu": "Ferencváros egy félidő alatt eldöntötte a meccset Honvéd ellen (3–0). Gólszerzők: Toon Raemaekers 3'; Kristoffer Zachariassen 14'; Ádám Madarász 45+1'.",
+"en": "Ferencváros had it wrapped up by half-time against Honvéd (3–0). Scorers: Toon Raemaekers 3'; Kristoffer Zachariassen 14'; Ádám Madarász 45+1'.",
+"link": {
+"m": "budapest-honved-ferencvarosi-tc-2026-12-06"
+}
+},
+{
 "id": "fres-2327809276",
 "date": "2026-12-06T20:00+00:00",
 "type": "featured",
@@ -299,6 +329,21 @@
 "en": "Featured match (Budapest derby) finished: Honvéd 0–3 Ferencváros. The model got it right (forecast: 0-1).",
 "link": {
 "m": "budapest-honved-ferencvarosi-tc-2026-12-06"
+}
+},
+{
+"id": "rep-564774",
+"date": "2026-12-06T19:30+00:00",
+"type": "report",
+"comp": "PD",
+"teams": [
+82,
+95
+],
+"hu": "Valencia nagy arányban nyert Getafe ellen (3–0). Gólszerzők: José Luis García Vayá 65' (11m); Arnaut Danjuma 68', 78'.",
+"en": "Valencia thrash Getafe (3–0). Scorers: José Luis García Vayá 65' (pen); Arnaut Danjuma 68', 78'.",
+"link": {
+"m": "getafe-valencia-2026-12-06"
 }
 },
 {
@@ -345,6 +390,21 @@
 }
 },
 {
+"id": "rep-560672",
+"date": "2026-12-06T18:30+00:00",
+"type": "report",
+"comp": "PL",
+"teams": [
+73,
+57
+],
+"hu": "Pontosztozkodás: Tottenham – Arsenal (1–1). Gólszerzők: Mohammed Kudus 37'; Gabriel dos Santos Magalhães 74'.",
+"en": "Honours even between Tottenham and Arsenal (1–1). Scorers: Mohammed Kudus 37'; Gabriel dos Santos Magalhães 74'.",
+"link": {
+"m": "tottenham-arsenal-2026-12-06"
+}
+},
+{
 "id": "fres-560672",
 "date": "2026-12-06T18:30+00:00",
 "type": "featured",
@@ -357,6 +417,21 @@
 "en": "Featured match (North London derby) finished: Tottenham 1–1 Arsenal. The model got it wrong (forecast: 0-1).",
 "link": {
 "m": "tottenham-arsenal-2026-12-06"
+}
+},
+{
+"id": "rep-2327810978",
+"date": "2026-12-06T17:30+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002035525,
+1000575209
+],
+"hu": "Vasas fordított Puskás Akadémia ellen (4–2). Gólszerzők: Zsolt Nagy 5'; Z. Varga 11'; B. Barkóczi 34', 47'; Bence Janos Petho 77'; Patrick Iyinbor 81'.",
+"en": "Vasas come from behind to beat Puskás Akadémia (4–2). Scorers: Zsolt Nagy 5'; Z. Varga 11'; B. Barkóczi 34', 47'; Bence Janos Petho 77'; Patrick Iyinbor 81'.",
+"link": {
+"m": "puskas-akademia-vasas-sc-2026-12-06"
 }
 },
 {
@@ -388,6 +463,21 @@
 }
 },
 {
+"id": "rep-565876",
+"date": "2026-12-06T16:30+00:00",
+"type": "report",
+"comp": "BL1",
+"teams": [
+6,
+4
+],
+"hu": "Dortmund legyőzte Schalke csapatát (1–0). Gólszerzők: Serhou Guirassy 19'.",
+"en": "Dortmund beat Schalke (1–0). Scorers: Serhou Guirassy 19'.",
+"link": {
+"m": "schalke-dortmund-2026-12-06"
+}
+},
+{
 "id": "fres-565876",
 "date": "2026-12-06T16:30+00:00",
 "type": "featured",
@@ -400,6 +490,21 @@
 "en": "Featured match (Revierderby) finished: Schalke 0–1 Dortmund. The model got it right (forecast: 0-1).",
 "link": {
 "m": "schalke-dortmund-2026-12-06"
+}
+},
+{
+"id": "rep-560675",
+"date": "2026-12-06T16:00+00:00",
+"type": "report",
+"comp": "PL",
+"teams": [
+67,
+71
+],
+"hu": "Sunderland legyőzte Newcastle csapatát (1–0). Gólszerzők: Trai Hume 45+5' (11m).",
+"en": "Sunderland beat Newcastle (1–0). Scorers: Trai Hume 45+5' (pen).",
+"link": {
+"m": "newcastle-sunderland-2026-12-06"
 }
 },
 {
@@ -443,6 +548,21 @@
 "en": "Elche's relegation risk has risen from 24% to 34%.",
 "link": {
 "t": "elche"
+}
+},
+{
+"id": "rep-2327812680",
+"date": "2026-12-06T15:15+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002055098,
+1002044886
+],
+"hu": "ZTE két gólos hátrányból mentett pontot Győri ETO ellen (2–2). Gólszerzők: Viktor Djukanovic 16' (11m); Luka Kulenović 20'; Maxsuell Alegria 45+2'; Fabricio Amato 78'.",
+"en": "ZTE fight back from two goals down to draw with Győri ETO (2–2). Scorers: Viktor Djukanovic 16' (pen); Luka Kulenović 20'; Maxsuell Alegria 45+2'; Fabricio Amato 78'.",
+"link": {
+"m": "zalaegerszegi-te-gyori-eto-fc-2026-12-06"
 }
 },
 {
@@ -750,6 +870,36 @@
 }
 },
 {
+"id": "rep-2327810127",
+"date": "2026-12-05T20:15+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002045737,
+1002039780
+],
+"hu": "Nyíregyháza egy félidő alatt eldöntötte a meccset MTK ellen (4–0). Gólszerzők: Nemanja Antonov 24' (11m), 41' (11m); Balint Katona 60'; Zsombor Hös 90+1'.",
+"en": "Nyíregyháza had it wrapped up by half-time against MTK (4–0). Scorers: Nemanja Antonov 24' (pen), 41' (pen); Balint Katona 60'; Zsombor Hös 90+1'.",
+"link": {
+"m": "nyiregyhaza-mtk-budapest-2026-12-05"
+}
+},
+{
+"id": "rep-2327811829",
+"date": "2026-12-05T18:00+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1001919789,
+1002034674
+],
+"hu": "Újpest fordított Paks ellen (2–1). Gólszerzők: Milan Gyorfi 45+2'; Patrizio Stronati 68'; Muhamed Tijani 79'.",
+"en": "Újpest come from behind to beat Paks (2–1). Scorers: Milan Gyorfi 45+2'; Patrizio Stronati 68'; Muhamed Tijani 79'.",
+"link": {
+"m": "ujpest-paks-2026-12-05"
+}
+},
+{
 "id": "upset-565879",
 "date": "2026-12-05T16:30+00:00",
 "type": "upset",
@@ -777,6 +927,21 @@
 "en": "Upset: Monza beat Como 1907 (Monza 2–0 Como 1907). The model gave this only a 14% chance.",
 "link": {
 "m": "monza-como-1907-2026-12-05"
+}
+},
+{
+"id": "rep-2327808425",
+"date": "2026-12-05T15:30+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002036376,
+1002038078
+],
+"hu": "Debrecen győzött Kisvárda ellen (2–0). Gólszerzők: Blaz Boskovic 49'; Sohan Baldoni 75'.",
+"en": "Victory for Debrecen against Kisvárda (2–0). Scorers: Blaz Boskovic 49'; Sohan Baldoni 75'.",
+"link": {
+"m": "debreceni-vsc-kisvarda-2026-12-05"
 }
 }
 ]
