@@ -1,0 +1,908 @@
+{
+ "fetched": "2026-12-07T01:19:26+00:00",
+ "match": [
+  {
+   "venue": {
+    "city": null,
+    "name": null,
+    "country": null,
+    "capacity": null
+   },
+   "referee": {
+    "name": null,
+    "nationality": null
+   },
+   "forecast": {
+    "status": null,
+    "temperature": null
+   },
+   "events": [
+    {
+     "team": {
+      "id": 554785,
+      "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+      "name": "Ferencvárosi TC"
+     },
+     "time": "10",
+     "type": "Goal",
+     "assist": null,
+     "player": "marius corbu",
+     "playerId": 20953982,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "45",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Ádám Szamosi",
+     "playerId": 73420823,
+     "substituted": "I. Pekár",
+     "assistingPlayerId": 47028898
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "51",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Branko Pauljević",
+     "playerId": 4571105,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 554785,
+      "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+      "name": "Ferencvárosi TC"
+     },
+     "time": "64",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Ádám Madarász",
+     "playerId": null,
+     "substituted": "Matúš Bero",
+     "assistingPlayerId": 5976796
+    },
+    {
+     "team": {
+      "id": 554785,
+      "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+      "name": "Ferencvárosi TC"
+     },
+     "time": "64",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Daniel Arzani",
+     "playerId": 180635,
+     "substituted": "Kristoffer Zachariassen",
+     "assistingPlayerId": 326501
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "64",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Alberto Mari",
+     "playerId": 46380068,
+     "substituted": "Kevin Sydney Kantor",
+     "assistingPlayerId": 73497298
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "77",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Patrik Pinte",
+     "playerId": 14334950,
+     "substituted": "Dominik Hancz",
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 554785,
+      "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+      "name": "Ferencvárosi TC"
+     },
+     "time": "77",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Ádám Nagy",
+     "playerId": 4907595,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "79",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Deian Boldor",
+     "playerId": 5093550,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 554785,
+      "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+      "name": "Ferencvárosi TC"
+     },
+     "time": "81",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Bamidele Isa Yusuf",
+     "playerId": 32164573,
+     "substituted": "Habib Maïga",
+     "assistingPlayerId": 3305645
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "81",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Alex Szabó",
+     "playerId": 46642015,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "85",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Csontos Dominik Zoltan",
+     "playerId": 28800156,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "88",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Pablo García Ruiz",
+     "playerId": 90311172,
+     "substituted": "Á. Somogyi",
+     "assistingPlayerId": 91857094
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "time": "88",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Csontos Dominik Zoltan",
+     "playerId": 28800156,
+     "substituted": "Reda Eddarraj",
+     "assistingPlayerId": 87635030
+    },
+    {
+     "team": {
+      "id": 554785,
+      "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+      "name": "Ferencvárosi TC"
+     },
+     "time": "90",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Lenny Joseph",
+     "playerId": 3479847,
+     "substituted": "Krisztian Lisztes",
+     "assistingPlayerId": 55133316
+    }
+   ],
+   "predictions": {
+    "live": [
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T16:50:38.730Z",
+      "probabilities": {
+       "away": "8.96%",
+       "draw": "16.41%",
+       "home": "74.64%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T17:01:02.934Z",
+      "probabilities": {
+       "away": "4.06%",
+       "draw": "9.85%",
+       "home": "86.08%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T17:11:03.398Z",
+      "probabilities": {
+       "away": "3.67%",
+       "draw": "9.96%",
+       "home": "86.37%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T17:20:45.155Z",
+      "probabilities": {
+       "away": "3.21%",
+       "draw": "10.11%",
+       "home": "86.68%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T17:30:42.764Z",
+      "probabilities": {
+       "away": "3.02%",
+       "draw": "10.85%",
+       "home": "86.13%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T17:41:02.219Z",
+      "probabilities": {
+       "away": "3.03%",
+       "draw": "10.97%",
+       "home": "86.00%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T17:51:13.114Z",
+      "probabilities": {
+       "away": "2.96%",
+       "draw": "10.99%",
+       "home": "86.05%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T18:00:52.217Z",
+      "probabilities": {
+       "away": "2.63%",
+       "draw": "11.42%",
+       "home": "85.95%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T18:10:40.328Z",
+      "probabilities": {
+       "away": "2.28%",
+       "draw": "11.41%",
+       "home": "86.31%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T18:21:02.504Z",
+      "probabilities": {
+       "away": "1.31%",
+       "draw": "10.91%",
+       "home": "87.78%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T18:31:07.733Z",
+      "probabilities": {
+       "away": "0.66%",
+       "draw": "7.98%",
+       "home": "91.36%"
+      }
+     }
+    ],
+    "prematch": [
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-11-27T10:19:41.450Z",
+      "probabilities": {
+       "away": "10.94%",
+       "draw": "17.54%",
+       "home": "71.52%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-11-28T11:35:28.522Z",
+      "probabilities": {
+       "away": "10.94%",
+       "draw": "17.54%",
+       "home": "71.52%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-11-29T11:19:55.968Z",
+      "probabilities": {
+       "away": "10.94%",
+       "draw": "17.54%",
+       "home": "71.52%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-11-30T09:22:12.236Z",
+      "probabilities": {
+       "away": "8.90%",
+       "draw": "15.30%",
+       "home": "75.80%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-01T09:43:57.473Z",
+      "probabilities": {
+       "away": "9.01%",
+       "draw": "15.23%",
+       "home": "75.76%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-02T09:32:01.901Z",
+      "probabilities": {
+       "away": "8.82%",
+       "draw": "15.33%",
+       "home": "75.85%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Ferencvárosi TC is most likely to win the game against Budapest Honved.",
+      "generatedAt": "2026-12-03T10:35:40.276Z",
+      "probabilities": {
+       "away": "8.86%",
+       "draw": "15.30%",
+       "home": "75.84%"
+      }
+     }
+    ]
+   },
+   "statistics": [
+    {
+     "team": {
+      "id": 554785,
+      "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+      "name": "Ferencvárosi TC"
+     },
+     "statistics": [
+      {
+       "value": 0,
+       "displayName": "Big Chances Created"
+      },
+      {
+       "value": 107,
+       "displayName": "Attacks"
+      },
+      {
+       "value": 16,
+       "displayName": "Free Kicks"
+      },
+      {
+       "value": 7,
+       "displayName": "Successful Crosses"
+      },
+      {
+       "value": 23,
+       "displayName": "Crosses"
+      },
+      {
+       "value": 221,
+       "displayName": "Passes Own Half"
+      },
+      {
+       "value": 288,
+       "displayName": "Passes Opposition Half"
+      },
+      {
+       "value": 15,
+       "displayName": "Successful Long Passes"
+      },
+      {
+       "value": 39,
+       "displayName": "Long Passes"
+      },
+      {
+       "value": 17,
+       "displayName": "Throw-Ins"
+      },
+      {
+       "value": 10,
+       "displayName": "Key Passes"
+      },
+      {
+       "value": 126,
+       "displayName": "Passes Into Final Third"
+      },
+      {
+       "value": 75,
+       "displayName": "Backward Passes"
+      },
+      {
+       "value": 5,
+       "displayName": "Goal Kicks"
+      },
+      {
+       "value": 14,
+       "displayName": "Interceptions"
+      },
+      {
+       "value": 11,
+       "displayName": "Successful Tackles"
+      },
+      {
+       "value": 16,
+       "displayName": "Tackles"
+      },
+      {
+       "value": 12,
+       "displayName": "Clearances"
+      },
+      {
+       "value": 10,
+       "displayName": "Successful Aerial Duels"
+      },
+      {
+       "value": 19,
+       "displayName": "Aerial Duels"
+      },
+      {
+       "value": 9,
+       "displayName": "Successful Dribbles"
+      },
+      {
+       "value": 14,
+       "displayName": "Dribbles"
+      },
+      {
+       "value": 0.08,
+       "displayName": "Shots accuracy"
+      },
+      {
+       "value": 83,
+       "displayName": "Failed passes"
+      },
+      {
+       "value": 0.59,
+       "displayName": "Possession"
+      },
+      {
+       "value": 1,
+       "displayName": "Shots on target"
+      },
+      {
+       "value": 4,
+       "displayName": "Corners"
+      },
+      {
+       "value": 4,
+       "displayName": "Offsides"
+      },
+      {
+       "value": 403,
+       "displayName": "Successful passes"
+      },
+      {
+       "value": 0,
+       "displayName": "Red cards"
+      },
+      {
+       "value": 8,
+       "displayName": "Shots off target"
+      },
+      {
+       "value": 3,
+       "displayName": "Blocked shots"
+      },
+      {
+       "value": 9,
+       "displayName": "Shots within penalty area"
+      },
+      {
+       "value": 486,
+       "displayName": "Total passes"
+      },
+      {
+       "value": 2,
+       "displayName": "Goalkeeper saves"
+      },
+      {
+       "value": 21,
+       "displayName": "Fouls"
+      },
+      {
+       "value": 1,
+       "displayName": "Yellow cards"
+      },
+      {
+       "value": 3,
+       "displayName": "Shots outside penalty area"
+      }
+     ]
+    },
+    {
+     "team": {
+      "id": 490960,
+      "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+      "name": "Budapest Honved"
+     },
+     "statistics": [
+      {
+       "value": 0,
+       "displayName": "Big Chances Created"
+      },
+      {
+       "value": 64,
+       "displayName": "Attacks"
+      },
+      {
+       "value": 21,
+       "displayName": "Free Kicks"
+      },
+      {
+       "value": 3,
+       "displayName": "Successful Crosses"
+      },
+      {
+       "value": 13,
+       "displayName": "Crosses"
+      },
+      {
+       "value": 206,
+       "displayName": "Passes Own Half"
+      },
+      {
+       "value": 149,
+       "displayName": "Passes Opposition Half"
+      },
+      {
+       "value": 20,
+       "displayName": "Successful Long Passes"
+      },
+      {
+       "value": 41,
+       "displayName": "Long Passes"
+      },
+      {
+       "value": 16,
+       "displayName": "Throw-Ins"
+      },
+      {
+       "value": 5,
+       "displayName": "Key Passes"
+      },
+      {
+       "value": 44,
+       "displayName": "Passes Into Final Third"
+      },
+      {
+       "value": 51,
+       "displayName": "Backward Passes"
+      },
+      {
+       "value": 7,
+       "displayName": "Goal Kicks"
+      },
+      {
+       "value": 13,
+       "displayName": "Interceptions"
+      },
+      {
+       "value": 8,
+       "displayName": "Successful Tackles"
+      },
+      {
+       "value": 15,
+       "displayName": "Tackles"
+      },
+      {
+       "value": 30,
+       "displayName": "Clearances"
+      },
+      {
+       "value": 9,
+       "displayName": "Successful Aerial Duels"
+      },
+      {
+       "value": 19,
+       "displayName": "Aerial Duels"
+      },
+      {
+       "value": 8,
+       "displayName": "Successful Dribbles"
+      },
+      {
+       "value": 16,
+       "displayName": "Dribbles"
+      },
+      {
+       "value": 0.29,
+       "displayName": "Shots accuracy"
+      },
+      {
+       "value": 79,
+       "displayName": "Failed passes"
+      },
+      {
+       "value": 0.41,
+       "displayName": "Possession"
+      },
+      {
+       "value": 2,
+       "displayName": "Shots on target"
+      },
+      {
+       "value": 4,
+       "displayName": "Corners"
+      },
+      {
+       "value": 1,
+       "displayName": "Offsides"
+      },
+      {
+       "value": 263,
+       "displayName": "Successful passes"
+      },
+      {
+       "value": 0,
+       "displayName": "Red cards"
+      },
+      {
+       "value": 2,
+       "displayName": "Shots off target"
+      },
+      {
+       "value": 3,
+       "displayName": "Blocked shots"
+      },
+      {
+       "value": 2,
+       "displayName": "Shots within penalty area"
+      },
+      {
+       "value": 342,
+       "displayName": "Total passes"
+      },
+      {
+       "value": 0,
+       "displayName": "Goalkeeper saves"
+      },
+      {
+       "value": 16,
+       "displayName": "Fouls"
+      },
+      {
+       "value": 4,
+       "displayName": "Yellow cards"
+      },
+      {
+       "value": 5,
+       "displayName": "Shots outside penalty area"
+      }
+     ]
+    }
+   ],
+   "id": 1327752259,
+   "round": "Regular Season - 5",
+   "date": "2026-12-03T16:45:00.000Z",
+   "country": {
+    "code": "HU",
+    "name": "Hungary",
+    "logo": "https://highlightly.net/soccer/images/countries/HU.svg"
+   },
+   "state": {
+    "clock": 90,
+    "score": {
+     "current": "1 - 0",
+     "penalties": null
+    },
+    "description": "Finished"
+   },
+   "awayTeam": {
+    "id": 490960,
+    "logo": "https://highlightly.net/soccer/images/teams/490960.png",
+    "name": "Budapest Honved",
+    "topPlayers": [
+     {
+      "name": "Kevin Kántor",
+      "position": "Attacker",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 27
+       }
+      ]
+     },
+     {
+      "name": "Szilveszter Hangya",
+      "position": "Midfielder",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     },
+     {
+      "name": "Alex Szabó",
+      "position": "Defender",
+      "statistics": [
+       {
+        "name": "Interceptions",
+        "value": 0
+       },
+       {
+        "name": "Tackles",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     }
+    ],
+    "shots": []
+   },
+   "homeTeam": {
+    "id": 554785,
+    "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+    "name": "Ferencvárosi TC",
+    "topPlayers": [
+     {
+      "name": "Lenny Joseph",
+      "position": "Attacker",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 89
+       }
+      ]
+     },
+     {
+      "name": "Marius Corbu",
+      "position": "Midfielder",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 1
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     },
+     {
+      "name": "Cadu",
+      "position": "Defender",
+      "statistics": [
+       {
+        "name": "Interceptions",
+        "value": 1
+       },
+       {
+        "name": "Tackles",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     }
+    ],
+    "shots": []
+   },
+   "league": {
+    "id": 231405,
+    "logo": "https://highlightly.net/soccer/images/leagues/231405.png",
+    "name": "NB I",
+    "season": 2026
+   },
+   "news": []
+  }
+ ]
+}

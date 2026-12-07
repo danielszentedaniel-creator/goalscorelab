@@ -1,0 +1,933 @@
+{
+ "fetched": "2026-12-07T01:19:26+00:00",
+ "match": [
+  {
+   "venue": {
+    "city": null,
+    "name": null,
+    "country": null,
+    "capacity": null
+   },
+   "referee": {
+    "name": null,
+    "nationality": null
+   },
+   "forecast": {
+    "status": null,
+    "temperature": null
+   },
+   "events": [
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "5",
+     "type": "VAR Goal Cancelled",
+     "assist": null,
+     "player": "Josua Mejias",
+     "playerId": 16727732,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "24",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Dominik Kocsis",
+     "playerId": 46390855,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2038078,
+      "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+      "name": "Kisvárda"
+     },
+     "time": "30",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Dominik Soltész",
+     "playerId": 21507178,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2038078,
+      "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+      "name": "Kisvárda"
+     },
+     "time": "45+3",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Marko Matanovic",
+     "playerId": 21485765,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "45",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Dávid Patai",
+     "playerId": 101010266,
+     "substituted": "blaz boskovic",
+     "assistingPlayerId": 26043836
+    },
+    {
+     "team": {
+      "id": 2038078,
+      "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+      "name": "Kisvárda"
+     },
+     "time": "45",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Teslim Abdulateef Balogun",
+     "playerId": 104577704,
+     "substituted": "Jasmin Mešanović",
+     "assistingPlayerId": 1471855
+    },
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "49",
+     "type": "Goal",
+     "assist": "Balazs Dzsudzsak",
+     "player": "blaz boskovic",
+     "playerId": 26043836,
+     "substituted": null,
+     "assistingPlayerId": 8146754
+    },
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "61",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Dominik Kocsis",
+     "playerId": 46390855,
+     "substituted": "Imre egri",
+     "assistingPlayerId": 71811145
+    },
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "61",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Vilmos Csanad Denes",
+     "playerId": 47071080,
+     "substituted": "Sohan Baldoni",
+     "assistingPlayerId": 57321467
+    },
+    {
+     "team": {
+      "id": 2038078,
+      "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+      "name": "Kisvárda"
+     },
+     "time": "64",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Miroszláv Babják",
+     "playerId": 95761666,
+     "substituted": "Gennadiy Szikszai",
+     "assistingPlayerId": 98859789
+    },
+    {
+     "team": {
+      "id": 2038078,
+      "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+      "name": "Kisvárda"
+     },
+     "time": "64",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Bence Bíró",
+     "playerId": 6764247,
+     "substituted": "Christián Herc",
+     "assistingPlayerId": 9849329
+    },
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "75",
+     "type": "Goal",
+     "assist": "blaz boskovic",
+     "player": "Sohan Baldoni",
+     "playerId": 57321467,
+     "substituted": null,
+     "assistingPlayerId": 26043836
+    },
+    {
+     "team": {
+      "id": 2038078,
+      "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+      "name": "Kisvárda"
+     },
+     "time": "77",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Krisztian Nagy",
+     "playerId": 4480784,
+     "substituted": "Amos Youga",
+     "assistingPlayerId": 3332693
+    },
+    {
+     "team": {
+      "id": 2038078,
+      "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+      "name": "Kisvárda"
+     },
+     "time": "77",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Marko Matanovic",
+     "playerId": 21485765,
+     "substituted": "Soma Novothny",
+     "assistingPlayerId": 5503617
+    },
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "82",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Ákos Szendrei",
+     "playerId": 24276217,
+     "substituted": "Bryan Adinany",
+     "assistingPlayerId": 3355394
+    },
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "time": "87",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Adrián Guerrero Aguilar",
+     "playerId": 19771598,
+     "substituted": "Rotem Keller",
+     "assistingPlayerId": 42379218
+    }
+   ],
+   "predictions": {
+    "live": [
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T13:42:52.944Z",
+      "probabilities": {
+       "away": "16.04%",
+       "draw": "21.55%",
+       "home": "62.41%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T13:53:32.836Z",
+      "probabilities": {
+       "away": "15.85%",
+       "draw": "23.77%",
+       "home": "60.38%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T14:02:26.764Z",
+      "probabilities": {
+       "away": "15.19%",
+       "draw": "24.76%",
+       "home": "60.05%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T14:12:50.724Z",
+      "probabilities": {
+       "away": "14.06%",
+       "draw": "26.69%",
+       "home": "59.25%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T14:22:44.720Z",
+      "probabilities": {
+       "away": "13.19%",
+       "draw": "28.03%",
+       "home": "58.78%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T14:32:46.469Z",
+      "probabilities": {
+       "away": "13.19%",
+       "draw": "28.05%",
+       "home": "58.76%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T14:42:16.825Z",
+      "probabilities": {
+       "away": "4.76%",
+       "draw": "14.86%",
+       "home": "80.38%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T14:52:26.057Z",
+      "probabilities": {
+       "away": "3.48%",
+       "draw": "13.58%",
+       "home": "82.94%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T15:03:16.262Z",
+      "probabilities": {
+       "away": "2.60%",
+       "draw": "13.39%",
+       "home": "84.01%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T15:14:30.389Z",
+      "probabilities": {
+       "away": "0.95%",
+       "draw": "6.72%",
+       "home": "92.33%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T15:23:53.771Z",
+      "probabilities": {
+       "away": "0.87%",
+       "draw": "6.49%",
+       "home": "92.64%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T15:34:30.750Z",
+      "probabilities": {
+       "away": "0.87%",
+       "draw": "6.49%",
+       "home": "92.64%"
+      }
+     }
+    ],
+    "prematch": [
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-11-29T11:32:34.362Z",
+      "probabilities": {
+       "away": "17.01%",
+       "draw": "21.62%",
+       "home": "61.37%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-11-30T09:35:20.289Z",
+      "probabilities": {
+       "away": "20.45%",
+       "draw": "23.16%",
+       "home": "56.40%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-01T09:59:00.802Z",
+      "probabilities": {
+       "away": "19.88%",
+       "draw": "22.93%",
+       "home": "57.19%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-02T09:52:22.153Z",
+      "probabilities": {
+       "away": "21.01%",
+       "draw": "24.00%",
+       "home": "54.99%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-03T11:04:28.949Z",
+      "probabilities": {
+       "away": "20.16%",
+       "draw": "23.65%",
+       "home": "56.19%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-04T09:41:15.773Z",
+      "probabilities": {
+       "away": "19.26%",
+       "draw": "23.00%",
+       "home": "57.74%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Debreceni VSC is most likely to win the game against Kisvárda.",
+      "generatedAt": "2026-12-05T11:29:13.876Z",
+      "probabilities": {
+       "away": "14.57%",
+       "draw": "20.45%",
+       "home": "64.98%"
+      }
+     }
+    ]
+   },
+   "statistics": [
+    {
+     "team": {
+      "id": 2036376,
+      "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+      "name": "Debreceni VSC"
+     },
+     "statistics": [
+      {
+       "value": 4,
+       "displayName": "Big Chances Created"
+      },
+      {
+       "value": 99,
+       "displayName": "Attacks"
+      },
+      {
+       "value": 14,
+       "displayName": "Free Kicks"
+      },
+      {
+       "value": 10,
+       "displayName": "Successful Crosses"
+      },
+      {
+       "value": 18,
+       "displayName": "Crosses"
+      },
+      {
+       "value": 199,
+       "displayName": "Passes Own Half"
+      },
+      {
+       "value": 297,
+       "displayName": "Passes Opposition Half"
+      },
+      {
+       "value": 29,
+       "displayName": "Successful Long Passes"
+      },
+      {
+       "value": 50,
+       "displayName": "Long Passes"
+      },
+      {
+       "value": 28,
+       "displayName": "Throw-Ins"
+      },
+      {
+       "value": 19,
+       "displayName": "Key Passes"
+      },
+      {
+       "value": 100,
+       "displayName": "Passes Into Final Third"
+      },
+      {
+       "value": 72,
+       "displayName": "Backward Passes"
+      },
+      {
+       "value": 5,
+       "displayName": "Goal Kicks"
+      },
+      {
+       "value": 8,
+       "displayName": "Interceptions"
+      },
+      {
+       "value": 10,
+       "displayName": "Successful Tackles"
+      },
+      {
+       "value": 15,
+       "displayName": "Tackles"
+      },
+      {
+       "value": 13,
+       "displayName": "Clearances"
+      },
+      {
+       "value": 19,
+       "displayName": "Successful Aerial Duels"
+      },
+      {
+       "value": 30,
+       "displayName": "Aerial Duels"
+      },
+      {
+       "value": 8,
+       "displayName": "Successful Dribbles"
+      },
+      {
+       "value": 18,
+       "displayName": "Dribbles"
+      },
+      {
+       "value": 0.32,
+       "displayName": "Shots accuracy"
+      },
+      {
+       "value": 83,
+       "displayName": "Failed passes"
+      },
+      {
+       "value": 0.64,
+       "displayName": "Possession"
+      },
+      {
+       "value": 7,
+       "displayName": "Shots on target"
+      },
+      {
+       "value": 5,
+       "displayName": "Corners"
+      },
+      {
+       "value": 5,
+       "displayName": "Offsides"
+      },
+      {
+       "value": 395,
+       "displayName": "Successful passes"
+      },
+      {
+       "value": 0,
+       "displayName": "Red cards"
+      },
+      {
+       "value": 13,
+       "displayName": "Shots off target"
+      },
+      {
+       "value": 2,
+       "displayName": "Blocked shots"
+      },
+      {
+       "value": 15,
+       "displayName": "Shots within penalty area"
+      },
+      {
+       "value": 478,
+       "displayName": "Total passes"
+      },
+      {
+       "value": 3,
+       "displayName": "Goalkeeper saves"
+      },
+      {
+       "value": 18,
+       "displayName": "Fouls"
+      },
+      {
+       "value": 1,
+       "displayName": "Yellow cards"
+      },
+      {
+       "value": 7,
+       "displayName": "Shots outside penalty area"
+      }
+     ]
+    },
+    {
+     "team": {
+      "id": 2038078,
+      "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+      "name": "Kisvárda"
+     },
+     "statistics": [
+      {
+       "value": 0,
+       "displayName": "Big Chances Created"
+      },
+      {
+       "value": 57,
+       "displayName": "Attacks"
+      },
+      {
+       "value": 18,
+       "displayName": "Free Kicks"
+      },
+      {
+       "value": 3,
+       "displayName": "Successful Crosses"
+      },
+      {
+       "value": 12,
+       "displayName": "Crosses"
+      },
+      {
+       "value": 160,
+       "displayName": "Passes Own Half"
+      },
+      {
+       "value": 118,
+       "displayName": "Passes Opposition Half"
+      },
+      {
+       "value": 15,
+       "displayName": "Successful Long Passes"
+      },
+      {
+       "value": 58,
+       "displayName": "Long Passes"
+      },
+      {
+       "value": 17,
+       "displayName": "Throw-Ins"
+      },
+      {
+       "value": 8,
+       "displayName": "Key Passes"
+      },
+      {
+       "value": 34,
+       "displayName": "Passes Into Final Third"
+      },
+      {
+       "value": 27,
+       "displayName": "Backward Passes"
+      },
+      {
+       "value": 10,
+       "displayName": "Goal Kicks"
+      },
+      {
+       "value": 6,
+       "displayName": "Interceptions"
+      },
+      {
+       "value": 11,
+       "displayName": "Successful Tackles"
+      },
+      {
+       "value": 14,
+       "displayName": "Tackles"
+      },
+      {
+       "value": 29,
+       "displayName": "Clearances"
+      },
+      {
+       "value": 11,
+       "displayName": "Successful Aerial Duels"
+      },
+      {
+       "value": 30,
+       "displayName": "Aerial Duels"
+      },
+      {
+       "value": 6,
+       "displayName": "Successful Dribbles"
+      },
+      {
+       "value": 15,
+       "displayName": "Dribbles"
+      },
+      {
+       "value": 0.23,
+       "displayName": "Shots accuracy"
+      },
+      {
+       "value": 79,
+       "displayName": "Failed passes"
+      },
+      {
+       "value": 0.36,
+       "displayName": "Possession"
+      },
+      {
+       "value": 3,
+       "displayName": "Shots on target"
+      },
+      {
+       "value": 5,
+       "displayName": "Corners"
+      },
+      {
+       "value": 3,
+       "displayName": "Offsides"
+      },
+      {
+       "value": 187,
+       "displayName": "Successful passes"
+      },
+      {
+       "value": 0,
+       "displayName": "Red cards"
+      },
+      {
+       "value": 4,
+       "displayName": "Shots off target"
+      },
+      {
+       "value": 6,
+       "displayName": "Blocked shots"
+      },
+      {
+       "value": 10,
+       "displayName": "Shots within penalty area"
+      },
+      {
+       "value": 266,
+       "displayName": "Total passes"
+      },
+      {
+       "value": 5,
+       "displayName": "Goalkeeper saves"
+      },
+      {
+       "value": 14,
+       "displayName": "Fouls"
+      },
+      {
+       "value": 2,
+       "displayName": "Yellow cards"
+      },
+      {
+       "value": 3,
+       "displayName": "Shots outside penalty area"
+      }
+     ]
+    }
+   ],
+   "id": 1327808425,
+   "round": "Regular Season - 16",
+   "date": "2026-12-05T13:30:00.000Z",
+   "country": {
+    "code": "HU",
+    "name": "Hungary",
+    "logo": "https://highlightly.net/soccer/images/countries/HU.svg"
+   },
+   "state": {
+    "clock": 90,
+    "score": {
+     "current": "2 - 0",
+     "penalties": null
+    },
+    "description": "Finished"
+   },
+   "awayTeam": {
+    "id": 2038078,
+    "logo": "https://highlightly.net/soccer/images/teams/2038078.png",
+    "name": "Kisvárda",
+    "topPlayers": [
+     {
+      "name": "Soma Novothny",
+      "position": "Attacker",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 14
+       }
+      ]
+     },
+     {
+      "name": "Hianga'a Mbock",
+      "position": "Midfielder",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     },
+     {
+      "name": "Dominik Soltész",
+      "position": "Defender",
+      "statistics": [
+       {
+        "name": "Interceptions",
+        "value": 3
+       },
+       {
+        "name": "Tackles",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     }
+    ],
+    "shots": []
+   },
+   "homeTeam": {
+    "id": 2036376,
+    "logo": "https://highlightly.net/soccer/images/teams/2036376.png",
+    "name": "Debreceni VSC",
+    "topPlayers": [
+     {
+      "name": "Sohan Baldoni",
+      "position": "Attacker",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 2
+       },
+       {
+        "name": "Minutes",
+        "value": 30
+       }
+      ]
+     },
+     {
+      "name": "Blaž Bošković",
+      "position": "Midfielder",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 1
+       },
+       {
+        "name": "Minutes",
+        "value": 45
+       }
+      ]
+     },
+     {
+      "name": "Bence Batik",
+      "position": "Defender",
+      "statistics": [
+       {
+        "name": "Interceptions",
+        "value": 4
+       },
+       {
+        "name": "Tackles",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     }
+    ],
+    "shots": []
+   },
+   "league": {
+    "id": 231405,
+    "logo": "https://highlightly.net/soccer/images/leagues/231405.png",
+    "name": "NB I",
+    "season": 2026
+   },
+   "news": []
+  }
+ ]
+}

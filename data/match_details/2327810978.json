@@ -1,0 +1,964 @@
+{
+ "fetched": "2026-12-07T01:19:26+00:00",
+ "match": [
+  {
+   "venue": {
+    "city": null,
+    "name": null,
+    "country": null,
+    "capacity": null
+   },
+   "referee": {
+    "name": null,
+    "nationality": null
+   },
+   "forecast": {
+    "status": null,
+    "temperature": null
+   },
+   "events": [
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "5",
+     "type": "Goal",
+     "assist": "Laros Duarte",
+     "player": "Zsolt Nagy",
+     "playerId": 4585112,
+     "substituted": null,
+     "assistingPlayerId": 6027350
+    },
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "11",
+     "type": "Goal",
+     "assist": null,
+     "player": "Z. Varga",
+     "playerId": 92635690,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "32",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Patrick Iyinbor",
+     "playerId": 51431443,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "34",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "András Németh",
+     "playerId": 26065893,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "34",
+     "type": "Goal",
+     "assist": "András Radó",
+     "player": "B. Barkóczi",
+     "playerId": 71810984,
+     "substituted": null,
+     "assistingPlayerId": 4586400
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "47",
+     "type": "Goal",
+     "assist": "Dominik Balazs Sztojka",
+     "player": "B. Barkóczi",
+     "playerId": 71810984,
+     "substituted": null,
+     "assistingPlayerId": 52357354
+    },
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "53",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Zsolt Nagy",
+     "playerId": 4585112,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "62",
+     "type": "Substitution",
+     "assist": null,
+     "player": "András Radó",
+     "playerId": 4586400,
+     "substituted": "Márk Kovácsréti",
+     "assistingPlayerId": 4595416
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "62",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Dominik Balazs Sztojka",
+     "playerId": 52357354,
+     "substituted": "B. Rab",
+     "assistingPlayerId": 67773909
+    },
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "62",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Z. Varga",
+     "playerId": 92635690,
+     "substituted": "Martin Kern",
+     "assistingPlayerId": 65258767
+    },
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "62",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Dániel Lukács",
+     "playerId": 93432962,
+     "substituted": "Brandon Ormonde-Ottewill",
+     "assistingPlayerId": 6070015
+    },
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "69",
+     "type": "Substitution",
+     "assist": null,
+     "player": "András Németh",
+     "playerId": 26065893,
+     "substituted": "Lamin Colley",
+     "assistingPlayerId": 21147665
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "72",
+     "type": "Substitution",
+     "assist": null,
+     "player": "B. Barkóczi",
+     "playerId": 71810984,
+     "substituted": "C. Molnár",
+     "assistingPlayerId": 67551729
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "72",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Márk Koszta",
+     "playerId": 4581570,
+     "substituted": "Bence Janos Petho",
+     "assistingPlayerId": 4490283
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "75",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Sandor Hidi",
+     "playerId": 4512662,
+     "substituted": "Szabolcs Mezei",
+     "assistingPlayerId": 4496240
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "77",
+     "type": "Goal",
+     "assist": "Márk Kovácsréti",
+     "player": "Bence Janos Petho",
+     "playerId": 4490283,
+     "substituted": null,
+     "assistingPlayerId": 4595416
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "time": "81",
+     "type": "Goal",
+     "assist": "Jozef Urblík",
+     "player": "Patrick Iyinbor",
+     "playerId": 51431443,
+     "substituted": null,
+     "assistingPlayerId": 4585595
+    },
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "81",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Palkó Dárdai",
+     "playerId": 4082631,
+     "substituted": "Mikael Soisalo",
+     "assistingPlayerId": 1388457
+    },
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "time": "81",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Laros Duarte",
+     "playerId": 6027350,
+     "substituted": "Zsolt Krupa",
+     "assistingPlayerId": 98308364
+    }
+   ],
+   "predictions": {
+    "live": [
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-06T15:42:43.140Z",
+      "probabilities": {
+       "away": "8.74%",
+       "draw": "14.41%",
+       "home": "76.85%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-06T15:53:00.297Z",
+      "probabilities": {
+       "away": "6.57%",
+       "draw": "12.54%",
+       "home": "80.89%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-06T16:01:52.864Z",
+      "probabilities": {
+       "away": "6.60%",
+       "draw": "13.08%",
+       "home": "80.32%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-06T16:11:45.245Z",
+      "probabilities": {
+       "away": "14.90%",
+       "draw": "24.33%",
+       "home": "60.76%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-06T16:21:45.741Z",
+      "probabilities": {
+       "away": "13.36%",
+       "draw": "24.26%",
+       "home": "62.38%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-06T16:32:25.626Z",
+      "probabilities": {
+       "away": "13.36%",
+       "draw": "24.23%",
+       "home": "62.41%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "The match will most likely result in a draw.",
+      "generatedAt": "2026-12-06T16:42:07.525Z",
+      "probabilities": {
+       "away": "27.77%",
+       "draw": "38.01%",
+       "home": "34.22%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "The match will most likely result in a draw.",
+      "generatedAt": "2026-12-06T16:52:02.084Z",
+      "probabilities": {
+       "away": "24.99%",
+       "draw": "43.72%",
+       "home": "31.29%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "The match will most likely result in a draw.",
+      "generatedAt": "2026-12-06T17:01:48.994Z",
+      "probabilities": {
+       "away": "23.43%",
+       "draw": "52.15%",
+       "home": "24.42%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Vasas SC is most likely to win the game against Puskás Akadémia.",
+      "generatedAt": "2026-12-06T17:12:18.851Z",
+      "probabilities": {
+       "away": "90.31%",
+       "draw": "8.20%",
+       "home": "1.49%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Vasas SC is most likely to win the game against Puskás Akadémia.",
+      "generatedAt": "2026-12-06T17:22:13.734Z",
+      "probabilities": {
+       "away": "92.83%",
+       "draw": "6.24%",
+       "home": "0.93%"
+      }
+     }
+    ],
+    "prematch": [
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-11-30T09:46:42.976Z",
+      "probabilities": {
+       "away": "33.07%",
+       "draw": "26.82%",
+       "home": "40.11%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-01T10:12:34.729Z",
+      "probabilities": {
+       "away": "33.31%",
+       "draw": "26.87%",
+       "home": "39.82%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-02T10:08:36.465Z",
+      "probabilities": {
+       "away": "32.37%",
+       "draw": "25.36%",
+       "home": "42.27%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-03T11:25:50.670Z",
+      "probabilities": {
+       "away": "32.21%",
+       "draw": "25.66%",
+       "home": "42.13%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-04T10:04:13.260Z",
+      "probabilities": {
+       "away": "32.44%",
+       "draw": "25.54%",
+       "home": "42.02%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-05T11:56:39.555Z",
+      "probabilities": {
+       "away": "31.75%",
+       "draw": "25.70%",
+       "home": "42.55%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Puskás Akadémia is most likely to win the game against Vasas SC.",
+      "generatedAt": "2026-12-06T11:02:37.099Z",
+      "probabilities": {
+       "away": "31.65%",
+       "draw": "26.21%",
+       "home": "42.13%"
+      }
+     }
+    ]
+   },
+   "statistics": [
+    {
+     "team": {
+      "id": 2035525,
+      "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+      "name": "Puskás Akadémia"
+     },
+     "statistics": [
+      {
+       "value": 3,
+       "displayName": "Big Chances Created"
+      },
+      {
+       "value": 86,
+       "displayName": "Attacks"
+      },
+      {
+       "value": 6,
+       "displayName": "Free Kicks"
+      },
+      {
+       "value": 6,
+       "displayName": "Successful Crosses"
+      },
+      {
+       "value": 25,
+       "displayName": "Crosses"
+      },
+      {
+       "value": 254,
+       "displayName": "Passes Own Half"
+      },
+      {
+       "value": 250,
+       "displayName": "Passes Opposition Half"
+      },
+      {
+       "value": 24,
+       "displayName": "Successful Long Passes"
+      },
+      {
+       "value": 50,
+       "displayName": "Long Passes"
+      },
+      {
+       "value": 19,
+       "displayName": "Throw-Ins"
+      },
+      {
+       "value": 11,
+       "displayName": "Key Passes"
+      },
+      {
+       "value": 80,
+       "displayName": "Passes Into Final Third"
+      },
+      {
+       "value": 86,
+       "displayName": "Backward Passes"
+      },
+      {
+       "value": 3,
+       "displayName": "Goal Kicks"
+      },
+      {
+       "value": 11,
+       "displayName": "Interceptions"
+      },
+      {
+       "value": 9,
+       "displayName": "Successful Tackles"
+      },
+      {
+       "value": 13,
+       "displayName": "Tackles"
+      },
+      {
+       "value": 13,
+       "displayName": "Clearances"
+      },
+      {
+       "value": 8,
+       "displayName": "Successful Aerial Duels"
+      },
+      {
+       "value": 24,
+       "displayName": "Aerial Duels"
+      },
+      {
+       "value": 11,
+       "displayName": "Successful Dribbles"
+      },
+      {
+       "value": 22,
+       "displayName": "Dribbles"
+      },
+      {
+       "value": 0.46,
+       "displayName": "Shots accuracy"
+      },
+      {
+       "value": 80,
+       "displayName": "Failed passes"
+      },
+      {
+       "value": 0.48,
+       "displayName": "Possession"
+      },
+      {
+       "value": 6,
+       "displayName": "Shots on target"
+      },
+      {
+       "value": 3,
+       "displayName": "Corners"
+      },
+      {
+       "value": 1,
+       "displayName": "Offsides"
+      },
+      {
+       "value": 399,
+       "displayName": "Successful passes"
+      },
+      {
+       "value": 0,
+       "displayName": "Red cards"
+      },
+      {
+       "value": 3,
+       "displayName": "Shots off target"
+      },
+      {
+       "value": 4,
+       "displayName": "Blocked shots"
+      },
+      {
+       "value": 5,
+       "displayName": "Shots within penalty area"
+      },
+      {
+       "value": 479,
+       "displayName": "Total passes"
+      },
+      {
+       "value": 4,
+       "displayName": "Goalkeeper saves"
+      },
+      {
+       "value": 18,
+       "displayName": "Fouls"
+      },
+      {
+       "value": 2,
+       "displayName": "Yellow cards"
+      },
+      {
+       "value": 8,
+       "displayName": "Shots outside penalty area"
+      }
+     ]
+    },
+    {
+     "team": {
+      "id": 575209,
+      "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+      "name": "Vasas SC"
+     },
+     "statistics": [
+      {
+       "value": 3,
+       "displayName": "Big Chances Created"
+      },
+      {
+       "value": 86,
+       "displayName": "Attacks"
+      },
+      {
+       "value": 18,
+       "displayName": "Free Kicks"
+      },
+      {
+       "value": 2,
+       "displayName": "Successful Crosses"
+      },
+      {
+       "value": 9,
+       "displayName": "Crosses"
+      },
+      {
+       "value": 302,
+       "displayName": "Passes Own Half"
+      },
+      {
+       "value": 250,
+       "displayName": "Passes Opposition Half"
+      },
+      {
+       "value": 19,
+       "displayName": "Successful Long Passes"
+      },
+      {
+       "value": 40,
+       "displayName": "Long Passes"
+      },
+      {
+       "value": 17,
+       "displayName": "Throw-Ins"
+      },
+      {
+       "value": 11,
+       "displayName": "Key Passes"
+      },
+      {
+       "value": 68,
+       "displayName": "Passes Into Final Third"
+      },
+      {
+       "value": 76,
+       "displayName": "Backward Passes"
+      },
+      {
+       "value": 5,
+       "displayName": "Goal Kicks"
+      },
+      {
+       "value": 9,
+       "displayName": "Interceptions"
+      },
+      {
+       "value": 9,
+       "displayName": "Successful Tackles"
+      },
+      {
+       "value": 19,
+       "displayName": "Tackles"
+      },
+      {
+       "value": 20,
+       "displayName": "Clearances"
+      },
+      {
+       "value": 16,
+       "displayName": "Successful Aerial Duels"
+      },
+      {
+       "value": 24,
+       "displayName": "Aerial Duels"
+      },
+      {
+       "value": 8,
+       "displayName": "Successful Dribbles"
+      },
+      {
+       "value": 15,
+       "displayName": "Dribbles"
+      },
+      {
+       "value": 0.53,
+       "displayName": "Shots accuracy"
+      },
+      {
+       "value": 81,
+       "displayName": "Failed passes"
+      },
+      {
+       "value": 0.52,
+       "displayName": "Possession"
+      },
+      {
+       "value": 8,
+       "displayName": "Shots on target"
+      },
+      {
+       "value": 3,
+       "displayName": "Corners"
+      },
+      {
+       "value": 1,
+       "displayName": "Offsides"
+      },
+      {
+       "value": 462,
+       "displayName": "Successful passes"
+      },
+      {
+       "value": 0,
+       "displayName": "Red cards"
+      },
+      {
+       "value": 3,
+       "displayName": "Shots off target"
+      },
+      {
+       "value": 4,
+       "displayName": "Blocked shots"
+      },
+      {
+       "value": 7,
+       "displayName": "Shots within penalty area"
+      },
+      {
+       "value": 543,
+       "displayName": "Total passes"
+      },
+      {
+       "value": 4,
+       "displayName": "Goalkeeper saves"
+      },
+      {
+       "value": 6,
+       "displayName": "Fouls"
+      },
+      {
+       "value": 1,
+       "displayName": "Yellow cards"
+      },
+      {
+       "value": 8,
+       "displayName": "Shots outside penalty area"
+      }
+     ]
+    }
+   ],
+   "id": 1327810978,
+   "round": "Regular Season - 16",
+   "date": "2026-12-06T15:30:00.000Z",
+   "country": {
+    "code": "HU",
+    "name": "Hungary",
+    "logo": "https://highlightly.net/soccer/images/countries/HU.svg"
+   },
+   "state": {
+    "clock": 90,
+    "score": {
+     "current": "2 - 4",
+     "penalties": null
+    },
+    "description": "Finished"
+   },
+   "awayTeam": {
+    "id": 575209,
+    "logo": "https://highlightly.net/soccer/images/teams/575209.png",
+    "name": "Vasas SC",
+    "topPlayers": [
+     {
+      "name": "Bence Petho",
+      "position": "Attacker",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 1
+       },
+       {
+        "name": "Minutes",
+        "value": 19
+       }
+      ]
+     },
+     {
+      "name": "Barnabás Barkóczi",
+      "position": "Midfielder",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 3
+       },
+       {
+        "name": "Minutes",
+        "value": 71
+       }
+      ]
+     },
+     {
+      "name": "Áron Doktorics",
+      "position": "Defender",
+      "statistics": [
+       {
+        "name": "Interceptions",
+        "value": 5
+       },
+       {
+        "name": "Tackles",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     }
+    ],
+    "shots": []
+   },
+   "homeTeam": {
+    "id": 2035525,
+    "logo": "https://highlightly.net/soccer/images/teams/2035525.png",
+    "name": "Puskás Akadémia",
+    "topPlayers": [
+     {
+      "name": "András Németh",
+      "position": "Attacker",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 1
+       },
+       {
+        "name": "Minutes",
+        "value": 68
+       }
+      ]
+     },
+     {
+      "name": "Zsombor Varga",
+      "position": "Midfielder",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 2
+       },
+       {
+        "name": "Minutes",
+        "value": 61
+       }
+      ]
+     },
+     {
+      "name": "Zsolt Nagy",
+      "position": "Defender",
+      "statistics": [
+       {
+        "name": "Interceptions",
+        "value": 3
+       },
+       {
+        "name": "Tackles",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     }
+    ],
+    "shots": []
+   },
+   "league": {
+    "id": 231405,
+    "logo": "https://highlightly.net/soccer/images/leagues/231405.png",
+    "name": "NB I",
+    "season": 2026
+   },
+   "news": []
+  }
+ ]
+}

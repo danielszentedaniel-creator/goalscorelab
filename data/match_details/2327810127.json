@@ -1,0 +1,947 @@
+{
+ "fetched": "2026-12-07T01:19:26+00:00",
+ "match": [
+  {
+   "venue": {
+    "city": null,
+    "name": null,
+    "country": null,
+    "capacity": null
+   },
+   "referee": {
+    "name": null,
+    "nationality": null
+   },
+   "forecast": {
+    "status": null,
+    "temperature": null
+   },
+   "events": [
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "21",
+     "type": "VAR Penalty",
+     "assist": null,
+     "player": "Zsombor Hös",
+     "playerId": 93432318,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "24",
+     "type": "Penalty",
+     "assist": null,
+     "player": "Nemanja Antonov",
+     "playerId": 1381051,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "37",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Zsombor Hös",
+     "playerId": 93432318,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "41",
+     "type": "Penalty",
+     "assist": null,
+     "player": "Nemanja Antonov",
+     "playerId": 1381051,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2039780,
+      "logo": "https://highlightly.net/soccer/images/teams/2039780.png",
+      "name": "MTK Budapest"
+     },
+     "time": "45+5",
+     "type": "Red Card",
+     "assist": null,
+     "player": "Ilia Beriashvili",
+     "playerId": 3921309,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2039780,
+      "logo": "https://highlightly.net/soccer/images/teams/2039780.png",
+      "name": "MTK Budapest"
+     },
+     "time": "45",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Gyorgy Komaromi",
+     "playerId": 4583019,
+     "substituted": "Krisztián László",
+     "assistingPlayerId": 75991188
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "57",
+     "type": "Substitution",
+     "assist": null,
+     "player": "batoum",
+     "playerId": 84398930,
+     "substituted": "Marko Regža",
+     "assistingPlayerId": 11652690
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "60",
+     "type": "Goal",
+     "assist": "Marko Regža",
+     "player": "Balint Katona",
+     "playerId": 46681138,
+     "substituted": null,
+     "assistingPlayerId": 11652690
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "66",
+     "type": "Yellow Card",
+     "assist": null,
+     "player": "Matyas Katona",
+     "playerId": 32061533,
+     "substituted": null,
+     "assistingPlayerId": null
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "69",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Matyas Katona",
+     "playerId": 32061533,
+     "substituted": "György Toma",
+     "assistingPlayerId": 4510086
+    },
+    {
+     "team": {
+      "id": 2039780,
+      "logo": "https://highlightly.net/soccer/images/teams/2039780.png",
+      "name": "MTK Budapest"
+     },
+     "time": "76",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Mark Kerezsi Zalan",
+     "playerId": 52911677,
+     "substituted": "Á. Zubor",
+     "assistingPlayerId": 105094192
+    },
+    {
+     "team": {
+      "id": 2039780,
+      "logo": "https://highlightly.net/soccer/images/teams/2039780.png",
+      "name": "MTK Budapest"
+     },
+     "time": "76",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Gabor Jurek",
+     "playerId": 52357515,
+     "substituted": "János Mikolay Timóteus",
+     "assistingPlayerId": 102785774
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "82",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Milan Kovacs",
+     "playerId": 4483682,
+     "substituted": "Csaba Máté",
+     "assistingPlayerId": 94135566
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "83",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Levente Katona",
+     "playerId": 31917921,
+     "substituted": "Dominik kaczvinszki",
+     "assistingPlayerId": 67553339
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "83",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Balint Katona",
+     "playerId": 46681138,
+     "substituted": "Žan Medved",
+     "assistingPlayerId": 9127083
+    },
+    {
+     "team": {
+      "id": 2039780,
+      "logo": "https://highlightly.net/soccer/images/teams/2039780.png",
+      "name": "MTK Budapest"
+     },
+     "time": "88",
+     "type": "Substitution",
+     "assist": null,
+     "player": "Soma Szuhodovszki",
+     "playerId": 4558708,
+     "substituted": "Dániel Horváth",
+     "assistingPlayerId": 60730320
+    },
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "time": "90+1",
+     "type": "Goal",
+     "assist": "Csaba Máté",
+     "player": "Zsombor Hös",
+     "playerId": 93432318,
+     "substituted": null,
+     "assistingPlayerId": 94135566
+    }
+   ],
+   "predictions": {
+    "live": [
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T18:22:34.030Z",
+      "probabilities": {
+       "away": "26.17%",
+       "draw": "26.79%",
+       "home": "47.04%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T18:32:30.417Z",
+      "probabilities": {
+       "away": "27.05%",
+       "draw": "28.52%",
+       "home": "44.43%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T18:41:56.111Z",
+      "probabilities": {
+       "away": "13.33%",
+       "draw": "22.47%",
+       "home": "64.19%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T18:52:38.560Z",
+      "probabilities": {
+       "away": "11.20%",
+       "draw": "21.74%",
+       "home": "67.06%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T19:02:37.372Z",
+      "probabilities": {
+       "away": "3.44%",
+       "draw": "9.33%",
+       "home": "87.22%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T19:13:03.026Z",
+      "probabilities": {
+       "away": "1.82%",
+       "draw": "6.43%",
+       "home": "91.75%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T19:22:55.125Z",
+      "probabilities": {
+       "away": "1.73%",
+       "draw": "6.38%",
+       "home": "91.90%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T19:33:12.551Z",
+      "probabilities": {
+       "away": "1.40%",
+       "draw": "6.08%",
+       "home": "92.51%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T19:42:59.323Z",
+      "probabilities": {
+       "away": "1.26%",
+       "draw": "5.78%",
+       "home": "92.96%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T19:53:48.834Z",
+      "probabilities": {
+       "away": "1.35%",
+       "draw": "6.24%",
+       "home": "92.41%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T20:03:32.263Z",
+      "probabilities": {
+       "away": "1.35%",
+       "draw": "6.24%",
+       "home": "92.41%"
+      }
+     },
+     {
+      "type": "live",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T20:13:41.419Z",
+      "probabilities": {
+       "away": "1.38%",
+       "draw": "6.49%",
+       "home": "92.13%"
+      }
+     }
+    ],
+    "prematch": [
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-11-29T11:32:45.500Z",
+      "probabilities": {
+       "away": "31.54%",
+       "draw": "26.48%",
+       "home": "41.98%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-11-30T09:35:28.782Z",
+      "probabilities": {
+       "away": "31.49%",
+       "draw": "26.50%",
+       "home": "42.01%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-01T09:59:08.755Z",
+      "probabilities": {
+       "away": "31.39%",
+       "draw": "26.61%",
+       "home": "42.00%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-02T09:52:31.022Z",
+      "probabilities": {
+       "away": "31.39%",
+       "draw": "26.56%",
+       "home": "42.05%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-03T11:04:40.134Z",
+      "probabilities": {
+       "away": "31.39%",
+       "draw": "26.52%",
+       "home": "42.08%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-04T09:41:28.468Z",
+      "probabilities": {
+       "away": "31.35%",
+       "draw": "26.61%",
+       "home": "42.03%"
+      }
+     },
+     {
+      "type": "prematch",
+      "modelType": "three-way",
+      "description": "Nyíregyháza is most likely to win the game against MTK Budapest.",
+      "generatedAt": "2026-12-05T11:29:23.521Z",
+      "probabilities": {
+       "away": "24.70%",
+       "draw": "25.01%",
+       "home": "50.30%"
+      }
+     }
+    ]
+   },
+   "statistics": [
+    {
+     "team": {
+      "id": 2045737,
+      "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+      "name": "Nyíregyháza"
+     },
+     "statistics": [
+      {
+       "value": 4,
+       "displayName": "Big Chances Created"
+      },
+      {
+       "value": 96,
+       "displayName": "Attacks"
+      },
+      {
+       "value": 13,
+       "displayName": "Free Kicks"
+      },
+      {
+       "value": 7,
+       "displayName": "Successful Crosses"
+      },
+      {
+       "value": 23,
+       "displayName": "Crosses"
+      },
+      {
+       "value": 346,
+       "displayName": "Passes Own Half"
+      },
+      {
+       "value": 318,
+       "displayName": "Passes Opposition Half"
+      },
+      {
+       "value": 30,
+       "displayName": "Successful Long Passes"
+      },
+      {
+       "value": 49,
+       "displayName": "Long Passes"
+      },
+      {
+       "value": 14,
+       "displayName": "Throw-Ins"
+      },
+      {
+       "value": 12,
+       "displayName": "Key Passes"
+      },
+      {
+       "value": 116,
+       "displayName": "Passes Into Final Third"
+      },
+      {
+       "value": 127,
+       "displayName": "Backward Passes"
+      },
+      {
+       "value": 3,
+       "displayName": "Goal Kicks"
+      },
+      {
+       "value": 8,
+       "displayName": "Interceptions"
+      },
+      {
+       "value": 9,
+       "displayName": "Successful Tackles"
+      },
+      {
+       "value": 13,
+       "displayName": "Tackles"
+      },
+      {
+       "value": 15,
+       "displayName": "Clearances"
+      },
+      {
+       "value": 9,
+       "displayName": "Successful Aerial Duels"
+      },
+      {
+       "value": 18,
+       "displayName": "Aerial Duels"
+      },
+      {
+       "value": 8,
+       "displayName": "Successful Dribbles"
+      },
+      {
+       "value": 17,
+       "displayName": "Dribbles"
+      },
+      {
+       "value": 0.44,
+       "displayName": "Shots accuracy"
+      },
+      {
+       "value": 74,
+       "displayName": "Failed passes"
+      },
+      {
+       "value": 0.67,
+       "displayName": "Possession"
+      },
+      {
+       "value": 7,
+       "displayName": "Shots on target"
+      },
+      {
+       "value": 6,
+       "displayName": "Corners"
+      },
+      {
+       "value": 2,
+       "displayName": "Offsides"
+      },
+      {
+       "value": 567,
+       "displayName": "Successful passes"
+      },
+      {
+       "value": 0,
+       "displayName": "Red cards"
+      },
+      {
+       "value": 6,
+       "displayName": "Shots off target"
+      },
+      {
+       "value": 3,
+       "displayName": "Blocked shots"
+      },
+      {
+       "value": 10,
+       "displayName": "Shots within penalty area"
+      },
+      {
+       "value": 641,
+       "displayName": "Total passes"
+      },
+      {
+       "value": 2,
+       "displayName": "Goalkeeper saves"
+      },
+      {
+       "value": 12,
+       "displayName": "Fouls"
+      },
+      {
+       "value": 2,
+       "displayName": "Yellow cards"
+      },
+      {
+       "value": 6,
+       "displayName": "Shots outside penalty area"
+      }
+     ]
+    },
+    {
+     "team": {
+      "id": 2039780,
+      "logo": "https://highlightly.net/soccer/images/teams/2039780.png",
+      "name": "MTK Budapest"
+     },
+     "statistics": [
+      {
+       "value": 0,
+       "displayName": "Big Chances Created"
+      },
+      {
+       "value": 71,
+       "displayName": "Attacks"
+      },
+      {
+       "value": 11,
+       "displayName": "Free Kicks"
+      },
+      {
+       "value": 1,
+       "displayName": "Successful Crosses"
+      },
+      {
+       "value": 8,
+       "displayName": "Crosses"
+      },
+      {
+       "value": 170,
+       "displayName": "Passes Own Half"
+      },
+      {
+       "value": 150,
+       "displayName": "Passes Opposition Half"
+      },
+      {
+       "value": 12,
+       "displayName": "Successful Long Passes"
+      },
+      {
+       "value": 38,
+       "displayName": "Long Passes"
+      },
+      {
+       "value": 24,
+       "displayName": "Throw-Ins"
+      },
+      {
+       "value": 3,
+       "displayName": "Key Passes"
+      },
+      {
+       "value": 32,
+       "displayName": "Passes Into Final Third"
+      },
+      {
+       "value": 54,
+       "displayName": "Backward Passes"
+      },
+      {
+       "value": 5,
+       "displayName": "Goal Kicks"
+      },
+      {
+       "value": 11,
+       "displayName": "Interceptions"
+      },
+      {
+       "value": 10,
+       "displayName": "Successful Tackles"
+      },
+      {
+       "value": 14,
+       "displayName": "Tackles"
+      },
+      {
+       "value": 35,
+       "displayName": "Clearances"
+      },
+      {
+       "value": 9,
+       "displayName": "Successful Aerial Duels"
+      },
+      {
+       "value": 18,
+       "displayName": "Aerial Duels"
+      },
+      {
+       "value": 7,
+       "displayName": "Successful Dribbles"
+      },
+      {
+       "value": 13,
+       "displayName": "Dribbles"
+      },
+      {
+       "value": 0.4,
+       "displayName": "Shots accuracy"
+      },
+      {
+       "value": 78,
+       "displayName": "Failed passes"
+      },
+      {
+       "value": 0.33,
+       "displayName": "Possession"
+      },
+      {
+       "value": 2,
+       "displayName": "Shots on target"
+      },
+      {
+       "value": 1,
+       "displayName": "Corners"
+      },
+      {
+       "value": 2,
+       "displayName": "Offsides"
+      },
+      {
+       "value": 234,
+       "displayName": "Successful passes"
+      },
+      {
+       "value": 1,
+       "displayName": "Red cards"
+      },
+      {
+       "value": 0,
+       "displayName": "Shots off target"
+      },
+      {
+       "value": 3,
+       "displayName": "Blocked shots"
+      },
+      {
+       "value": 0,
+       "displayName": "Shots within penalty area"
+      },
+      {
+       "value": 312,
+       "displayName": "Total passes"
+      },
+      {
+       "value": 3,
+       "displayName": "Goalkeeper saves"
+      },
+      {
+       "value": 13,
+       "displayName": "Fouls"
+      },
+      {
+       "value": 0,
+       "displayName": "Yellow cards"
+      },
+      {
+       "value": 5,
+       "displayName": "Shots outside penalty area"
+      }
+     ]
+    }
+   ],
+   "id": 1327810127,
+   "round": "Regular Season - 16",
+   "date": "2026-12-05T18:15:00.000Z",
+   "country": {
+    "code": "HU",
+    "name": "Hungary",
+    "logo": "https://highlightly.net/soccer/images/countries/HU.svg"
+   },
+   "state": {
+    "clock": 90,
+    "score": {
+     "current": "4 - 0",
+     "penalties": null
+    },
+    "description": "Finished"
+   },
+   "awayTeam": {
+    "id": 2039780,
+    "logo": "https://highlightly.net/soccer/images/teams/2039780.png",
+    "name": "MTK Budapest",
+    "topPlayers": [
+     {
+      "name": "Ádám Zubor",
+      "position": "Attacker",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 15
+       }
+      ]
+     },
+     {
+      "name": "Gábor Jurek",
+      "position": "Midfielder",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 2
+       },
+       {
+        "name": "Minutes",
+        "value": 75
+       }
+      ]
+     },
+     {
+      "name": "Timóteus Mikolay",
+      "position": "Defender",
+      "statistics": [
+       {
+        "name": "Interceptions",
+        "value": 0
+       },
+       {
+        "name": "Tackles",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 15
+       }
+      ]
+     }
+    ],
+    "shots": []
+   },
+   "homeTeam": {
+    "id": 2045737,
+    "logo": "https://highlightly.net/soccer/images/teams/2045737.png",
+    "name": "Nyíregyháza",
+    "topPlayers": [
+     {
+      "name": "Bálint Katona",
+      "position": "Attacker",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 2
+       },
+       {
+        "name": "Minutes",
+        "value": 82
+       }
+      ]
+     },
+     {
+      "name": "Zsombor Hős",
+      "position": "Midfielder",
+      "statistics": [
+       {
+        "name": "Expected Goals",
+        "value": 0
+       },
+       {
+        "name": "Shots On Target",
+        "value": 3
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     },
+     {
+      "name": "Attila Temesvari",
+      "position": "Defender",
+      "statistics": [
+       {
+        "name": "Interceptions",
+        "value": 0
+       },
+       {
+        "name": "Tackles",
+        "value": 0
+       },
+       {
+        "name": "Minutes",
+        "value": 90
+       }
+      ]
+     }
+    ],
+    "shots": []
+   },
+   "league": {
+    "id": 231405,
+    "logo": "https://highlightly.net/soccer/images/leagues/231405.png",
+    "name": "NB I",
+    "season": 2026
+   },
+   "news": []
+  }
+ ]
+}
