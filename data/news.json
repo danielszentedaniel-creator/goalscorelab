@@ -1,5 +1,17 @@
 [
 {
+"id": "week-2026-12-07",
+"date": "2026-12-07T08:00+00:00",
+"type": "weekly",
+"comp": null,
+"teams": [],
+"hu": "Heti összefoglaló: a modell az elmúlt hét 44 meccséből 18 esetben jól jósolta meg a kimenetelt (41%). A hét legnagyobb meglepetése: Monza – Como 1907 2–0 (a modell szerint 14% esélye volt).",
+"en": "Weekly round-up: the model called 18 of last week's 44 matches correctly (41%). Biggest upset: Monza 2–0 Como 1907 (a 14% chance according to the model).",
+"link": {
+"m": "monza-como-1907-2026-12-05"
+}
+},
+{
 "id": "swing-SA-5911-2026-12-07",
 "date": "2026-12-06T23:36+00:00",
 "type": "forecast",
