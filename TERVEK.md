@@ -45,7 +45,7 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 **Teendő**: az első letöltött NB I-meccsek (data/match_details/) alapján megnézni, mely mezők érhetők el
 ingyen az NB I-ben (van-e xG), és erre építeni.
 
-## Közösségi tippjáték (jóváhagyva: 2026. december 6., a meccsbeszámolók után következik)
+## Közösségi tippjáték (elkészült: v20, 2026. december 8. – élesítéshez Cloudflare Worker + TIPS_API_URL változó kell)
 
 - **Hol**: főoldali meccskártyák („Te mit tippelsz? Hazai / Döntetlen / Vendég”, egy koppintás);
   meccsoldal „Tippeld meg!” doboz (pontos eredmény is); saját mérleg (gépen oldalsáv, mobilon Pontosság fül).
@@ -63,6 +63,11 @@ ingyen az NB I-ben (van-e xG), és erre építeni.
   minta: tippeldmeg.hu ÁSZF, de szöveget nem veszünk át).
 - **Korlát**: másik eszközről/böngészőből újra lehet tippelni; csalásbiztos változat (becenév,
   bejelentkezés, ranglista) csak később, ha beindul.
+
+## Saját cikkek (elkészült: v20)
+
+- cikkek/ mappa, egy cikk egy .md fájl (minta: cikkek/minta.md); szerző: GoalScoreLab; magyar + opcionális angol rész (===EN===).
+- Meccsbeszámolók: v19 (mind a 7 bajnokság, Highlightly napi kereten belül).
 
 ## Egyéb ötletek (még nem kértük)
 - cron-job.org külső időzítő a valódi 10 perces frissítéshez (külön végigvezetés).

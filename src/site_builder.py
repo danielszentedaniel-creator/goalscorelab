@@ -9,11 +9,12 @@ Oldalak:  /                     főoldal (élő alkalmazás, előre kirajzolt ta
 """
 import html
 import json
+import re
 import shutil
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from config import (BASE_URL, CLOUDFLARE_ANALYTICS_TOKEN, COMPETITIONS, GOATCOUNTER_CODE, ROOT,
+from config import (BASE_URL, TIPS_API_URL, CLOUDFLARE_ANALYTICS_TOKEN, COMPETITIONS, GOATCOUNTER_CODE, ROOT,
                     SITE_DIR, SITE_NAME, TEMPLATE_DIR, ZONES)
 import texts_article
 import texts_auto
@@ -28,9 +29,11 @@ LEAGUE_SLUG = {"PL": "premier-league", "CL": "champions-league", "PD": "la-liga"
 
 PATHS = {
     "hu": {"home": "/", "teams": "/csapatok/", "team": "/csapat/{}/", "method": "/hogyan-szamolunk/", "match": "/meccs/{}/",
-           "league": "/bajnoksag/{}/", "about": "/rolunk/", "news": "/aktualitasok/"},
+           "league": "/bajnoksag/{}/", "about": "/rolunk/", "news": "/aktualitasok/",
+           "articles": "/cikkek/", "article": "/cikkek/{}/"},
     "en": {"home": "/en/", "teams": "/en/teams/", "team": "/en/team/{}/", "method": "/en/methodology/", "match": "/en/match/{}/",
-           "league": "/en/league/{}/", "about": "/en/about/", "news": "/en/news/"},
+           "league": "/en/league/{}/", "about": "/en/about/", "news": "/en/news/",
+           "articles": "/en/articles/", "article": "/en/article/{}/"},
 }
 
 T = {
@@ -42,7 +45,7 @@ T = {
         "team_news": "Hírek a csapatról", "more": "Tovább",
         "news_types": {"upset": "Meglepetés", "featured": "Kiemelt", "preview": "Kiemelt", "leader": "Éllovas", "table": "Tabella",
                        "forecast": "Esélyek", "streak": "Sorozat", "weekly": "Heti összefoglaló",
-                       "morning": "Mai meccsek", "evening": "Ez történt ma", "scorers": "Góllövőlista", "report": "Beszámoló"},
+                       "morning": "Mai meccsek", "evening": "Ez történt ma", "scorers": "Góllövőlista", "report": "Beszámoló", "article": "Cikk", "community": "Látogatók"},
         "tagline": "Focieredmények és statisztikai előrejelzések",
         "disclaimer": "Az előrejelzések statisztikai becslések, nem fogadási ajánlások.",
         "zones": {"title": "Bajnok", "top4": "Top 4", "top3": "Top 3", "releg": "Kiesés",
@@ -91,7 +94,7 @@ T = {
         "team_news": "Team news", "more": "More",
         "news_types": {"upset": "Upset", "featured": "Featured", "preview": "Featured", "leader": "New leader", "table": "Table",
                        "forecast": "Chances", "streak": "Streak", "weekly": "Weekly round-up",
-                       "morning": "Today's matches", "evening": "Today's round-up", "scorers": "Top scorers", "report": "Match report"},
+                       "morning": "Today's matches", "evening": "Today's round-up", "scorers": "Top scorers", "report": "Match report", "article": "Article", "community": "Visitors"},
         "disclaimer": "Forecasts are statistical estimates, not betting advice.",
         "zones": {"title": "Champion", "top4": "Top 4", "top3": "Top 3", "releg": "Relegation",
                   "top8": "Top 8", "advance": "Qualify"},
@@ -312,6 +315,19 @@ def analytics():
     return out
 
 
+def tips_head():
+    if not TIPS_API_URL:
+        return ""
+    return f'<meta name="gsl-tips" content="{E(TIPS_API_URL)}"><script defer src="/assets/tips.js?v=1"></script>'
+
+
+def tip_box(m):
+    """Közösségi tipp doboz (csak ha be van állítva a Worker, és a meccs nem maradt el)."""
+    if not TIPS_API_URL or m["status"] in ("POSTPONED", "CANCELLED", "SUSPENDED"):
+        return ""
+    return f'<div class="ctip" data-id="{int(m["id"])}" data-ko="{E(m["date"])}"></div>'
+
+
 def head(lang, title, desc, path, alt_path, extra="", og=None):
     alt_lang = "en" if lang == "hu" else "hu"
     hu_path, en_path = (path, alt_path) if lang == "hu" else (alt_path, path)
@@ -339,7 +355,7 @@ def head(lang, title, desc, path, alt_path, extra="", og=None):
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-{analytics()}{extra}"""
+{analytics()}{tips_head()}{extra}"""
 
 
 FLAG_HU = ('<svg width="18" height="12" viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="4" fill="#fff"/>'
@@ -641,7 +657,10 @@ def team_page(lang, team, ctx):
         body += "</tbody></table></div>"
 
     # Játékosok
-    tn = [n for n in ctx["news"] if tid in (n.get("teams") or [])][:5]
+    ta = [a for a in ctx.get("articles", []) if slug in a["teams"]][:3]
+    if ta:
+        body += f'<h2>{E(ART_T[lang]["on_team"])}</h2>' + article_cards(lang, ta)
+    tn = [n for n in ctx["news"] if tid in (n.get("teams") or []) and n.get("type") != "article"][:5]
     if tn:
         body += f'<h2>{E(t["team_news"])}</h2>' + news_html(lang, tn)
     body += scorers_html(lang, ctx["scorers"].get(tid, []))
@@ -672,6 +691,8 @@ def news_link(n, lang):
         return PATHS[lang]["match"].format(lk["m"])
     if lk.get("t"):
         return PATHS[lang]["team"].format(lk["t"])
+    if lk.get("a"):
+        return PATHS[lang]["article"].format(lk["a"])
     return None
 
 
@@ -691,13 +712,103 @@ def news_html(lang, items, with_comp=True):
 def news_page(lang, ctx):
     t = T[lang]
     items = ctx["news"][:150]
-    body = (f'<h1>{E(t["news_h1"])}</h1><p class="sub">{E(t["news_intro"])}</p>' +
+    arts = ctx.get("articles") or []
+    a_t = ART_T[lang]
+    top = (f'<h2>{E(a_t["list"])}</h2>' + article_cards(lang, arts[:3]) +
+           f'<p class="note"><a href="{PATHS[lang]["articles"]}">{E(a_t["all"])} →</a></p><h2>{E(t["news_h1"])}</h2>') if arts else ""
+    items = [n for n in items if n.get("type") != "article"]
+    body = (f'<h1>{E(t["news_h1"])}</h1><p class="sub">{E(t["news_intro"])}</p>' + top +
             (news_html(lang, items) if items else f'<div class="card"><p>{"Még nincs hír." if lang == "hu" else "No news yet."}</p></div>'))
     p_self, p_alt = PATHS[lang]["news"], PATHS["en" if lang == "hu" else "hu"]["news"]
     jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["news_title"], "url": BASE_URL + p_self,
               "inLanguage": lang}
     return page(lang, f'{t["news_title"]} | {SITE_NAME}', t["news_desc"], p_self, p_alt, body, "news", jsonld,
                 noindex=not items)
+
+
+ART_T = {
+    "hu": {"list": "Cikkek", "list_desc": "A GoalScoreLab saját cikkei: elemzések, vélemények és érdekességek a focistatisztikák világából.",
+           "kind": "Cikk", "all": "Összes cikk", "none": "Még nincs cikk.", "about_match": "A cikkhez kapcsolódó meccs",
+           "about_team": "Kapcsolódó csapat", "on_match": "Cikk erről a meccsről", "on_team": "Cikkek a csapatról"},
+    "en": {"list": "Articles", "list_desc": "GoalScoreLab's own articles: analysis, opinion and curiosities from the world of football statistics.",
+           "kind": "Article", "all": "All articles", "none": "No articles yet.", "about_match": "Match covered in this article",
+           "about_team": "Related team", "on_match": "Article about this match", "on_team": "Articles about this team",
+           "hu_only": "This article is currently available in Hungarian only.", "read_hu": "Read it in Hungarian"},
+}
+
+
+def article_cards(lang, arts):
+    a_t = ART_T[lang]
+    out = ""
+    for a in arts:
+        title = (a["title_en"] or a["title_hu"]) if lang == "en" and a["html_en"] else a["title_hu"]
+        desc = a["desc_en"] if lang == "en" and a["html_en"] else a["desc_hu"]
+        note = "" if lang == "hu" or a["html_en"] else " (HU)"
+        out += (f'<div class="card news article"><div class="nh"><span class="tag">{E(a_t["kind"])}</span>'
+                f'<span>{E(fmt_date(a["date"] + "T12:00:00+00:00", lang, False))}</span></div>'
+                f'<p><b><a href="{PATHS[lang]["article"].format(a["slug"])}">{E(title)}{note}</a></b></p>'
+                f'<p class="note" style="margin:6px 0 0">{E(desc)}</p></div>')
+    return out
+
+
+def articles_index(lang, ctx):
+    a_t = ART_T[lang]
+    arts = ctx["articles"]
+    body = (f'<h1>{E(a_t["list"])}</h1><p class="sub">{E(a_t["list_desc"])}</p>' +
+            (article_cards(lang, arts) or f'<div class="card"><p>{E(a_t["none"])}</p></div>'))
+    p_self, p_alt = PATHS[lang]["articles"], PATHS["en" if lang == "hu" else "hu"]["articles"]
+    jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": a_t["list"], "url": BASE_URL + p_self,
+              "inLanguage": lang}
+    return page(lang, f'{a_t["list"]} | {SITE_NAME}', a_t["list_desc"], p_self, p_alt, body, "news", jsonld, noindex=not arts)
+
+
+def article_page(lang, a, ctx):
+    a_t = ART_T[lang]
+    p_self, p_alt = PATHS[lang]["article"].format(a["slug"]), PATHS["en" if lang == "hu" else "hu"]["article"].format(a["slug"])
+    hu_only = lang == "en" and not a["html_en"]
+    title = a["title_hu"] if lang == "hu" or hu_only else (a["title_en"] or a["title_hu"])
+    desc = a["desc_hu"] if lang == "hu" or hu_only else a["desc_en"]
+    when = fmt_date(a["date"] + "T12:00:00+00:00", lang, False)
+    body = (f'<p class="sub"><a href="{PATHS[lang]["articles"]}">{E(a_t["kind"])}</a> · {E(when)} · {SITE_NAME}</p>'
+            f'<h1 style="margin-top:6px">{E(title)}</h1>')
+    if hu_only:
+        body += (f'<div class="card prose"><p>{E(a_t["hu_only"])}</p><p>{E(desc)}</p>'
+                 f'<p><a href="{p_alt}" hreflang="hu" lang="hu">{E(a_t["read_hu"])} →</a></p></div>')
+    else:
+        body += f'<div class="card prose article">{a["html_hu"] if lang == "hu" else a["html_en"]}</div>'
+    m = ctx["match_by_slug"].get(a.get("match") or "")
+    ev = None
+    if m:
+        H, A = m["home_name"], m["away_name"]
+        res = f' {m["hg"]}–{m["ag"]}' if m["status"] == "FINISHED" and m["hg"] is not None else ""
+        body += (f'<h2>{E(a_t["about_match"])}</h2><div class="card"><p>{match_link(m, lang, E(f"{H} – {A}{res}"))}</p>'
+                 f'<p class="note" style="margin:4px 0 0">{E(comp_name(m["comp"], lang))} · {fmt_date(m["date"], lang)}</p></div>')
+        ev = BASE_URL + PATHS[lang]["match"].format(m["slug"]) + "#event"
+    tms = [ctx["teams_by_slug"][sl] for sl in a["teams"] if sl in ctx["teams_by_slug"]]
+    if tms:
+        body += f'<h2>{E(a_t["about_team"])}</h2><ul class="teams">' + "".join(
+            f'<li>{badge_html(tm, True)}{team_link(tm["slug"], tm["name"], lang)}</li>' for tm in tms) + "</ul>"
+    others = [x for x in ctx["articles"] if x["slug"] != a["slug"]][:3]
+    if others:
+        body += f'<h2>{E(a_t["list"])}</h2>' + article_cards(lang, others)
+    body += f'<p style="margin-top:16px"><a href="{PATHS[lang]["articles"]}">{E(a_t["all"])} →</a></p>'
+    art = {"@type": "Article", "headline": title[:110], "description": desc, "datePublished": a["date"],
+           "inLanguage": "hu" if hu_only else lang, "mainEntityOfPage": BASE_URL + p_self,
+           "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
+           "publisher": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL,
+                         "logo": {"@type": "ImageObject", "url": BASE_URL + "/assets/icon-180.png"}},
+           "image": BASE_URL + "/assets/og-image.png"}
+    if ev:
+        art["about"] = {"@id": ev}
+    jsonld = {"@context": "https://schema.org", "@graph": [art, {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": SITE_NAME, "item": BASE_URL + PATHS[lang]["home"]},
+        {"@type": "ListItem", "position": 2, "name": a_t["list"], "item": BASE_URL + PATHS[lang]["articles"]},
+        {"@type": "ListItem", "position": 3, "name": title, "item": BASE_URL + p_self}]}]}
+    text = page(lang, f"{title}{' (in Hungarian)' if hu_only else ''} | {SITE_NAME}", desc, p_self, p_alt, body, "news",
+                jsonld, noindex=hu_only)
+    if not a["html_en"]:   # csak magyar cikk: ne hivatkozzunk angol változatra
+        text = re.sub(r'<link rel="alternate" hreflang="en" href="[^"]*">\n', "", text)
+    return text
 
 
 def teams_index(lang, ctx):
@@ -910,6 +1021,11 @@ def match_page(lang, m, ctx):
             body += (f'<p style="margin-top:12px"><b style="color:{"var(--pitch)" if ok else "var(--bad)"}">{verdict}</b>'
                      f'{" · " + E(texts_auto.miss_text(lang, p["miss"], H, A)) if not ok and p.get("miss") else ""}</p>')
         body += f'<p class="note">{E(t["backfilled"] if p.get("backfilled") else t["frozen"]) if fin or live else ""}</p></div>'
+    tb = tip_box(m)
+    if tb:
+        body += (f'<h2>{"Látogatók tippjei" if lang == "hu" else "Visitor picks"}</h2><div class="card">{tb}'
+                 f'<p class="note" style="margin-top:10px">' + ("Regisztráció nélkül, névtelenül: csak a tippek száma látszik. A tippelés a kezdéskor lezárul."
+                 if lang == "hu" else "Anonymous, no sign-up: only the number of picks is shown. Picking closes at kick-off.") + "</p></div>")
     if not article:
         body += (f'<h2>{E(t["preview"])}</h2><div class="card prose">' + "".join(f"<p>{E(x)}</p>" for x in paras) +
                  f'<p class="note">{E(t["generated"])} <a href="{PATHS[lang]["method"]}">{E(t["method"])}</a></p></div>')
@@ -930,6 +1046,9 @@ def match_page(lang, m, ctx):
     kp = [dict(r, name=f'{r["name"]} ({nm})') for tid, nm in ((m["home"], H), (m["away"], A))
           for r in sorted(ctx["scorers"].get(tid, []), key=lambda r: -r["goals"])[:2]]
     body += scorers_html(lang, kp, 4, t["key_players"])
+    ma = [a for a in ctx.get("articles", []) if a.get("match") == m.get("slug")]
+    if ma:
+        body += f'<h2>{E(ART_T[lang]["on_match"])}</h2>' + article_cards(lang, ma)
 
     p_self = PATHS[lang]["match"].format(m["slug"])
     p_alt = PATHS["en" if lang == "hu" else "hu"]["match"].format(m["slug"])
@@ -1086,7 +1205,11 @@ ABOUT = {
 <li><b>Függetlenség:</b> az oldal nem fogadási oldal, nem ajánl fogadóirodát, és az előrejelzések statisztikai becslések, nem tanácsok.</li>
 <li><b>Frissesség:</b> az adatok a nap folyamán automatikusan frissülnek, általában 30–60 percenként.</li>
 </ul>
-<p>Az adatok forrása a football-data.org, az NB I adatai a Highlightlytól származnak.</p>
+<p>Az adatok forrása a football-data.org. Az NB I adatai és a meccsbeszámolók részletei (gólok, lapok, statisztikák) a Highlightlytól származnak.</p>
+<h2>Adatvédelem</h2>
+<p>Az oldal nem kér regisztrációt, és nem gyűjt személyes adatot. A látogatottságot a GoatCounter méri, süti és személyes azonosítás nélkül.</p>
+<p>A közösségi tippelés névtelen. A böngésződ egy véletlenszerű azonosítót kap, amelyet csak a te eszközöd tárol (a böngésző helyi tárhelyén). Ez biztosítja, hogy egy meccsre egy tipped legyen, amit kezdésig módosíthatsz. A szerveren csak a meccs azonosítója, ez a véletlen azonosító, a tipp és az időpont kerül tárolásra: név, e-mail-cím vagy IP-cím nem. Az oldalon csak az összesített számok jelennek meg. A böngésző adatainak törlésével az azonosító is törlődik.</p>
+<p>Kapcsolat: <a href="mailto:goalscorelab@gmail.com">goalscorelab@gmail.com</a></p>
 </div>"""),
     "en": ("About", "Who makes GoalScoreLab and why.", """
 <h1>About</h1>
@@ -1100,7 +1223,11 @@ ABOUT = {
 <li><b>Independence:</b> this is not a betting site, it recommends no bookmakers, and forecasts are statistical estimates, not advice.</li>
 <li><b>Freshness:</b> data updates automatically throughout the day, usually every 30–60 minutes.</li>
 </ul>
-<p>Data sources: football-data.org, and Highlightly for Hungary's NB I.</p>
+<p>Data sources: football-data.org. Hungary's NB I data and the details used in match reports (goals, cards, statistics) come from Highlightly.</p>
+<h2>Privacy</h2>
+<p>The site needs no sign-up and collects no personal data. Visits are counted by GoatCounter, without cookies or personal identification.</p>
+<p>Visitor picks are anonymous. Your browser gets a random identifier that is stored only on your device (in the browser's local storage). It makes sure you have one pick per match, which you can change until kick-off. The server stores only the match ID, this random identifier, the pick and the time: no name, email or IP address. Only totals are shown on the site. Clearing your browser data removes the identifier.</p>
+<p>Contact: <a href="mailto:goalscorelab@gmail.com">goalscorelab@gmail.com</a></p>
 </div>"""),
 }
 
@@ -1181,7 +1308,8 @@ def copy_static():
     return n
 
 
-def build(payload, matches, teams, model, hist, fhist, season_start, now, scorers=None, squads=None, featured=None, news=None):
+def build(payload, matches, teams, model, hist, fhist, season_start, now, scorers=None, squads=None, featured=None, news=None,
+          articles=None):
     from run import load_json, write_if_changed
     from model import rest_days_index
     active = {tid: t for tid, t in teams.items() if t["comps"]}
@@ -1190,7 +1318,8 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
            "teams": active, "slugs": {tid: t["slug"] for tid, t in teams.items()},
            "scorers": scorers or {}, "squads": squads or {}, "now": now, "ridx": rest_days_index(matches),
            "featured": {int(k): v for k, v in (featured or {}).items() if v.get("on")}, "news": news or [],
-           "teams_by_slug": {tm["slug"]: tm for tm in teams.values()}}
+           "teams_by_slug": {tm["slug"]: tm for tm in teams.values()}, "articles": articles or [],
+           "match_by_slug": {m["slug"]: m for m in matches if m.get("slug")}}
     changed = copy_static()
     # megosztási képek (nem kerülnek a repóba; Pillow nélkül kimaradnak)
     ctx["og"] = set()
@@ -1208,8 +1337,10 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
     lm_path = ROOT / "data" / "lastmod.json"
     lastmod = load_json(lm_path, {})
     pairs = []   # (hu_path, en_path, indexelhető?)
-    for kind in ("home", "news", "teams", "method", "about"):
+    for kind in ("home", "news", "teams", "method", "about", "articles"):
         pairs.append((PATHS["hu"][kind], PATHS["en"][kind], kind))
+    for a in ctx["articles"]:
+        pairs.append((PATHS["hu"]["article"].format(a["slug"]), PATHS["en"]["article"].format(a["slug"]), ("article", a)))
     for c in COMPETITIONS:
         sl = LEAGUE_SLUG.get(c, c.lower())
         pairs.append((PATHS["hu"]["league"].format(sl), PATHS["en"]["league"].format(sl), ("league", c)))
@@ -1222,6 +1353,7 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
     sitemap_items = []
     for hu, en, kind in pairs:
         indexable = True
+        idx = {}
         for lang, path in (("hu", hu), ("en", en)):
             if kind == "home":
                 text = app_page(lang, payload)
@@ -1233,6 +1365,10 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
                 text = about_page(lang)
             elif kind == "news":
                 text = news_page(lang, ctx)
+            elif kind == "articles":
+                text = articles_index(lang, ctx)
+            elif kind[0] == "article":
+                text = article_page(lang, kind[1], ctx)
             elif kind[0] == "league":
                 text = league_page(lang, kind[1], ctx)
             elif kind[0] == "team":
@@ -1242,10 +1378,13 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
             if write_if_changed(SITE_DIR / path.strip("/") / "index.html", text):
                 changed += 1
                 lastmod[path] = today
-            if 'name="robots" content="noindex' in text:
+            idx[lang] = 'name="robots" content="noindex' not in text
+            if not idx[lang]:
                 indexable = False
         if indexable:
             sitemap_items.append((hu, en))
+        elif isinstance(kind, tuple) and kind[0] == "article" and idx.get("hu"):
+            sitemap_items.append((hu, None))   # csak magyarul elérhető cikk
     # archív meccsoldalak (már nem frissülnek, de a sitemapben maradnak)
     active_slugs = {m["slug"] for m in matches if m.get("page_active")}
     for m in matches:
@@ -1270,14 +1409,25 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
                         f.unlink()
                     d.rmdir()
                     changed += 1
+    # törölt (vagy átnevezett) cikkek oldalai
+    live_arts = {a["slug"] for a in ctx["articles"]}
+    for lg in ("hu", "en"):
+        base = SITE_DIR / PATHS[lg]["article"].format("x").strip("/").rsplit("/", 1)[0]
+        if base.is_dir():
+            for d in base.iterdir():
+                if d.is_dir() and d.name not in live_arts and set(p.name for p in d.iterdir()) <= {"index.html"}:
+                    for f in d.iterdir():
+                        f.unlink()
+                    d.rmdir()
+                    changed += 1
     changed += write_if_changed(SITE_DIR / "404.html", not_found())
     write_if_changed(lm_path, json.dumps(lastmod, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
 
     items = []
     for hu, en in sitemap_items:
         alts = (f'<xhtml:link rel="alternate" hreflang="hu" href="{BASE_URL}{hu}"/>'
-                f'<xhtml:link rel="alternate" hreflang="en" href="{BASE_URL}{en}"/>')
-        for path in (hu, en):
+                f'<xhtml:link rel="alternate" hreflang="en" href="{BASE_URL}{en}"/>') if en else ""
+        for path in (hu, en) if en else (hu,):
             lm = lastmod.get(path)
             items.append(f"<url><loc>{BASE_URL}{path}</loc>{f'<lastmod>{lm}</lastmod>' if lm else ''}{alts}</url>")
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

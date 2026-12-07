@@ -19,6 +19,8 @@ GOATCOUNTER_CODE = "goalscorelab"          # pl. "goalscorelab"  ->  goalscorela
 CLOUDFLARE_ANALYTICS_TOKEN = ""  # a Cloudflare Web Analytics "token" értéke
 
 # Telegram: a kulcsok a GitHub titkos beállításai közé kerülnek (lásd README)
+# Közösségi tippek: a Cloudflare Worker címe (GitHub → Settings → Secrets and variables → Actions → Variables: TIPS_API_URL)
+TIPS_API_URL = os.environ.get("TIPS_API_URL", "").strip().rstrip("/")
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
 TELEGRAM_LANG = "hu"           # "hu" vagy "en"

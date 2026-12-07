@@ -323,7 +323,37 @@ def main():
                         pos_by_comp, fhist, teams, now, today)
     except Exception as exc:  # a hírrovat nem kötelező: hiba esetén a többi rész frissül
         print("Hírek kihagyva:", exc)
+    # Közösségi tippek (Cloudflare Worker): végleges számok letöltése, összevetés, hírek
+    import community
+    comm_path = DATA_DIR / "community.json"
+    comm = load_json(comm_path, {})
+    try:
+        community.update(comm, matches, now)
+        have_ids = {n["id"] for n in news_list}
+        for it in community.news_items(comm, matches, hist, {int(k) for k, v in featured.items() if v.get("on")}, now):
+            if it["id"] not in have_ids:
+                news_list.append(it)
+        news_list.sort(key=lambda n: datetime.fromisoformat(n["date"].replace("Z", "+00:00")), reverse=True)
+    except Exception as exc:  # nem kötelező rész
+        print("Közösségi tippek kihagyva:", exc)
+    write_if_changed(comm_path, json.dumps(comm, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
+    community_stats = community.stats(comm, matches, hist)
     write_if_changed(news_path, json.dumps(news_list, ensure_ascii=False, indent=0))
+    # Saját cikkek (cikkek/ mappa) – a hírlistába is bekerülnek, de a news.json-ba nem
+    import articles as articles_mod
+    arts = []
+    try:
+        arts = articles_mod.load(today)
+    except Exception as exc:
+        print("Cikkek kihagyva:", exc)
+    by_slug = {t["slug"]: tid for tid, t in teams.items()}
+    art_news = []
+    for a in arts:
+        it = articles_mod.as_news(a)
+        it["teams"] = [by_slug[sl] for sl in a["teams"] if sl in by_slug]
+        art_news.append(it)
+    news_view = sorted(news_list + art_news, key=lambda n: datetime.fromisoformat(n["date"].replace("Z", "+00:00")),
+                       reverse=True)
     write_if_changed(nstate_path, json.dumps(nstate, ensure_ascii=False, sort_keys=True))
 
     # Főoldal adatai
@@ -345,7 +375,7 @@ def main():
 
     payload = {"competitions": COMPETITIONS, "matches": shown, "standings": standings,
                "stats": stats, "stats_live": stats_live, "miss_stats": miss_stats, "forecast": forecast,
-               "streaks": streaks, "buckets": buckets, "news": news_list[:40],
+               "streaks": streaks, "buckets": buckets, "news": news_view[:40], "community": community_stats,
                "badges": {t["slug"]: list(t["badge"]) for t in teams.values() if t["comps"]},
                "order": {lg: comp_order(lg) for lg in ("hu", "en")}}
     if "--demo" in sys.argv:
@@ -379,7 +409,8 @@ def main():
     import site_builder
     n = site_builder.build(payload=payload, matches=matches, teams=teams, model=model,
                            hist=hist, fhist=fhist, season_start=season_start, now=now,
-                           scorers=scorers, squads=squads, featured=featured, news=news_list)
+                           scorers=scorers, squads=squads, featured=featured, news=news_view,
+                           articles=arts)
     print("Statikus oldalak módosítva:", n)
 
     # Telegram (csak élesben)
