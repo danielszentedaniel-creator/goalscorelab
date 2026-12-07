@@ -59,14 +59,44 @@ def _save(name, obj):
     (DATA_DIR / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def _load(name, default):
+    try:
+        return json.loads((DATA_DIR / name).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def merge_matches(old, new):
+    """Az adatszolgáltató néha régebbi, gyorsítótárazott választ ad (pl. egy lejátszott meccset újra
+    „kezdés előtt”-ként). Meccsenként mindig a frissebb változatot tartjuk meg (lastUpdated alapján)."""
+    prev = {m.get("id"): m for m in old or []}
+    out = []
+    for m in new:
+        o = prev.get(m.get("id"))
+        if o and (o.get("lastUpdated") or "") > (m.get("lastUpdated") or ""):
+            m = o
+        out.append(m)
+    return out
+
+
+def _played(standings):
+    return sum(r.get("playedGames", 0) for g in standings[:1] for r in g.get("table", []))
+
+
 def _fetch_competition(code, season):
     # aktuális szezon: mindig frissítjük
+    name = f"matches_{code}_{season}.json"
     m = _get(f"/competitions/{code}/matches?season={season}")
     if m is not None:
-        _save(f"matches_{code}_{season}.json", m.get("matches", []))
+        _save(name, merge_matches(_load(name, []), m.get("matches", [])))
     s = _get(f"/competitions/{code}/standings?season={season}")
     if s is not None:
-        _save(f"standings_{code}.json", s.get("standings", []))
+        new = s.get("standings", [])
+        old = _load(f"standings_{code}.json", [])
+        # régebbi, gyorsítótárazott (kevesebb lejátszott meccset mutató) tabellát nem veszünk át;
+        # nagy visszaesés viszont új szezont jelent, azt elfogadjuk
+        if not old or _played(new) >= _played(old) or _played(old) - _played(new) > 100:
+            _save(f"standings_{code}.json", new)
     # előző szezon: csak egyszer (több tanulóadat a modellnek)
     prev = DATA_DIR / f"matches_{code}_{season - 1}.json"
     if not prev.exists():

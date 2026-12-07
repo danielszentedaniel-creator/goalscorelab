@@ -41,7 +41,8 @@ T = {
         "news_intro": "Rövid hírek, amelyeket a GoalScoreLab programja ír automatikusan az eredményekből, a tabellákból és az előrejelzésekből. Minden szám a saját adatainkból származik.",
         "team_news": "Hírek a csapatról", "more": "Tovább",
         "news_types": {"upset": "Meglepetés", "featured": "Kiemelt", "preview": "Kiemelt", "leader": "Éllovas", "table": "Tabella",
-                       "forecast": "Esélyek", "streak": "Sorozat", "weekly": "Heti összefoglaló"},
+                       "forecast": "Esélyek", "streak": "Sorozat", "weekly": "Heti összefoglaló",
+                       "morning": "Mai meccsek", "evening": "Ez történt ma", "scorers": "Góllövőlista"},
         "tagline": "Focieredmények és statisztikai előrejelzések",
         "disclaimer": "Az előrejelzések statisztikai becslések, nem fogadási ajánlások.",
         "zones": {"title": "Bajnok", "top4": "Top 4", "top3": "Top 3", "releg": "Kiesés",
@@ -89,7 +90,8 @@ T = {
         "news_intro": "Short news items written automatically by GoalScoreLab from results, tables and forecasts. Every number comes from our own data.",
         "team_news": "Team news", "more": "More",
         "news_types": {"upset": "Upset", "featured": "Featured", "preview": "Featured", "leader": "New leader", "table": "Table",
-                       "forecast": "Chances", "streak": "Streak", "weekly": "Weekly round-up"},
+                       "forecast": "Chances", "streak": "Streak", "weekly": "Weekly round-up",
+                       "morning": "Today's matches", "evening": "Today's round-up", "scorers": "Top scorers"},
         "disclaimer": "Forecasts are statistical estimates, not betting advice.",
         "zones": {"title": "Champion", "top4": "Top 4", "top3": "Top 3", "releg": "Relegation",
                   "top8": "Top 8", "advance": "Qualify"},
@@ -170,6 +172,9 @@ html{scrollbar-gutter:stable}
   .site .mnav a{border-radius:0;background:none;padding:10px 9px 12px;font-size:14px}
   .site .mnav a.on{background:none;box-shadow:inset 0 -2px var(--pitch)}
   .site .mnav .lg{display:none}.site .mnav .sm{display:inline}}
+.sitefoot{border-top:1px solid var(--line);margin-top:32px}
+.sitefoot .fin{max-width:1240px;margin:0 auto;padding:20px 20px calc(40px + env(safe-area-inset-bottom));font-size:12.5px;line-height:1.6;color:var(--muted)}
+.sitefoot p{margin:0 0 8px}.sitefoot a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}.sitefoot a:hover{color:var(--ink)}
 """
 
 NAV_ITEMS = (("home", "matches", None), ("news", "news", None), ("teams", "teams", None), ("method", "method", "method_short"))
@@ -184,6 +189,17 @@ def site_header(lang, active, hu_path, en_path):
     return (f'<header class="site"><div class="hin"><a class="logo" href="{p["home"]}" aria-label="GoalScoreLab">{LOGO}</a>'
             f'<nav class="mnav" aria-label="{"Fő menü" if lang == "hu" else "Main menu"}">{links}</nav>'
             f'{lang_switch(lang, hu_path, en_path)}</div></header>')
+
+
+def site_footer(lang):
+    """Közös lábléc a főoldalhoz és minden más oldalhoz."""
+    t, p = T[lang], PATHS[lang]
+    leagues = " · ".join(f'<a href="{p["league"].format(LEAGUE_SLUG.get(c, c.lower()))}">{E(comp_name(c, lang))}</a>'
+                         for c in comps_for(lang))
+    return (f'<footer class="sitefoot"><div class="fin"><p>{E(t["leagues"])}: {leagues}</p>'
+            f'<p>{attribution(lang)} · {E(t["disclaimer"])}</p>'
+            f'<p><a href="{p["teams"]}">{E(t["teams"])}</a> · <a href="{p["news"]}">{E(t["news"])}</a> · '
+            f'<a href="{p["method"]}">{E(t["method"])}</a> · <a href="{p["about"]}">{E(t["about_nav"])}</a></p></div></footer>')
 
 
 def badge_html(team, small=False):
@@ -207,7 +223,7 @@ a{color:var(--pitch);text-decoration:none}a:hover{text-decoration:underline}
 .vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;margin:16px 0 6px;
   padding:20px 22px;background:radial-gradient(120% 140% at 0% 0%,#15291c 0%,var(--panel) 60%);border:1px solid #24372d;border-radius:22px}
 .vs .t{display:flex;align-items:center;gap:12px}.vs .t.r{justify-content:flex-end}
-.bdg{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;font:700 12px Inter,sans-serif;letter-spacing:.3px}
+.bdg{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;font:700 12px Inter,sans-serif;letter-spacing:.3px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
 .bdg.sm{width:28px;height:28px;border-radius:8px;font-size:9.5px}
 .vs .t{font:700 26px/1.1 "Barlow Condensed",sans-serif;overflow-wrap:anywhere}.vs .t.r{text-align:right}
 .vs .t a{color:var(--ink);text-decoration:none}.vs .t a:hover{color:var(--pitch)}
@@ -234,6 +250,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}
 td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left}
 th{font:600 12px "Barlow Condensed",sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
 td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:420px){table{font-size:13px}td,th{padding:8px 4px}th{letter-spacing:.2px}}
 .res{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;font-weight:700;font-size:12px}
 .res.W{background:var(--pitch);color:#06210f}.res.D{background:var(--draw);color:#211c06}.res.L{background:var(--bad);color:#250705}
 .bar{display:flex;gap:3px;height:8px;border-radius:999px;overflow:hidden;margin-top:12px}
@@ -241,7 +258,7 @@ td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .legend{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:8px}
 .legend b{color:var(--ink);font-size:15px;margin-right:4px}.legend .pk{color:var(--ink)}.legend .pk b{color:var(--pitch)}
 .mt{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
-.teams{columns:2 220px;column-gap:24px}.teams li{list-style:none;padding:5px 0;break-inside:avoid}
+.teams{columns:2 220px;column-gap:24px;padding:0}.teams li{list-style:none;padding:5px 0;break-inside:avoid;display:flex;align-items:center;gap:10px}
 .prose p{margin:0 0 14px;max-width:68ch}.prose ul{margin:0 0 14px 20px;max-width:66ch}.prose li{margin:5px 0}
 .prose h2{margin-top:34px}
 .feat{display:inline-block;margin:10px 0 0;padding:4px 12px;border-radius:999px;background:rgba(122,214,58,.14);color:var(--pitch);font-weight:700;font-size:13px;letter-spacing:.4px;text-transform:uppercase}
@@ -255,8 +272,6 @@ table.cmp{width:100%;margin:4px 0 16px}table.cmp th{font-size:13px}table.cmp td:
 .news .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--pitch)}
 .chart{width:100%;height:auto;max-height:300px;display:block}
 .note{font-size:13px;color:var(--muted);margin-top:8px}
-footer{max-width:820px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
-footer a{color:var(--muted);text-decoration:underline}
 @media(max-width:520px){h1{font-size:32px}.zrow{grid-template-columns:90px 1fr 46px}}
 """
 
@@ -369,8 +384,7 @@ def page(lang, title, desc, path, alt_path, body, active="", jsonld=None, noinde
 <main>
 {body}
 </main>
-<footer><p style="margin-bottom:8px">{E(t['leagues'])}: {league_links}</p>
-{attribution(lang)} · {E(t['disclaimer'])} · <a href="{p['method']}">{E(t['method'])}</a> · <a href="{p['about']}">{E(t['about_nav'])}</a></footer>
+{site_footer(lang)}
 </body>
 </html>
 """
@@ -697,7 +711,7 @@ def teams_index(lang, ctx):
         if not rows:
             continue
         body += f'<h2><a href="{PATHS[lang]["league"].format(LEAGUE_SLUG.get(c, c.lower()))}">{E(comp_name(c, lang))}</a></h2><ul class="teams">' + "".join(
-            f'<li>{team_link(r["slug"], r["team"], lang)}</li>' for r in rows) + "</ul>"
+            f'<li>{badge_html(ctx["teams_by_slug"].get(r["slug"]), True)}{team_link(r["slug"], r["team"], lang)}</li>' for r in rows) + "</ul>"
     alt = PATHS["en" if lang == "hu" else "hu"]["teams"]
     return page(lang, f'{t["teams_title"]} | {SITE_NAME}', t["teams_desc"], PATHS[lang]["teams"], alt, body, "teams")
 
@@ -829,7 +843,10 @@ def match_page(lang, m, ctx):
     article = feature_blocks(lang, m, ctx, feat, info, pv) if feat else []
 
     # oldal
-    centre = f'{m["hg"]}–{m["ag"]}' if (fin or live) and m["hg"] is not None else fmt_date(m["date"], lang).split(" ")[-1]
+    pending = (not fin and not live and m["status"] not in ("POSTPONED", "CANCELLED")
+               and (ctx["now"] - datetime.fromisoformat(m["date"].replace("Z", "+00:00"))).total_seconds() > 2.5 * 3600)
+    centre = (f'{m["hg"]}–{m["ag"]}' if (fin or live) and m["hg"] is not None else "?–?" if pending
+              else fmt_date(m["date"], lang).split(" ")[-1])
     body = (f'<p class="sub">{E(comp)}{" · " + E(rnd) if rnd else ""} · {fmt_date(m["date"], lang)}</p>'
             f'<h1 style="font-size:30px;margin-top:6px">{E(H)} – {E(A)}</h1>'
             f'<div class="vs"><div class="t{" long" if max(map(len, H.split())) > 9 else ""}">{badge_html(ctx["teams"].get(m["home"]))}{team_link(hs, H, lang)}</div><div class="s">{E(centre)}</div>'
@@ -838,6 +855,9 @@ def match_page(lang, m, ctx):
         body += f'<p class="feat">★ {E(t["featured"])}</p>'
     if live:
         body += f'<p class="note">{E(t["live_note"])}</p>'
+    if pending:
+        body += ('<p class="note">' + ("Az eredmény még nem érkezett meg az adatforrástól. Amint megjön, az oldal automatikusan frissül."
+                 if lang == "hu" else "The result has not arrived from the data source yet. The page will update automatically once it does.") + "</p>")
     if article and fin:
         body += render_blocks(article, t, lang)
     if p and not p.get("void"):
@@ -880,18 +900,23 @@ def match_page(lang, m, ctx):
     p_self = PATHS[lang]["match"].format(m["slug"])
     p_alt = PATHS["en" if lang == "hu" else "hu"]["match"].format(m["slug"])
     status = ("https://schema.org/EventScheduled")
-    event = {"@type": "SportsEvent", "name": f"{H} – {A}", "sport": "Soccer", "startDate": m["date"],
-             "eventStatus": status, "url": BASE_URL + p_self,
-             "homeTeam": {"@type": "SportsTeam", "name": H}, "awayTeam": {"@type": "SportsTeam", "name": A},
-             "competitor": [{"@type": "SportsTeam", "name": H}, {"@type": "SportsTeam", "name": A}],
-             "superEvent": {"@type": "SportsEvent", "name": comp}}
-    if m.get("venue"):
-        event["location"] = {"@type": "Place", "name": m["venue"]}
+    start = datetime.fromisoformat(m["date"].replace("Z", "+00:00"))
+    ev_id = BASE_URL + p_self + "#event"
+    home_t, away_t = {"@type": "SportsTeam", "name": H}, {"@type": "SportsTeam", "name": A}
+    venue = m.get("venue") or (f"{H} hazai pályája" if lang == "hu" else f"{H} home ground")
+    event = {"@type": "SportsEvent", "@id": ev_id, "name": f"{H} – {A}", "sport": "Soccer",
+             "description": t["match_desc"].format(h=H, a=A, d=fmt_date(m["date"], lang, False)),
+             "startDate": start.isoformat(), "endDate": (start + timedelta(hours=2)).isoformat(),
+             "eventStatus": status, "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+             "url": BASE_URL + p_self, "location": {"@type": "Place", "name": venue, "address": venue},
+             "homeTeam": home_t, "awayTeam": away_t, "competitor": [home_t, away_t], "performer": [home_t, away_t],
+             "organizer": {"@type": "SportsOrganization", "name": comp,
+                           "url": BASE_URL + PATHS[lang]["league"].format(LEAGUE_SLUG.get(m["comp"], m["comp"].lower()))}}
     graph_extra = []
     if article:
         graph_extra.append({"@type": "Article", "headline": f"{H} – {A}: " + ("elemzés" if lang == "hu" else "match analysis"),
                             "datePublished": feat.get("decided"), "dateModified": ctx["now"].date().isoformat(),
-                            "inLanguage": lang, "about": {"@type": "SportsEvent", "name": f"{H} – {A}"},
+                            "inLanguage": lang, "about": {"@id": ev_id},
                             "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
                             "publisher": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
                             "mainEntityOfPage": BASE_URL + p_self})
@@ -1083,11 +1108,7 @@ def prerender(lang, payload):
 
 
 def app_footer(lang):
-    t, p = T[lang], PATHS[lang]
-    leagues = "".join(f'<a href="{p["league"].format(LEAGUE_SLUG.get(c, c.lower()))}">{E(comp_name(c, lang))}</a>' for c in comps_for(lang))
-    return (f'{attribution(lang)} · {E(t["disclaimer"])}<div class="links" style="flex-wrap:wrap">{leagues}</div>'
-            f'<div class="links"><a href="{p["teams"]}">{E(t["teams"])}</a><a href="{p["method"]}">{E(t["method"])}</a>'
-            f'<a href="{p["about"]}">{E(t["about_nav"])}</a></div>')
+    return site_footer(lang)
 
 
 def app_page(lang, payload):
@@ -1134,7 +1155,8 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
            "standings": payload["standings"], "fhist": fhist, "season_start": season_start,
            "teams": active, "slugs": {tid: t["slug"] for tid, t in teams.items()},
            "scorers": scorers or {}, "squads": squads or {}, "now": now, "ridx": rest_days_index(matches),
-           "featured": {int(k): v for k, v in (featured or {}).items() if v.get("on")}, "news": news or []}
+           "featured": {int(k): v for k, v in (featured or {}).items() if v.get("on")}, "news": news or [],
+           "teams_by_slug": {tm["slug"]: tm for tm in teams.values()}}
     changed = copy_static()
     # megosztási képek (nem kerülnek a repóba; Pillow nélkül kimaradnak)
     ctx["og"] = set()

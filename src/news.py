@@ -70,6 +70,111 @@ def _streak_before(matches, tid, before):
     return wins, unb
 
 
+def _local(dt):
+    from zoneinfo import ZoneInfo
+    return dt.astimezone(ZoneInfo("Europe/Budapest"))
+
+
+def _daily(add, matches, hist, featured, now, name):
+    loc = _local(now)
+    day = loc.date().isoformat()
+    todays = [m for m in matches if _local(_dt(m["date"])).date().isoformat() == day
+              and m["status"] not in ("POSTPONED", "CANCELLED")]
+    # reggeli előzetes (6 órától, naponta egyszer)
+    upcoming = [m for m in todays if m["status"] in ("SCHEDULED", "TIMED") and hist.get(m["id"]) and _dt(m["date"]) > now]
+    if 6 <= loc.hour < 15 and upcoming:
+        def fav(m):
+            p = hist[m["id"]]
+            return max((p["p_home"], m["home_name"], m["away_name"], "h"), (p["p_away"], m["away_name"], m["home_name"], "a"))
+        best = max(upcoming, key=lambda m: fav(m)[0])
+        bp, bt, bo, side = fav(best)
+        close = min(upcoming, key=lambda m: abs(hist[m["id"]]["p_home"] - hist[m["id"]]["p_away"]))
+        cp = hist[close["id"]]
+        feats = [m for m in upcoming if m["id"] in featured]
+        hu = (f"Ma {len(upcoming)} meccset rendeznek a követett bajnokságokban. "
+              f"A nap legnagyobb esélyese {bt} ({_p(bp)}) {'otthon' if side == 'h' else 'idegenben'} {bo} ellen. ")
+        en = (f"{len(upcoming)} games in the tracked competitions. "
+              f"Biggest favourite of the day: {bt} ({_p(bp)}) {'at home to' if side == 'h' else 'away at'} {bo}. ")
+        if close["id"] != best["id"]:
+            hu += (f"A legkiegyenlítettebb: {close['home_name']} – {close['away_name']} "
+                   f"({_p(cp['p_home'])} / {_p(cp['p_draw'])} / {_p(cp['p_away'])}). ")
+            en += (f"Closest call: {close['home_name']} vs {close['away_name']} "
+                   f"({_p(cp['p_home'])} / {_p(cp['p_draw'])} / {_p(cp['p_away'])}). ")
+        if feats:
+            f0 = feats[0]
+            hu += f"Kiemelt meccs: {f0['home_name']} – {f0['away_name']} ({_when(_dt(f0['date']), 'hu').split('. ')[-1]})."
+            en += f"Featured: {f0['home_name']} vs {f0['away_name']} ({_when(_dt(f0['date']), 'en').split(', ')[-1]})."
+        add(f"morning-{day}", loc.replace(hour=6, minute=0, second=0, microsecond=0).isoformat(timespec="minutes"),
+            "morning", None, [], hu.strip(), en.strip(), {"m": f0["slug"]} if feats and feats[0].get("slug") else None)
+    # esti összefoglaló: ha a nap minden meccse véget ért, vagy 23:30 után
+    done = [m for m in todays if m["status"] == "FINISHED" and m["hg"] is not None]
+    open_ = [m for m in todays if m["status"] not in ("FINISHED",)]
+    if done and (not open_ or (loc.hour == 23 and loc.minute >= 30)):
+        goals = sum(m["hg"] + m["ag"] for m in done)
+        big = max(done, key=lambda m: (abs(m["hg"] - m["ag"]), m["hg"] + m["ag"]))
+        W, L = ((big["home_name"], big["away_name"]) if big["hg"] >= big["ag"] else (big["away_name"], big["home_name"]))
+        sc = f"{max(big['hg'], big['ag'])}–{min(big['hg'], big['ag'])}"
+        ev = [m for m in done if hist.get(m["id"], {}).get("result")]
+        hits = sum(1 for m in ev if hist[m["id"]]["result"]["hit"])
+        hu = (f"Ma {len(done)} meccs ért véget, összesen {goals} gól esett "
+              f"(meccsenként {str(round(goals / len(done), 1)).replace('.', ',')}). ")
+        en = (f"{len(done)} matches finished with {goals} goals in total "
+              f"({round(goals / len(done), 1)} per game). ")
+        if big["hg"] != big["ag"]:
+            hu += f"A nap legnagyobb győzelme: {big['home_name']} – {big['away_name']} {big['hg']}–{big['ag']}. "
+            en += f"Biggest win: {big['home_name']} {big['hg']}–{big['ag']} {big['away_name']}. "
+        if ev:
+            hu += f"A modell {len(ev)} meccsből {hits} kimenetelét találta el."
+            en += f"The model called {hits} of {len(ev)} outcomes correctly."
+        add(f"evening-{day}", now.isoformat(timespec="minutes"), "evening", None, [], hu.strip(), en.strip(), None)
+
+
+SCORER_MILESTONES = (5, 10, 15, 20, 25, 30, 35, 40)
+
+
+def _scorers(add, state, now, first_run, tslug):
+    """Góllövőlista: mérföldkövek (5., 10., 15. gól…) és új éllovas. Az adatforrás néha régebbi listát ad,
+    ezért játékosonként a legnagyobb ismert gólszámot tartjuk meg."""
+    import json
+    from config import COMPETITIONS, DATA_DIR
+    known, leaders = state.setdefault("scorers", {}), state.setdefault("scorer_leaders", {})
+    for comp in COMPETITIONS:
+        try:
+            rows = json.loads((DATA_DIR / f"scorers_{comp}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        k = known.setdefault(comp, {})
+        best = {}
+        for r in rows:
+            pl, tm = r.get("player") or {}, r.get("team") or {}
+            if not pl.get("id"):
+                continue
+            pid, g = str(pl["id"]), r.get("goals") or 0
+            pname, tname = pl.get("name") or "?", tm.get("shortName") or tm.get("name") or ""
+            old = k.get(pid, 0)
+            if g > old:
+                if not first_run and old:
+                    for ms in SCORER_MILESTONES:
+                        if old < ms <= g:
+                            add(f"goals-{comp}-{pid}-{ms}", now.isoformat(timespec="minutes"), "scorers", comp, [tm.get("id")],
+                                f"{pname} ({tname}) elérte a {ms}. gólját a szezonban, jelenleg {g} gólnál tart.",
+                                f"{pname} ({tname}) has reached {ms} goals this season and now has {g}.",
+                                {"t": tslug(tm.get("id"))} if tslug(tm.get("id")) else None)
+                k[pid] = g
+            best[pid] = (max(g, k.get(pid, 0)), pname, tname, tm.get("id"))
+        if best:
+            top = max(best.items(), key=lambda kv: kv[1][0])
+            pid, (g, pname, tname, tid) = top
+            sole = sum(1 for v in best.values() if v[0] == g) == 1
+            if sole and leaders.get(comp) != pid:
+                if not first_run and leaders.get(comp) is not None and g >= 3:
+                    add(f"sleader-{comp}-{pid}-{now.date().isoformat()}", now.isoformat(timespec="minutes"), "scorers", comp,
+                        [tid], f"Új éllovas a góllövőlistán: {pname} ({tname}) {g} góllal egyedül vezet.",
+                        f"New top scorer: {pname} ({tname}) leads the scoring charts outright with {g} goals.",
+                        {"t": tslug(tid)} if tslug(tid) else None)
+                leaders[comp] = pid
+
+
 def update(news, state, matches, hist, featured, pos_by_comp, fhist, teams, now, today):
     """news: hírlista (helyben bővül), state: előző állapot (éllovasok, kiesőzóna). Visszaad: új hírek száma."""
     have = {n["id"] for n in news}
@@ -223,6 +328,10 @@ def update(news, state, matches, hist, featured, pos_by_comp, fhist, teams, now,
                 f"Biggest upset: {big['home_name']} {big['hg']}–{big['ag']} {big['away_name']} "
                 f"(a {_p(pr_of(big))} chance according to the model).",
                 {"m": big["slug"]} if big.get("slug") else None)
+
+    # 6. napi hírek: reggeli előzetes, esti összefoglaló; góllövőlista
+    _daily(add, matches, hist, featured, now, name)
+    _scorers(add, state, now, "scorers" not in state, tslug)
 
     news.extend(added)
     news.sort(key=lambda n: (n["date"], n["id"]), reverse=True)

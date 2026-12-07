@@ -21,9 +21,9 @@ MANUAL = {
     "Ferencváros": ("FTC", "#1d8a3f", "#ffffff"),
     "Újpest": ("UTE", "#5b2d8a", "#ffffff"),
     "Debrecen": ("DVS", "#c8102e", "#ffffff"),
-    "Honvéd": ("HON", "#c8102e", "#161616"),
+    "Honvéd": ("HON", "#c8102e", "#ffffff"),
     "MTK": ("MTK", "#1f5fbf", "#ffffff"),
-    "Vasas": ("VAS", "#c8102e", "#1f5fbf"),
+    "Vasas": ("VAS", "#c8102e", "#ffffff"),
     "ZTE": ("ZTE", "#1f5fbf", "#ffffff"),
     "Győri ETO": ("ETO", "#1d8a3f", "#ffffff"),
     "Paks": ("PAK", "#1d8a3f", "#ffffff"),
@@ -31,6 +31,9 @@ MANUAL = {
     "Nyíregyháza": ("NYI", "#1f5fbf", "#ffffff"),
     "Kisvárda": ("KIS", None, None),
 }
+
+# Közismert rövidítések, amelyek nem a csapatnévvel kezdődnek, mégis maradnak
+KEEP_TLA = {"BVB"}
 
 PALETTE = ["#2350b8", "#c8102e", "#1d8a3f", "#5b2d8a", "#f07d00", "#11817f", "#7a1f3d", "#16306b", "#6b4423", "#3c4a55"]
 
@@ -60,7 +63,13 @@ def _abbr(name):
 def badge(name, tla=None, club_colors=None):
     """Visszaad: (rövidítés, háttérszín, betűszín)."""
     man = MANUAL.get(name)
-    abbr = (man[0] if man else None) or (tla or "").upper()[:3] or _abbr(name)
+    t = (tla or "").upper()[:3]
+    words = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().upper().split()
+    # a hivatalos kód csak akkor marad, ha a csapatnév valamelyik szavával kezdődik (pl. ARS), különben
+    # a névből képezzük (ETR helyett TRO a Troyes-nál), hogy ránézésre érthető legyen
+    if t and t not in KEEP_TLA and not any(w[:1] == t[:1] for w in words):
+        t = ""
+    abbr = (man[0] if man else None) or t or _abbr(name)
     bg = fg = None
     if man and man[1]:
         bg, fg = man[1], man[2]
