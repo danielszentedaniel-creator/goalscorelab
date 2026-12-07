@@ -1,5 +1,75 @@
 [
 {
+"id": "swing-SA-7397-2026-12-07",
+"date": "2026-12-07T20:17+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+7397
+],
+"hu": "Como 1907 esélye az első négy helyre 87%-ról 76%-ra csökkent.",
+"en": "Como 1907's top-4 chance has fallen from 87% to 76%.",
+"link": {
+"t": "como-1907"
+}
+},
+{
+"id": "swing-SA-471-2026-12-07",
+"date": "2026-12-07T20:17+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+471
+],
+"hu": "Sassuolo kiesési esélye 19%-ról 30%-ra nőtt.",
+"en": "Sassuolo's relegation risk has risen from 19% to 30%.",
+"link": {
+"t": "sassuolo"
+}
+},
+{
+"id": "swing-SA-454-2026-12-07",
+"date": "2026-12-07T20:17+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+454
+],
+"hu": "Venezia FC kiesési esélye 74%-ról 60%-ra csökkent.",
+"en": "Venezia FC's relegation risk has fallen from 74% to 60%.",
+"link": {
+"t": "venezia-fc"
+}
+},
+{
+"id": "rout-SA-454-2026-12-07",
+"date": "2026-12-07T20:17+00:00",
+"type": "table",
+"comp": "SA",
+"teams": [
+454
+],
+"hu": "Venezia FC kikerült a kiesőzónából, jelenleg a 16. helyen áll.",
+"en": "Venezia FC have climbed out of the relegation zone (16th).",
+"link": {
+"t": "venezia-fc"
+}
+},
+{
+"id": "rin-SA-471-2026-12-07",
+"date": "2026-12-07T20:17+00:00",
+"type": "table",
+"comp": "SA",
+"teams": [
+471
+],
+"hu": "Sassuolo kiesőhelyre csúszott, jelenleg a 18. helyen áll.",
+"en": "Sassuolo have dropped into the relegation zone (18th).",
+"link": {
+"t": "sassuolo"
+}
+},
+{
 "id": "lead-NB1-1000554785-2026-12-07",
 "date": "2026-12-07T09:51+00:00",
 "type": "leader",

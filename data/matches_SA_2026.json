@@ -9123,11 +9123,11 @@
   },
   "id": 558506,
   "utcDate": "2026-12-07T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-07T18:43:54Z",
+  "lastUpdated": "2026-12-07T19:36:10Z",
   "homeTeam": {
    "id": 454,
    "name": "Venezia FC",
@@ -9143,10 +9143,10 @@
    "crest": "https://crests.football-data.org/471.png"
   },
   "score": {
-   "winner": "AWAY_TEAM",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 2,
     "away": 1
    },
    "halfTime": {
@@ -9189,11 +9189,11 @@
   },
   "id": 558503,
   "utcDate": "2026-12-07T19:45:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-07T00:20:32Z",
+  "lastUpdated": "2026-12-07T20:15:07Z",
   "homeTeam": {
    "id": 99,
    "name": "ACF Fiorentina",
@@ -9209,11 +9209,11 @@
    "crest": "https://crests.football-data.org/104.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "halfTime": {
     "home": null,
