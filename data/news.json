@@ -1,5 +1,29 @@
 [
 {
+"id": "swing-SA-112-2026-12-07",
+"date": "2026-12-07T22:25+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+112
+],
+"hu": "Parma kiesési esélye 56%-ról 68%-ra nőtt.",
+"en": "Parma's relegation risk has risen from 56% to 68%.",
+"link": {
+"t": "parma"
+}
+},
+{
+"id": "evening-2026-12-07",
+"date": "2026-12-07T22:25+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 3 meccs ért véget, összesen 14 gól esett (meccsenként 4,7). A nap legnagyobb győzelme: Sevilla FC – Málaga 6–1. A modell 3 meccsből 2 kimenetelét találta el.",
+"en": "3 matches finished with 14 goals in total (4.7 per game). Biggest win: Sevilla FC 6–1 Málaga. The model called 2 of 3 outcomes correctly.",
+"link": null
+},
+{
 "id": "swing-SA-7397-2026-12-07",
 "date": "2026-12-07T20:17+00:00",
 "type": "forecast",
