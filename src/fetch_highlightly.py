@@ -147,35 +147,6 @@ def _write(name, obj):
     (DATA_DIR / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-DETAILS_PER_RUN = 6        # ennyi lejátszott meccs részletes adatát kérjük le egy futásban
-DETAILS_DAYS = 4           # ennyi napon belül lejátszott meccsekhez
-
-
-def _fetch_details(ms, st):
-    """Lejátszott meccsek eseményei (gólok, lapok, cserék), összeállítás és statisztika a beszámolókhoz.
-    Meccsenként egyszer kérjük le, a nyers választ elmentjük (data/match_details/<id>.json)."""
-    ddir = DATA_DIR / "match_details"
-    ddir.mkdir(parents=True, exist_ok=True)
-    now = datetime.now(timezone.utc)
-    todo = []
-    for m in ms:
-        if m["status"] != "FINISHED":
-            continue
-        kick = datetime.fromisoformat(m["utcDate"].replace("Z", "+00:00"))
-        if not (timedelta(hours=2, minutes=30) <= now - kick <= timedelta(days=DETAILS_DAYS)):
-            continue
-        if (ddir / f'{m["id"]}.json').exists():
-            continue
-        todo.append(m)
-    for m in sorted(todo, key=lambda x: x["utcDate"])[:DETAILS_PER_RUN]:
-        if st.get("used", 0) >= HL_DAILY_BUDGET - 10:   # tartalék a menetrend-frissítésnek
-            break
-        hid = m["id"] - ID_OFFSET
-        data = _get(f"/matches/{hid}", {}, st)
-        _write(f'match_details/{m["id"]}.json', {"fetched": now.isoformat(timespec="seconds"), "match": data})
-        LOG.append(f"részletek mentve: {m['homeTeam']['name']} – {m['awayTeam']['name']}")
-
-
 def fetch(season):
     """Visszaad: True, ha van (friss vagy korábbi) NB I adat."""
     if not KEY:
@@ -210,10 +181,6 @@ def fetch(season):
                 st["last_live"] = now.isoformat(timespec="seconds")
                 if any(m["status"] == "FINISHED" for m in upd.values()):
                     st["last_full"] = None   # meccs vége után frissüljön a tabella is
-        try:
-            _fetch_details(json.loads(cur_path.read_text(encoding="utf-8")), st)
-        except RuntimeError as exc:
-            LOG.append(f"meccsrészletek kihagyva: {exc}")
         prev = DATA_DIR / f"matches_{CODE}_{season - 1}.json"
         if not prev.exists():
             try:

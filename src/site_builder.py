@@ -42,7 +42,7 @@ T = {
         "team_news": "Hírek a csapatról", "more": "Tovább",
         "news_types": {"upset": "Meglepetés", "featured": "Kiemelt", "preview": "Kiemelt", "leader": "Éllovas", "table": "Tabella",
                        "forecast": "Esélyek", "streak": "Sorozat", "weekly": "Heti összefoglaló",
-                       "morning": "Mai meccsek", "evening": "Ez történt ma", "scorers": "Góllövőlista"},
+                       "morning": "Mai meccsek", "evening": "Ez történt ma", "scorers": "Góllövőlista", "report": "Beszámoló"},
         "tagline": "Focieredmények és statisztikai előrejelzések",
         "disclaimer": "Az előrejelzések statisztikai becslések, nem fogadási ajánlások.",
         "zones": {"title": "Bajnok", "top4": "Top 4", "top3": "Top 3", "releg": "Kiesés",
@@ -91,7 +91,7 @@ T = {
         "team_news": "Team news", "more": "More",
         "news_types": {"upset": "Upset", "featured": "Featured", "preview": "Featured", "leader": "New leader", "table": "Table",
                        "forecast": "Chances", "streak": "Streak", "weekly": "Weekly round-up",
-                       "morning": "Today's matches", "evening": "Today's round-up", "scorers": "Top scorers"},
+                       "morning": "Today's matches", "evening": "Today's round-up", "scorers": "Top scorers", "report": "Match report"},
         "disclaimer": "Forecasts are statistical estimates, not betting advice.",
         "zones": {"title": "Champion", "top4": "Top 4", "top3": "Top 3", "releg": "Relegation",
                   "top8": "Top 8", "advance": "Qualify"},
@@ -793,6 +793,31 @@ def render_blocks(blocks, t, lang):
     return out + (f'<p class="note">{E(t["generated"])} <a href="{PATHS[lang]["method"]}">{E(t["method"])}</a></p></div>')
 
 
+def report_html(lang, m, det, p):
+    import texts_report
+    try:
+        title, blocks = texts_report.report(lang, m, det, p)
+    except Exception as exc:  # hiányos adat: a beszámoló kimarad, az oldal többi része elkészül
+        print("Beszámoló kihagyva:", m["id"], exc)
+        return ""
+    out = (f'<h2>{"Meccsbeszámoló" if lang == "hu" else "Match report"}</h2><div class="card prose article">'
+           f"<h3>{E(title)}</h3>")
+    for kind, val in blocks:
+        if kind == "p":
+            out += f"<p>{E(val)}</p>"
+        elif kind == "note":
+            out += f'<p class="note">{E(val)}</p>'
+        elif kind == "table":
+            head, *rows = val
+            out += ('<div style="overflow-x:auto"><table class="cmp"><thead><tr>' + "".join(
+                f'<th{" class=r" if j else ""}>{E(c)}</th>' for j, c in enumerate(head)) + "</tr></thead><tbody>" +
+                "".join("<tr>" + "".join(f'<td{" class=r" if j else ""}>{E(c)}</td>' for j, c in enumerate(r)) + "</tr>"
+                        for r in rows) + "</tbody></table></div>")
+    src = ("A beszámolót a program írta a meccs adataiból (gólok, lapok, statisztika)."
+           if lang == "hu" else "This report was written automatically from the match data (goals, cards, statistics).")
+    return out + f'<p class="note">{E(src)} <a href="{PATHS[lang]["method"]}">{E(T[lang]["method"])}</a></p></div>'
+
+
 def match_page(lang, m, ctx):
     t = T[lang]
     hist, model, matches, slugs = ctx["hist"], ctx["model"], ctx["matches"], ctx["slugs"]
@@ -858,6 +883,15 @@ def match_page(lang, m, ctx):
     if pending:
         body += ('<p class="note">' + ("Az eredmény még nem érkezett meg az adatforrástól. Amint megjön, az oldal automatikusan frissül."
                  if lang == "hu" else "The result has not arrived from the data source yet. The page will update automatically once it does.") + "</p>")
+    det = None
+    if fin:
+        import texts_report
+        det = texts_report.load(m["id"])
+        if det:
+            sl = texts_report.scorers_line(lang, m, det)
+            if sl:
+                body += f'<p class="note" style="text-align:center">{E(sl)}</p>'
+            body += report_html(lang, m, det, p)
     if article and fin:
         body += render_blocks(article, t, lang)
     if p and not p.get("void"):

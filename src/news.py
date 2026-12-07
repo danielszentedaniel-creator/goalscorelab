@@ -221,6 +221,19 @@ def update(news, state, matches, hist, featured, pos_by_comp, fhist, teams, now,
                     hu = f"Meglepetés: {W} legyőzte {L} csapatát ({H} – {A} {score}). A modell csak {_p(pr)} esélyt adott erre."
                     en = f"Upset: {W} beat {L} ({H} {score} {A}). The model gave this only a {_p(pr)} chance."
                 add(f"upset-{m['id']}", when, "upset", m["comp"], [m["home"], m["away"]], hu, en, link)
+        # meccsbeszámoló (kiemelt és NB I meccsek, ha megvannak a részletes adatok)
+        if m["id"] in featured or m["comp"] == "NB1":
+            try:
+                import texts_report
+                det = texts_report.load(m["id"])
+                if det:
+                    th, _ = texts_report.report("hu", m, det, p)
+                    te, _ = texts_report.report("en", m, det, p)
+                    sh, se = texts_report.scorers_line("hu", m, det), texts_report.scorers_line("en", m, det)
+                    add(f"rep-{m['id']}", when, "report", m["comp"], [m["home"], m["away"]],
+                        f"{th}. {sh}".strip(), f"{te}. {se}".strip(), link)
+            except Exception as exc:  # hiányos adat: ez a hír kimarad
+                print("Beszámoló-hír kihagyva:", m["id"], exc)
         # sorozatok (a meccs előtti állapothoz képest)
         for tid, opp, gf, ga in ((m["home"], A, hg, ag), (m["away"], H, ag, hg)):
             wins, unb = _streak_before(matches, tid, m["date"])

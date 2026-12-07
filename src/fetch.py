@@ -131,6 +131,14 @@ def fetch_all():
     except Exception as exc:
         print("NB I kihagyva:", exc)
     try:
+        import details   # meccsrészletek a beszámolókhoz (mind a 7 sorozat, a napi kereten belül)
+        details.fetch(season)
+        import fetch_highlightly
+        if fetch_highlightly.LOG:
+            print("Highlightly:", " | ".join(fetch_highlightly.LOG[-6:]))
+    except Exception as exc:
+        print("Meccsrészletek kihagyva:", exc)
+    try:
         fetch_players(season)
     except Exception as exc:  # a játékosadat nem kötelező: hiba esetén az oldal nélküle frissül
         print("Játékosadatok kihagyva:", exc)
