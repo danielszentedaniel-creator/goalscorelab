@@ -1,10 +1,10 @@
 {
  "day": "2026-12-07",
- "used": 68,
+ "used": 69,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-07T20:17:23+00:00",
- "error": null,
+ "error": "HTTP 429 /matches: {\"message\":\"You have breached your daily request limits.\"}",
  "last_live": "2026-12-06T19:27:59+00:00",
  "detail_tries": {},
  "day_lists": {
