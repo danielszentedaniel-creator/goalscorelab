@@ -9127,7 +9127,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-07T17:45:14Z",
+  "lastUpdated": "2026-12-07T18:43:54Z",
   "homeTeam": {
    "id": 454,
    "name": "Venezia FC",
@@ -9143,15 +9143,15 @@
    "crest": "https://crests.football-data.org/471.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
