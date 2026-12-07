@@ -200,8 +200,9 @@ html{scrollbar-gutter:stable}
 const LANG = document.documentElement.lang === "en" ? "en" : "hu";
 const I = {
   hu: {tabs:["Meccsek","Tabella","Szezon","Pontosság"], awaiting:"Eredményre vár", kick:"Kezdés", analysis:"Elemzés",
-    newsT:{upset:"Meglepetés",featured:"Kiemelt",preview:"Kiemelt",leader:"Éllovas",table:"Tabella",forecast:"Esélyek",streak:"Sorozat",weekly:"Heti összefoglaló",morning:"Mai meccsek",evening:"Ez történt ma",scorers:"Góllövőlista",report:"Beszámoló"},
-    noNews:"Még nincs hír ebben a kategóriában.", allNews:"Összes hír", more:"Tovább", sideNews:"Friss hírek", newsPath:"/aktualitasok/", teamP:"/csapat/",
+    newsT:{upset:"Meglepetés",featured:"Kiemelt",preview:"Kiemelt",leader:"Éllovas",table:"Tabella",forecast:"Esélyek",streak:"Sorozat",weekly:"Heti összefoglaló",morning:"Mai meccsek",evening:"Ez történt ma",scorers:"Góllövőlista",report:"Beszámoló",article:"Cikk",community:"Látogatók"},
+    crowdT:"Látogatók vs. modell", crowdL:["Látogatók találati aránya","A modell ugyanezeken","Meccs","Leadott tipp"], crowdNote:"A látogatók tippje az a kimenetel, amelyre a legtöbben tippeltek (legalább 3 tipp és egyértelmű többség esetén). A modellt ugyanezeken a meccseken mérjük.",
+    noNews:"Még nincs hír ebben a kategóriában.", allNews:"Összes hír", more:"Tovább", sideNews:"Friss hírek", newsPath:"/aktualitasok/", teamP:"/csapat/", artP:"/cikkek/",
     newsNote:"A híreket a GoalScoreLab programja írja automatikusan az eredményekből, a tabellákból és az előrejelzésekből.", all:"Összes", updated:"Utolsó változás", switch:"EN",
     demo:"Előnézet <b>kitalált mintaadatokkal</b>. A csapatnevek valódiak, az eredmények szimuláltak.",
     noData:"Az adatok nem tölthetők be.", noMatch:"Nincs meccs a kiválasztott időszakban.", live:"Élő", liveNote:"Az élő állás késhet, mert az oldal általában 30–60 percenként frissül.", played:"Lejátszott meccsek",
@@ -233,8 +234,9 @@ const I = {
     bkNote:"Minél magabiztosabb a modell, annál gyakrabban jön be az előrejelzés. A 45% alatti, szoros meccseken szinte pénzfeldobás.",
     missTitle:"Mi volt a tévedések oka?", missNote:"A nem eltalált meccsek típus szerint. A döntetlenek és a szoros meccsek a foci véletlenszerűségéből adódnak, nem a modell hibájából."},
   en: {tabs:["Matches","Table","Season","Accuracy"], awaiting:"Awaiting result", kick:"Kick-off", analysis:"Preview",
-    newsT:{upset:"Upset",featured:"Featured",preview:"Featured",leader:"New leader",table:"Table",forecast:"Chances",streak:"Streak",weekly:"Weekly round-up",morning:"Today's matches",evening:"Today's round-up",scorers:"Top scorers",report:"Match report"},
-    noNews:"No news in this category yet.", allNews:"All news", more:"More", sideNews:"Latest news", newsPath:"/en/news/", teamP:"/en/team/",
+    newsT:{upset:"Upset",featured:"Featured",preview:"Featured",leader:"New leader",table:"Table",forecast:"Chances",streak:"Streak",weekly:"Weekly round-up",morning:"Today's matches",evening:"Today's round-up",scorers:"Top scorers",report:"Match report",article:"Article",community:"Visitors"},
+    crowdT:"Visitors vs. the model", crowdL:["Visitors' hit rate","The model on the same matches","Matches","Picks cast"], crowdNote:"The visitors' pick is the outcome most of them chose (at least 3 picks and a clear majority). The model is measured on the same matches.",
+    noNews:"No news in this category yet.", allNews:"All news", more:"More", sideNews:"Latest news", newsPath:"/en/news/", teamP:"/en/team/", artP:"/en/article/",
     newsNote:"News items are written automatically by GoalScoreLab from results, tables and forecasts.", all:"All", updated:"Last change", switch:"HU",
     demo:"Preview with <b>made-up sample data</b>. Team names are real, results are simulated.",
     noData:"Couldn't load the data.", noMatch:"No matches in the selected period.", live:"Live", liveNote:"Live scores may lag behind, as the site usually updates every 30–60 minutes.", played:"Recent results",
@@ -312,6 +314,7 @@ function render(){
   const html = S.tab==="m" ? matchesView() : S.tab==="n" ? newsView() : S.tab==="s" ? standingsView() : S.tab==="f" ? forecastView() : accuracyView();
   document.getElementById("main").innerHTML = demo + html;
   document.getElementById("aside").innerHTML = asideView();
+  if(window.GSLTips) window.GSLTips.scan();
 }
 
 function matchesView(){
@@ -377,7 +380,7 @@ function card(m){
       <div class="team">${bdg(m.home_slug)}<span>${tlink(m.home_slug, m.home_name)}</span></div>
       ${score}
       <div class="team r">${bdg(m.away_slug)}<span>${tlink(m.away_slug, m.away_name)}</span></div>
-    </div>${tip(m, fin)}${m.slug ? `<a class="more" href="${I.match}${encodeURIComponent(m.slug)}/">${ft?I.featDetails:I.details} →</a>` : ""}</div>`;
+    </div>${tip(m, fin)}${ctip(m)}${m.slug ? `<a class="more" href="${I.match}${encodeURIComponent(m.slug)}/">${ft?I.featDetails:I.details} →</a>` : ""}</div>`;
 }
 
 function newsItems(){
@@ -387,6 +390,7 @@ function newsLink(n){
   if(!n.link) return "";
   if(n.link.m) return `${I.match}${encodeURIComponent(n.link.m)}/`;
   if(n.link.t) return `${I.teamP}${encodeURIComponent(n.link.t)}/`;
+  if(n.link.a) return `${I.artP}${encodeURIComponent(n.link.a)}/`;
   return "";
 }
 function newsItem(n, short){
@@ -433,6 +437,11 @@ function asideView(){
   return out + `</div>`;
 }
 
+const TIPS = !!document.querySelector('meta[name="gsl-tips"]');
+function ctip(m){
+  if(!TIPS || ["POSTPONED","CANCELLED","SUSPENDED"].includes(m.status)) return "";
+  return `<div class="ctip" data-compact data-id="${Number(m.id)}" data-ko="${esc(m.date)}"></div>`;
+}
 function tip(m, fin){
   const p = m.prediction; if(!p || p.void) return "";
   let res = "";
@@ -484,6 +493,13 @@ function accuracyView(){
   const name = S.comp==="ALL" ? I.allComps : esc(cname(S.comp));
   let out = L && L.n ? block(L, `${I.accLive} · ${name}`, I.accLiveNote) : `<div class="day">${I.accLive} · ${name}</div><p class="note">${I.accLiveEmpty}</p>`;
   if(A && A.n) out += block(A, `${I.accBack} · ${name}`, I.accBackNote);
+  const C = (S.data.community||{})[S.comp];
+  if(C && C.n) out += `<div class="day">${I.crowdT} · ${name}</div><div class="stats">
+    <div class="stat"><div class="v">${pct(C.crowd/C.n)}%</div><div class="l">${I.crowdL[0]}</div></div>
+    <div class="stat"><div class="v">${pct(C.model/C.n)}%</div><div class="l">${I.crowdL[1]}</div></div>
+    <div class="stat"><div class="v">${Number(C.n)}</div><div class="l">${I.crowdL[2]}</div></div>
+    <div class="stat"><div class="v">${Number(C.tips)}</div><div class="l">${I.crowdL[3]}</div></div>
+  </div><p class="note">${I.crowdNote}</p>`;
   // magabiztosság szerinti bontás + sorozatok (élesben, ha már van elég, különben összesen)
   const pick = (obj) => { const live = ((obj||{}).live||{})[S.comp]; const all = ((obj||{}).all||{})[S.comp];
     return live && (live.n||0) >= 30 ? [live, I.stLive] : all ? [all, I.stAll] : [null, ""]; };
