@@ -6,6 +6,21 @@
    {
     "position": 1,
     "team": {
+     "id": 1000554785,
+     "name": "Ferencvárosi TC",
+     "shortName": "Ferencvárosi TC"
+    },
+    "playedGames": 16,
+    "won": 9,
+    "draw": 5,
+    "lost": 2,
+    "goalsFor": 28,
+    "goalsAgainst": 13,
+    "points": 32
+   },
+   {
+    "position": 2,
+    "team": {
      "id": 1002036376,
      "name": "Debreceni VSC",
      "shortName": "Debreceni VSC"
@@ -16,21 +31,6 @@
     "lost": 3,
     "goalsFor": 34,
     "goalsAgainst": 22,
-    "points": 29
-   },
-   {
-    "position": 2,
-    "team": {
-     "id": 1000554785,
-     "name": "Ferencvárosi TC",
-     "shortName": "Ferencvárosi TC"
-    },
-    "playedGames": 15,
-    "won": 8,
-    "draw": 5,
-    "lost": 2,
-    "goalsFor": 25,
-    "goalsAgainst": 13,
     "points": 29
    },
    {
@@ -115,12 +115,12 @@
      "name": "Budapest Honved",
      "shortName": "Budapest Honved"
     },
-    "playedGames": 15,
+    "playedGames": 16,
     "won": 4,
     "draw": 5,
-    "lost": 6,
+    "lost": 7,
     "goalsFor": 19,
-    "goalsAgainst": 23,
+    "goalsAgainst": 26,
     "points": 17
    },
    {

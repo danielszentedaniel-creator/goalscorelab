@@ -1,5 +1,19 @@
 [
 {
+"id": "lead-NB1-1000554785-2026-12-07",
+"date": "2026-12-07T09:51+00:00",
+"type": "leader",
+"comp": "NB1",
+"teams": [
+1000554785
+],
+"hu": "Új éllovas: Ferencváros került a tabella élére (32 pont).",
+"en": "New leaders: Ferencváros have gone top of the table (32 points).",
+"link": {
+"t": "ferencvaros"
+}
+},
+{
 "id": "week-2026-12-07",
 "date": "2026-12-07T08:00+00:00",
 "type": "weekly",
