@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-CL-5720-2026-12-08",
+"date": "2026-12-08T20:13+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+5720
+],
+"hu": "Viking továbbjutási esélye 42%-ról 62%-ra nőtt.",
+"en": "Viking's chance of going through has risen from 42% to 62%.",
+"link": {
+"t": "viking"
+}
+},
+{
 "id": "morning-2026-12-08",
 "date": "2026-12-08T06:00+01:00",
 "type": "morning",
