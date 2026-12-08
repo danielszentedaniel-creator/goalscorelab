@@ -1,5 +1,17 @@
 [
 {
+"id": "morning-2026-12-08",
+"date": "2026-12-08T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 9 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Bayern (90%) otthon Slavia Praha ellen. A legkiegyenlítettebb: Man United – RB Leipzig (42% / 21% / 36%). Kiemelt meccs: Barcelona – Man City (21:00).",
+"en": "9 games in the tracked competitions. Biggest favourite of the day: Bayern (90%) at home to Slavia Praha. Closest call: Man United vs RB Leipzig (42% / 21% / 36%). Featured: Barcelona vs Man City (21:00).",
+"link": {
+"m": "barcelona-man-city-2026-12-08"
+}
+},
+{
 "id": "swing-SA-112-2026-12-07",
 "date": "2026-12-07T22:25+00:00",
 "type": "forecast",
