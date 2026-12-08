@@ -1,9 +1,9 @@
 {
  "day": "2026-12-08",
- "used": 36,
+ "used": 43,
  "league_id": 231405,
  "league_name": "NB I",
- "last_full": "2026-12-08T17:17:07+00:00",
+ "last_full": "2026-12-08T21:10:56+00:00",
  "error": null,
  "last_live": "2026-12-06T19:27:59+00:00",
  "detail_tries": {},
@@ -295,6 +295,62 @@
     "home": "Sevilla FC",
     "away": "Malaga"
    }
+  ],
+  "2486|2026-12-08": [
+   {
+    "id": 1391980633,
+    "date": "2026-12-08T20:00:00.000Z",
+    "home": "Napoli",
+    "away": "Club Brugge KV"
+   },
+   {
+    "id": 1391978080,
+    "date": "2026-12-08T20:00:00.000Z",
+    "home": "Manchester United",
+    "away": "RB Leipzig"
+   },
+   {
+    "id": 1391924467,
+    "date": "2026-12-08T20:00:00.000Z",
+    "home": "Bayern Munich",
+    "away": "Slavia Praha"
+   },
+   {
+    "id": 1391918510,
+    "date": "2026-12-08T20:00:00.000Z",
+    "home": "Barcelona",
+    "away": "Manchester City"
+   },
+   {
+    "id": 1391911702,
+    "date": "2026-12-08T20:00:00.000Z",
+    "home": "Aston Villa",
+    "away": "Paris Saint Germain"
+   },
+   {
+    "id": 1391909149,
+    "date": "2026-12-08T20:00:00.000Z",
+    "home": "AS Roma",
+    "away": "Sporting CP"
+   },
+   {
+    "id": 1391903192,
+    "date": "2026-12-08T20:00:00.000Z",
+    "home": "AEK Athens FC",
+    "away": "Galatasaray"
+   },
+   {
+    "id": 1392023183,
+    "date": "2026-12-08T17:45:00.000Z",
+    "home": "Villarreal",
+    "away": "Sabah FA"
+   },
+   {
+    "id": 1392018928,
+    "date": "2026-12-08T17:45:00.000Z",
+    "home": "Viking",
+    "away": "Feyenoord"
+   }
   ]
  },
  "league_ids": {
@@ -302,6 +358,7 @@
   "BL1": 67162,
   "PD": 119924,
   "SA": 115669,
-  "FL1": 52695
+  "FL1": 52695,
+  "CL": 2486
  }
 }
