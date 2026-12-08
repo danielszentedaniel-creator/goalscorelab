@@ -6094,11 +6094,11 @@
   },
   "id": 575415,
   "utcDate": "2026-12-08T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 6,
   "stage": "LEAGUE_STAGE",
   "group": null,
-  "lastUpdated": "2026-12-08T21:08:27Z",
+  "lastUpdated": "2026-12-08T21:57:31Z",
   "homeTeam": {
    "id": 81,
    "name": "FC Barcelona",
@@ -6117,8 +6117,8 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 0
+    "home": 2,
+    "away": 1
    },
    "halfTime": {
     "home": 1,
@@ -6160,11 +6160,11 @@
   },
   "id": 575416,
   "utcDate": "2026-12-08T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 6,
   "stage": "LEAGUE_STAGE",
   "group": null,
-  "lastUpdated": "2026-12-08T21:08:58Z",
+  "lastUpdated": "2026-12-08T21:58:03Z",
   "homeTeam": {
    "id": 58,
    "name": "Aston Villa FC",
@@ -6180,11 +6180,11 @@
    "crest": "https://crests.football-data.org/524.png"
   },
   "score": {
-   "winner": "HOME_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
     "home": 1,
@@ -6226,11 +6226,11 @@
   },
   "id": 575417,
   "utcDate": "2026-12-08T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 6,
   "stage": "LEAGUE_STAGE",
   "group": null,
-  "lastUpdated": "2026-12-08T20:53:31Z",
+  "lastUpdated": "2026-12-08T21:58:35Z",
   "homeTeam": {
    "id": 5,
    "name": "FC Bayern München",
@@ -6249,8 +6249,8 @@
    "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 3
+    "home": 3,
+    "away": 5
    },
    "halfTime": {
     "home": 1,
@@ -6292,11 +6292,11 @@
   },
   "id": 575418,
   "utcDate": "2026-12-08T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 6,
   "stage": "LEAGUE_STAGE",
   "group": null,
-  "lastUpdated": "2026-12-08T21:08:27Z",
+  "lastUpdated": "2026-12-08T21:59:07Z",
   "homeTeam": {
    "id": 113,
    "name": "SSC Napoli",
@@ -6312,10 +6312,10 @@
    "crest": "https://crests.football-data.org/851.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "halfTime": {
@@ -6358,11 +6358,11 @@
   },
   "id": 575419,
   "utcDate": "2026-12-08T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 6,
   "stage": "LEAGUE_STAGE",
   "group": null,
-  "lastUpdated": "2026-12-08T20:56:43Z",
+  "lastUpdated": "2026-12-08T21:59:39Z",
   "homeTeam": {
    "id": 100,
    "name": "AS Roma",
@@ -6424,11 +6424,11 @@
   },
   "id": 575420,
   "utcDate": "2026-12-08T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 6,
   "stage": "LEAGUE_STAGE",
   "group": null,
-  "lastUpdated": "2026-12-08T21:08:27Z",
+  "lastUpdated": "2026-12-08T21:57:31Z",
   "homeTeam": {
    "id": 66,
    "name": "Manchester United FC",
@@ -6444,11 +6444,11 @@
    "crest": "https://crests.football-data.org/721.png"
   },
   "score": {
-   "winner": "HOME_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
     "home": 1,
@@ -6490,11 +6490,11 @@
   },
   "id": 575421,
   "utcDate": "2026-12-08T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 6,
   "stage": "LEAGUE_STAGE",
   "group": null,
-  "lastUpdated": "2026-12-08T20:56:43Z",
+  "lastUpdated": "2026-12-08T22:09:15Z",
   "homeTeam": {
    "id": 1899,
    "name": "PAE AEK",
@@ -6513,8 +6513,8 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 1
+    "home": 3,
+    "away": 3
    },
    "halfTime": {
     "home": 1,

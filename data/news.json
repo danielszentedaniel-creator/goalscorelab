@@ -1,5 +1,148 @@
 [
 {
+"id": "swing-CL-90-2026-12-09",
+"date": "2026-12-08T23:05+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+90
+],
+"hu": "Real Betis esélye az első nyolc helyre 24%-ról 35%-ra nőtt.",
+"en": "Real Betis's top-8 chance has risen from 24% to 35%.",
+"link": {
+"t": "real-betis"
+}
+},
+{
+"id": "swing-CL-81-2026-12-09",
+"date": "2026-12-08T23:05+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+81
+],
+"hu": "Barcelona esélye az első nyolc helyre 84%-ról 98%-ra nőtt.",
+"en": "Barcelona's top-8 chance has risen from 84% to 98%.",
+"link": {
+"t": "barcelona"
+}
+},
+{
+"id": "swing-CL-66-2026-12-09",
+"date": "2026-12-08T23:05+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+66
+],
+"hu": "Man United továbbjutási esélye 68%-ról 55%-ra csökkent.",
+"en": "Man United's chance of going through has fallen from 68% to 55%.",
+"link": {
+"t": "man-united"
+}
+},
+{
+"id": "swing-CL-65-2026-12-09",
+"date": "2026-12-08T23:05+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+65
+],
+"hu": "Man City esélye az első nyolc helyre 41%-ról 30%-ra csökkent.",
+"en": "Man City's top-8 chance has fallen from 41% to 30%.",
+"link": {
+"t": "man-city"
+}
+},
+{
+"id": "swing-CL-5-2026-12-09",
+"date": "2026-12-08T23:05+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+5
+],
+"hu": "Bayern esélye az első nyolc helyre 58%-ról 8%-ra csökkent.",
+"en": "Bayern's top-8 chance has fallen from 58% to 8%.",
+"link": {
+"t": "bayern"
+}
+},
+{
+"id": "swing-CL-113-2026-12-09",
+"date": "2026-12-08T23:05+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+113
+],
+"hu": "Napoli továbbjutási esélye 46%-ról 71%-ra nőtt.",
+"en": "Napoli's chance of going through has risen from 46% to 71%.",
+"link": {
+"t": "napoli"
+}
+},
+{
+"id": "swing-CL-108-2026-12-09",
+"date": "2026-12-08T23:05+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+108
+],
+"hu": "Inter esélye az első nyolc helyre 42%-ról 53%-ra nőtt.",
+"en": "Inter's top-8 chance has risen from 42% to 53%.",
+"link": {
+"t": "inter"
+}
+},
+{
+"id": "upset-575417",
+"date": "2026-12-08T22:00+00:00",
+"type": "upset",
+"comp": "CL",
+"teams": [
+5,
+930
+],
+"hu": "Meglepetés: Slavia Praha legyőzte Bayern csapatát (Bayern – Slavia Praha 3–5). A modell csak 3% esélyt adott erre.",
+"en": "Upset: Slavia Praha beat Bayern (Bayern 3–5 Slavia Praha). The model gave this only a 3% chance.",
+"link": {
+"m": "bayern-slavia-praha-2026-12-08"
+}
+},
+{
+"id": "rep-575415",
+"date": "2026-12-08T22:00+00:00",
+"type": "report",
+"comp": "CL",
+"teams": [
+81,
+65
+],
+"hu": "Három pont Barcelona számára Man City ellen (2–1). Gólszerzők: Fermín López 34'; Erling Haaland 73'; Raphael Dias Belloli 78'.",
+"en": "Three points for Barcelona against Man City (2–1). Scorers: Fermín López 34'; Erling Haaland 73'; Raphael Dias Belloli 78'.",
+"link": {
+"m": "barcelona-man-city-2026-12-08"
+}
+},
+{
+"id": "fres-575415",
+"date": "2026-12-08T22:00+00:00",
+"type": "featured",
+"comp": "CL",
+"teams": [
+81,
+65
+],
+"hu": "Véget ért a kiemelt meccs: Barcelona – Man City 2–1. A modell előrejelzése bejött (előrejelzés: 2-1).",
+"en": "Featured match finished: Barcelona 2–1 Man City. The model got it right (forecast: 2-1).",
+"link": {
+"m": "barcelona-man-city-2026-12-08"
+}
+},
+{
 "id": "swing-CL-5720-2026-12-08",
 "date": "2026-12-08T20:13+00:00",
 "type": "forecast",

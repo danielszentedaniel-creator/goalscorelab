@@ -216,6 +216,25 @@
    {
     "position": 12,
     "team": {
+     "id": 610,
+     "name": "Galatasaray SK",
+     "shortName": "Galatasaray",
+     "tla": "GAL",
+     "crest": "https://crests.football-data.org/610.png"
+    },
+    "playedGames": 6,
+    "form": "D,W,W,W,L",
+    "won": 3,
+    "draw": 1,
+    "lost": 2,
+    "points": 10,
+    "goalsFor": 12,
+    "goalsAgainst": 12,
+    "goalDifference": 0
+   },
+   {
+    "position": 13,
+    "team": {
      "id": 108,
      "name": "FC Internazionale Milano",
      "shortName": "Inter",
@@ -233,7 +252,7 @@
     "goalDifference": 4
    },
    {
-    "position": 13,
+    "position": 14,
     "team": {
      "id": 851,
      "name": "Club Brugge KV",
@@ -249,25 +268,6 @@
     "points": 9,
     "goalsFor": 12,
     "goalsAgainst": 12,
-    "goalDifference": 0
-   },
-   {
-    "position": 14,
-    "team": {
-     "id": 610,
-     "name": "Galatasaray SK",
-     "shortName": "Galatasaray",
-     "tla": "GAL",
-     "crest": "https://crests.football-data.org/610.png"
-    },
-    "playedGames": 5,
-    "form": "W,W,W,L,L",
-    "won": 3,
-    "draw": 0,
-    "lost": 2,
-    "points": 9,
-    "goalsFor": 9,
-    "goalsAgainst": 9,
     "goalDifference": 0
    },
    {
@@ -602,14 +602,14 @@
      "tla": "AEK",
      "crest": "https://crests.football-data.org/1899.png"
     },
-    "playedGames": 5,
-    "form": "L,L,L,L,W",
+    "playedGames": 6,
+    "form": "D,L,L,L,L",
     "won": 1,
-    "draw": 0,
+    "draw": 1,
     "lost": 4,
-    "points": 3,
-    "goalsFor": 5,
-    "goalsAgainst": 12,
+    "points": 4,
+    "goalsFor": 8,
+    "goalsAgainst": 15,
     "goalDifference": -7
    },
    {
@@ -1154,6 +1154,25 @@
    {
     "position": 25,
     "team": {
+     "id": 1899,
+     "name": "PAE AEK",
+     "shortName": "PAE AEK",
+     "tla": "AEK",
+     "crest": "https://crests.football-data.org/1899.png"
+    },
+    "playedGames": 3,
+    "form": "",
+    "won": 1,
+    "draw": 1,
+    "lost": 1,
+    "points": 4,
+    "goalsFor": 6,
+    "goalsAgainst": 6,
+    "goalDifference": 0
+   },
+   {
+    "position": 26,
+    "team": {
      "id": 2016,
      "name": "LASK Linz",
      "shortName": "LASK",
@@ -1171,7 +1190,7 @@
     "goalDifference": 1
    },
    {
-    "position": 26,
+    "position": 27,
     "team": {
      "id": 503,
      "name": "FC Porto",
@@ -1187,25 +1206,6 @@
     "points": 3,
     "goalsFor": 4,
     "goalsAgainst": 4,
-    "goalDifference": 0
-   },
-   {
-    "position": 27,
-    "team": {
-     "id": 1899,
-     "name": "PAE AEK",
-     "shortName": "PAE AEK",
-     "tla": "AEK",
-     "crest": "https://crests.football-data.org/1899.png"
-    },
-    "playedGames": 2,
-    "form": "",
-    "won": 1,
-    "draw": 0,
-    "lost": 1,
-    "points": 3,
-    "goalsFor": 3,
-    "goalsAgainst": 3,
     "goalDifference": 0
    },
    {
@@ -1579,6 +1579,25 @@
    {
     "position": 11,
     "team": {
+     "id": 610,
+     "name": "Galatasaray SK",
+     "shortName": "Galatasaray",
+     "tla": "GAL",
+     "crest": "https://crests.football-data.org/610.png"
+    },
+    "playedGames": 3,
+    "form": "",
+    "won": 1,
+    "draw": 1,
+    "lost": 1,
+    "points": 4,
+    "goalsFor": 8,
+    "goalsAgainst": 8,
+    "goalDifference": 0
+   },
+   {
+    "position": 12,
+    "team": {
      "id": 930,
      "name": "SK Slavia Praha",
      "shortName": "Slavia Praha",
@@ -1596,7 +1615,7 @@
     "goalDifference": 0
    },
    {
-    "position": 12,
+    "position": 13,
     "team": {
      "id": 4,
      "name": "Borussia Dortmund",
@@ -1615,7 +1634,7 @@
     "goalDifference": 0
    },
    {
-    "position": 13,
+    "position": 14,
     "team": {
      "id": 7397,
      "name": "Como 1907",
@@ -1634,7 +1653,7 @@
     "goalDifference": 7
    },
    {
-    "position": 14,
+    "position": 15,
     "team": {
      "id": 108,
      "name": "FC Internazionale Milano",
@@ -1651,25 +1670,6 @@
     "goalsFor": 4,
     "goalsAgainst": 2,
     "goalDifference": 2
-   },
-   {
-    "position": 15,
-    "team": {
-     "id": 610,
-     "name": "Galatasaray SK",
-     "shortName": "Galatasaray",
-     "tla": "GAL",
-     "crest": "https://crests.football-data.org/610.png"
-    },
-    "playedGames": 2,
-    "form": "",
-    "won": 1,
-    "draw": 0,
-    "lost": 1,
-    "points": 3,
-    "goalsFor": 5,
-    "goalsAgainst": 5,
-    "goalDifference": 0
    },
    {
     "position": 16,
