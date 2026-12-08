@@ -1,10 +1,10 @@
 {
- "day": "2026-12-07",
- "used": 69,
+ "day": "2026-12-08",
+ "used": 21,
  "league_id": 231405,
  "league_name": "NB I",
- "last_full": "2026-12-07T20:17:23+00:00",
- "error": "HTTP 429 /matches: {\"message\":\"You have breached your daily request limits.\"}",
+ "last_full": "2026-12-08T00:21:23+00:00",
+ "error": null,
  "last_live": "2026-12-06T19:27:59+00:00",
  "detail_tries": {},
  "day_lists": {
@@ -226,6 +226,74 @@
     "date": "2026-12-05T16:15:00.000Z",
     "home": "Lille",
     "away": "Auxerre"
+   }
+  ],
+  "115669|2026-12-06": [
+   {
+    "id": 1319235451,
+    "date": "2026-12-06T19:45:00.000Z",
+    "home": "AC Milan",
+    "away": "Parma"
+   },
+   {
+    "id": 1319239706,
+    "date": "2026-12-06T17:00:00.000Z",
+    "home": "Juventus",
+    "away": "Udinese"
+   },
+   {
+    "id": 1319240557,
+    "date": "2026-12-06T14:00:00.000Z",
+    "home": "Lazio",
+    "away": "Atalanta"
+   },
+   {
+    "id": 1319238855,
+    "date": "2026-12-06T11:30:00.000Z",
+    "home": "Genoa",
+    "away": "Torino"
+   }
+  ],
+  "52695|2026-12-06": [
+   {
+    "id": 1321466773,
+    "date": "2026-12-06T19:45:00.000Z",
+    "home": "Marseille",
+    "away": "Nice"
+   },
+   {
+    "id": 1321469326,
+    "date": "2026-12-06T16:15:00.000Z",
+    "home": "Rennes FC",
+    "away": "Stade Brestois 29"
+   },
+   {
+    "id": 1321471879,
+    "date": "2026-12-06T14:00:00.000Z",
+    "home": "Estac Troyes",
+    "away": "Lyon"
+   }
+  ],
+  "115669|2026-12-07": [
+   {
+    "id": 1319237153,
+    "date": "2026-12-07T19:45:00.000Z",
+    "home": "Fiorentina",
+    "away": "Cagliari"
+   },
+   {
+    "id": 1319243110,
+    "date": "2026-12-07T17:30:00.000Z",
+    "home": "Venezia",
+    "away": "Sassuolo"
+   }
+  ],
+  "119924|2026-12-07": [
+   {
+    "id": 1336480115,
+    "date": "2026-12-07T20:00:00.000Z",
+    "home": "Sevilla FC",
+    "away": "Malaga"
    }
   ]
  },
