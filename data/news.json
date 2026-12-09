@@ -1,5 +1,17 @@
 [
 {
+"id": "morning-2026-12-09",
+"date": "2026-12-09T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 10 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Liverpool (56%) otthon Porto ellen. A legkiegyenlítettebb: Dortmund – Inter (38% / 24% / 38%). Kiemelt meccs: Arsenal – Real Madrid (21:00).",
+"en": "10 games in the tracked competitions. Biggest favourite of the day: Liverpool (56%) at home to Porto. Closest call: Dortmund vs Inter (38% / 24% / 38%). Featured: Arsenal vs Real Madrid (21:00).",
+"link": {
+"m": "arsenal-real-madrid-2026-12-09"
+}
+},
+{
 "id": "swing-CL-90-2026-12-09",
 "date": "2026-12-08T23:05+00:00",
 "type": "forecast",
