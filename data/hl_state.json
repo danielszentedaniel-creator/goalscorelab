@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "used": 18,
+ "used": 21,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-09T20:06:51+00:00",
@@ -350,6 +350,62 @@
     "date": "2026-12-08T17:45:00.000Z",
     "home": "Viking",
     "away": "Feyenoord"
+   }
+  ],
+  "2486|2026-12-09": [
+   {
+    "id": 1392015524,
+    "date": "2026-12-09T20:00:00.000Z",
+    "home": "VfB Stuttgart",
+    "away": "Lille"
+   },
+   {
+    "id": 1391986590,
+    "date": "2026-12-09T20:00:00.000Z",
+    "home": "PSV Eindhoven",
+    "away": "Atlético Madrid"
+   },
+   {
+    "id": 1391970421,
+    "date": "2026-12-09T20:00:00.000Z",
+    "home": "Liverpool",
+    "away": "FC Porto"
+   },
+   {
+    "id": 1391964464,
+    "date": "2026-12-09T20:00:00.000Z",
+    "home": "Lens",
+    "away": "Bodø/Glimt"
+   },
+   {
+    "id": 1391961060,
+    "date": "2026-12-09T20:00:00.000Z",
+    "home": "LASK Linz",
+    "away": "Fenerbahce"
+   },
+   {
+    "id": 1391938934,
+    "date": "2026-12-09T20:00:00.000Z",
+    "home": "Borussia Dortmund",
+    "away": "Inter"
+   },
+   {
+    "id": 1391904894,
+    "date": "2026-12-09T20:00:00.000Z",
+    "home": "Arsenal",
+    "away": "Real Madrid"
+   },
+   {
+    "id": 1392008716,
+    "date": "2026-12-09T17:45:00.000Z",
+    "home": "Slovan Bratislava",
+    "away": "Shakhtar Donetsk"
+   },
+   {
+    "id": 1391927871,
+    "date": "2026-12-09T17:45:00.000Z",
+    "home": "Real Betis",
+    "away": "Como"
    }
   ]
  },
