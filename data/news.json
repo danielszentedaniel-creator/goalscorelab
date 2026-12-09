@@ -1,5 +1,156 @@
 [
 {
+"id": "swing-CL-64-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+64
+],
+"hu": "Liverpool esélye az első nyolc helyre 75%-ról 61%-ra csökkent.",
+"en": "Liverpool's top-8 chance has fallen from 75% to 61%.",
+"link": {
+"t": "liverpool"
+}
+},
+{
+"id": "swing-CL-5721-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+5721
+],
+"hu": "Bodø/Glimt továbbjutási esélye 63%-ról 33%-ra csökkent.",
+"en": "Bodø/Glimt's chance of going through has fallen from 63% to 33%.",
+"link": {
+"t": "bod-glimt"
+}
+},
+{
+"id": "swing-CL-57-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+57
+],
+"hu": "Arsenal esélye az első nyolc helyre 80%-ról 68%-ra csökkent.",
+"en": "Arsenal's top-8 chance has fallen from 80% to 68%.",
+"link": {
+"t": "arsenal"
+}
+},
+{
+"id": "swing-CL-521-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+521
+],
+"hu": "Lille továbbjutási esélye 33%-ról 62%-ra nőtt.",
+"en": "Lille's chance of going through has risen from 33% to 62%.",
+"link": {
+"t": "lille"
+}
+},
+{
+"id": "swing-CL-503-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+503
+],
+"hu": "Porto továbbjutási esélye 63%-ról 90%-ra nőtt.",
+"en": "Porto's chance of going through has risen from 63% to 90%.",
+"link": {
+"t": "porto"
+}
+},
+{
+"id": "swing-CL-4-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+4
+],
+"hu": "Dortmund esélye az első nyolc helyre 45%-ról 85%-ra nőtt.",
+"en": "Dortmund's top-8 chance has risen from 45% to 85%.",
+"link": {
+"t": "dortmund"
+}
+},
+{
+"id": "swing-CL-2016-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+2016
+],
+"hu": "LASK továbbjutási esélye 57%-ról 44%-ra csökkent.",
+"en": "LASK's chance of going through has fallen from 57% to 44%.",
+"link": {
+"t": "lask"
+}
+},
+{
+"id": "swing-CL-10-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+10
+],
+"hu": "Stuttgart továbbjutási esélye 81%-ról 66%-ra csökkent.",
+"en": "Stuttgart's chance of going through has fallen from 81% to 66%.",
+"link": {
+"t": "stuttgart"
+}
+},
+{
+"id": "evening-2026-12-09",
+"date": "2026-12-09T22:29+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 10 meccs ért véget, összesen 31 gól esett (meccsenként 3,1). A nap legnagyobb győzelme: Rayo Vallecano – Athletic 0–5. A modell 9 meccsből 2 kimenetelét találta el.",
+"en": "10 matches finished with 31 goals in total (3.1 per game). Biggest win: Rayo Vallecano 0–5 Athletic. The model called 2 of 9 outcomes correctly.",
+"link": null
+},
+{
+"id": "unb-575280-57",
+"date": "2026-12-09T22:00+00:00",
+"type": "streak",
+"comp": "CL",
+"teams": [
+57
+],
+"hu": "Véget ért Arsenal 13 meccses veretlenségi sorozata: Real Madrid ellen kikapott (2–4).",
+"en": "Arsenal's 13-match unbeaten run is over after a 2–4 defeat to Real Madrid.",
+"link": {
+"t": "arsenal"
+}
+},
+{
+"id": "fres-575280",
+"date": "2026-12-09T22:00+00:00",
+"type": "featured",
+"comp": "CL",
+"teams": [
+57,
+86
+],
+"hu": "Véget ért a kiemelt meccs: Arsenal – Real Madrid 2–4. A modell előrejelzése nem jött be (előrejelzés: 2-1).",
+"en": "Featured match finished: Arsenal 2–4 Real Madrid. The model got it wrong (forecast: 2-1).",
+"link": {
+"m": "arsenal-real-madrid-2026-12-09"
+}
+},
+{
 "id": "swing-CL-1887-2026-12-09",
 "date": "2026-12-09T20:06+00:00",
 "type": "forecast",

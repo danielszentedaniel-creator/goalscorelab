@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "used": 21,
+ "used": 23,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-09T20:06:51+00:00",
@@ -406,6 +406,14 @@
     "date": "2026-12-09T17:45:00.000Z",
     "home": "Real Betis",
     "away": "Como"
+   }
+  ],
+  "119924|2026-12-09": [
+   {
+    "id": 1336419694,
+    "date": "2026-12-09T19:00:00.000Z",
+    "home": "Rayo Vallecano",
+    "away": "Athletic Club"
    }
   ]
  },
