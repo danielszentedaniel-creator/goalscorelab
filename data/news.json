@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-CL-1887-2026-12-09",
+"date": "2026-12-09T20:06+00:00",
+"type": "forecast",
+"comp": "CL",
+"teams": [
+1887
+],
+"hu": "Shakhtar Donetsk továbbjutási esélye 22%-ról 42%-ra nőtt.",
+"en": "Shakhtar Donetsk's chance of going through has risen from 22% to 42%.",
+"link": {
+"t": "shakhtar-donetsk"
+}
+},
+{
 "id": "morning-2026-12-09",
 "date": "2026-12-09T06:00+01:00",
 "type": "morning",
