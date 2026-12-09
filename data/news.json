@@ -1,5 +1,21 @@
 [
 {
+"id": "fpre-2327813531",
+"date": "2026-12-09T23:38+00:00",
+"type": "preview",
+"comp": "NB1",
+"teams": [
+1000554785,
+1002035525
+],
+"hu": "Kiemelt meccs érkezik: Ferencváros – Puskás Akadémia (dec. 14. 19:30). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up: Ferencváros vs Puskás Akadémia (14 Dec, 19:30). Full preview on the match page.",
+"link": {
+"m": "ferencvarosi-tc-puskas-akademia-2026-12-14",
+"kick": "2026-12-14T18:30:00+00:00"
+}
+},
+{
 "id": "swing-CL-64-2026-12-09",
 "date": "2026-12-09T22:29+00:00",
 "type": "forecast",
@@ -133,6 +149,21 @@
 "en": "Arsenal's 13-match unbeaten run is over after a 2–4 defeat to Real Madrid.",
 "link": {
 "t": "arsenal"
+}
+},
+{
+"id": "rep-575280",
+"date": "2026-12-09T22:00+00:00",
+"type": "report",
+"comp": "CL",
+"teams": [
+57,
+86
+],
+"hu": "Real Madrid egy félidő alatt eldöntötte a meccset Arsenal ellen (4–2). Gólszerzők: Kylian Mbappé 2', 19'; Yan Diomande 4'; Martin Odegaard 13'; Viktor Gyökeres 38'; Jude Bellingham 45+3'.",
+"en": "Real Madrid had it wrapped up by half-time against Arsenal (4–2). Scorers: Kylian Mbappé 2', 19'; Yan Diomande 4'; Martin Odegaard 13'; Viktor Gyökeres 38'; Jude Bellingham 45+3'.",
+"link": {
+"m": "arsenal-real-madrid-2026-12-09"
 }
 },
 {

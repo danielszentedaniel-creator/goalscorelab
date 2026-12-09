@@ -51,21 +51,6 @@
    {
     "position": 4,
     "team": {
-     "id": 1001919789,
-     "name": "Ujpest",
-     "shortName": "Ujpest"
-    },
-    "playedGames": 16,
-    "won": 7,
-    "draw": 4,
-    "lost": 5,
-    "goalsFor": 26,
-    "goalsAgainst": 23,
-    "points": 25
-   },
-   {
-    "position": 5,
-    "team": {
      "id": 1002035525,
      "name": "Puskás Akadémia",
      "shortName": "Puskás Akadémia"
@@ -76,6 +61,21 @@
     "lost": 7,
     "goalsFor": 24,
     "goalsAgainst": 24,
+    "points": 25
+   },
+   {
+    "position": 5,
+    "team": {
+     "id": 1001919789,
+     "name": "Ujpest",
+     "shortName": "Ujpest"
+    },
+    "playedGames": 16,
+    "won": 7,
+    "draw": 4,
+    "lost": 5,
+    "goalsFor": 26,
+    "goalsAgainst": 23,
     "points": 25
    },
    {
@@ -126,21 +126,6 @@
    {
     "position": 9,
     "team": {
-     "id": 1002038078,
-     "name": "Kisvárda",
-     "shortName": "Kisvárda"
-    },
-    "playedGames": 16,
-    "won": 3,
-    "draw": 7,
-    "lost": 6,
-    "goalsFor": 15,
-    "goalsAgainst": 19,
-    "points": 16
-   },
-   {
-    "position": 10,
-    "team": {
      "id": 1002039780,
      "name": "MTK Budapest",
      "shortName": "MTK Budapest"
@@ -151,6 +136,21 @@
     "lost": 8,
     "goalsFor": 22,
     "goalsAgainst": 35,
+    "points": 16
+   },
+   {
+    "position": 10,
+    "team": {
+     "id": 1002038078,
+     "name": "Kisvárda",
+     "shortName": "Kisvárda"
+    },
+    "playedGames": 16,
+    "won": 3,
+    "draw": 7,
+    "lost": 6,
+    "goalsFor": 15,
+    "goalsAgainst": 19,
     "points": 16
    },
    {
