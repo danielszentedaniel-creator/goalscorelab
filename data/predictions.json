@@ -39107,112 +39107,112 @@
  "558259": {
   "xg_home": 1.97,
   "xg_away": 0.93,
-  "p_home": 0.608,
+  "p_home": 0.609,
   "p_draw": 0.229,
   "p_away": 0.163,
   "pick": "1",
   "score": "2-0",
   "reliability": "magas",
-  "made_at": "2026-12-06T23:36:58+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558260": {
   "xg_home": 2.34,
   "xg_away": 1.61,
-  "p_home": 0.535,
+  "p_home": 0.536,
   "p_draw": 0.208,
-  "p_away": 0.257,
+  "p_away": 0.256,
   "pick": "1",
   "score": "2-1",
   "reliability": "közepes",
-  "made_at": "2026-12-07T22:25:19+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558261": {
-  "xg_home": 2.1,
+  "xg_home": 2.11,
   "xg_away": 1.65,
   "p_home": 0.478,
   "p_draw": 0.222,
-  "p_away": 0.3,
+  "p_away": 0.299,
   "pick": "1",
   "score": "2-1",
   "reliability": "közepes",
-  "made_at": "2026-12-07T22:25:19+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558262": {
   "xg_home": 1.21,
-  "xg_away": 2.6,
+  "xg_away": 2.59,
   "p_home": 0.152,
-  "p_draw": 0.181,
+  "p_draw": 0.182,
   "p_away": 0.667,
   "pick": "2",
   "score": "1-2",
   "reliability": "magas",
-  "made_at": "2026-12-07T22:25:19+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558263": {
-  "xg_home": 0.84,
-  "xg_away": 1.97,
+  "xg_home": 0.83,
+  "xg_away": 1.94,
   "p_home": 0.145,
-  "p_draw": 0.225,
-  "p_away": 0.629,
+  "p_draw": 0.228,
+  "p_away": 0.627,
   "pick": "2",
   "score": "0-2",
   "reliability": "magas",
-  "made_at": "2026-12-07T22:25:19+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558264": {
   "xg_home": 1.83,
   "xg_away": 1.01,
-  "p_home": 0.556,
+  "p_home": 0.557,
   "p_draw": 0.245,
-  "p_away": 0.199,
+  "p_away": 0.198,
   "pick": "1",
   "score": "2-1",
   "reliability": "magas",
-  "made_at": "2026-12-08T00:21:28+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558265": {
   "xg_home": 2.01,
-  "xg_away": 0.78,
+  "xg_away": 0.77,
   "p_home": 0.655,
   "p_draw": 0.218,
   "p_away": 0.127,
   "pick": "1",
   "score": "2-0",
   "reliability": "magas",
-  "made_at": "2026-12-06T23:36:58+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558266": {
-  "xg_home": 1.6,
-  "xg_away": 1.3,
-  "p_home": 0.437,
+  "xg_home": 1.61,
+  "xg_away": 1.28,
+  "p_home": 0.441,
   "p_draw": 0.263,
-  "p_away": 0.3,
+  "p_away": 0.296,
   "pick": "1",
   "score": "2-1",
   "reliability": "magas",
-  "made_at": "2026-12-07T22:25:19+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558267": {
   "xg_home": 1.14,
   "xg_away": 1.09,
-  "p_home": 0.355,
+  "p_home": 0.356,
   "p_draw": 0.31,
   "p_away": 0.334,
   "pick": "1",
   "score": "1-0",
   "reliability": "közepes",
-  "made_at": "2026-12-07T22:25:19+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558268": {
-  "xg_home": 1.27,
+  "xg_home": 1.28,
   "xg_away": 0.78,
   "p_home": 0.472,
-  "p_draw": 0.312,
-  "p_away": 0.217,
+  "p_draw": 0.311,
+  "p_away": 0.216,
   "pick": "1",
   "score": "1-0",
   "reliability": "magas",
-  "made_at": "2026-12-07T22:25:19+00:00"
+  "made_at": "2026-12-09T01:26:22+00:00"
  },
  "558269": {
   "xg_home": 1.46,
