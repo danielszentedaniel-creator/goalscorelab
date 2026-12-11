@@ -89,12 +89,12 @@
      "tla": "SEV",
      "crest": "https://crests.football-data.org/559.png"
     },
-    "playedGames": 15,
-    "form": "W,W,D,D,L",
+    "playedGames": 16,
+    "form": "D,W,W,D,D",
     "won": 7,
-    "draw": 4,
+    "draw": 5,
     "lost": 4,
-    "points": 25,
+    "points": 26,
     "goalsFor": 28,
     "goalsAgainst": 23,
     "goalDifference": 5
@@ -355,12 +355,12 @@
      "tla": "ELC",
      "crest": "https://crests.football-data.org/285.png"
     },
-    "playedGames": 15,
-    "form": "L,L,D,L,L",
+    "playedGames": 16,
+    "form": "D,L,L,D,L",
     "won": 2,
-    "draw": 5,
+    "draw": 6,
     "lost": 8,
-    "points": 11,
+    "points": 12,
     "goalsFor": 17,
     "goalsAgainst": 26,
     "goalDifference": -9
@@ -761,12 +761,12 @@
      "tla": "ELC",
      "crest": "https://crests.football-data.org/285.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 0,
-    "draw": 1,
+    "draw": 2,
     "lost": 6,
-    "points": 1,
+    "points": 2,
     "goalsFor": 6,
     "goalsAgainst": 17,
     "goalDifference": -11
@@ -876,6 +876,25 @@
    {
     "position": 6,
     "team": {
+     "id": 559,
+     "name": "Sevilla FC",
+     "shortName": "Sevilla FC",
+     "tla": "SEV",
+     "crest": "https://crests.football-data.org/559.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 3,
+    "draw": 3,
+    "lost": 2,
+    "points": 12,
+    "goalsFor": 14,
+    "goalsAgainst": 14,
+    "goalDifference": 0
+   },
+   {
+    "position": 7,
+    "team": {
      "id": 77,
      "name": "Athletic Club",
      "shortName": "Athletic",
@@ -893,7 +912,7 @@
     "goalDifference": 4
    },
    {
-    "position": 7,
+    "position": 8,
     "team": {
      "id": 94,
      "name": "Villarreal CF",
@@ -912,7 +931,7 @@
     "goalDifference": 1
    },
    {
-    "position": 8,
+    "position": 9,
     "team": {
      "id": 80,
      "name": "RCD Espanyol de Barcelona",
@@ -929,25 +948,6 @@
     "goalsFor": 10,
     "goalsAgainst": 9,
     "goalDifference": 1
-   },
-   {
-    "position": 9,
-    "team": {
-     "id": 559,
-     "name": "Sevilla FC",
-     "shortName": "Sevilla FC",
-     "tla": "SEV",
-     "crest": "https://crests.football-data.org/559.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 3,
-    "draw": 2,
-    "lost": 2,
-    "points": 11,
-    "goalsFor": 14,
-    "goalsAgainst": 14,
-    "goalDifference": 0
    },
    {
     "position": 10,

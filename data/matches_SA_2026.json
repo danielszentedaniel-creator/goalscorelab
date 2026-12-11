@@ -9255,11 +9255,11 @@
   },
   "id": 558491,
   "utcDate": "2026-12-11T19:45:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-11T21:41:31Z",
+  "lastUpdated": "2026-12-11T21:48:59Z",
   "homeTeam": {
    "id": 115,
    "name": "Udinese Calcio",
@@ -9275,11 +9275,11 @@
    "crest": "https://crests.football-data.org/470.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 2,
-    "away": 2
+    "away": 3
    },
    "halfTime": {
     "home": 1,

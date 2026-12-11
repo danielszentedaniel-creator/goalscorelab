@@ -9935,11 +9935,11 @@
   },
   "id": 564783,
   "utcDate": "2026-12-11T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-11T21:42:35Z",
+  "lastUpdated": "2026-12-11T21:59:39Z",
   "homeTeam": {
    "id": 285,
    "name": "Elche CF",
