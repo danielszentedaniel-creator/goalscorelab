@@ -9939,7 +9939,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-11T20:31:07Z",
+  "lastUpdated": "2026-12-11T21:42:35Z",
   "homeTeam": {
    "id": 285,
    "name": "Elche CF",
@@ -9962,8 +9962,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {

@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-BL1-6-2026-12-11",
+"date": "2026-12-11T21:44+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+6
+],
+"hu": "Schalke kiesési esélye 73%-ról 52%-ra csökkent.",
+"en": "Schalke's relegation risk has fallen from 73% to 52%.",
+"link": {
+"t": "schalke"
+}
+},
+{
 "id": "morning-2026-12-11",
 "date": "2026-12-11T06:00+01:00",
 "type": "morning",

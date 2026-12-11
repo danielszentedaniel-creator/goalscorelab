@@ -197,6 +197,25 @@
    {
     "position": 11,
     "team": {
+     "id": 511,
+     "name": "Toulouse FC",
+     "shortName": "Toulouse",
+     "tla": "TOU",
+     "crest": "https://crests.football-data.org/511.png"
+    },
+    "playedGames": 14,
+    "form": "D,L,W,D,W",
+    "won": 4,
+    "draw": 6,
+    "lost": 4,
+    "points": 18,
+    "goalsFor": 20,
+    "goalsAgainst": 20,
+    "goalDifference": 0
+   },
+   {
+    "position": 12,
+    "team": {
      "id": 546,
      "name": "Racing Club de Lens",
      "shortName": "RC Lens",
@@ -212,25 +231,6 @@
     "goalsFor": 23,
     "goalsAgainst": 19,
     "goalDifference": 4
-   },
-   {
-    "position": 12,
-    "team": {
-     "id": 511,
-     "name": "Toulouse FC",
-     "shortName": "Toulouse",
-     "tla": "TOU",
-     "crest": "https://crests.football-data.org/511.png"
-    },
-    "playedGames": 13,
-    "form": "L,W,D,W,L",
-    "won": 4,
-    "draw": 5,
-    "lost": 4,
-    "points": 17,
-    "goalsFor": 19,
-    "goalsAgainst": 19,
-    "goalDifference": 0
    },
    {
     "position": 13,
@@ -279,14 +279,14 @@
      "tla": "AJA",
      "crest": "https://crests.football-data.org/519.png"
     },
-    "playedGames": 13,
-    "form": "D,L,D,L,L",
+    "playedGames": 14,
+    "form": "D,D,L,D,L",
     "won": 3,
-    "draw": 3,
+    "draw": 4,
     "lost": 7,
-    "points": 12,
-    "goalsFor": 15,
-    "goalsAgainst": 28,
+    "points": 13,
+    "goalsFor": 16,
+    "goalsAgainst": 29,
     "goalDifference": -13
    },
    {
@@ -603,6 +603,25 @@
    {
     "position": 14,
     "team": {
+     "id": 519,
+     "name": "AJ Auxerre",
+     "shortName": "Auxerre",
+     "tla": "AJA",
+     "crest": "https://crests.football-data.org/519.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 2,
+    "draw": 2,
+    "lost": 3,
+    "points": 8,
+    "goalsFor": 6,
+    "goalsAgainst": 9,
+    "goalDifference": -3
+   },
+   {
+    "position": 15,
+    "team": {
      "id": 576,
      "name": "RC Strasbourg Alsace",
      "shortName": "Strasbourg",
@@ -618,25 +637,6 @@
     "goalsFor": 9,
     "goalsAgainst": 9,
     "goalDifference": 0
-   },
-   {
-    "position": 15,
-    "team": {
-     "id": 519,
-     "name": "AJ Auxerre",
-     "shortName": "Auxerre",
-     "tla": "AJA",
-     "crest": "https://crests.football-data.org/519.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 2,
-    "draw": 1,
-    "lost": 3,
-    "points": 7,
-    "goalsFor": 5,
-    "goalsAgainst": 8,
-    "goalDifference": -3
    },
    {
     "position": 16,
@@ -838,6 +838,25 @@
    {
     "position": 8,
     "team": {
+     "id": 511,
+     "name": "Toulouse FC",
+     "shortName": "Toulouse",
+     "tla": "TOU",
+     "crest": "https://crests.football-data.org/511.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 1,
+    "draw": 5,
+    "lost": 1,
+    "points": 8,
+    "goalsFor": 11,
+    "goalsAgainst": 10,
+    "goalDifference": 1
+   },
+   {
+    "position": 9,
+    "team": {
      "id": 546,
      "name": "Racing Club de Lens",
      "shortName": "RC Lens",
@@ -853,25 +872,6 @@
     "goalsFor": 12,
     "goalsAgainst": 10,
     "goalDifference": 2
-   },
-   {
-    "position": 9,
-    "team": {
-     "id": 511,
-     "name": "Toulouse FC",
-     "shortName": "Toulouse",
-     "tla": "TOU",
-     "crest": "https://crests.football-data.org/511.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 1,
-    "draw": 4,
-    "lost": 1,
-    "points": 7,
-    "goalsFor": 10,
-    "goalsAgainst": 9,
-    "goalDifference": 1
    },
    {
     "position": 10,
