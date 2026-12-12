@@ -1,5 +1,47 @@
 [
 {
+"id": "swing-BL1-721-2026-12-12",
+"date": "2026-12-12T16:58+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+721
+],
+"hu": "RB Leipzig esélye az első négy helyre 68%-ról 54%-ra csökkent.",
+"en": "RB Leipzig's top-4 chance has fallen from 68% to 54%.",
+"link": {
+"t": "rb-leipzig"
+}
+},
+{
+"id": "rout-PL-71-2026-12-12",
+"date": "2026-12-12T16:58+00:00",
+"type": "table",
+"comp": "PL",
+"teams": [
+71
+],
+"hu": "Sunderland kikerült a kiesőzónából, jelenleg a 17. helyen áll.",
+"en": "Sunderland have climbed out of the relegation zone (17th).",
+"link": {
+"t": "sunderland"
+}
+},
+{
+"id": "rin-PL-349-2026-12-12",
+"date": "2026-12-12T16:58+00:00",
+"type": "table",
+"comp": "PL",
+"teams": [
+349
+],
+"hu": "Ipswich Town kiesőhelyre csúszott, jelenleg a 18. helyen áll.",
+"en": "Ipswich Town have dropped into the relegation zone (18th).",
+"link": {
+"t": "ipswich-town"
+}
+},
+{
 "id": "rout-PD-88-2026-12-12",
 "date": "2026-12-12T15:55+00:00",
 "type": "table",
@@ -25,6 +67,21 @@
 "en": "Getafe have dropped into the relegation zone (18th).",
 "link": {
 "t": "getafe"
+}
+},
+{
+"id": "rep-2327816084",
+"date": "2026-12-12T15:30+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002034674,
+1002045737
+],
+"hu": "Paks legyőzte Nyíregyháza csapatát (2–1). Gólszerzők: János Hahn 19'; Zsombor Hös 41'; Gergo Gyurkits 73' (11m).",
+"en": "Paks beat Nyíregyháza (2–1). Scorers: János Hahn 19'; Zsombor Hös 41'; Gergo Gyurkits 73' (pen).",
+"link": {
+"m": "paks-nyiregyhaza-2026-12-12"
 }
 },
 {

@@ -7228,11 +7228,11 @@
   },
   "id": 565884,
   "utcDate": "2026-12-12T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 13,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T15:52:43Z",
+  "lastUpdated": "2026-12-12T16:32:11Z",
   "homeTeam": {
    "id": 29,
    "name": "SC Paderborn 07",
@@ -7251,7 +7251,7 @@
    "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 4
    },
    "halfTime": {
@@ -7294,11 +7294,11 @@
   },
   "id": 565886,
   "utcDate": "2026-12-12T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 13,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T15:52:42Z",
+  "lastUpdated": "2026-12-12T16:31:07Z",
   "homeTeam": {
    "id": 10,
    "name": "VfB Stuttgart",
@@ -7317,8 +7317,8 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 0
+    "home": 2,
+    "away": 1
    },
    "halfTime": {
     "home": 1,
@@ -7360,11 +7360,11 @@
   },
   "id": 565887,
   "utcDate": "2026-12-12T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 13,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T15:52:42Z",
+  "lastUpdated": "2026-12-12T16:39:27Z",
   "homeTeam": {
    "id": 4,
    "name": "Borussia Dortmund",
@@ -7384,7 +7384,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 4,
-    "away": 1
+    "away": 2
    },
    "halfTime": {
     "home": 4,
@@ -7426,11 +7426,11 @@
   },
   "id": 565890,
   "utcDate": "2026-12-12T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 13,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T15:52:43Z",
+  "lastUpdated": "2026-12-12T16:27:23Z",
   "homeTeam": {
    "id": 1,
    "name": "1. FC Köln",
@@ -7449,7 +7449,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 3,
+    "home": 4,
     "away": 1
    },
    "halfTime": {

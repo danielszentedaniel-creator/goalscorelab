@@ -10071,7 +10071,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T15:52:43Z",
+  "lastUpdated": "2026-12-12T16:56:43Z",
   "homeTeam": {
    "id": 94,
    "name": "Villarreal CF",
@@ -10094,8 +10094,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
