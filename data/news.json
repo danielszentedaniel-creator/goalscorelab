@@ -1,5 +1,17 @@
 [
 {
+"id": "morning-2026-12-12",
+"date": "2026-12-12T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 24 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Barcelona (87%) idegenben Málaga ellen. A legkiegyenlítettebb: Levante – Alavés (39% / 26% / 35%). Kiemelt meccs: PSG – Paris FC (17:15).",
+"en": "24 games in the tracked competitions. Biggest favourite of the day: Barcelona (87%) away at Málaga. Closest call: Levante vs Alavés (39% / 26% / 35%). Featured: PSG vs Paris FC (17:15).",
+"link": {
+"m": "psg-paris-fc-2026-12-12"
+}
+},
+{
 "id": "evening-2026-12-11",
 "date": "2026-12-11T22:48+00:00",
 "type": "evening",
