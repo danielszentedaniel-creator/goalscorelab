@@ -9316,7 +9316,7 @@
    "id": 2494,
    "startDate": "2026-08-23",
    "endDate": "2027-05-30",
-   "currentMatchday": 15,
+   "currentMatchday": 14,
    "winner": null
   },
   "id": 558494,
@@ -9382,16 +9382,16 @@
    "id": 2494,
    "startDate": "2026-08-23",
    "endDate": "2027-05-30",
-   "currentMatchday": 15,
+   "currentMatchday": 14,
    "winner": null
   },
   "id": 558492,
   "utcDate": "2026-12-12T17:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:32Z",
+  "lastUpdated": "2026-12-12T17:53:47Z",
   "homeTeam": {
    "id": 5890,
    "name": "US Lecce",
@@ -9407,15 +9407,15 @@
    "crest": "https://crests.football-data.org/471.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {

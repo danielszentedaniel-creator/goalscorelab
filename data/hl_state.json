@@ -1,9 +1,9 @@
 {
  "day": "2026-12-12",
- "used": 23,
+ "used": 36,
  "league_id": 231405,
  "league_name": "NB I",
- "last_full": null,
+ "last_full": "2026-12-12T17:57:50+00:00",
  "error": null,
  "last_live": "2026-12-12T16:58:05+00:00",
  "detail_tries": {},
@@ -204,6 +204,64 @@
     "date": "2026-12-12T14:00:00.000Z",
     "home": "Cagliari",
     "away": "Venezia"
+   }
+  ],
+  "67162|2026-12-12": [
+   {
+    "id": 1340537683,
+    "date": "2026-12-12T17:30:00.000Z",
+    "home": "Borussia Mönchengladbach",
+    "away": "Eintracht Frankfurt"
+   },
+   {
+    "id": 1340543640,
+    "date": "2026-12-12T14:30:00.000Z",
+    "home": "SC Paderborn 07",
+    "away": "SV Elversberg"
+   },
+   {
+    "id": 1340541938,
+    "date": "2026-12-12T14:30:00.000Z",
+    "home": "FC Koln",
+    "away": "RB Leipzig"
+   },
+   {
+    "id": 1340539385,
+    "date": "2026-12-12T14:30:00.000Z",
+    "home": "VfB Stuttgart",
+    "away": "Union Berlin"
+   },
+   {
+    "id": 1340538534,
+    "date": "2026-12-12T14:30:00.000Z",
+    "home": "Borussia Dortmund",
+    "away": "FC Augsburg"
+   }
+  ],
+  "33973|2026-12-12": [
+   {
+    "id": 1325446049,
+    "date": "2026-12-12T17:30:00.000Z",
+    "home": "Manchester City",
+    "away": "Chelsea"
+   },
+   {
+    "id": 1325445198,
+    "date": "2026-12-12T15:00:00.000Z",
+    "home": "Liverpool",
+    "away": "Leeds"
+   },
+   {
+    "id": 1325444347,
+    "date": "2026-12-12T15:00:00.000Z",
+    "home": "Ipswich",
+    "away": "Newcastle United"
+   },
+   {
+    "id": 1325442645,
+    "date": "2026-12-12T15:00:00.000Z",
+    "home": "Fulham",
+    "away": "Brentford"
    }
   ]
  },

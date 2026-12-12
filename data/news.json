@@ -1,5 +1,63 @@
 [
 {
+"id": "swing-PL-402-2026-12-12",
+"date": "2026-12-12T17:57+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+402
+],
+"hu": "Brentford esélye az első négy helyre 37%-ról 50%-ra nőtt.",
+"en": "Brentford's top-4 chance has risen from 37% to 50%.",
+"link": {
+"t": "brentford"
+}
+},
+{
+"id": "swing-PL-349-2026-12-12",
+"date": "2026-12-12T17:57+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+349
+],
+"hu": "Ipswich Town kiesési esélye 66%-ról 81%-ra nőtt.",
+"en": "Ipswich Town's relegation risk has risen from 66% to 81%.",
+"link": {
+"t": "ipswich-town"
+}
+},
+{
+"id": "fpre-2327822892",
+"date": "2026-12-12T17:57+00:00",
+"type": "preview",
+"comp": "NB1",
+"teams": [
+1001919789,
+1000554785
+],
+"hu": "Kiemelt meccs érkezik – örökrangadó: Újpest – Ferencváros (dec. 19. 18:30). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up – the Budapest's eternal derby: Újpest vs Ferencváros (19 Dec, 18:30). Full preview on the match page.",
+"link": {
+"m": "ujpest-ferencvarosi-tc-2026-12-19",
+"kick": "2026-12-19T17:30:00+00:00"
+}
+},
+{
+"id": "wins-564784-94",
+"date": "2026-12-12T17:15+00:00",
+"type": "streak",
+"comp": "PD",
+"teams": [
+94
+],
+"hu": "Villarreal sorozatban 5 meccset nyert meg: legutóbb Rayo Vallecano ellen (2–0).",
+"en": "Villarreal have won 5 in a row, the latest against Rayo Vallecano (2–0).",
+"link": {
+"t": "villarreal"
+}
+},
+{
 "id": "swing-BL1-721-2026-12-12",
 "date": "2026-12-12T16:58+00:00",
 "type": "forecast",

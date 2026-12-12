@@ -21,6 +21,21 @@
    {
     "position": 2,
     "team": {
+     "id": 1002044886,
+     "name": "Gyori ETO FC",
+     "shortName": "Gyori ETO FC"
+    },
+    "playedGames": 17,
+    "won": 8,
+    "draw": 7,
+    "lost": 2,
+    "goalsFor": 30,
+    "goalsAgainst": 20,
+    "points": 31
+   },
+   {
+    "position": 3,
+    "team": {
      "id": 1002036376,
      "name": "Debreceni VSC",
      "shortName": "Debreceni VSC"
@@ -32,21 +47,6 @@
     "goalsFor": 34,
     "goalsAgainst": 22,
     "points": 29
-   },
-   {
-    "position": 3,
-    "team": {
-     "id": 1002044886,
-     "name": "Gyori ETO FC",
-     "shortName": "Gyori ETO FC"
-    },
-    "playedGames": 16,
-    "won": 7,
-    "draw": 7,
-    "lost": 2,
-    "goalsFor": 29,
-    "goalsAgainst": 20,
-    "points": 28
    },
    {
     "position": 4,
@@ -145,12 +145,12 @@
      "name": "Kisvárda",
      "shortName": "Kisvárda"
     },
-    "playedGames": 16,
+    "playedGames": 17,
     "won": 3,
     "draw": 7,
-    "lost": 6,
+    "lost": 7,
     "goalsFor": 15,
-    "goalsAgainst": 19,
+    "goalsAgainst": 20,
     "points": 16
    },
    {
