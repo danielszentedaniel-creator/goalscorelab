@@ -9296,7 +9296,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11309,
+    "name": "Peter Bankes",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -9355,7 +9362,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11494,
+    "name": "Stuart Attwell",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -9414,7 +9428,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11443,
+    "name": "Chris Kavanagh",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -9473,7 +9494,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 213813,
+    "name": "Sam Barrott",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {

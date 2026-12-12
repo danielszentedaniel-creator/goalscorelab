@@ -165,14 +165,14 @@
      "tla": "ALA",
      "crest": "https://crests.football-data.org/263.png"
     },
-    "playedGames": 15,
-    "form": "D,W,W,D,L",
+    "playedGames": 16,
+    "form": "D,D,W,W,D",
     "won": 5,
-    "draw": 5,
+    "draw": 6,
     "lost": 5,
-    "points": 20,
-    "goalsFor": 22,
-    "goalsAgainst": 21,
+    "points": 21,
+    "goalsFor": 25,
+    "goalsAgainst": 24,
     "goalDifference": 1
    },
    {
@@ -311,6 +311,25 @@
    {
     "position": 17,
     "team": {
+     "id": 88,
+     "name": "Levante UD",
+     "shortName": "Levante",
+     "tla": "LEV",
+     "crest": "https://crests.football-data.org/88.png"
+    },
+    "playedGames": 16,
+    "form": "D,L,L,D,D",
+    "won": 2,
+    "draw": 7,
+    "lost": 7,
+    "points": 13,
+    "goalsFor": 22,
+    "goalsAgainst": 30,
+    "goalDifference": -8
+   },
+   {
+    "position": 18,
+    "team": {
      "id": 82,
      "name": "Getafe CF",
      "shortName": "Getafe",
@@ -326,25 +345,6 @@
     "goalsFor": 8,
     "goalsAgainst": 24,
     "goalDifference": -16
-   },
-   {
-    "position": 18,
-    "team": {
-     "id": 88,
-     "name": "Levante UD",
-     "shortName": "Levante",
-     "tla": "LEV",
-     "crest": "https://crests.football-data.org/88.png"
-    },
-    "playedGames": 15,
-    "form": "L,L,D,D,L",
-    "won": 2,
-    "draw": 6,
-    "lost": 7,
-    "points": 12,
-    "goalsFor": 19,
-    "goalsAgainst": 27,
-    "goalDifference": -8
    },
    {
     "position": 19,
@@ -660,6 +660,25 @@
    {
     "position": 15,
     "team": {
+     "id": 88,
+     "name": "Levante UD",
+     "shortName": "Levante",
+     "tla": "LEV",
+     "crest": "https://crests.football-data.org/88.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 2,
+    "draw": 3,
+    "lost": 3,
+    "points": 9,
+    "goalsFor": 18,
+    "goalsAgainst": 19,
+    "goalDifference": -1
+   },
+   {
+    "position": 16,
+    "team": {
      "id": 560,
      "name": "RC Deportivo La Coruña",
      "shortName": "Deportivo",
@@ -675,25 +694,6 @@
     "goalsFor": 9,
     "goalsAgainst": 11,
     "goalDifference": -2
-   },
-   {
-    "position": 16,
-    "team": {
-     "id": 88,
-     "name": "Levante UD",
-     "shortName": "Levante",
-     "tla": "LEV",
-     "crest": "https://crests.football-data.org/88.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 2,
-    "draw": 2,
-    "lost": 3,
-    "points": 8,
-    "goalsFor": 15,
-    "goalsAgainst": 16,
-    "goalDifference": -1
    },
    {
     "position": 17,
@@ -1015,14 +1015,14 @@
      "tla": "ALA",
      "crest": "https://crests.football-data.org/263.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 1,
-    "draw": 3,
+    "draw": 4,
     "lost": 3,
-    "points": 6,
-    "goalsFor": 6,
-    "goalsAgainst": 12,
+    "points": 7,
+    "goalsFor": 9,
+    "goalsAgainst": 15,
     "goalDifference": -6
    },
    {

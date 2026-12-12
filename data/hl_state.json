@@ -1,9 +1,9 @@
 {
  "day": "2026-12-12",
- "used": 14,
+ "used": 19,
  "league_id": 231405,
  "league_name": "NB I",
- "last_full": "2026-12-12T12:24:28+00:00",
+ "last_full": "2026-12-12T15:55:01+00:00",
  "error": null,
  "last_live": "2026-12-12T14:57:16+00:00",
  "detail_tries": {},
@@ -158,6 +158,32 @@
     "date": "2026-12-11T20:00:00.000Z",
     "home": "Elche",
     "away": "Sevilla FC"
+   }
+  ],
+  "119924|2026-12-12": [
+   {
+    "id": 1336482668,
+    "date": "2026-12-12T20:00:00.000Z",
+    "home": "Real Betis",
+    "away": "Racing Santander"
+   },
+   {
+    "id": 1336486923,
+    "date": "2026-12-12T17:30:00.000Z",
+    "home": "Malaga",
+    "away": "Barcelona"
+   },
+   {
+    "id": 1336489476,
+    "date": "2026-12-12T15:15:00.000Z",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano"
+   },
+   {
+    "id": 1336486072,
+    "date": "2026-12-12T13:00:00.000Z",
+    "home": "Levante",
+    "away": "Alavés"
    }
   ]
  },

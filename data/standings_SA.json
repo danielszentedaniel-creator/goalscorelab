@@ -222,12 +222,12 @@
      "tla": "CAG",
      "crest": "https://crests.football-data.org/104.png"
     },
-    "playedGames": 14,
-    "form": "L,L,L,W,L",
+    "playedGames": 15,
+    "form": "D,L,L,L,W",
     "won": 5,
-    "draw": 1,
+    "draw": 2,
     "lost": 8,
-    "points": 16,
+    "points": 17,
     "goalsFor": 11,
     "goalsAgainst": 21,
     "goalDifference": -10
@@ -317,12 +317,12 @@
      "tla": "VEN",
      "crest": "https://crests.football-data.org/454.png"
     },
-    "playedGames": 14,
-    "form": "W,D,L,W,L",
+    "playedGames": 15,
+    "form": "D,W,D,L,W",
     "won": 3,
-    "draw": 1,
+    "draw": 2,
     "lost": 10,
-    "points": 10,
+    "points": 11,
     "goalsFor": 10,
     "goalsAgainst": 26,
     "goalDifference": -16
@@ -641,6 +641,25 @@
    {
     "position": 14,
     "team": {
+     "id": 104,
+     "name": "Cagliari Calcio",
+     "shortName": "Cagliari",
+     "tla": "CAG",
+     "crest": "https://crests.football-data.org/104.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 2,
+    "draw": 2,
+    "lost": 3,
+    "points": 8,
+    "goalsFor": 3,
+    "goalsAgainst": 5,
+    "goalDifference": -2
+   },
+   {
+    "position": 15,
+    "team": {
      "id": 471,
      "name": "US Sassuolo Calcio",
      "shortName": "Sassuolo",
@@ -656,25 +675,6 @@
     "goalsFor": 10,
     "goalsAgainst": 16,
     "goalDifference": -6
-   },
-   {
-    "position": 15,
-    "team": {
-     "id": 104,
-     "name": "Cagliari Calcio",
-     "shortName": "Cagliari",
-     "tla": "CAG",
-     "crest": "https://crests.football-data.org/104.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 2,
-    "draw": 1,
-    "lost": 3,
-    "points": 7,
-    "goalsFor": 3,
-    "goalsAgainst": 5,
-    "goalDifference": -2
    },
    {
     "position": 16,
@@ -1123,6 +1123,25 @@
    {
     "position": 19,
     "team": {
+     "id": 454,
+     "name": "Venezia FC",
+     "shortName": "Venezia FC",
+     "tla": "VEN",
+     "crest": "https://crests.football-data.org/454.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 0,
+    "draw": 1,
+    "lost": 6,
+    "points": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 14,
+    "goalDifference": -11
+   },
+   {
+    "position": 20,
+    "team": {
      "id": 5911,
      "name": "AC Monza",
      "shortName": "Monza",
@@ -1138,25 +1157,6 @@
     "goalsFor": 8,
     "goalsAgainst": 20,
     "goalDifference": -12
-   },
-   {
-    "position": 20,
-    "team": {
-     "id": 454,
-     "name": "Venezia FC",
-     "shortName": "Venezia FC",
-     "tla": "VEN",
-     "crest": "https://crests.football-data.org/454.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 0,
-    "draw": 0,
-    "lost": 6,
-    "points": 0,
-    "goalsFor": 3,
-    "goalsAgainst": 14,
-    "goalDifference": -11
    }
   ]
  }

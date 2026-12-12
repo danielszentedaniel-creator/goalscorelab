@@ -81,6 +81,21 @@
    {
     "position": 6,
     "team": {
+     "id": 1002034674,
+     "name": "Paks",
+     "shortName": "Paks"
+    },
+    "playedGames": 17,
+    "won": 7,
+    "draw": 3,
+    "lost": 7,
+    "goalsFor": 31,
+    "goalsAgainst": 30,
+    "points": 24
+   },
+   {
+    "position": 7,
+    "team": {
      "id": 1000575209,
      "name": "Vasas SC",
      "shortName": "Vasas SC"
@@ -92,21 +107,6 @@
     "goalsFor": 26,
     "goalsAgainst": 22,
     "points": 23
-   },
-   {
-    "position": 7,
-    "team": {
-     "id": 1002034674,
-     "name": "Paks",
-     "shortName": "Paks"
-    },
-    "playedGames": 16,
-    "won": 6,
-    "draw": 3,
-    "lost": 7,
-    "goalsFor": 29,
-    "goalsAgainst": 29,
-    "points": 21
    },
    {
     "position": 8,
@@ -175,12 +175,12 @@
      "name": "Nyíregyháza",
      "shortName": "Nyíregyháza"
     },
-    "playedGames": 16,
+    "playedGames": 17,
     "won": 4,
     "draw": 3,
-    "lost": 9,
-    "goalsFor": 22,
-    "goalsAgainst": 33,
+    "lost": 10,
+    "goalsFor": 23,
+    "goalsAgainst": 35,
     "points": 15
    }
   ]

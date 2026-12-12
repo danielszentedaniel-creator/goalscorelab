@@ -1,5 +1,33 @@
 [
 {
+"id": "rout-PD-88-2026-12-12",
+"date": "2026-12-12T15:55+00:00",
+"type": "table",
+"comp": "PD",
+"teams": [
+88
+],
+"hu": "Levante kikerült a kiesőzónából, jelenleg a 17. helyen áll.",
+"en": "Levante have climbed out of the relegation zone (17th).",
+"link": {
+"t": "levante"
+}
+},
+{
+"id": "rin-PD-82-2026-12-12",
+"date": "2026-12-12T15:55+00:00",
+"type": "table",
+"comp": "PD",
+"teams": [
+82
+],
+"hu": "Getafe kiesőhelyre csúszott, jelenleg a 18. helyen áll.",
+"en": "Getafe have dropped into the relegation zone (18th).",
+"link": {
+"t": "getafe"
+}
+},
+{
 "id": "morning-2026-12-12",
 "date": "2026-12-12T06:00+01:00",
 "type": "morning",
