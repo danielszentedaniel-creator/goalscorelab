@@ -56,12 +56,12 @@
      "shortName": "Ujpest"
     },
     "playedGames": 17,
-    "won": 8,
-    "draw": 4,
+    "won": 7,
+    "draw": 5,
     "lost": 5,
     "goalsFor": 29,
-    "goalsAgainst": 24,
-    "points": 28
+    "goalsAgainst": 26,
+    "points": 26
    },
    {
     "position": 5,
@@ -102,11 +102,11 @@
     },
     "playedGames": 17,
     "won": 6,
-    "draw": 5,
-    "lost": 6,
-    "goalsFor": 27,
+    "draw": 6,
+    "lost": 5,
+    "goalsFor": 29,
     "goalsAgainst": 25,
-    "points": 23
+    "points": 24
    },
    {
     "position": 8,
