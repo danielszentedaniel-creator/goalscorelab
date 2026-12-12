@@ -7228,11 +7228,11 @@
   },
   "id": 565884,
   "utcDate": "2026-12-12T14:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 13,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:31Z",
+  "lastUpdated": "2026-12-12T14:55:07Z",
   "homeTeam": {
    "id": 29,
    "name": "SC Paderborn 07",
@@ -7248,11 +7248,11 @@
    "crest": "https://crests.football-data.org/719.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -7262,7 +7262,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57518,
+    "name": "Florian Badstübner",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -7287,11 +7294,11 @@
   },
   "id": 565886,
   "utcDate": "2026-12-12T14:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 13,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:31Z",
+  "lastUpdated": "2026-12-12T14:55:07Z",
   "homeTeam": {
    "id": 10,
    "name": "VfB Stuttgart",
@@ -7307,11 +7314,11 @@
    "crest": "https://crests.football-data.org/28.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -7321,7 +7328,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 56230,
+    "name": "Matthias Jöllenbeck",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -7346,11 +7360,11 @@
   },
   "id": 565887,
   "utcDate": "2026-12-12T14:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 13,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:31Z",
+  "lastUpdated": "2026-12-12T14:55:07Z",
   "homeTeam": {
    "id": 4,
    "name": "Borussia Dortmund",
@@ -7366,11 +7380,11 @@
    "crest": "https://crests.football-data.org/16.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -7380,7 +7394,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 15746,
+    "name": "Bastian Dankert",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -7405,11 +7426,11 @@
   },
   "id": 565890,
   "utcDate": "2026-12-12T14:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 13,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:31Z",
+  "lastUpdated": "2026-12-12T14:55:07Z",
   "homeTeam": {
    "id": 1,
    "name": "1. FC Köln",
@@ -7425,11 +7446,11 @@
    "crest": "https://crests.football-data.org/721.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -7439,7 +7460,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57504,
+    "name": "Robert Hartmann",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
