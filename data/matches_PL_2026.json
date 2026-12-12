@@ -9460,11 +9460,11 @@
   },
   "id": 560689,
   "utcDate": "2026-12-12T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T18:56:43Z",
+  "lastUpdated": "2026-12-12T19:41:31Z",
   "homeTeam": {
    "id": 65,
    "name": "Manchester City FC",
@@ -9483,8 +9483,8 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 1
+    "home": 3,
+    "away": 3
    },
    "halfTime": {
     "home": 0,

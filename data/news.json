@@ -1,5 +1,47 @@
 [
 {
+"id": "rout-SA-471-2026-12-12",
+"date": "2026-12-12T20:18+00:00",
+"type": "table",
+"comp": "SA",
+"teams": [
+471
+],
+"hu": "Sassuolo kikerült a kiesőzónából, jelenleg a 17. helyen áll.",
+"en": "Sassuolo have climbed out of the relegation zone (17th).",
+"link": {
+"t": "sassuolo"
+}
+},
+{
+"id": "rin-SA-454-2026-12-12",
+"date": "2026-12-12T20:18+00:00",
+"type": "table",
+"comp": "SA",
+"teams": [
+454
+],
+"hu": "Venezia FC kiesőhelyre csúszott, jelenleg a 18. helyen áll.",
+"en": "Venezia FC have dropped into the relegation zone (18th).",
+"link": {
+"t": "venezia-fc"
+}
+},
+{
+"id": "wins-564779-81",
+"date": "2026-12-12T19:30+00:00",
+"type": "streak",
+"comp": "PD",
+"teams": [
+81
+],
+"hu": "Barcelona sorozatban 10 meccset nyert meg: legutóbb Málaga ellen (6–0).",
+"en": "Barcelona have won 10 in a row, the latest against Málaga (6–0).",
+"link": {
+"t": "barcelona"
+}
+},
+{
 "id": "rep-559596",
 "date": "2026-12-12T18:15+00:00",
 "type": "report",

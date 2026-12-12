@@ -32,14 +32,14 @@
      "tla": "MCI",
      "crest": "https://crests.football-data.org/65.png"
     },
-    "playedGames": 14,
-    "form": "D,W,D,D,L",
+    "playedGames": 15,
+    "form": "D,D,W,D,D",
     "won": 8,
-    "draw": 3,
+    "draw": 4,
     "lost": 3,
-    "points": 27,
-    "goalsFor": 27,
-    "goalsAgainst": 17,
+    "points": 28,
+    "goalsFor": 30,
+    "goalsAgainst": 20,
     "goalDifference": 10
    },
    {
@@ -127,14 +127,14 @@
      "tla": "CHE",
      "crest": "https://crests.football-data.org/61.png"
     },
-    "playedGames": 14,
-    "form": "W,W,L,L,L",
+    "playedGames": 15,
+    "form": "D,W,W,L,L",
     "won": 7,
-    "draw": 1,
+    "draw": 2,
     "lost": 6,
-    "points": 22,
-    "goalsFor": 27,
-    "goalsAgainst": 24,
+    "points": 23,
+    "goalsFor": 30,
+    "goalsAgainst": 27,
     "goalDifference": 3
    },
    {
@@ -394,6 +394,25 @@
    {
     "position": 1,
     "team": {
+     "id": 65,
+     "name": "Manchester City FC",
+     "shortName": "Man City",
+     "tla": "MCI",
+     "crest": "https://crests.football-data.org/65.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 5,
+    "draw": 2,
+    "lost": 1,
+    "points": 17,
+    "goalsFor": 17,
+    "goalsAgainst": 11,
+    "goalDifference": 6
+   },
+   {
+    "position": 2,
+    "team": {
      "id": 57,
      "name": "Arsenal FC",
      "shortName": "Arsenal",
@@ -411,7 +430,7 @@
     "goalDifference": 8
    },
    {
-    "position": 2,
+    "position": 3,
     "team": {
      "id": 61,
      "name": "Chelsea FC",
@@ -427,25 +446,6 @@
     "points": 16,
     "goalsFor": 19,
     "goalsAgainst": 13,
-    "goalDifference": 6
-   },
-   {
-    "position": 3,
-    "team": {
-     "id": 65,
-     "name": "Manchester City FC",
-     "shortName": "Man City",
-     "tla": "MCI",
-     "crest": "https://crests.football-data.org/65.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 5,
-    "draw": 1,
-    "lost": 1,
-    "points": 16,
-    "goalsFor": 14,
-    "goalsAgainst": 8,
     "goalDifference": 6
    },
    {
@@ -1015,14 +1015,14 @@
      "tla": "CHE",
      "crest": "https://crests.football-data.org/61.png"
     },
-    "playedGames": 6,
+    "playedGames": 7,
     "form": "",
     "won": 2,
-    "draw": 0,
+    "draw": 1,
     "lost": 4,
-    "points": 6,
-    "goalsFor": 8,
-    "goalsAgainst": 11,
+    "points": 7,
+    "goalsFor": 11,
+    "goalsAgainst": 14,
     "goalDifference": -3
    },
    {

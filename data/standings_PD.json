@@ -13,15 +13,15 @@
      "tla": "FCB",
      "crest": "https://crests.football-data.org/81.png"
     },
-    "playedGames": 16,
+    "playedGames": 17,
     "form": "W,W,W,W,W",
-    "won": 15,
+    "won": 16,
     "draw": 0,
     "lost": 1,
-    "points": 45,
-    "goalsFor": 62,
+    "points": 48,
+    "goalsFor": 68,
     "goalsAgainst": 18,
-    "goalDifference": 44
+    "goalDifference": 50
    },
    {
     "position": 2,
@@ -374,15 +374,15 @@
      "tla": "MAL",
      "crest": "https://crests.football-data.org/84.png"
     },
-    "playedGames": 15,
+    "playedGames": 16,
     "form": "L,L,L,L,L",
     "won": 0,
     "draw": 5,
-    "lost": 10,
+    "lost": 11,
     "points": 5,
     "goalsFor": 13,
-    "goalsAgainst": 34,
-    "goalDifference": -21
+    "goalsAgainst": 40,
+    "goalDifference": -27
    }
   ]
  },
@@ -717,25 +717,6 @@
    {
     "position": 18,
     "team": {
-     "id": 84,
-     "name": "Málaga CF",
-     "shortName": "Málaga",
-     "tla": "MAL",
-     "crest": "https://crests.football-data.org/84.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 0,
-    "draw": 3,
-    "lost": 4,
-    "points": 3,
-    "goalsFor": 9,
-    "goalsAgainst": 16,
-    "goalDifference": -7
-   },
-   {
-    "position": 19,
-    "team": {
      "id": 95,
      "name": "Valencia CF",
      "shortName": "Valencia",
@@ -751,6 +732,25 @@
     "goalsFor": 4,
     "goalsAgainst": 15,
     "goalDifference": -11
+   },
+   {
+    "position": 19,
+    "team": {
+     "id": 84,
+     "name": "Málaga CF",
+     "shortName": "Málaga",
+     "tla": "MAL",
+     "crest": "https://crests.football-data.org/84.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 0,
+    "draw": 3,
+    "lost": 5,
+    "points": 3,
+    "goalsFor": 9,
+    "goalsAgainst": 22,
+    "goalDifference": -13
    },
    {
     "position": 20,
@@ -787,15 +787,15 @@
      "tla": "FCB",
      "crest": "https://crests.football-data.org/81.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
-    "won": 7,
+    "won": 8,
     "draw": 0,
     "lost": 0,
-    "points": 21,
-    "goalsFor": 29,
+    "points": 24,
+    "goalsFor": 35,
     "goalsAgainst": 7,
-    "goalDifference": 22
+    "goalDifference": 28
    },
    {
     "position": 2,

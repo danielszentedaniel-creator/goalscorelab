@@ -29,7 +29,7 @@
     "won": 8,
     "draw": 7,
     "lost": 2,
-    "goalsFor": 30,
+    "goalsFor": 31,
     "goalsAgainst": 20,
     "points": 31
    },
@@ -51,6 +51,21 @@
    {
     "position": 4,
     "team": {
+     "id": 1001919789,
+     "name": "Ujpest",
+     "shortName": "Ujpest"
+    },
+    "playedGames": 17,
+    "won": 8,
+    "draw": 4,
+    "lost": 5,
+    "goalsFor": 29,
+    "goalsAgainst": 24,
+    "points": 28
+   },
+   {
+    "position": 5,
+    "team": {
      "id": 1002035525,
      "name": "Puskás Akadémia",
      "shortName": "Puskás Akadémia"
@@ -61,21 +76,6 @@
     "lost": 7,
     "goalsFor": 24,
     "goalsAgainst": 24,
-    "points": 25
-   },
-   {
-    "position": 5,
-    "team": {
-     "id": 1001919789,
-     "name": "Ujpest",
-     "shortName": "Ujpest"
-    },
-    "playedGames": 16,
-    "won": 7,
-    "draw": 4,
-    "lost": 5,
-    "goalsFor": 26,
-    "goalsAgainst": 23,
     "points": 25
    },
    {
@@ -100,12 +100,12 @@
      "name": "Vasas SC",
      "shortName": "Vasas SC"
     },
-    "playedGames": 16,
+    "playedGames": 17,
     "won": 6,
     "draw": 5,
-    "lost": 5,
-    "goalsFor": 26,
-    "goalsAgainst": 22,
+    "lost": 6,
+    "goalsFor": 27,
+    "goalsAgainst": 25,
     "points": 23
    },
    {
@@ -150,7 +150,7 @@
     "draw": 7,
     "lost": 7,
     "goalsFor": 15,
-    "goalsAgainst": 20,
+    "goalsAgainst": 21,
     "points": 16
    },
    {

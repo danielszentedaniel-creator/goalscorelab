@@ -10133,11 +10133,11 @@
   },
   "id": 564779,
   "utcDate": "2026-12-12T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T18:55:39Z",
+  "lastUpdated": "2026-12-12T19:31:55Z",
   "homeTeam": {
    "id": 84,
    "name": "Málaga CF",
@@ -10157,7 +10157,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 3
+    "away": 6
    },
    "halfTime": {
     "home": 0,
@@ -10199,11 +10199,11 @@
   },
   "id": 564785,
   "utcDate": "2026-12-12T20:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:32Z",
+  "lastUpdated": "2026-12-12T20:16:11Z",
   "homeTeam": {
    "id": 90,
    "name": "Real Betis Balompié",
@@ -10219,11 +10219,11 @@
    "crest": "https://crests.football-data.org/5335.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -10233,7 +10233,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 207048,
+    "name": "Miguel Ortiz Arias",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {

@@ -7876,11 +7876,11 @@
   },
   "id": 559595,
   "utcDate": "2026-12-12T19:45:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T01:32:01Z",
+  "lastUpdated": "2026-12-12T20:17:15Z",
   "homeTeam": {
    "id": 522,
    "name": "OGC Nice",
@@ -7896,11 +7896,11 @@
    "crest": "https://crests.football-data.org/546.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "halfTime": {
     "home": null,
@@ -7942,11 +7942,11 @@
   },
   "id": 559597,
   "utcDate": "2026-12-12T19:45:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:32Z",
+  "lastUpdated": "2026-12-12T20:17:15Z",
   "homeTeam": {
    "id": 532,
    "name": "Angers SCO",
@@ -7962,11 +7962,11 @@
    "crest": "https://crests.football-data.org/576.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -8008,11 +8008,11 @@
   },
   "id": 559598,
   "utcDate": "2026-12-12T19:45:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:32Z",
+  "lastUpdated": "2026-12-12T20:17:15Z",
   "homeTeam": {
    "id": 512,
    "name": "Stade Brestois 29",
@@ -8028,11 +8028,11 @@
    "crest": "https://crests.football-data.org/531.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -8074,11 +8074,11 @@
   },
   "id": 559599,
   "utcDate": "2026-12-12T19:45:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:32Z",
+  "lastUpdated": "2026-12-12T20:17:15Z",
   "homeTeam": {
    "id": 533,
    "name": "Le Havre AC",
@@ -8094,11 +8094,11 @@
    "crest": "https://crests.football-data.org/535.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -8108,7 +8108,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 299533,
+    "name": "Thomas Vincent",
+    "type": "REFEREE",
+    "nationality": "France"
+   }
+  ]
  },
  {
   "area": {
