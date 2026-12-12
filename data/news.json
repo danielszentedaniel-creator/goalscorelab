@@ -1,5 +1,43 @@
 [
 {
+"id": "swing-SA-5890-2026-12-12",
+"date": "2026-12-12T22:39+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+5890
+],
+"hu": "Lecce kiesési esélye 44%-ról 56%-ra nőtt.",
+"en": "Lecce's relegation risk has risen from 44% to 56%.",
+"link": {
+"t": "lecce"
+}
+},
+{
+"id": "swing-FL1-519-2026-12-12",
+"date": "2026-12-12T22:39+00:00",
+"type": "forecast",
+"comp": "FL1",
+"teams": [
+519
+],
+"hu": "Auxerre kiesési esélye 18%-ról 30%-ra nőtt.",
+"en": "Auxerre's relegation risk has risen from 18% to 30%.",
+"link": {
+"t": "auxerre"
+}
+},
+{
+"id": "evening-2026-12-12",
+"date": "2026-12-12T22:39+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 23 meccs ért véget, összesen 68 gól esett (meccsenként 3,0). A nap legnagyobb győzelme: Málaga – Barcelona 0–6. A modell 23 meccsből 12 kimenetelét találta el.",
+"en": "23 matches finished with 68 goals in total (3.0 per game). Biggest win: Málaga 0–6 Barcelona. The model called 12 of 23 outcomes correctly.",
+"link": null
+},
+{
 "id": "swing-SA-471-2026-12-12",
 "date": "2026-12-12T21:31+00:00",
 "type": "forecast",

@@ -70,14 +70,14 @@
      "tla": "BET",
      "crest": "https://crests.football-data.org/90.png"
     },
-    "playedGames": 15,
-    "form": "W,L,D,W,W",
+    "playedGames": 16,
+    "form": "D,W,L,D,W",
     "won": 9,
-    "draw": 3,
+    "draw": 4,
     "lost": 3,
-    "points": 30,
-    "goalsFor": 27,
-    "goalsAgainst": 22,
+    "points": 31,
+    "goalsFor": 28,
+    "goalsAgainst": 23,
     "goalDifference": 5
    },
    {
@@ -184,14 +184,14 @@
      "tla": "SAN",
      "crest": "https://crests.football-data.org/5335.png"
     },
-    "playedGames": 15,
-    "form": "L,W,W,W,L",
+    "playedGames": 16,
+    "form": "D,L,W,W,W",
     "won": 6,
-    "draw": 2,
+    "draw": 3,
     "lost": 7,
-    "points": 20,
-    "goalsFor": 24,
-    "goalsAgainst": 35,
+    "points": 21,
+    "goalsFor": 25,
+    "goalsAgainst": 36,
     "goalDifference": -11
    },
    {
@@ -432,6 +432,25 @@
    {
     "position": 3,
     "team": {
+     "id": 90,
+     "name": "Real Betis Balompié",
+     "shortName": "Real Betis",
+     "tla": "BET",
+     "crest": "https://crests.football-data.org/90.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 5,
+    "draw": 1,
+    "lost": 2,
+    "points": 16,
+    "goalsFor": 13,
+    "goalsAgainst": 10,
+    "goalDifference": 3
+   },
+   {
+    "position": 4,
+    "team": {
      "id": 79,
      "name": "CA Osasuna",
      "shortName": "Osasuna",
@@ -447,25 +466,6 @@
     "goalsFor": 8,
     "goalsAgainst": 4,
     "goalDifference": 4
-   },
-   {
-    "position": 4,
-    "team": {
-     "id": 90,
-     "name": "Real Betis Balompié",
-     "shortName": "Real Betis",
-     "tla": "BET",
-     "crest": "https://crests.football-data.org/90.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 5,
-    "draw": 0,
-    "lost": 2,
-    "points": 15,
-    "goalsFor": 12,
-    "goalsAgainst": 9,
-    "goalDifference": 3
    },
    {
     "position": 5,
@@ -1034,14 +1034,14 @@
      "tla": "SAN",
      "crest": "https://crests.football-data.org/5335.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 2,
-    "draw": 0,
+    "draw": 1,
     "lost": 5,
-    "points": 6,
-    "goalsFor": 9,
-    "goalsAgainst": 20,
+    "points": 7,
+    "goalsFor": 10,
+    "goalsAgainst": 21,
     "goalDifference": -11
    },
    {

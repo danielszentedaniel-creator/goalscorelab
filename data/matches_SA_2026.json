@@ -9316,7 +9316,7 @@
    "id": 2494,
    "startDate": "2026-08-23",
    "endDate": "2027-05-30",
-   "currentMatchday": 14,
+   "currentMatchday": 15,
    "winner": null
   },
   "id": 558494,
@@ -9382,7 +9382,7 @@
    "id": 2494,
    "startDate": "2026-08-23",
    "endDate": "2027-05-30",
-   "currentMatchday": 14,
+   "currentMatchday": 15,
    "winner": null
   },
   "id": 558492,
@@ -9448,16 +9448,16 @@
    "id": 2494,
    "startDate": "2026-08-23",
    "endDate": "2027-05-30",
-   "currentMatchday": 14,
+   "currentMatchday": 15,
    "winner": null
   },
   "id": 558490,
   "utcDate": "2026-12-12T19:45:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T21:29:47Z",
+  "lastUpdated": "2026-12-12T21:43:39Z",
   "homeTeam": {
    "id": 7397,
    "name": "Como 1907",

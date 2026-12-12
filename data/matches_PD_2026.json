@@ -10199,11 +10199,11 @@
   },
   "id": 564785,
   "utcDate": "2026-12-12T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T21:28:43Z",
+  "lastUpdated": "2026-12-12T22:01:47Z",
   "homeTeam": {
    "id": 90,
    "name": "Real Betis Balompié",
@@ -10219,10 +10219,10 @@
    "crest": "https://crests.football-data.org/5335.png"
   },
   "score": {
-   "winner": "AWAY_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 1
    },
    "halfTime": {
