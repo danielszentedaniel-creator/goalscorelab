@@ -9387,11 +9387,11 @@
   },
   "id": 558492,
   "utcDate": "2026-12-12T17:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T18:55:39Z",
+  "lastUpdated": "2026-12-12T19:10:23Z",
   "homeTeam": {
    "id": 5890,
    "name": "US Lecce",
@@ -9411,7 +9411,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 2
+    "away": 1
    },
    "halfTime": {
     "home": 0,
@@ -9448,16 +9448,16 @@
    "id": 2494,
    "startDate": "2026-08-23",
    "endDate": "2027-05-30",
-   "currentMatchday": 15,
+   "currentMatchday": 14,
    "winner": null
   },
   "id": 558490,
   "utcDate": "2026-12-12T19:45:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T00:20:32Z",
+  "lastUpdated": "2026-12-12T21:29:47Z",
   "homeTeam": {
    "id": 7397,
    "name": "Como 1907",
@@ -9473,21 +9473,28 @@
    "crest": "https://crests.football-data.org/103.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11079,
+    "name": "Marco Guida",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {
