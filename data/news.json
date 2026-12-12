@@ -1,5 +1,50 @@
 [
 {
+"id": "rep-559596",
+"date": "2026-12-12T18:15+00:00",
+"type": "report",
+"comp": "FL1",
+"teams": [
+524,
+1045
+],
+"hu": "PSG egy félidő alatt eldöntötte a meccset Paris FC ellen (2–0). Gólszerzők: Vitinha 10' (11m); Quentin Ndjantou 42'.",
+"en": "PSG had it wrapped up by half-time against Paris FC (2–0). Scorers: Vitinha 10' (pen); Quentin Ndjantou 42'.",
+"link": {
+"m": "psg-paris-fc-2026-12-12"
+}
+},
+{
+"id": "fres-559596",
+"date": "2026-12-12T18:15+00:00",
+"type": "featured",
+"comp": "FL1",
+"teams": [
+524,
+1045
+],
+"hu": "Véget ért a kiemelt meccs (párizsi derbi): PSG – Paris FC 2–0. A modell előrejelzése bejött (előrejelzés: 2-1).",
+"en": "Featured match (Paris derby) finished: PSG 2–0 Paris FC. The model got it right (forecast: 2-1).",
+"link": {
+"m": "psg-paris-fc-2026-12-12"
+}
+},
+{
+"id": "rep-2327814382",
+"date": "2026-12-12T18:00+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002044886,
+1002038078
+],
+"hu": "Győri ETO legyőzte Kisvárda csapatát (2–0). Gólszerzők: Leon Balogun 3'; Norbert Urblik 71'.",
+"en": "Győri ETO beat Kisvárda (2–0). Scorers: Leon Balogun 3'; Norbert Urblik 71'.",
+"link": {
+"m": "gyori-eto-fc-kisvarda-2026-12-12"
+}
+},
+{
 "id": "swing-PL-402-2026-12-12",
 "date": "2026-12-12T17:57+00:00",
 "type": "forecast",

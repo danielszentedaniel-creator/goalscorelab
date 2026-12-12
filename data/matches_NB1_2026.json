@@ -1796,7 +1796,7 @@
  {
   "id": 2327816935,
   "utcDate": "2026-12-12T18:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "stage": "REGULAR_SEASON",
   "matchday": 17,
   "homeTeam": {
@@ -1814,8 +1814,8 @@
   "venue": null,
   "score": {
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   }
  },

@@ -9464,7 +9464,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T17:54:50Z",
+  "lastUpdated": "2026-12-12T18:56:43Z",
   "homeTeam": {
    "id": 65,
    "name": "Manchester City FC",
@@ -9483,12 +9483,12 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {

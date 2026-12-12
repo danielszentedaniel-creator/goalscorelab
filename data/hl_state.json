@@ -1,11 +1,11 @@
 {
  "day": "2026-12-12",
- "used": 36,
+ "used": 40,
  "league_id": 231405,
  "league_name": "NB I",
- "last_full": "2026-12-12T17:57:50+00:00",
+ "last_full": null,
  "error": null,
- "last_live": "2026-12-12T16:58:05+00:00",
+ "last_live": "2026-12-12T18:58:11+00:00",
  "detail_tries": {},
  "day_lists": {
   "2486|2026-12-08": [
@@ -262,6 +262,38 @@
     "date": "2026-12-12T15:00:00.000Z",
     "home": "Fulham",
     "away": "Brentford"
+   }
+  ],
+  "52695|2026-12-12": [
+   {
+    "id": 1321476985,
+    "date": "2026-12-12T19:45:00.000Z",
+    "home": "Nice",
+    "away": "Lens"
+   },
+   {
+    "id": 1321475283,
+    "date": "2026-12-12T19:45:00.000Z",
+    "home": "LE Havre AC",
+    "away": "Le Mans"
+   },
+   {
+    "id": 1321474432,
+    "date": "2026-12-12T19:45:00.000Z",
+    "home": "Stade Brestois 29",
+    "away": "Estac Troyes"
+   },
+   {
+    "id": 1321472730,
+    "date": "2026-12-12T19:45:00.000Z",
+    "home": "Angers",
+    "away": "Strasbourg"
+   },
+   {
+    "id": 1321477836,
+    "date": "2026-12-12T16:15:00.000Z",
+    "home": "Paris Saint Germain",
+    "away": "Paris FC"
    }
   ]
  },

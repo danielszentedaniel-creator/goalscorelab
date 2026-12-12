@@ -10137,7 +10137,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-12T17:55:55Z",
+  "lastUpdated": "2026-12-12T18:55:39Z",
   "homeTeam": {
    "id": 84,
    "name": "Málaga CF",
@@ -10157,11 +10157,11 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 1
+    "away": 3
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 3
    }
   },
   "odds": {
