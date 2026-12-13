@@ -10269,7 +10269,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T15:03:07Z",
+  "lastUpdated": "2026-12-13T23:25:17Z",
   "homeTeam": {
    "id": 78,
    "name": "Club Atlético de Madrid",
@@ -10335,7 +10335,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T17:16:59Z",
+  "lastUpdated": "2026-12-13T23:25:17Z",
   "homeTeam": {
    "id": 560,
    "name": "RC Deportivo La Coruña",
@@ -10401,7 +10401,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T19:35:07Z",
+  "lastUpdated": "2026-12-13T23:25:18Z",
   "homeTeam": {
    "id": 92,
    "name": "Real Sociedad de Fútbol",
@@ -10463,11 +10463,11 @@
   },
   "id": 564780,
   "utcDate": "2026-12-13T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T21:41:33Z",
+  "lastUpdated": "2026-12-13T23:25:18Z",
   "homeTeam": {
    "id": 86,
    "name": "Real Madrid CF",
@@ -10486,7 +10486,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 3,
+    "home": 5,
     "away": 0
    },
    "halfTime": {
