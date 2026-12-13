@@ -102,6 +102,25 @@
    {
     "position": 6,
     "team": {
+     "id": 77,
+     "name": "Athletic Club",
+     "shortName": "Athletic",
+     "tla": "ATH",
+     "crest": "https://crests.football-data.org/77.png"
+    },
+    "playedGames": 16,
+    "form": "D,W,D,W,L",
+    "won": 6,
+    "draw": 6,
+    "lost": 4,
+    "points": 24,
+    "goalsFor": 26,
+    "goalsAgainst": 17,
+    "goalDifference": 9
+   },
+   {
+    "position": 7,
+    "team": {
      "id": 94,
      "name": "Villarreal CF",
      "shortName": "Villarreal",
@@ -117,25 +136,6 @@
     "goalsFor": 26,
     "goalsAgainst": 20,
     "goalDifference": 6
-   },
-   {
-    "position": 7,
-    "team": {
-     "id": 77,
-     "name": "Athletic Club",
-     "shortName": "Athletic",
-     "tla": "ATH",
-     "crest": "https://crests.football-data.org/77.png"
-    },
-    "playedGames": 15,
-    "form": "W,D,W,L,D",
-    "won": 6,
-    "draw": 5,
-    "lost": 4,
-    "points": 23,
-    "goalsFor": 25,
-    "goalsAgainst": 16,
-    "goalDifference": 9
    },
    {
     "position": 8,
@@ -197,6 +197,25 @@
    {
     "position": 11,
     "team": {
+     "id": 560,
+     "name": "RC Deportivo La Coruña",
+     "shortName": "Deportivo",
+     "tla": "DEP",
+     "crest": "https://crests.football-data.org/560.png"
+    },
+    "playedGames": 16,
+    "form": "D,W,L,L,D",
+    "won": 4,
+    "draw": 7,
+    "lost": 5,
+    "points": 19,
+    "goalsFor": 20,
+    "goalsAgainst": 24,
+    "goalDifference": -4
+   },
+   {
+    "position": 12,
+    "team": {
      "id": 79,
      "name": "CA Osasuna",
      "shortName": "Osasuna",
@@ -212,25 +231,6 @@
     "goalsFor": 16,
     "goalsAgainst": 24,
     "goalDifference": -8
-   },
-   {
-    "position": 12,
-    "team": {
-     "id": 560,
-     "name": "RC Deportivo La Coruña",
-     "shortName": "Deportivo",
-     "tla": "DEP",
-     "crest": "https://crests.football-data.org/560.png"
-    },
-    "playedGames": 15,
-    "form": "W,L,L,D,W",
-    "won": 4,
-    "draw": 6,
-    "lost": 5,
-    "points": 18,
-    "goalsFor": 19,
-    "goalsAgainst": 23,
-    "goalDifference": -4
    },
    {
     "position": 13,
@@ -641,6 +641,25 @@
    {
     "position": 14,
     "team": {
+     "id": 560,
+     "name": "RC Deportivo La Coruña",
+     "shortName": "Deportivo",
+     "tla": "DEP",
+     "crest": "https://crests.football-data.org/560.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 2,
+    "draw": 4,
+    "lost": 2,
+    "points": 10,
+    "goalsFor": 10,
+    "goalsAgainst": 12,
+    "goalDifference": -2
+   },
+   {
+    "position": 15,
+    "team": {
      "id": 558,
      "name": "RC Celta de Vigo",
      "shortName": "Celta",
@@ -658,7 +677,7 @@
     "goalDifference": 2
    },
    {
-    "position": 15,
+    "position": 16,
     "team": {
      "id": 88,
      "name": "Levante UD",
@@ -675,25 +694,6 @@
     "goalsFor": 18,
     "goalsAgainst": 19,
     "goalDifference": -1
-   },
-   {
-    "position": 16,
-    "team": {
-     "id": 560,
-     "name": "RC Deportivo La Coruña",
-     "shortName": "Deportivo",
-     "tla": "DEP",
-     "crest": "https://crests.football-data.org/560.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 2,
-    "draw": 3,
-    "lost": 2,
-    "points": 9,
-    "goalsFor": 9,
-    "goalsAgainst": 11,
-    "goalDifference": -2
    },
    {
     "position": 17,
@@ -876,6 +876,25 @@
    {
     "position": 6,
     "team": {
+     "id": 77,
+     "name": "Athletic Club",
+     "shortName": "Athletic",
+     "tla": "ATH",
+     "crest": "https://crests.football-data.org/77.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 3,
+    "draw": 3,
+    "lost": 2,
+    "points": 12,
+    "goalsFor": 14,
+    "goalsAgainst": 10,
+    "goalDifference": 4
+   },
+   {
+    "position": 7,
+    "team": {
      "id": 559,
      "name": "Sevilla FC",
      "shortName": "Sevilla FC",
@@ -891,25 +910,6 @@
     "goalsFor": 14,
     "goalsAgainst": 14,
     "goalDifference": 0
-   },
-   {
-    "position": 7,
-    "team": {
-     "id": 77,
-     "name": "Athletic Club",
-     "shortName": "Athletic",
-     "tla": "ATH",
-     "crest": "https://crests.football-data.org/77.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 3,
-    "draw": 2,
-    "lost": 2,
-    "points": 11,
-    "goalsFor": 13,
-    "goalsAgainst": 9,
-    "goalDifference": 4
    },
    {
     "position": 8,

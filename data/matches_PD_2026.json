@@ -10331,11 +10331,11 @@
   },
   "id": 564781,
   "utcDate": "2026-12-13T15:15:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T16:09:47Z",
+  "lastUpdated": "2026-12-13T17:16:59Z",
   "homeTeam": {
    "id": 560,
    "name": "RC Deportivo La Coruña",
@@ -10351,11 +10351,11 @@
    "crest": "https://crests.football-data.org/77.png"
   },
   "score": {
-   "winner": "HOME_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
     "home": 1,

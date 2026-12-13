@@ -26,6 +26,25 @@
    {
     "position": 2,
     "team": {
+     "id": 17,
+     "name": "SC Freiburg",
+     "shortName": "Freiburg",
+     "tla": "SCF",
+     "crest": "https://crests.football-data.org/17.png"
+    },
+    "playedGames": 13,
+    "form": "W,D,D,W,W",
+    "won": 8,
+    "draw": 3,
+    "lost": 2,
+    "points": 27,
+    "goalsFor": 28,
+    "goalsAgainst": 14,
+    "goalDifference": 14
+   },
+   {
+    "position": 3,
+    "team": {
      "id": 5,
      "name": "FC Bayern München",
      "shortName": "Bayern",
@@ -43,7 +62,7 @@
     "goalDifference": 21
    },
    {
-    "position": 3,
+    "position": 4,
     "team": {
      "id": 3,
      "name": "Bayer 04 Leverkusen",
@@ -60,25 +79,6 @@
     "goalsFor": 29,
     "goalsAgainst": 19,
     "goalDifference": 10
-   },
-   {
-    "position": 4,
-    "team": {
-     "id": 17,
-     "name": "SC Freiburg",
-     "shortName": "Freiburg",
-     "tla": "SCF",
-     "crest": "https://crests.football-data.org/17.png"
-    },
-    "playedGames": 12,
-    "form": "D,D,W,W,W",
-    "won": 7,
-    "draw": 3,
-    "lost": 2,
-    "points": 24,
-    "goalsFor": 24,
-    "goalsAgainst": 13,
-    "goalDifference": 11
    },
    {
     "position": 5,
@@ -222,15 +222,15 @@
      "tla": "M05",
      "crest": "https://crests.football-data.org/15.png"
     },
-    "playedGames": 12,
-    "form": "W,W,L,L,L",
+    "playedGames": 13,
+    "form": "L,W,W,L,L",
     "won": 5,
     "draw": 1,
-    "lost": 6,
+    "lost": 7,
     "points": 16,
-    "goalsFor": 24,
-    "goalsAgainst": 24,
-    "goalDifference": 0
+    "goalsFor": 25,
+    "goalsAgainst": 28,
+    "goalDifference": -3
    },
    {
     "position": 13,
@@ -647,15 +647,15 @@
      "tla": "M05",
      "crest": "https://crests.football-data.org/15.png"
     },
-    "playedGames": 6,
+    "playedGames": 7,
     "form": "",
     "won": 1,
     "draw": 1,
-    "lost": 4,
+    "lost": 5,
     "points": 4,
-    "goalsFor": 9,
-    "goalsAgainst": 13,
-    "goalDifference": -4
+    "goalsFor": 10,
+    "goalsAgainst": 17,
+    "goalDifference": -7
    },
    {
     "position": 17,
@@ -724,6 +724,25 @@
    {
     "position": 2,
     "team": {
+     "id": 17,
+     "name": "SC Freiburg",
+     "shortName": "Freiburg",
+     "tla": "SCF",
+     "crest": "https://crests.football-data.org/17.png"
+    },
+    "playedGames": 6,
+    "form": "",
+    "won": 4,
+    "draw": 1,
+    "lost": 1,
+    "points": 13,
+    "goalsFor": 11,
+    "goalsAgainst": 6,
+    "goalDifference": 5
+   },
+   {
+    "position": 3,
+    "team": {
      "id": 15,
      "name": "1. FSV Mainz 05",
      "shortName": "Mainz",
@@ -741,7 +760,7 @@
     "goalDifference": 4
    },
    {
-    "position": 3,
+    "position": 4,
     "team": {
      "id": 5,
      "name": "FC Bayern München",
@@ -758,25 +777,6 @@
     "goalsFor": 9,
     "goalsAgainst": 5,
     "goalDifference": 4
-   },
-   {
-    "position": 4,
-    "team": {
-     "id": 17,
-     "name": "SC Freiburg",
-     "shortName": "Freiburg",
-     "tla": "SCF",
-     "crest": "https://crests.football-data.org/17.png"
-    },
-    "playedGames": 5,
-    "form": "",
-    "won": 3,
-    "draw": 1,
-    "lost": 1,
-    "points": 10,
-    "goalsFor": 7,
-    "goalsAgainst": 5,
-    "goalDifference": 2
    },
    {
     "position": 5,

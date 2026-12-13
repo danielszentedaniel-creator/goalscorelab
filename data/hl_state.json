@@ -1,6 +1,6 @@
 {
  "day": "2026-12-13",
- "used": 19,
+ "used": 26,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-13T16:12:32+00:00",
@@ -290,6 +290,58 @@
     "date": "2026-12-13T13:00:00.000Z",
     "home": "Atlético Madrid",
     "away": "Valencia"
+   }
+  ],
+  "33973|2026-12-13": [
+   {
+    "id": 1325441794,
+    "date": "2026-12-13T19:00:00.000Z",
+    "home": "Crystal Palace",
+    "away": "Manchester United"
+   },
+   {
+    "id": 1325440943,
+    "date": "2026-12-13T16:30:00.000Z",
+    "home": "Coventry",
+    "away": "Aston Villa"
+   },
+   {
+    "id": 1325446900,
+    "date": "2026-12-13T14:00:00.000Z",
+    "home": "Sunderland",
+    "away": "Nottingham Forest"
+   },
+   {
+    "id": 1325440092,
+    "date": "2026-12-13T14:00:00.000Z",
+    "home": "Brighton",
+    "away": "Everton"
+   },
+   {
+    "id": 1325439241,
+    "date": "2026-12-13T14:00:00.000Z",
+    "home": "Arsenal",
+    "away": "Bournemouth"
+   }
+  ],
+  "52695|2026-12-13": [
+   {
+    "id": 1321479538,
+    "date": "2026-12-13T19:45:00.000Z",
+    "home": "Lyon",
+    "away": "Marseille"
+   },
+   {
+    "id": 1321478687,
+    "date": "2026-12-13T16:15:00.000Z",
+    "home": "Rennes FC",
+    "away": "Monaco"
+   },
+   {
+    "id": 1321476134,
+    "date": "2026-12-13T14:00:00.000Z",
+    "home": "Lorient",
+    "away": "Lille"
    }
   ]
  },
