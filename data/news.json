@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-PL-354-2026-12-13",
+"date": "2026-12-13T21:43+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+354
+],
+"hu": "Crystal Palace kiesési esélye 84%-ról 69%-ra csökkent.",
+"en": "Crystal Palace's relegation risk has fallen from 84% to 69%.",
+"link": {
+"t": "crystal-palace"
+}
+},
+{
 "id": "swing-SA-99-2026-12-13",
 "date": "2026-12-13T20:40+00:00",
 "type": "forecast",

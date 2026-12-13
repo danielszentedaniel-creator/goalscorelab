@@ -9790,11 +9790,11 @@
   },
   "id": 560683,
   "utcDate": "2026-12-13T19:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T20:38:02Z",
+  "lastUpdated": "2026-12-13T21:00:27Z",
   "homeTeam": {
    "id": 354,
    "name": "Crystal Palace FC",
@@ -9814,7 +9814,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 2,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
     "home": 1,

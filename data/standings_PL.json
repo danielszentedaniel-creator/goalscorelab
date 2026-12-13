@@ -355,15 +355,15 @@
      "tla": "MUN",
      "crest": "https://crests.football-data.org/66.png"
     },
-    "playedGames": 14,
-    "form": "W,L,L,L,D",
+    "playedGames": 15,
+    "form": "L,W,L,L,L",
     "won": 2,
     "draw": 5,
-    "lost": 7,
+    "lost": 8,
     "points": 11,
-    "goalsFor": 18,
-    "goalsAgainst": 30,
-    "goalDifference": -12
+    "goalsFor": 19,
+    "goalsAgainst": 32,
+    "goalDifference": -13
    },
    {
     "position": 20,
@@ -374,15 +374,15 @@
      "tla": "CRY",
      "crest": "https://crests.football-data.org/354.png"
     },
-    "playedGames": 14,
-    "form": "D,L,L,L,L",
-    "won": 2,
+    "playedGames": 15,
+    "form": "W,D,L,L,L",
+    "won": 3,
     "draw": 2,
     "lost": 10,
-    "points": 8,
-    "goalsFor": 18,
-    "goalsAgainst": 35,
-    "goalDifference": -17
+    "points": 11,
+    "goalsFor": 20,
+    "goalsAgainst": 36,
+    "goalDifference": -16
    }
   ]
  },
@@ -736,6 +736,25 @@
    {
     "position": 19,
     "team": {
+     "id": 354,
+     "name": "Crystal Palace FC",
+     "shortName": "Crystal Palace",
+     "tla": "CRY",
+     "crest": "https://crests.football-data.org/354.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 2,
+    "draw": 0,
+    "lost": 5,
+    "points": 6,
+    "goalsFor": 11,
+    "goalsAgainst": 17,
+    "goalDifference": -6
+   },
+   {
+    "position": 20,
+    "team": {
      "id": 63,
      "name": "Fulham FC",
      "shortName": "Fulham",
@@ -751,25 +770,6 @@
     "goalsFor": 8,
     "goalsAgainst": 12,
     "goalDifference": -4
-   },
-   {
-    "position": 20,
-    "team": {
-     "id": 354,
-     "name": "Crystal Palace FC",
-     "shortName": "Crystal Palace",
-     "tla": "CRY",
-     "crest": "https://crests.football-data.org/354.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 1,
-    "draw": 0,
-    "lost": 5,
-    "points": 3,
-    "goalsFor": 9,
-    "goalsAgainst": 16,
-    "goalDifference": -7
    }
   ]
  },
@@ -1129,15 +1129,15 @@
      "tla": "MUN",
      "crest": "https://crests.football-data.org/66.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 0,
     "draw": 3,
-    "lost": 4,
+    "lost": 5,
     "points": 3,
-    "goalsFor": 5,
-    "goalsAgainst": 14,
-    "goalDifference": -9
+    "goalsFor": 6,
+    "goalsAgainst": 16,
+    "goalDifference": -10
    },
    {
     "position": 20,

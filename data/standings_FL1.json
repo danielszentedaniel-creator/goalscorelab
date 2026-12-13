@@ -32,15 +32,15 @@
      "tla": "MAR",
      "crest": "https://crests.football-data.org/516.png"
     },
-    "playedGames": 13,
-    "form": "W,W,L,W,W",
-    "won": 8,
+    "playedGames": 14,
+    "form": "W,W,W,L,W",
+    "won": 9,
     "draw": 0,
     "lost": 5,
-    "points": 24,
-    "goalsFor": 27,
-    "goalsAgainst": 17,
-    "goalDifference": 10
+    "points": 27,
+    "goalsFor": 29,
+    "goalsAgainst": 18,
+    "goalDifference": 11
    },
    {
     "position": 3,
@@ -70,15 +70,15 @@
      "tla": "LYO",
      "crest": "https://crests.football-data.org/523.png"
     },
-    "playedGames": 13,
-    "form": "W,L,W,L,W",
+    "playedGames": 14,
+    "form": "L,W,L,W,L",
     "won": 7,
     "draw": 2,
-    "lost": 4,
+    "lost": 5,
     "points": 23,
-    "goalsFor": 19,
-    "goalsAgainst": 13,
-    "goalDifference": 6
+    "goalsFor": 20,
+    "goalsAgainst": 15,
+    "goalDifference": 5
    },
    {
     "position": 5,
@@ -438,15 +438,15 @@
      "tla": "LYO",
      "crest": "https://crests.football-data.org/523.png"
     },
-    "playedGames": 6,
+    "playedGames": 7,
     "form": "",
     "won": 4,
     "draw": 1,
-    "lost": 1,
+    "lost": 2,
     "points": 13,
-    "goalsFor": 13,
-    "goalsAgainst": 6,
-    "goalDifference": 7
+    "goalsFor": 14,
+    "goalsAgainst": 8,
+    "goalDifference": 6
    },
    {
     "position": 6,
@@ -730,15 +730,15 @@
      "tla": "MAR",
      "crest": "https://crests.football-data.org/516.png"
     },
-    "playedGames": 6,
+    "playedGames": 7,
     "form": "",
-    "won": 4,
+    "won": 5,
     "draw": 0,
     "lost": 2,
-    "points": 12,
-    "goalsFor": 11,
-    "goalsAgainst": 6,
-    "goalDifference": 5
+    "points": 15,
+    "goalsFor": 13,
+    "goalsAgainst": 7,
+    "goalDifference": 6
    },
    {
     "position": 3,
