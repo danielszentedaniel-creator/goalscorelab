@@ -9728,7 +9728,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T17:26:03Z",
+  "lastUpdated": "2026-12-13T18:21:31Z",
   "homeTeam": {
    "id": 1076,
    "name": "Coventry City FC",
@@ -9748,11 +9748,11 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 3
+    "away": 5
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    }
   },
   "odds": {

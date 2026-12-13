@@ -9655,7 +9655,7 @@
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T17:26:03Z",
+  "lastUpdated": "2026-12-13T18:21:31Z",
   "homeTeam": {
    "id": 112,
    "name": "Parma Calcio 1913",
@@ -9671,15 +9671,15 @@
    "crest": "https://crests.football-data.org/99.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
@@ -9751,7 +9751,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57868,
+    "name": "Matteo Marcenaro",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {

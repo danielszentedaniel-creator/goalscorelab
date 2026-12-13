@@ -10397,11 +10397,11 @@
   },
   "id": 564786,
   "utcDate": "2026-12-13T17:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T01:32:01Z",
+  "lastUpdated": "2026-12-13T18:21:31Z",
   "homeTeam": {
    "id": 92,
    "name": "Real Sociedad de Fútbol",
@@ -10417,11 +10417,11 @@
    "crest": "https://crests.football-data.org/82.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
     "home": null,

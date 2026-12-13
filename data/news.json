@@ -1,5 +1,35 @@
 [
 {
+"id": "swing-BL1-17-2026-12-13",
+"date": "2026-12-13T18:22+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+17
+],
+"hu": "Freiburg esélye az első négy helyre 41%-ról 52%-ra nőtt.",
+"en": "Freiburg's top-4 chance has risen from 41% to 52%.",
+"link": {
+"t": "freiburg"
+}
+},
+{
+"id": "fpre-564789",
+"date": "2026-12-13T18:22+00:00",
+"type": "preview",
+"comp": "PD",
+"teams": [
+82,
+88
+],
+"hu": "Kiemelt meccs érkezik: Getafe – Levante (dec. 20. 18:30). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up: Getafe vs Levante (20 Dec, 18:30). Full preview on the match page.",
+"link": {
+"m": "getafe-levante-2026-12-20",
+"kick": "2026-12-20T17:30:00+00:00"
+}
+},
+{
 "id": "rout-NB1-1002055098-2026-12-13",
 "date": "2026-12-13T16:12+00:00",
 "type": "table",

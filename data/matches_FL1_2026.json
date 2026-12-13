@@ -8206,11 +8206,11 @@
   },
   "id": 559600,
   "utcDate": "2026-12-13T16:15:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T17:27:39Z",
+  "lastUpdated": "2026-12-13T18:19:55Z",
   "homeTeam": {
    "id": 529,
    "name": "Stade Rennais FC 1901",
@@ -8229,8 +8229,8 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 2,
-    "away": 1
+    "home": 4,
+    "away": 2
    },
    "halfTime": {
     "home": 2,
@@ -8306,7 +8306,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 9374,
+    "name": "Clément Turpin",
+    "type": "REFEREE",
+    "nationality": "France"
+   }
+  ]
  },
  {
   "area": {
