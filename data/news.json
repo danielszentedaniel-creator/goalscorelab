@@ -1,5 +1,48 @@
 [
 {
+"id": "swing-SA-112-2026-12-13",
+"date": "2026-12-13T19:45+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+112
+],
+"hu": "Parma kiesési esélye 65%-ról 50%-ra csökkent.",
+"en": "Parma's relegation risk has fallen from 65% to 50%.",
+"link": {
+"t": "parma"
+}
+},
+{
+"id": "swing-PL-1076-2026-12-13",
+"date": "2026-12-13T19:45+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+1076
+],
+"hu": "Coventry City kiesési esélye 42%-ról 67%-ra nőtt.",
+"en": "Coventry City's relegation risk has risen from 42% to 67%.",
+"link": {
+"t": "coventry-city"
+}
+},
+{
+"id": "upset-565891",
+"date": "2026-12-13T18:30+00:00",
+"type": "upset",
+"comp": "BL1",
+"teams": [
+2,
+5
+],
+"hu": "Meglepetés: Hoffenheim legyőzte Bayern csapatát (Hoffenheim – Bayern 3–1). A modell csak 15% esélyt adott erre.",
+"en": "Upset: Hoffenheim beat Bayern (Hoffenheim 3–1 Bayern). The model gave this only a 15% chance.",
+"link": {
+"m": "hoffenheim-bayern-2026-12-13"
+}
+},
+{
 "id": "swing-BL1-17-2026-12-13",
 "date": "2026-12-13T18:22+00:00",
 "type": "forecast",
@@ -27,6 +70,21 @@
 "link": {
 "m": "getafe-levante-2026-12-20",
 "kick": "2026-12-20T17:30:00+00:00"
+}
+},
+{
+"id": "rep-2327815233",
+"date": "2026-12-13T16:45+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002039780,
+1002036376
+],
+"hu": "Három pont Debrecen számára MTK ellen (2–1). Gólszerzők: Ákos Szendrei 2', 27'; Gabor Jurek 28'.",
+"en": "Three points for Debrecen against MTK (2–1). Scorers: Ákos Szendrei 2', 27'; Gabor Jurek 28'.",
+"link": {
+"m": "mtk-budapest-debreceni-vsc-2026-12-13"
 }
 },
 {

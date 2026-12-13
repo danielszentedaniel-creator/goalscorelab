@@ -9724,11 +9724,11 @@
   },
   "id": 560687,
   "utcDate": "2026-12-13T16:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T18:21:31Z",
+  "lastUpdated": "2026-12-13T18:32:11Z",
   "homeTeam": {
    "id": 1076,
    "name": "Coventry City FC",
@@ -9748,7 +9748,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 5
+    "away": 6
    },
    "halfTime": {
     "home": 0,
@@ -9790,11 +9790,11 @@
   },
   "id": 560683,
   "utcDate": "2026-12-13T19:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T00:20:34Z",
+  "lastUpdated": "2026-12-13T19:42:34Z",
   "homeTeam": {
    "id": 354,
    "name": "Crystal Palace FC",
@@ -9810,11 +9810,11 @@
    "crest": "https://crests.football-data.org/66.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
     "home": null,
