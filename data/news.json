@@ -1,5 +1,61 @@
 [
 {
+"id": "swing-SA-99-2026-12-13",
+"date": "2026-12-13T20:40+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+99
+],
+"hu": "Fiorentina kiesési esélye 16%-ról 26%-ra nőtt.",
+"en": "Fiorentina's relegation risk has risen from 16% to 26%.",
+"link": {
+"t": "fiorentina"
+}
+},
+{
+"id": "swing-FL1-548-2026-12-13",
+"date": "2026-12-13T20:40+00:00",
+"type": "forecast",
+"comp": "FL1",
+"teams": [
+548
+],
+"hu": "Monaco esélye a dobogóra 29%-ról 18%-ra csökkent.",
+"en": "Monaco's chance of a top-3 finish has fallen from 29% to 18%.",
+"link": {
+"t": "monaco"
+}
+},
+{
+"id": "swing-BL1-5-2026-12-13",
+"date": "2026-12-13T20:40+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+5
+],
+"hu": "Bayern bajnoki esélye 87%-ról 77%-ra csökkent.",
+"en": "Bayern's title chance has fallen from 87% to 77%.",
+"link": {
+"t": "bayern"
+}
+},
+{
+"id": "wins-565885-3",
+"date": "2026-12-13T20:30+00:00",
+"type": "streak",
+"comp": "BL1",
+"teams": [
+3
+],
+"hu": "Bayer Leverkusen sorozatban 5 meccset nyert meg: legutóbb Bremen ellen (3–0).",
+"en": "Bayer Leverkusen have won 5 in a row, the latest against Bremen (3–0).",
+"link": {
+"t": "bayer-leverkusen"
+}
+},
+{
 "id": "swing-SA-112-2026-12-13",
 "date": "2026-12-13T19:45+00:00",
 "type": "forecast",
