@@ -1,5 +1,17 @@
 [
 {
+"id": "morning-2026-12-13",
+"date": "2026-12-13T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 21 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Inter (75%) otthon Torino ellen. A legkiegyenlítettebb: Deportivo – Athletic (35% / 27% / 38%). Kiemelt meccs: Lazio – Roma (12:30).",
+"en": "21 games in the tracked competitions. Biggest favourite of the day: Inter (75%) at home to Torino. Closest call: Deportivo vs Athletic (35% / 27% / 38%). Featured: Lazio vs Roma (12:30).",
+"link": {
+"m": "lazio-roma-2026-12-13"
+}
+},
+{
 "id": "swing-SA-5890-2026-12-12",
 "date": "2026-12-12T22:39+00:00",
 "type": "forecast",
