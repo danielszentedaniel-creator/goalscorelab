@@ -9585,11 +9585,11 @@
   },
   "id": 558495,
   "utcDate": "2026-12-13T14:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T00:20:34Z",
+  "lastUpdated": "2026-12-13T14:52:27Z",
   "homeTeam": {
    "id": 108,
    "name": "FC Internazionale Milano",
@@ -9605,15 +9605,15 @@
    "crest": "https://crests.football-data.org/586.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    }
   },
   "odds": {
@@ -9685,7 +9685,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11029,
+    "name": "Davide Massa",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {

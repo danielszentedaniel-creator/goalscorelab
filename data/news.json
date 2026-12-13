@@ -1,5 +1,20 @@
 [
 {
+"id": "rep-2327817786",
+"date": "2026-12-13T14:15+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002055098,
+1000490960
+],
+"hu": "ZTE legyőzte Honvéd csapatát (2–0). Gólszerzők: Danylo Krevsun 38'; Fabricio Amato 58'.",
+"en": "ZTE beat Honvéd (2–0). Scorers: Danylo Krevsun 38'; Fabricio Amato 58'.",
+"link": {
+"m": "zalaegerszegi-te-budapest-honved-2026-12-13"
+}
+},
+{
 "id": "swing-SA-110-2026-12-13",
 "date": "2026-12-13T14:01+00:00",
 "type": "forecast",

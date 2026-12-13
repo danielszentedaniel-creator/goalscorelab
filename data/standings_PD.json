@@ -51,14 +51,14 @@
      "tla": "ATL",
      "crest": "https://crests.football-data.org/78.png"
     },
-    "playedGames": 16,
-    "form": "L,L,W,W,L",
+    "playedGames": 17,
+    "form": "D,L,L,W,W",
     "won": 11,
-    "draw": 1,
+    "draw": 2,
     "lost": 4,
-    "points": 34,
-    "goalsFor": 35,
-    "goalsAgainst": 20,
+    "points": 35,
+    "goalsFor": 37,
+    "goalsAgainst": 22,
     "goalDifference": 15
    },
    {
@@ -279,14 +279,14 @@
      "tla": "VAL",
      "crest": "https://crests.football-data.org/95.png"
     },
-    "playedGames": 15,
-    "form": "W,D,W,L,W",
+    "playedGames": 16,
+    "form": "D,W,D,W,L",
     "won": 4,
-    "draw": 4,
+    "draw": 5,
     "lost": 7,
-    "points": 16,
-    "goalsFor": 13,
-    "goalsAgainst": 21,
+    "points": 17,
+    "goalsFor": 15,
+    "goalsAgainst": 23,
     "goalDifference": -8
    },
    {
@@ -489,6 +489,25 @@
    {
     "position": 6,
     "team": {
+     "id": 78,
+     "name": "Club Atlético de Madrid",
+     "shortName": "Atleti",
+     "tla": "ATL",
+     "crest": "https://crests.football-data.org/78.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 4,
+    "draw": 2,
+    "lost": 2,
+    "points": 14,
+    "goalsFor": 19,
+    "goalsAgainst": 13,
+    "goalDifference": 6
+   },
+   {
+    "position": 7,
+    "team": {
      "id": 559,
      "name": "Sevilla FC",
      "shortName": "Sevilla FC",
@@ -506,7 +525,7 @@
     "goalDifference": 5
    },
    {
-    "position": 7,
+    "position": 8,
     "team": {
      "id": 5335,
      "name": "Real Racing Club de Santander",
@@ -523,25 +542,6 @@
     "goalsFor": 15,
     "goalsAgainst": 15,
     "goalDifference": 0
-   },
-   {
-    "position": 8,
-    "team": {
-     "id": 78,
-     "name": "Club Atlético de Madrid",
-     "shortName": "Atleti",
-     "tla": "ATL",
-     "crest": "https://crests.football-data.org/78.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 4,
-    "draw": 1,
-    "lost": 2,
-    "points": 13,
-    "goalsFor": 17,
-    "goalsAgainst": 11,
-    "goalDifference": 6
    },
    {
     "position": 9,
@@ -863,14 +863,14 @@
      "tla": "VAL",
      "crest": "https://crests.football-data.org/95.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 4,
-    "draw": 1,
+    "draw": 2,
     "lost": 2,
-    "points": 13,
-    "goalsFor": 9,
-    "goalsAgainst": 6,
+    "points": 14,
+    "goalsFor": 11,
+    "goalsAgainst": 8,
     "goalDifference": 3
    },
    {

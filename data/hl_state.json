@@ -1,11 +1,11 @@
 {
  "day": "2026-12-13",
- "used": 12,
+ "used": 14,
  "league_id": 231405,
  "league_name": "NB I",
- "last_full": "2026-12-13T12:32:41+00:00",
+ "last_full": null,
  "error": null,
- "last_live": "2026-12-13T14:01:11+00:00",
+ "last_live": "2026-12-13T15:04:15+00:00",
  "detail_tries": {},
  "day_lists": {
   "2486|2026-12-09": [
