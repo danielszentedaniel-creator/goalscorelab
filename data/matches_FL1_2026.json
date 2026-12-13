@@ -8272,11 +8272,11 @@
   },
   "id": 559594,
   "utcDate": "2026-12-13T19:45:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T20:39:07Z",
+  "lastUpdated": "2026-12-13T21:45:14Z",
   "homeTeam": {
    "id": 523,
    "name": "Olympique Lyonnais",

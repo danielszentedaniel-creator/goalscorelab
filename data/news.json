@@ -1,5 +1,73 @@
 [
 {
+"id": "swing-FL1-523-2026-12-13",
+"date": "2026-12-13T22:48+00:00",
+"type": "forecast",
+"comp": "FL1",
+"teams": [
+523
+],
+"hu": "Olympique Lyon esélye a dobogóra 40%-ról 28%-ra csökkent.",
+"en": "Olympique Lyon's chance of a top-3 finish has fallen from 40% to 28%.",
+"link": {
+"t": "olympique-lyon"
+}
+},
+{
+"id": "swing-FL1-516-2026-12-13",
+"date": "2026-12-13T22:48+00:00",
+"type": "forecast",
+"comp": "FL1",
+"teams": [
+516
+],
+"hu": "Marseille esélye a dobogóra 53%-ról 66%-ra nőtt.",
+"en": "Marseille's chance of a top-3 finish has risen from 53% to 66%.",
+"link": {
+"t": "marseille"
+}
+},
+{
+"id": "evening-2026-12-13",
+"date": "2026-12-13T22:48+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 20 meccs ért véget, összesen 69 gól esett (meccsenként 3,5). A nap legnagyobb győzelme: Coventry City – Aston Villa 0–6. A modell 20 meccsből 9 kimenetelét találta el.",
+"en": "20 matches finished with 69 goals in total (3.5 per game). Biggest win: Coventry City 0–6 Aston Villa. The model called 9 of 20 outcomes correctly.",
+"link": null
+},
+{
+"id": "rep-559594",
+"date": "2026-12-13T21:45+00:00",
+"type": "report",
+"comp": "FL1",
+"teams": [
+523,
+516
+],
+"hu": "Három pont Marseille számára Olympique Lyon ellen (2–1). Gólszerzők: Amine Gouiri 18', 35' (11m); Zachary Athekame 27'.",
+"en": "Three points for Marseille against Olympique Lyon (2–1). Scorers: Amine Gouiri 18', 35' (pen); Zachary Athekame 27'.",
+"link": {
+"m": "olympique-lyon-marseille-2026-12-13"
+}
+},
+{
+"id": "fres-559594",
+"date": "2026-12-13T21:45+00:00",
+"type": "featured",
+"comp": "FL1",
+"teams": [
+523,
+516
+],
+"hu": "Véget ért a kiemelt meccs (Olympico): Olympique Lyon – Marseille 1–2. A modell előrejelzése nem jött be (előrejelzés: 2-1).",
+"en": "Featured match (Olympico) finished: Olympique Lyon 1–2 Marseille. The model got it wrong (forecast: 2-1).",
+"link": {
+"m": "olympique-lyon-marseille-2026-12-13"
+}
+},
+{
 "id": "swing-PL-354-2026-12-13",
 "date": "2026-12-13T21:43+00:00",
 "type": "forecast",

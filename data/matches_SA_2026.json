@@ -9717,11 +9717,11 @@
   },
   "id": 558489,
   "utcDate": "2026-12-13T19:45:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T20:37:31Z",
+  "lastUpdated": "2026-12-13T21:44:42Z",
   "homeTeam": {
    "id": 113,
    "name": "SSC Napoli",
@@ -9740,8 +9740,8 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
     "home": 0,
