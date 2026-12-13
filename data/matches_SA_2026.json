@@ -9519,11 +9519,11 @@
   },
   "id": 558498,
   "utcDate": "2026-12-13T11:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T12:28:59Z",
+  "lastUpdated": "2026-12-13T13:36:11Z",
   "homeTeam": {
    "id": 110,
    "name": "SS Lazio",
@@ -9539,10 +9539,10 @@
    "crest": "https://crests.football-data.org/100.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "halfTime": {

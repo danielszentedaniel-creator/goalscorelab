@@ -1,11 +1,11 @@
 {
  "day": "2026-12-13",
- "used": 9,
+ "used": 12,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-13T12:32:41+00:00",
  "error": null,
- "last_live": "2026-12-12T18:58:11+00:00",
+ "last_live": "2026-12-13T14:01:11+00:00",
  "detail_tries": {},
  "day_lists": {
   "2486|2026-12-09": [
@@ -238,6 +238,32 @@
     "date": "2026-12-12T16:15:00.000Z",
     "home": "Paris Saint Germain",
     "away": "Paris FC"
+   }
+  ],
+  "115669|2026-12-13": [
+   {
+    "id": 1319249918,
+    "date": "2026-12-13T19:45:00.000Z",
+    "home": "Napoli",
+    "away": "AC Milan"
+   },
+   {
+    "id": 1319250769,
+    "date": "2026-12-13T17:00:00.000Z",
+    "home": "Parma",
+    "away": "Fiorentina"
+   },
+   {
+    "id": 1319246514,
+    "date": "2026-12-13T14:00:00.000Z",
+    "home": "Inter",
+    "away": "Torino"
+   },
+   {
+    "id": 1319248216,
+    "date": "2026-12-13T11:30:00.000Z",
+    "home": "Lazio",
+    "away": "AS Roma"
    }
   ]
  },

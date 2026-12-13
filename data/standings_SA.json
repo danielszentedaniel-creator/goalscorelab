@@ -13,15 +13,15 @@
      "tla": "LAZ",
      "crest": "https://crests.football-data.org/110.png"
     },
-    "playedGames": 14,
-    "form": "D,W,W,D,W",
-    "won": 11,
+    "playedGames": 15,
+    "form": "W,D,W,W,D",
+    "won": 12,
     "draw": 3,
     "lost": 0,
-    "points": 36,
-    "goalsFor": 32,
-    "goalsAgainst": 12,
-    "goalDifference": 20
+    "points": 39,
+    "goalsFor": 34,
+    "goalsAgainst": 13,
+    "goalDifference": 21
    },
    {
     "position": 2,
@@ -32,15 +32,15 @@
      "tla": "ROM",
      "crest": "https://crests.football-data.org/100.png"
     },
-    "playedGames": 14,
-    "form": "L,W,W,W,W",
+    "playedGames": 15,
+    "form": "L,L,W,W,W",
     "won": 10,
     "draw": 3,
-    "lost": 1,
+    "lost": 2,
     "points": 33,
-    "goalsFor": 40,
-    "goalsAgainst": 12,
-    "goalDifference": 28
+    "goalsFor": 41,
+    "goalsAgainst": 14,
+    "goalDifference": 27
    },
    {
     "position": 3,
@@ -413,6 +413,25 @@
    {
     "position": 2,
     "team": {
+     "id": 110,
+     "name": "SS Lazio",
+     "shortName": "Lazio",
+     "tla": "LAZ",
+     "crest": "https://crests.football-data.org/110.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 6,
+    "draw": 2,
+    "lost": 0,
+    "points": 20,
+    "goalsFor": 17,
+    "goalsAgainst": 8,
+    "goalDifference": 9
+   },
+   {
+    "position": 3,
+    "team": {
      "id": 100,
      "name": "AS Roma",
      "shortName": "Roma",
@@ -430,7 +449,7 @@
     "goalDifference": 16
    },
    {
-    "position": 3,
+    "position": 4,
     "team": {
      "id": 470,
      "name": "Frosinone Calcio",
@@ -449,7 +468,7 @@
     "goalDifference": 13
    },
    {
-    "position": 4,
+    "position": 5,
     "team": {
      "id": 7397,
      "name": "Como 1907",
@@ -468,7 +487,7 @@
     "goalDifference": 10
    },
    {
-    "position": 5,
+    "position": 6,
     "team": {
      "id": 98,
      "name": "AC Milan",
@@ -485,25 +504,6 @@
     "goalsFor": 19,
     "goalsAgainst": 8,
     "goalDifference": 11
-   },
-   {
-    "position": 6,
-    "team": {
-     "id": 110,
-     "name": "SS Lazio",
-     "shortName": "Lazio",
-     "tla": "LAZ",
-     "crest": "https://crests.football-data.org/110.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 5,
-    "draw": 2,
-    "lost": 0,
-    "points": 17,
-    "goalsFor": 15,
-    "goalsAgainst": 7,
-    "goalDifference": 8
    },
    {
     "position": 7,
@@ -825,15 +825,15 @@
      "tla": "ROM",
      "crest": "https://crests.football-data.org/100.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 4,
     "draw": 2,
-    "lost": 1,
+    "lost": 2,
     "points": 14,
-    "goalsFor": 19,
-    "goalsAgainst": 7,
-    "goalDifference": 12
+    "goalsFor": 20,
+    "goalsAgainst": 9,
+    "goalDifference": 11
    },
    {
     "position": 4,

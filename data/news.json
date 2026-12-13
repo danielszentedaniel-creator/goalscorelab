@@ -1,5 +1,49 @@
 [
 {
+"id": "swing-SA-110-2026-12-13",
+"date": "2026-12-13T14:01+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+110
+],
+"hu": "Lazio esélye az első négy helyre 54%-ról 67%-ra nőtt.",
+"en": "Lazio's top-4 chance has risen from 54% to 67%.",
+"link": {
+"t": "lazio"
+}
+},
+{
+"id": "rep-558498",
+"date": "2026-12-13T13:30+00:00",
+"type": "report",
+"comp": "SA",
+"teams": [
+110,
+100
+],
+"hu": "Lazio legyőzte Roma csapatát (2–1). Gólszerzők: Tijjani Noslin 4'; Donyell Malen 31'; Mattia Zaccagni 73' (11m).",
+"en": "Lazio beat Roma (2–1). Scorers: Tijjani Noslin 4'; Donyell Malen 31'; Mattia Zaccagni 73' (pen).",
+"link": {
+"m": "lazio-roma-2026-12-13"
+}
+},
+{
+"id": "fres-558498",
+"date": "2026-12-13T13:30+00:00",
+"type": "featured",
+"comp": "SA",
+"teams": [
+110,
+100
+],
+"hu": "Véget ért a kiemelt meccs (római derbi): Lazio – Roma 2–1. A modell előrejelzése nem jött be (előrejelzés: 1-2).",
+"en": "Featured match (Rome derby) finished: Lazio 2–1 Roma. The model got it wrong (forecast: 1-2).",
+"link": {
+"m": "lazio-roma-2026-12-13"
+}
+},
+{
 "id": "morning-2026-12-13",
 "date": "2026-12-13T06:00+01:00",
 "type": "morning",

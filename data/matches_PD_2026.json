@@ -10265,11 +10265,11 @@
   },
   "id": 564787,
   "utcDate": "2026-12-13T13:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T00:20:33Z",
+  "lastUpdated": "2026-12-13T13:56:59Z",
   "homeTeam": {
    "id": 78,
    "name": "Club Atlético de Madrid",
@@ -10285,15 +10285,15 @@
    "crest": "https://crests.football-data.org/95.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 2
    }
   },
   "odds": {
@@ -10365,7 +10365,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 265471,
+    "name": "Carlos Muñiz Muñoz",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {
