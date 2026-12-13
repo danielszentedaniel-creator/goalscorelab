@@ -9519,11 +9519,11 @@
   },
   "id": 558498,
   "utcDate": "2026-12-13T11:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T00:20:34Z",
+  "lastUpdated": "2026-12-13T12:28:59Z",
   "homeTeam": {
    "id": 110,
    "name": "SS Lazio",
@@ -9539,15 +9539,15 @@
    "crest": "https://crests.football-data.org/100.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -9619,7 +9619,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57764,
+    "name": "Luca Zufferli",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {
