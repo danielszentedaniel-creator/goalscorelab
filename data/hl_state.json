@@ -1,9 +1,9 @@
 {
  "day": "2026-12-13",
- "used": 14,
+ "used": 19,
  "league_id": 231405,
  "league_name": "NB I",
- "last_full": null,
+ "last_full": "2026-12-13T16:12:32+00:00",
  "error": null,
  "last_live": "2026-12-13T15:04:15+00:00",
  "detail_tries": {},
@@ -264,6 +264,32 @@
     "date": "2026-12-13T11:30:00.000Z",
     "home": "Lazio",
     "away": "AS Roma"
+   }
+  ],
+  "119924|2026-12-13": [
+   {
+    "id": 1336487774,
+    "date": "2026-12-13T20:00:00.000Z",
+    "home": "Real Madrid",
+    "away": "Osasuna"
+   },
+   {
+    "id": 1336488625,
+    "date": "2026-12-13T17:30:00.000Z",
+    "home": "Real Sociedad",
+    "away": "Getafe"
+   },
+   {
+    "id": 1336483519,
+    "date": "2026-12-13T15:15:00.000Z",
+    "home": "Deportivo La Coruña",
+    "away": "Athletic Club"
+   },
+   {
+    "id": 1336481817,
+    "date": "2026-12-13T13:00:00.000Z",
+    "home": "Atlético Madrid",
+    "away": "Valencia"
    }
   ]
  },

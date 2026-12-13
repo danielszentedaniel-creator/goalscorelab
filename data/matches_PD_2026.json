@@ -10265,11 +10265,11 @@
   },
   "id": 564787,
   "utcDate": "2026-12-13T13:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T15:02:03Z",
+  "lastUpdated": "2026-12-13T15:03:07Z",
   "homeTeam": {
    "id": 78,
    "name": "Club Atlético de Madrid",
@@ -10331,11 +10331,11 @@
   },
   "id": 564781,
   "utcDate": "2026-12-13T15:15:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T01:32:00Z",
+  "lastUpdated": "2026-12-13T16:09:47Z",
   "homeTeam": {
    "id": 560,
    "name": "RC Deportivo La Coruña",
@@ -10351,15 +10351,15 @@
    "crest": "https://crests.football-data.org/77.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
@@ -10431,7 +10431,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 129443,
+    "name": "Luis Bestard Servera",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {

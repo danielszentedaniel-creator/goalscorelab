@@ -8140,11 +8140,11 @@
   },
   "id": 559601,
   "utcDate": "2026-12-13T14:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T14:54:35Z",
+  "lastUpdated": "2026-12-13T16:01:47Z",
   "homeTeam": {
    "id": 525,
    "name": "FC Lorient",
@@ -8160,10 +8160,10 @@
    "crest": "https://crests.football-data.org/521.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 2,
     "away": 0
    },
    "halfTime": {

@@ -21,6 +21,21 @@
    {
     "position": 2,
     "team": {
+     "id": 1002036376,
+     "name": "Debreceni VSC",
+     "shortName": "Debreceni VSC"
+    },
+    "playedGames": 17,
+    "won": 9,
+    "draw": 5,
+    "lost": 3,
+    "goalsFor": 35,
+    "goalsAgainst": 22,
+    "points": 32
+   },
+   {
+    "position": 3,
+    "team": {
      "id": 1002044886,
      "name": "Gyori ETO FC",
      "shortName": "Gyori ETO FC"
@@ -32,21 +47,6 @@
     "goalsFor": 31,
     "goalsAgainst": 20,
     "points": 31
-   },
-   {
-    "position": 3,
-    "team": {
-     "id": 1002036376,
-     "name": "Debreceni VSC",
-     "shortName": "Debreceni VSC"
-    },
-    "playedGames": 16,
-    "won": 8,
-    "draw": 5,
-    "lost": 3,
-    "goalsFor": 34,
-    "goalsAgainst": 22,
-    "points": 29
    },
    {
     "position": 4,
@@ -111,35 +111,50 @@
    {
     "position": 8,
     "team": {
+     "id": 1002055098,
+     "name": "Zalaegerszegi TE",
+     "shortName": "Zalaegerszegi TE"
+    },
+    "playedGames": 17,
+    "won": 5,
+    "draw": 3,
+    "lost": 9,
+    "goalsFor": 21,
+    "goalsAgainst": 27,
+    "points": 18
+   },
+   {
+    "position": 9,
+    "team": {
      "id": 1000490960,
      "name": "Budapest Honved",
      "shortName": "Budapest Honved"
     },
-    "playedGames": 16,
+    "playedGames": 17,
     "won": 4,
     "draw": 5,
-    "lost": 7,
+    "lost": 8,
     "goalsFor": 19,
-    "goalsAgainst": 26,
+    "goalsAgainst": 28,
     "points": 17
    },
    {
-    "position": 9,
+    "position": 10,
     "team": {
      "id": 1002039780,
      "name": "MTK Budapest",
      "shortName": "MTK Budapest"
     },
-    "playedGames": 16,
+    "playedGames": 17,
     "won": 4,
     "draw": 4,
-    "lost": 8,
+    "lost": 9,
     "goalsFor": 22,
-    "goalsAgainst": 35,
+    "goalsAgainst": 36,
     "points": 16
    },
    {
-    "position": 10,
+    "position": 11,
     "team": {
      "id": 1002038078,
      "name": "Kisvárda",
@@ -152,21 +167,6 @@
     "goalsFor": 15,
     "goalsAgainst": 21,
     "points": 16
-   },
-   {
-    "position": 11,
-    "team": {
-     "id": 1002055098,
-     "name": "Zalaegerszegi TE",
-     "shortName": "Zalaegerszegi TE"
-    },
-    "playedGames": 16,
-    "won": 4,
-    "draw": 3,
-    "lost": 9,
-    "goalsFor": 19,
-    "goalsAgainst": 27,
-    "points": 15
    },
    {
     "position": 12,

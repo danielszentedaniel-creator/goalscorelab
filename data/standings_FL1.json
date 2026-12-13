@@ -108,18 +108,37 @@
      "tla": "LIL",
      "crest": "https://crests.football-data.org/521.png"
     },
-    "playedGames": 13,
-    "form": "D,L,L,W,W",
+    "playedGames": 14,
+    "form": "L,D,L,L,W",
     "won": 6,
     "draw": 4,
-    "lost": 3,
+    "lost": 4,
     "points": 22,
     "goalsFor": 16,
-    "goalsAgainst": 11,
-    "goalDifference": 5
+    "goalsAgainst": 13,
+    "goalDifference": 3
    },
    {
     "position": 7,
+    "team": {
+     "id": 525,
+     "name": "FC Lorient",
+     "shortName": "Lorient",
+     "tla": "FCL",
+     "crest": "https://crests.football-data.org/525.png"
+    },
+    "playedGames": 14,
+    "form": "W,W,L,D,W",
+    "won": 6,
+    "draw": 4,
+    "lost": 4,
+    "points": 22,
+    "goalsFor": 14,
+    "goalsAgainst": 11,
+    "goalDifference": 3
+   },
+   {
+    "position": 8,
     "team": {
      "id": 512,
      "name": "Stade Brestois 29",
@@ -138,7 +157,7 @@
     "goalDifference": 6
    },
    {
-    "position": 8,
+    "position": 9,
     "team": {
      "id": 546,
      "name": "Racing Club de Lens",
@@ -157,7 +176,7 @@
     "goalDifference": 5
    },
    {
-    "position": 9,
+    "position": 10,
     "team": {
      "id": 522,
      "name": "OGC Nice",
@@ -176,7 +195,7 @@
     "goalDifference": 3
    },
    {
-    "position": 10,
+    "position": 11,
     "team": {
      "id": 529,
      "name": "Stade Rennais FC 1901",
@@ -193,25 +212,6 @@
     "goalsFor": 28,
     "goalsAgainst": 28,
     "goalDifference": 0
-   },
-   {
-    "position": 11,
-    "team": {
-     "id": 525,
-     "name": "FC Lorient",
-     "shortName": "Lorient",
-     "tla": "FCL",
-     "crest": "https://crests.football-data.org/525.png"
-    },
-    "playedGames": 13,
-    "form": "W,L,D,W,L",
-    "won": 5,
-    "draw": 4,
-    "lost": 4,
-    "points": 19,
-    "goalsFor": 12,
-    "goalsAgainst": 11,
-    "goalDifference": 1
    },
    {
     "position": 12,
@@ -508,6 +508,25 @@
    {
     "position": 9,
     "team": {
+     "id": 525,
+     "name": "FC Lorient",
+     "shortName": "Lorient",
+     "tla": "FCL",
+     "crest": "https://crests.football-data.org/525.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 3,
+    "draw": 2,
+    "lost": 2,
+    "points": 11,
+    "goalsFor": 8,
+    "goalsAgainst": 7,
+    "goalDifference": 1
+   },
+   {
+    "position": 10,
+    "team": {
      "id": 512,
      "name": "Stade Brestois 29",
      "shortName": "Brest",
@@ -525,7 +544,7 @@
     "goalDifference": 4
    },
    {
-    "position": 10,
+    "position": 11,
     "team": {
      "id": 546,
      "name": "Racing Club de Lens",
@@ -544,7 +563,7 @@
     "goalDifference": 2
    },
    {
-    "position": 11,
+    "position": 12,
     "team": {
      "id": 511,
      "name": "Toulouse FC",
@@ -563,7 +582,7 @@
     "goalDifference": -1
    },
    {
-    "position": 12,
+    "position": 13,
     "team": {
      "id": 535,
      "name": "Le Mans FC",
@@ -579,25 +598,6 @@
     "points": 9,
     "goalsFor": 9,
     "goalsAgainst": 10,
-    "goalDifference": -1
-   },
-   {
-    "position": 13,
-    "team": {
-     "id": 525,
-     "name": "FC Lorient",
-     "shortName": "Lorient",
-     "tla": "FCL",
-     "crest": "https://crests.football-data.org/525.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 2,
-    "draw": 2,
-    "lost": 2,
-    "points": 8,
-    "goalsFor": 6,
-    "goalsAgainst": 7,
     "goalDifference": -1
    },
    {
@@ -825,15 +825,15 @@
      "tla": "LIL",
      "crest": "https://crests.football-data.org/521.png"
     },
-    "playedGames": 6,
+    "playedGames": 7,
     "form": "",
     "won": 3,
     "draw": 1,
-    "lost": 2,
+    "lost": 3,
     "points": 10,
     "goalsFor": 8,
-    "goalsAgainst": 6,
-    "goalDifference": 2
+    "goalsAgainst": 8,
+    "goalDifference": 0
    },
    {
     "position": 8,

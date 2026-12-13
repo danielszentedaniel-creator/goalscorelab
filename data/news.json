@@ -1,5 +1,48 @@
 [
 {
+"id": "rout-NB1-1002055098-2026-12-13",
+"date": "2026-12-13T16:12+00:00",
+"type": "table",
+"comp": "NB1",
+"teams": [
+1002055098
+],
+"hu": "ZTE kikerült a kiesőzónából, jelenleg a 8. helyen áll.",
+"en": "ZTE have climbed out of the relegation zone (8th).",
+"link": {
+"t": "zte"
+}
+},
+{
+"id": "rin-NB1-1002038078-2026-12-13",
+"date": "2026-12-13T16:12+00:00",
+"type": "table",
+"comp": "NB1",
+"teams": [
+1002038078
+],
+"hu": "Kisvárda kiesőhelyre csúszott, jelenleg a 11. helyen áll.",
+"en": "Kisvárda have dropped into the relegation zone (11th).",
+"link": {
+"t": "kisvarda"
+}
+},
+{
+"id": "upset-558495",
+"date": "2026-12-13T16:00+00:00",
+"type": "upset",
+"comp": "SA",
+"teams": [
+108,
+586
+],
+"hu": "Meglepetés: Inter és Torino döntetlenre végzett (3–3). A modell csak 15% esélyt adott a döntetlenre.",
+"en": "Upset: Inter and Torino drew 3–3. The model gave a draw only a 15% chance.",
+"link": {
+"m": "inter-torino-2026-12-13"
+}
+},
+{
 "id": "rep-2327817786",
 "date": "2026-12-13T14:15+00:00",
 "type": "report",

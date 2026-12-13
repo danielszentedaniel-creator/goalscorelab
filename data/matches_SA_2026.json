@@ -9585,11 +9585,11 @@
   },
   "id": 558495,
   "utcDate": "2026-12-13T14:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-13T14:52:27Z",
+  "lastUpdated": "2026-12-13T15:58:35Z",
   "homeTeam": {
    "id": 108,
    "name": "FC Internazionale Milano",
@@ -9605,11 +9605,11 @@
    "crest": "https://crests.football-data.org/586.png"
   },
   "score": {
-   "winner": "AWAY_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 2
+    "home": 3,
+    "away": 3
    },
    "halfTime": {
     "home": 1,
