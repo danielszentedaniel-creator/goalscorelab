@@ -1,6 +1,6 @@
 {
  "day": "2026-12-14",
- "used": 16,
+ "used": 18,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-14T19:44:43+00:00",
@@ -298,6 +298,20 @@
     "date": "2026-12-13T14:30:00.000Z",
     "home": "FSV Mainz 05",
     "away": "SC Freiburg"
+   }
+  ],
+  "115669|2026-12-14": [
+   {
+    "id": 1319247365,
+    "date": "2026-12-14T19:45:00.000Z",
+    "home": "Juventus",
+    "away": "Monza"
+   },
+   {
+    "id": 1319243961,
+    "date": "2026-12-14T17:30:00.000Z",
+    "home": "Atalanta",
+    "away": "Genoa"
    }
   ]
  },
