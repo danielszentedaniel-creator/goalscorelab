@@ -1,5 +1,17 @@
 [
 {
+"id": "week-2026-12-14",
+"date": "2026-12-14T08:00+00:00",
+"type": "weekly",
+"comp": null,
+"teams": [],
+"hu": "Heti összefoglaló: a modell az elmúlt hét 70 meccséből 31 esetben jól jósolta meg a kimenetelt (44%). A hét legnagyobb meglepetése: Bayern – Slavia Praha 3–5 (a modell szerint 3% esélye volt).",
+"en": "Weekly round-up: the model called 31 of last week's 70 matches correctly (44%). Biggest upset: Bayern 3–5 Slavia Praha (a 3% chance according to the model).",
+"link": {
+"m": "bayern-slavia-praha-2026-12-08"
+}
+},
+{
 "id": "swing-FL1-523-2026-12-13",
 "date": "2026-12-13T22:48+00:00",
 "type": "forecast",
