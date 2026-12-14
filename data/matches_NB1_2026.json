@@ -1,5 +1,161 @@
 [
  {
+  "id": 2327879058,
+  "utcDate": "2027-04-17T15:00:00Z",
+  "status": "TIMED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002055098,
+   "name": "Zalaegerszegi TE",
+   "shortName": "Zalaegerszegi TE",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002035525,
+   "name": "Puskás Akadémia",
+   "shortName": "Puskás Akadémia",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": null,
+    "away": null
+   }
+  }
+ },
+ {
+  "id": 2327878207,
+  "utcDate": "2027-04-17T15:00:00Z",
+  "status": "TIMED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1000575209,
+   "name": "Vasas SC",
+   "shortName": "Vasas SC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002045737,
+   "name": "Nyíregyháza",
+   "shortName": "Nyíregyháza",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": null,
+    "away": null
+   }
+  }
+ },
+ {
+  "id": 2327877356,
+  "utcDate": "2027-04-17T15:00:00Z",
+  "status": "TIMED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002034674,
+   "name": "Paks",
+   "shortName": "Paks",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002036376,
+   "name": "Debreceni VSC",
+   "shortName": "Debreceni VSC",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": null,
+    "away": null
+   }
+  }
+ },
+ {
+  "id": 2327876505,
+  "utcDate": "2027-04-17T15:00:00Z",
+  "status": "TIMED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002039780,
+   "name": "MTK Budapest",
+   "shortName": "MTK Budapest",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1002038078,
+   "name": "Kisvárda",
+   "shortName": "Kisvárda",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": null,
+    "away": null
+   }
+  }
+ },
+ {
+  "id": 2327875654,
+  "utcDate": "2027-04-17T15:00:00Z",
+  "status": "TIMED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1002044886,
+   "name": "Gyori ETO FC",
+   "shortName": "Gyori ETO FC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1000490960,
+   "name": "Budapest Honved",
+   "shortName": "Budapest Honved",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": null,
+    "away": null
+   }
+  }
+ },
+ {
+  "id": 2327874803,
+  "utcDate": "2027-04-17T15:00:00Z",
+  "status": "TIMED",
+  "stage": "REGULAR_SEASON",
+  "matchday": 29,
+  "homeTeam": {
+   "id": 1000554785,
+   "name": "Ferencvárosi TC",
+   "shortName": "Ferencvárosi TC",
+   "crest": null
+  },
+  "awayTeam": {
+   "id": 1001919789,
+   "name": "Ujpest",
+   "shortName": "Ujpest",
+   "crest": null
+  },
+  "venue": null,
+  "score": {
+   "fullTime": {
+    "home": null,
+    "away": null
+   }
+  }
+ },
+ {
   "id": 2327873952,
   "utcDate": "2027-04-10T15:00:00Z",
   "status": "TIMED",
