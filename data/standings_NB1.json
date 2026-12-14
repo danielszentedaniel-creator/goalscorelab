@@ -10,13 +10,13 @@
      "name": "Ferencvárosi TC",
      "shortName": "Ferencvárosi TC"
     },
-    "playedGames": 16,
-    "won": 9,
+    "playedGames": 17,
+    "won": 10,
     "draw": 5,
     "lost": 2,
-    "goalsFor": 28,
+    "goalsFor": 29,
     "goalsAgainst": 13,
-    "points": 32
+    "points": 35
    },
    {
     "position": 2,
@@ -70,12 +70,12 @@
      "name": "Puskás Akadémia",
      "shortName": "Puskás Akadémia"
     },
-    "playedGames": 16,
+    "playedGames": 17,
     "won": 8,
     "draw": 1,
-    "lost": 7,
+    "lost": 8,
     "goalsFor": 24,
-    "goalsAgainst": 24,
+    "goalsAgainst": 25,
     "points": 25
    },
    {

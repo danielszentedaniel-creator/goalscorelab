@@ -15,6 +15,36 @@
 }
 },
 {
+"id": "rep-2327813531",
+"date": "2026-12-14T20:30+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1000554785,
+1002035525
+],
+"hu": "Három pont Ferencváros számára Puskás Akadémia ellen (1–0). Gólszerzők: Toon Raemaekers 25'.",
+"en": "Three points for Ferencváros against Puskás Akadémia (1–0). Scorers: Toon Raemaekers 25'.",
+"link": {
+"m": "ferencvarosi-tc-puskas-akademia-2026-12-14"
+}
+},
+{
+"id": "fres-2327813531",
+"date": "2026-12-14T20:30+00:00",
+"type": "featured",
+"comp": "NB1",
+"teams": [
+1000554785,
+1002035525
+],
+"hu": "Véget ért a kiemelt meccs: Ferencváros – Puskás Akadémia 1–0. A modell előrejelzése bejött (előrejelzés: 1-0).",
+"en": "Featured match finished: Ferencváros 1–0 Puskás Akadémia. The model got it right (forecast: 1-0).",
+"link": {
+"m": "ferencvarosi-tc-puskas-akademia-2026-12-14"
+}
+},
+{
 "id": "week-2026-12-14",
 "date": "2026-12-14T08:00+00:00",
 "type": "weekly",
