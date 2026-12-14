@@ -12,6 +12,18 @@
 }
 },
 {
+"id": "morning-2026-12-14",
+"date": "2026-12-14T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 5 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Juventus (65%) otthon Monza ellen. A legkiegyenlítettebb: Espanyol – Celta (31% / 31% / 37%). Kiemelt meccs: Ferencváros – Puskás Akadémia (19:30).",
+"en": "5 games in the tracked competitions. Biggest favourite of the day: Juventus (65%) at home to Monza. Closest call: Espanyol vs Celta (31% / 31% / 37%). Featured: Ferencváros vs Puskás Akadémia (19:30).",
+"link": {
+"m": "ferencvarosi-tc-puskas-akademia-2026-12-14"
+}
+},
+{
 "id": "swing-FL1-523-2026-12-13",
 "date": "2026-12-13T22:48+00:00",
 "type": "forecast",
