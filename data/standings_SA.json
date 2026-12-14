@@ -127,15 +127,15 @@
      "tla": "JUV",
      "crest": "https://crests.football-data.org/109.png"
     },
-    "playedGames": 14,
-    "form": "W,L,W,D,W",
+    "playedGames": 15,
+    "form": "L,W,L,W,D",
     "won": 7,
     "draw": 3,
-    "lost": 4,
+    "lost": 5,
     "points": 24,
-    "goalsFor": 23,
-    "goalsAgainst": 15,
-    "goalDifference": 8
+    "goalsFor": 24,
+    "goalsAgainst": 17,
+    "goalDifference": 7
    },
    {
     "position": 8,
@@ -260,15 +260,15 @@
      "tla": "MON",
      "crest": "https://crests.football-data.org/5911.png"
     },
-    "playedGames": 14,
-    "form": "W,L,W,L,L",
-    "won": 4,
+    "playedGames": 15,
+    "form": "W,W,L,W,L",
+    "won": 5,
     "draw": 1,
     "lost": 9,
-    "points": 13,
-    "goalsFor": 22,
-    "goalsAgainst": 29,
-    "goalDifference": -7
+    "points": 16,
+    "goalsFor": 24,
+    "goalsAgainst": 30,
+    "goalDifference": -6
    },
    {
     "position": 15,
@@ -514,15 +514,15 @@
      "tla": "JUV",
      "crest": "https://crests.football-data.org/109.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 5,
     "draw": 1,
-    "lost": 1,
+    "lost": 2,
     "points": 16,
-    "goalsFor": 15,
-    "goalsAgainst": 4,
-    "goalDifference": 11
+    "goalsFor": 16,
+    "goalsAgainst": 6,
+    "goalDifference": 10
    },
    {
     "position": 8,
@@ -1104,6 +1104,25 @@
    {
     "position": 18,
     "team": {
+     "id": 5911,
+     "name": "AC Monza",
+     "shortName": "Monza",
+     "tla": "MON",
+     "crest": "https://crests.football-data.org/5911.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 1,
+    "draw": 1,
+    "lost": 6,
+    "points": 4,
+    "goalsFor": 10,
+    "goalsAgainst": 21,
+    "goalDifference": -11
+   },
+   {
+    "position": 19,
+    "team": {
      "id": 112,
      "name": "Parma Calcio 1913",
      "shortName": "Parma",
@@ -1121,7 +1140,7 @@
     "goalDifference": -8
    },
    {
-    "position": 19,
+    "position": 20,
     "team": {
      "id": 454,
      "name": "Venezia FC",
@@ -1138,25 +1157,6 @@
     "goalsFor": 3,
     "goalsAgainst": 14,
     "goalDifference": -11
-   },
-   {
-    "position": 20,
-    "team": {
-     "id": 5911,
-     "name": "AC Monza",
-     "shortName": "Monza",
-     "tla": "MON",
-     "crest": "https://crests.football-data.org/5911.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 0,
-    "draw": 1,
-    "lost": 6,
-    "points": 1,
-    "goalsFor": 8,
-    "goalsAgainst": 20,
-    "goalDifference": -12
    }
   ]
  }

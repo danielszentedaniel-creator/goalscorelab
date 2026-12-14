@@ -1,5 +1,20 @@
 [
 {
+"id": "upset-558496",
+"date": "2026-12-14T21:45+00:00",
+"type": "upset",
+"comp": "SA",
+"teams": [
+109,
+5911
+],
+"hu": "Meglepetés: Monza legyőzte Juventus csapatát (Juventus – Monza 1–2). A modell csak 17% esélyt adott erre.",
+"en": "Upset: Monza beat Juventus (Juventus 1–2 Monza). The model gave this only a 17% chance.",
+"link": {
+"m": "juventus-monza-2026-12-14"
+}
+},
+{
 "id": "week-2026-12-14",
 "date": "2026-12-14T08:00+00:00",
 "type": "weekly",

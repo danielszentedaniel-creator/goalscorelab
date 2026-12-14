@@ -9856,11 +9856,11 @@
   },
   "id": 560684,
   "utcDate": "2026-12-14T20:00:00Z",
-  "status": "PAUSED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-14T20:55:48Z",
+  "lastUpdated": "2026-12-14T21:57:40Z",
   "homeTeam": {
    "id": 322,
    "name": "Hull City AFC",

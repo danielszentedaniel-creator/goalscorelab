@@ -10529,11 +10529,11 @@
   },
   "id": 564778,
   "utcDate": "2026-12-14T20:00:00Z",
-  "status": "PAUSED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-14T20:54:44Z",
+  "lastUpdated": "2026-12-14T21:57:40Z",
   "homeTeam": {
    "id": 80,
    "name": "RCD Espanyol de Barcelona",
@@ -10549,11 +10549,11 @@
    "crest": "https://crests.football-data.org/558.png"
   },
   "score": {
-   "winner": "HOME_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
     "home": 1,
