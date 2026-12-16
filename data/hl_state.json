@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "used": 2951,
+ "used": 3251,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-16T21:13:30+00:00",
@@ -296,848 +296,6 @@
     "date": "2026-12-14T20:00:00.000Z",
     "home": "Espanyol",
     "away": "Celta de Vigo"
-   }
-  ],
-  "119924|2026-12-04": [
-   {
-    "id": 1336473307,
-    "date": "2026-12-04T20:00:00.000Z",
-    "home": "Alavés",
-    "away": "Espanyol"
-   }
-  ],
-  "115669|2026-12-04": [
-   {
-    "id": 1319236302,
-    "date": "2026-12-04T19:45:00.000Z",
-    "home": "Bologna",
-    "away": "AS Roma"
-   }
-  ],
-  "52695|2026-12-04": [
-   {
-    "id": 1321471028,
-    "date": "2026-12-04T19:45:00.000Z",
-    "home": "Toulouse",
-    "away": "Paris Saint Germain"
-   }
-  ],
-  "67162|2026-12-04": [
-   {
-    "id": 1340529173,
-    "date": "2026-12-04T19:30:00.000Z",
-    "home": "Bayern Munich",
-    "away": "SC Paderborn 07"
-   }
-  ],
-  "33973|2026-12-03": [
-   {
-    "id": 1325429880,
-    "date": "2026-12-03T20:00:00.000Z",
-    "home": "Tottenham",
-    "away": "Fulham"
-   }
-  ],
-  "119924|2026-12-02": [
-   {
-    "id": 1336543089,
-    "date": "2026-12-02T20:30:00.000Z",
-    "home": "Barcelona",
-    "away": "Atlético Madrid"
-   },
-   {
-    "id": 1336548195,
-    "date": "2026-12-02T18:00:00.000Z",
-    "home": "Real Sociedad",
-    "away": "Real Madrid"
-   }
-  ],
-  "33973|2026-12-02": [
-   {
-    "id": 1325429029,
-    "date": "2026-12-02T20:15:00.000Z",
-    "home": "Newcastle United",
-    "away": "Manchester United"
-   },
-   {
-    "id": 1325423923,
-    "date": "2026-12-02T20:15:00.000Z",
-    "home": "Brentford",
-    "away": "Arsenal"
-   },
-   {
-    "id": 1325423072,
-    "date": "2026-12-02T20:15:00.000Z",
-    "home": "Bournemouth",
-    "away": "Brighton"
-   },
-   {
-    "id": 1325422221,
-    "date": "2026-12-02T20:15:00.000Z",
-    "home": "Aston Villa",
-    "away": "Everton"
-   },
-   {
-    "id": 1325428178,
-    "date": "2026-12-02T19:30:00.000Z",
-    "home": "Manchester City",
-    "away": "Leeds"
-   },
-   {
-    "id": 1325427327,
-    "date": "2026-12-02T19:30:00.000Z",
-    "home": "Liverpool",
-    "away": "Sunderland"
-   },
-   {
-    "id": 1325426476,
-    "date": "2026-12-02T19:30:00.000Z",
-    "home": "Hull City",
-    "away": "Nottingham Forest"
-   },
-   {
-    "id": 1325424774,
-    "date": "2026-12-02T19:30:00.000Z",
-    "home": "Chelsea",
-    "away": "Crystal Palace"
-   }
-  ],
-  "33973|2026-12-01": [
-   {
-    "id": 1325425625,
-    "date": "2026-12-01T20:00:00.000Z",
-    "home": "Coventry",
-    "away": "Ipswich"
-   }
-  ],
-  "119924|2026-11-30": [
-   {
-    "id": 1336468201,
-    "date": "2026-11-30T20:00:00.000Z",
-    "home": "Espanyol",
-    "away": "Getafe"
-   }
-  ],
-  "115669|2026-11-30": [
-   {
-    "id": 1319227792,
-    "date": "2026-11-30T19:45:00.000Z",
-    "home": "Cagliari",
-    "away": "AC Milan"
-   },
-   {
-    "id": 1319231196,
-    "date": "2026-11-30T17:30:00.000Z",
-    "home": "Lecce",
-    "away": "Atalanta"
-   }
-  ],
-  "119924|2026-11-29": [
-   {
-    "id": 1336471605,
-    "date": "2026-11-29T20:00:00.000Z",
-    "home": "Real Sociedad",
-    "away": "Sevilla FC"
-   },
-   {
-    "id": 1336465648,
-    "date": "2026-11-29T17:30:00.000Z",
-    "home": "Celta de Vigo",
-    "away": "Villarreal"
-   },
-   {
-    "id": 1336466499,
-    "date": "2026-11-29T15:15:00.000Z",
-    "home": "Deportivo La Coruña",
-    "away": "Barcelona"
-   },
-   {
-    "id": 1336472456,
-    "date": "2026-11-29T13:00:00.000Z",
-    "home": "Valencia",
-    "away": "Osasuna"
-   }
-  ],
-  "115669|2026-11-29": [
-   {
-    "id": 1319228643,
-    "date": "2026-11-29T19:45:00.000Z",
-    "home": "Como",
-    "away": "Juventus"
-   },
-   {
-    "id": 1319226941,
-    "date": "2026-11-29T17:00:00.000Z",
-    "home": "AS Roma",
-    "away": "Monza"
-   },
-   {
-    "id": 1319232047,
-    "date": "2026-11-29T14:00:00.000Z",
-    "home": "Sassuolo",
-    "away": "Napoli"
-   },
-   {
-    "id": 1319233749,
-    "date": "2026-11-29T11:30:00.000Z",
-    "home": "Udinese",
-    "away": "Fiorentina"
-   }
-  ],
-  "52695|2026-11-29": [
-   {
-    "id": 1321461667,
-    "date": "2026-11-29T19:45:00.000Z",
-    "home": "Lyon",
-    "away": "Monaco"
-   },
-   {
-    "id": 1321464220,
-    "date": "2026-11-29T16:15:00.000Z",
-    "home": "Toulouse",
-    "away": "Rennes FC"
-   },
-   {
-    "id": 1321458263,
-    "date": "2026-11-29T14:00:00.000Z",
-    "home": "Auxerre",
-    "away": "Marseille"
-   }
-  ],
-  "67162|2026-11-29": [
-   {
-    "id": 1340521514,
-    "date": "2026-11-29T18:30:00.000Z",
-    "home": "Borussia Dortmund",
-    "away": "Bayer Leverkusen"
-   },
-   {
-    "id": 1340523216,
-    "date": "2026-11-29T16:30:00.000Z",
-    "home": "1899 Hoffenheim",
-    "away": "FC Augsburg"
-   },
-   {
-    "id": 1340524067,
-    "date": "2026-11-29T14:30:00.000Z",
-    "home": "SC Freiburg",
-    "away": "RB Leipzig"
-   }
-  ],
-  "33973|2026-11-29": [
-   {
-    "id": 1325413711,
-    "date": "2026-11-29T16:30:00.000Z",
-    "home": "Arsenal",
-    "away": "Manchester City"
-   },
-   {
-    "id": 1325421370,
-    "date": "2026-11-29T14:05:00.000Z",
-    "home": "Sunderland",
-    "away": "Tottenham"
-   },
-   {
-    "id": 1325417115,
-    "date": "2026-11-29T14:05:00.000Z",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   {
-    "id": 1325415413,
-    "date": "2026-11-29T14:05:00.000Z",
-    "home": "Crystal Palace",
-    "away": "Hull City"
-   },
-   {
-    "id": 1325414562,
-    "date": "2026-11-29T14:05:00.000Z",
-    "home": "Brighton",
-    "away": "Newcastle United"
-   },
-   {
-    "id": 1325416264,
-    "date": "2026-11-29T12:00:00.000Z",
-    "home": "Everton",
-    "away": "Liverpool"
-   }
-  ],
-  "119924|2026-11-28": [
-   {
-    "id": 1336470754,
-    "date": "2026-11-28T20:00:00.000Z",
-    "home": "Real Madrid",
-    "away": "Alavés"
-   },
-   {
-    "id": 1336467350,
-    "date": "2026-11-28T17:30:00.000Z",
-    "home": "Elche",
-    "away": "Atlético Madrid"
-   },
-   {
-    "id": 1336469903,
-    "date": "2026-11-28T15:15:00.000Z",
-    "home": "Malaga",
-    "away": "Athletic Club"
-   },
-   {
-    "id": 1336464797,
-    "date": "2026-11-28T13:00:00.000Z",
-    "home": "Real Betis",
-    "away": "Rayo Vallecano"
-   }
-  ],
-  "115669|2026-11-28": [
-   {
-    "id": 1319230345,
-    "date": "2026-11-28T19:45:00.000Z",
-    "home": "Inter",
-    "away": "Genoa"
-   },
-   {
-    "id": 1319232898,
-    "date": "2026-11-28T17:00:00.000Z",
-    "home": "Torino",
-    "away": "Lazio"
-   },
-   {
-    "id": 1319229494,
-    "date": "2026-11-28T14:00:00.000Z",
-    "home": "Frosinone",
-    "away": "Parma"
-   }
-  ],
-  "52695|2026-11-28": [
-   {
-    "id": 1321463369,
-    "date": "2026-11-28T19:45:00.000Z",
-    "home": "Paris Saint Germain",
-    "away": "Lorient"
-   },
-   {
-    "id": 1321462518,
-    "date": "2026-11-28T19:45:00.000Z",
-    "home": "Nice",
-    "away": "Estac Troyes"
-   },
-   {
-    "id": 1321460816,
-    "date": "2026-11-28T19:45:00.000Z",
-    "home": "Le Mans",
-    "away": "Lille"
-   },
-   {
-    "id": 1321459965,
-    "date": "2026-11-28T19:45:00.000Z",
-    "home": "LE Havre AC",
-    "away": "Strasbourg"
-   },
-   {
-    "id": 1321457412,
-    "date": "2026-11-28T16:15:00.000Z",
-    "home": "Angers",
-    "away": "Lens"
-   }
-  ],
-  "33973|2026-11-28": [
-   {
-    "id": 1325417966,
-    "date": "2026-11-28T17:30:00.000Z",
-    "home": "Ipswich",
-    "away": "Aston Villa"
-   },
-   {
-    "id": 1325419668,
-    "date": "2026-11-28T15:00:00.000Z",
-    "home": "Manchester United",
-    "away": "Brentford"
-   },
-   {
-    "id": 1325418817,
-    "date": "2026-11-28T15:00:00.000Z",
-    "home": "Leeds",
-    "away": "Coventry"
-   }
-  ],
-  "67162|2026-11-28": [
-   {
-    "id": 1340522365,
-    "date": "2026-11-28T17:30:00.000Z",
-    "home": "VfB Stuttgart",
-    "away": "Eintracht Frankfurt"
-   },
-   {
-    "id": 1340528322,
-    "date": "2026-11-28T14:30:00.000Z",
-    "home": "SC Paderborn 07",
-    "away": "FC Schalke 04"
-   },
-   {
-    "id": 1340526620,
-    "date": "2026-11-28T14:30:00.000Z",
-    "home": "FC Koln",
-    "away": "SV Elversberg"
-   },
-   {
-    "id": 1340525769,
-    "date": "2026-11-28T14:30:00.000Z",
-    "home": "Hamburger SV",
-    "away": "Bayern Munich"
-   },
-   {
-    "id": 1340524918,
-    "date": "2026-11-28T14:30:00.000Z",
-    "home": "FSV Mainz 05",
-    "away": "Union Berlin"
-   }
-  ],
-  "33973|2026-11-27": [
-   {
-    "id": 1325420519,
-    "date": "2026-11-27T20:00:00.000Z",
-    "home": "Nottingham Forest",
-    "away": "Chelsea"
-   }
-  ],
-  "119924|2026-11-27": [
-   {
-    "id": 1336469052,
-    "date": "2026-11-27T20:00:00.000Z",
-    "home": "Levante",
-    "away": "Racing Santander"
-   }
-  ],
-  "115669|2026-11-27": [
-   {
-    "id": 1319234600,
-    "date": "2026-11-27T19:45:00.000Z",
-    "home": "Venezia",
-    "away": "Bologna"
-   }
-  ],
-  "52695|2026-11-27": [
-   {
-    "id": 1321459114,
-    "date": "2026-11-27T19:45:00.000Z",
-    "home": "Stade Brestois 29",
-    "away": "Paris FC"
-   }
-  ],
-  "67162|2026-11-27": [
-   {
-    "id": 1340527471,
-    "date": "2026-11-27T19:30:00.000Z",
-    "home": "Werder Bremen",
-    "away": "Borussia Mönchengladbach"
-   }
-  ],
-  "2486|2026-11-25": [
-   {
-    "id": 1392011269,
-    "date": "2026-11-25T20:00:00.000Z",
-    "home": "Sporting CP",
-    "away": "Manchester United"
-   },
-   {
-    "id": 1392001908,
-    "date": "2026-11-25T20:00:00.000Z",
-    "home": "Shakhtar Donetsk",
-    "away": "Fenerbahce"
-   },
-   {
-    "id": 1391984037,
-    "date": "2026-11-25T20:00:00.000Z",
-    "home": "Paris Saint Germain",
-    "away": "AS Roma"
-   },
-   {
-    "id": 1391966166,
-    "date": "2026-11-25T20:00:00.000Z",
-    "home": "Lille",
-    "away": "Bayern Munich"
-   },
-   {
-    "id": 1391958507,
-    "date": "2026-11-25T20:00:00.000Z",
-    "home": "Inter",
-    "away": "VfB Stuttgart"
-   },
-   {
-    "id": 1391932126,
-    "date": "2026-11-25T20:00:00.000Z",
-    "home": "Club Brugge KV",
-    "away": "Liverpool"
-   },
-   {
-    "id": 1391917659,
-    "date": "2026-11-25T20:00:00.000Z",
-    "home": "Atlético Madrid",
-    "away": "Viking"
-   },
-   {
-    "id": 1392005312,
-    "date": "2026-11-25T17:45:00.000Z",
-    "home": "Slavia Praha",
-    "away": "Villarreal"
-   },
-   {
-    "id": 1391996802,
-    "date": "2026-11-25T17:45:00.000Z",
-    "home": "Sabah FA",
-    "away": "Barcelona"
-   }
-  ],
-  "2486|2026-11-24": [
-   {
-    "id": 1392007865,
-    "date": "2026-11-24T20:00:00.000Z",
-    "home": "Slovan Bratislava",
-    "away": "Real Betis"
-   },
-   {
-    "id": 1391994249,
-    "date": "2026-11-24T20:00:00.000Z",
-    "home": "Real Madrid",
-    "away": "PSV Eindhoven"
-   },
-   {
-    "id": 1391992547,
-    "date": "2026-11-24T20:00:00.000Z",
-    "home": "RB Leipzig",
-    "away": "Lens"
-   },
-   {
-    "id": 1391974676,
-    "date": "2026-11-24T20:00:00.000Z",
-    "home": "Manchester City",
-    "away": "Napoli"
-   },
-   {
-    "id": 1391949997,
-    "date": "2026-11-24T20:00:00.000Z",
-    "home": "Feyenoord",
-    "away": "FC Porto"
-   },
-   {
-    "id": 1391938083,
-    "date": "2026-11-24T20:00:00.000Z",
-    "home": "Como",
-    "away": "AEK Athens FC"
-   },
-   {
-    "id": 1391905745,
-    "date": "2026-11-24T20:00:00.000Z",
-    "home": "Arsenal",
-    "away": "Borussia Dortmund"
-   },
-   {
-    "id": 1391953401,
-    "date": "2026-11-24T17:45:00.000Z",
-    "home": "Galatasaray",
-    "away": "Aston Villa"
-   },
-   {
-    "id": 1391931275,
-    "date": "2026-11-24T17:45:00.000Z",
-    "home": "Bodø/Glimt",
-    "away": "LASK Linz"
-   }
-  ],
-  "33973|2026-11-23": [
-   {
-    "id": 1325406903,
-    "date": "2026-11-23T20:00:00.000Z",
-    "home": "Brentford",
-    "away": "Everton"
-   }
-  ],
-  "119924|2026-11-23": [
-   {
-    "id": 1336459691,
-    "date": "2026-11-23T20:00:00.000Z",
-    "home": "Levante",
-    "away": "Elche"
-   }
-  ],
-  "115669|2026-11-23": [
-   {
-    "id": 1319223537,
-    "date": "2026-11-23T19:45:00.000Z",
-    "home": "Monza",
-    "away": "Fiorentina"
-   }
-  ],
-  "119924|2026-11-22": [
-   {
-    "id": 1336458840,
-    "date": "2026-11-22T20:00:00.000Z",
-    "home": "Getafe",
-    "away": "Atlético Madrid"
-   },
-   {
-    "id": 1336460542,
-    "date": "2026-11-22T17:30:00.000Z",
-    "home": "Osasuna",
-    "away": "Malaga"
-   },
-   {
-    "id": 1336461393,
-    "date": "2026-11-22T15:15:00.000Z",
-    "home": "Racing Santander",
-    "away": "Real Sociedad"
-   },
-   {
-    "id": 1336457989,
-    "date": "2026-11-22T13:00:00.000Z",
-    "home": "Barcelona",
-    "away": "Villarreal"
-   }
-  ],
-  "115669|2026-11-22": [
-   {
-    "id": 1319219282,
-    "date": "2026-11-22T19:45:00.000Z",
-    "home": "Atalanta",
-    "away": "Inter"
-   },
-   {
-    "id": 1319218431,
-    "date": "2026-11-22T17:00:00.000Z",
-    "home": "AC Milan",
-    "away": "Frosinone"
-   },
-   {
-    "id": 1319226090,
-    "date": "2026-11-22T14:00:00.000Z",
-    "home": "Sassuolo",
-    "away": "Genoa"
-   },
-   {
-    "id": 1319220133,
-    "date": "2026-11-22T14:00:00.000Z",
-    "home": "Bologna",
-    "away": "Udinese"
-   },
-   {
-    "id": 1319221835,
-    "date": "2026-11-22T11:30:00.000Z",
-    "home": "Juventus",
-    "away": "Venezia"
-   }
-  ],
-  "52695|2026-11-22": [
-   {
-    "id": 1321452306,
-    "date": "2026-11-22T19:45:00.000Z",
-    "home": "Marseille",
-    "away": "Le Mans"
-   },
-   {
-    "id": 1321451455,
-    "date": "2026-11-22T16:15:00.000Z",
-    "home": "Lorient",
-    "away": "Rennes FC"
-   },
-   {
-    "id": 1321454859,
-    "date": "2026-11-22T14:00:00.000Z",
-    "home": "Paris FC",
-    "away": "Angers"
-   }
-  ],
-  "33973|2026-11-22": [
-   {
-    "id": 1325410307,
-    "date": "2026-11-22T16:30:00.000Z",
-    "home": "Liverpool",
-    "away": "Manchester United"
-   },
-   {
-    "id": 1325409456,
-    "date": "2026-11-22T14:00:00.000Z",
-    "home": "Hull City",
-    "away": "Brighton"
-   }
-  ],
-  "67162|2026-11-22": [
-   {
-    "id": 1340518961,
-    "date": "2026-11-22T16:30:00.000Z",
-    "home": "Werder Bremen",
-    "away": "Hamburger SV"
-   },
-   {
-    "id": 1340516408,
-    "date": "2026-11-22T14:30:00.000Z",
-    "home": "FC Augsburg",
-    "away": "FSV Mainz 05"
-   }
-  ],
-  "119924|2026-11-21": [
-   {
-    "id": 1336463095,
-    "date": "2026-11-21T20:00:00.000Z",
-    "home": "Real Madrid",
-    "away": "Celta de Vigo"
-   },
-   {
-    "id": 1336463946,
-    "date": "2026-11-21T17:30:00.000Z",
-    "home": "Sevilla FC",
-    "away": "Real Betis"
-   },
-   {
-    "id": 1336462244,
-    "date": "2026-11-21T15:15:00.000Z",
-    "home": "Rayo Vallecano",
-    "away": "Valencia"
-   },
-   {
-    "id": 1336456287,
-    "date": "2026-11-21T13:00:00.000Z",
-    "home": "Alavés",
-    "away": "Deportivo La Coruña"
-   }
-  ],
-  "115669|2026-11-21": [
-   {
-    "id": 1319224388,
-    "date": "2026-11-21T19:45:00.000Z",
-    "home": "Napoli",
-    "away": "Torino"
-   },
-   {
-    "id": 1319225239,
-    "date": "2026-11-21T17:00:00.000Z",
-    "home": "Parma",
-    "away": "AS Roma"
-   },
-   {
-    "id": 1319222686,
-    "date": "2026-11-21T14:00:00.000Z",
-    "home": "Lazio",
-    "away": "Lecce"
-   },
-   {
-    "id": 1319220984,
-    "date": "2026-11-21T14:00:00.000Z",
-    "home": "Como",
-    "away": "Cagliari"
-   }
-  ],
-  "52695|2026-11-21": [
-   {
-    "id": 1321455710,
-    "date": "2026-11-21T19:45:00.000Z",
-    "home": "Strasbourg",
-    "away": "Stade Brestois 29"
-   },
-   {
-    "id": 1321453157,
-    "date": "2026-11-21T19:45:00.000Z",
-    "home": "Monaco",
-    "away": "Auxerre"
-   },
-   {
-    "id": 1321450604,
-    "date": "2026-11-21T19:45:00.000Z",
-    "home": "Lille",
-    "away": "Lyon"
-   },
-   {
-    "id": 1321449753,
-    "date": "2026-11-21T19:45:00.000Z",
-    "home": "Lens",
-    "away": "Toulouse"
-   },
-   {
-    "id": 1321454008,
-    "date": "2026-11-21T16:15:00.000Z",
-    "home": "Nice",
-    "away": "Paris Saint Germain"
-   }
-  ],
-  "33973|2026-11-21": [
-   {
-    "id": 1325412009,
-    "date": "2026-11-21T17:30:00.000Z",
-    "home": "Newcastle United",
-    "away": "Arsenal"
-   },
-   {
-    "id": 1325412860,
-    "date": "2026-11-21T15:00:00.000Z",
-    "home": "Tottenham",
-    "away": "Ipswich"
-   },
-   {
-    "id": 1325408605,
-    "date": "2026-11-21T15:00:00.000Z",
-    "home": "Coventry",
-    "away": "Crystal Palace"
-   },
-   {
-    "id": 1325407754,
-    "date": "2026-11-21T15:00:00.000Z",
-    "home": "Chelsea",
-    "away": "Leeds"
-   },
-   {
-    "id": 1325406052,
-    "date": "2026-11-21T15:00:00.000Z",
-    "home": "Bournemouth",
-    "away": "Nottingham Forest"
-   },
-   {
-    "id": 1325405201,
-    "date": "2026-11-21T15:00:00.000Z",
-    "home": "Aston Villa",
-    "away": "Sunderland"
-   },
-   {
-    "id": 1325411158,
-    "date": "2026-11-21T12:30:00.000Z",
-    "home": "Manchester City",
-    "away": "Fulham"
-   }
-  ],
-  "67162|2026-11-21": [
-   {
-    "id": 1340519812,
-    "date": "2026-11-21T17:30:00.000Z",
-    "home": "FC Schalke 04",
-    "away": "VfB Stuttgart"
-   },
-   {
-    "id": 1340520663,
-    "date": "2026-11-21T14:30:00.000Z",
-    "home": "SV Elversberg",
-    "away": "SC Freiburg"
-   },
-   {
-    "id": 1340518110,
-    "date": "2026-11-21T14:30:00.000Z",
-    "home": "Borussia Mönchengladbach",
-    "away": "Borussia Dortmund"
-   },
-   {
-    "id": 1340517259,
-    "date": "2026-11-21T14:30:00.000Z",
-    "home": "Union Berlin",
-    "away": "RB Leipzig"
-   },
-   {
-    "id": 1340515557,
-    "date": "2026-11-21T14:30:00.000Z",
-    "home": "Eintracht Frankfurt",
-    "away": "1899 Hoffenheim"
-   },
-   {
-    "id": 1340514706,
-    "date": "2026-11-21T14:30:00.000Z",
-    "home": "Bayer Leverkusen",
-    "away": "SC Paderborn 07"
    }
   ],
   "119924|2026-11-20": [
@@ -9187,6 +8345,1394 @@
     "home": "Rennes FC",
     "away": "Toulouse"
    }
+  ],
+  "119924|2026-02-28": [
+   {
+    "id": 1183807311,
+    "date": "2026-02-28T20:00:00.000Z",
+    "home": "Oviedo",
+    "away": "Atlético Madrid"
+   },
+   {
+    "id": 1183804758,
+    "date": "2026-02-28T17:30:00.000Z",
+    "home": "Mallorca",
+    "away": "Real Sociedad"
+   },
+   {
+    "id": 1183800503,
+    "date": "2026-02-28T15:15:00.000Z",
+    "home": "Barcelona",
+    "away": "Villarreal"
+   },
+   {
+    "id": 1183805609,
+    "date": "2026-02-28T13:00:00.000Z",
+    "home": "Rayo Vallecano",
+    "away": "Athletic Club"
+   }
+  ],
+  "115669|2026-02-28": [
+   {
+    "id": 1172786010,
+    "date": "2026-02-28T19:45:00.000Z",
+    "home": "Inter",
+    "away": "Genoa"
+   },
+   {
+    "id": 1172791967,
+    "date": "2026-02-28T17:00:00.000Z",
+    "home": "Verona",
+    "away": "Napoli"
+   },
+   {
+    "id": 1172784308,
+    "date": "2026-02-28T14:00:00.000Z",
+    "home": "Como",
+    "away": "Lecce"
+   }
+  ],
+  "33973|2026-02-28": [
+   {
+    "id": 1173737428,
+    "date": "2026-02-28T17:30:00.000Z",
+    "home": "Leeds",
+    "away": "Manchester City"
+   },
+   {
+    "id": 1173739981,
+    "date": "2026-02-28T15:00:00.000Z",
+    "home": "Newcastle United",
+    "away": "Everton"
+   },
+   {
+    "id": 1173738279,
+    "date": "2026-02-28T15:00:00.000Z",
+    "home": "Liverpool",
+    "away": "West Ham"
+   },
+   {
+    "id": 1173735726,
+    "date": "2026-02-28T15:00:00.000Z",
+    "home": "Burnley",
+    "away": "Brentford"
+   },
+   {
+    "id": 1173734024,
+    "date": "2026-02-28T12:30:00.000Z",
+    "home": "Bournemouth",
+    "away": "Sunderland"
+   }
+  ],
+  "67162|2026-02-28": [
+   {
+    "id": 1181629602,
+    "date": "2026-02-28T17:30:00.000Z",
+    "home": "Borussia Dortmund",
+    "away": "Bayern Munich"
+   },
+   {
+    "id": 1181633857,
+    "date": "2026-02-28T14:30:00.000Z",
+    "home": "Werder Bremen",
+    "away": "FC Heidenheim"
+   },
+   {
+    "id": 1181632155,
+    "date": "2026-02-28T14:30:00.000Z",
+    "home": "1899 Hoffenheim",
+    "away": "FC St. Pauli"
+   },
+   {
+    "id": 1181628751,
+    "date": "2026-02-28T14:30:00.000Z",
+    "home": "Borussia Mönchengladbach",
+    "away": "Union Berlin"
+   },
+   {
+    "id": 1181627900,
+    "date": "2026-02-28T14:30:00.000Z",
+    "home": "Bayer Leverkusen",
+    "away": "FSV Mainz 05"
+   }
+  ],
+  "33973|2026-02-27": [
+   {
+    "id": 1173740832,
+    "date": "2026-02-27T20:00:00.000Z",
+    "home": "Wolves",
+    "away": "Aston Villa"
+   }
+  ],
+  "119924|2026-02-27": [
+   {
+    "id": 1183803907,
+    "date": "2026-02-27T20:00:00.000Z",
+    "home": "Levante",
+    "away": "Alavés"
+   }
+  ],
+  "115669|2026-02-27": [
+   {
+    "id": 1172786861,
+    "date": "2026-02-27T19:45:00.000Z",
+    "home": "Parma",
+    "away": "Cagliari"
+   }
+  ],
+  "52695|2026-02-27": [
+   {
+    "id": 1181114747,
+    "date": "2026-02-27T19:45:00.000Z",
+    "home": "Strasbourg",
+    "away": "Lens"
+   }
+  ],
+  "67162|2026-02-27": [
+   {
+    "id": 1181627049,
+    "date": "2026-02-27T19:30:00.000Z",
+    "home": "FC Augsburg",
+    "away": "FC Koln"
+   }
+  ],
+  "2486|2026-02-25": [
+   {
+    "id": 1289715963,
+    "date": "2026-02-25T20:00:00.000Z",
+    "home": "Real Madrid",
+    "away": "Benfica"
+   },
+   {
+    "id": 1289715112,
+    "date": "2026-02-25T20:00:00.000Z",
+    "home": "Paris Saint Germain",
+    "away": "Monaco"
+   },
+   {
+    "id": 1289714261,
+    "date": "2026-02-25T20:00:00.000Z",
+    "home": "Juventus",
+    "away": "Galatasaray"
+   },
+   {
+    "id": 1289713410,
+    "date": "2026-02-25T17:45:00.000Z",
+    "home": "Atalanta",
+    "away": "Borussia Dortmund"
+   }
+  ],
+  "2486|2026-02-24": [
+   {
+    "id": 1289712559,
+    "date": "2026-02-24T20:00:00.000Z",
+    "home": "Newcastle United",
+    "away": "Qarabağ FK"
+   },
+   {
+    "id": 1289711708,
+    "date": "2026-02-24T20:00:00.000Z",
+    "home": "Inter",
+    "away": "Bodø/Glimt"
+   },
+   {
+    "id": 1289710857,
+    "date": "2026-02-24T20:00:00.000Z",
+    "home": "Bayer Leverkusen",
+    "away": "Olympiakos Piraeus"
+   },
+   {
+    "id": 1289710006,
+    "date": "2026-02-24T17:45:00.000Z",
+    "home": "Atlético Madrid",
+    "away": "Club Brugge KV"
+   }
+  ],
+  "33973|2026-02-23": [
+   {
+    "id": 1173728067,
+    "date": "2026-02-23T20:00:00.000Z",
+    "home": "Everton",
+    "away": "Manchester United"
+   }
+  ],
+  "119924|2026-02-23": [
+   {
+    "id": 1183791993,
+    "date": "2026-02-23T20:00:00.000Z",
+    "home": "Alavés",
+    "away": "Girona"
+   }
+  ],
+  "115669|2026-02-23": [
+   {
+    "id": 1172776649,
+    "date": "2026-02-23T19:45:00.000Z",
+    "home": "Bologna",
+    "away": "Udinese"
+   },
+   {
+    "id": 1172778351,
+    "date": "2026-02-23T17:30:00.000Z",
+    "home": "Fiorentina",
+    "away": "Pisa"
+   }
+  ],
+  "119924|2026-02-22": [
+   {
+    "id": 1183799652,
+    "date": "2026-02-22T20:00:00.000Z",
+    "home": "Villarreal",
+    "away": "Valencia"
+   },
+   {
+    "id": 1183796248,
+    "date": "2026-02-22T17:30:00.000Z",
+    "home": "Celta de Vigo",
+    "away": "Mallorca"
+   },
+   {
+    "id": 1183794546,
+    "date": "2026-02-22T15:15:00.000Z",
+    "home": "Barcelona",
+    "away": "Levante"
+   },
+   {
+    "id": 1183797099,
+    "date": "2026-02-22T13:00:00.000Z",
+    "home": "Getafe",
+    "away": "Sevilla FC"
+   }
+  ],
+  "115669|2026-02-22": [
+   {
+    "id": 1172782606,
+    "date": "2026-02-22T19:45:00.000Z",
+    "home": "AS Roma",
+    "away": "Cremonese"
+   },
+   {
+    "id": 1172781755,
+    "date": "2026-02-22T17:00:00.000Z",
+    "home": "AC Milan",
+    "away": "Parma"
+   },
+   {
+    "id": 1172775798,
+    "date": "2026-02-22T14:00:00.000Z",
+    "home": "Atalanta",
+    "away": "Napoli"
+   },
+   {
+    "id": 1172779202,
+    "date": "2026-02-22T11:30:00.000Z",
+    "home": "Genoa",
+    "away": "Torino"
+   }
+  ],
+  "52695|2026-02-22": [
+   {
+    "id": 1181106237,
+    "date": "2026-02-22T19:45:00.000Z",
+    "home": "Strasbourg",
+    "away": "Lyon"
+   },
+   {
+    "id": 1181104535,
+    "date": "2026-02-22T16:15:00.000Z",
+    "home": "Nice",
+    "away": "Lorient"
+   },
+   {
+    "id": 1181103684,
+    "date": "2026-02-22T16:15:00.000Z",
+    "home": "Nantes",
+    "away": "LE Havre AC"
+   },
+   {
+    "id": 1181100280,
+    "date": "2026-02-22T16:15:00.000Z",
+    "home": "Angers",
+    "away": "Lille"
+   },
+   {
+    "id": 1181101131,
+    "date": "2026-02-22T14:00:00.000Z",
+    "home": "Auxerre",
+    "away": "Rennes FC"
+   }
+  ],
+  "67162|2026-02-22": [
+   {
+    "id": 1181621943,
+    "date": "2026-02-22T18:30:00.000Z",
+    "home": "FC Heidenheim",
+    "away": "VfB Stuttgart"
+   },
+   {
+    "id": 1181624496,
+    "date": "2026-02-22T16:30:00.000Z",
+    "home": "FC St. Pauli",
+    "away": "Werder Bremen"
+   },
+   {
+    "id": 1181621092,
+    "date": "2026-02-22T14:30:00.000Z",
+    "home": "SC Freiburg",
+    "away": "Borussia Mönchengladbach"
+   }
+  ],
+  "33973|2026-02-22": [
+   {
+    "id": 1173731471,
+    "date": "2026-02-22T16:30:00.000Z",
+    "home": "Tottenham",
+    "away": "Arsenal"
+   },
+   {
+    "id": 1173730620,
+    "date": "2026-02-22T14:00:00.000Z",
+    "home": "Sunderland",
+    "away": "Fulham"
+   },
+   {
+    "id": 1173729769,
+    "date": "2026-02-22T14:00:00.000Z",
+    "home": "Nottingham Forest",
+    "away": "Liverpool"
+   },
+   {
+    "id": 1173727216,
+    "date": "2026-02-22T14:00:00.000Z",
+    "home": "Crystal Palace",
+    "away": "Wolves"
+   }
+  ],
+  "52695|2026-02-21": [
+   {
+    "id": 1181105386,
+    "date": "2026-02-21T20:05:00.000Z",
+    "home": "Paris Saint Germain",
+    "away": "Metz"
+   },
+   {
+    "id": 1181107088,
+    "date": "2026-02-21T18:00:00.000Z",
+    "home": "Toulouse",
+    "away": "Paris FC"
+   },
+   {
+    "id": 1181102833,
+    "date": "2026-02-21T16:00:00.000Z",
+    "home": "Lens",
+    "away": "Monaco"
+   }
+  ],
+  "33973|2026-02-21": [
+   {
+    "id": 1173728918,
+    "date": "2026-02-21T20:00:00.000Z",
+    "home": "Manchester City",
+    "away": "Newcastle United"
+   },
+   {
+    "id": 1173732322,
+    "date": "2026-02-21T17:30:00.000Z",
+    "home": "West Ham",
+    "away": "Bournemouth"
+   },
+   {
+    "id": 1173726365,
+    "date": "2026-02-21T15:00:00.000Z",
+    "home": "Chelsea",
+    "away": "Burnley"
+   },
+   {
+    "id": 1173725514,
+    "date": "2026-02-21T15:00:00.000Z",
+    "home": "Brentford",
+    "away": "Brighton"
+   },
+   {
+    "id": 1173724663,
+    "date": "2026-02-21T15:00:00.000Z",
+    "home": "Aston Villa",
+    "away": "Leeds"
+   }
+  ],
+  "119924|2026-02-21": [
+   {
+    "id": 1183793695,
+    "date": "2026-02-21T20:00:00.000Z",
+    "home": "Atlético Madrid",
+    "away": "Espanyol"
+   },
+   {
+    "id": 1183797950,
+    "date": "2026-02-21T17:30:00.000Z",
+    "home": "Osasuna",
+    "away": "Real Madrid"
+   },
+   {
+    "id": 1183795397,
+    "date": "2026-02-21T15:15:00.000Z",
+    "home": "Real Betis",
+    "away": "Rayo Vallecano"
+   },
+   {
+    "id": 1183798801,
+    "date": "2026-02-21T13:00:00.000Z",
+    "home": "Real Sociedad",
+    "away": "Oviedo"
+   }
+  ],
+  "115669|2026-02-21": [
+   {
+    "id": 1172777500,
+    "date": "2026-02-21T19:45:00.000Z",
+    "home": "Cagliari",
+    "away": "Lazio"
+   },
+   {
+    "id": 1172780904,
+    "date": "2026-02-21T17:00:00.000Z",
+    "home": "Lecce",
+    "away": "Inter"
+   },
+   {
+    "id": 1172780053,
+    "date": "2026-02-21T14:00:00.000Z",
+    "home": "Juventus",
+    "away": "Como"
+   }
+  ],
+  "67162|2026-02-21": [
+   {
+    "id": 1181623645,
+    "date": "2026-02-21T17:30:00.000Z",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund"
+   },
+   {
+    "id": 1181626198,
+    "date": "2026-02-21T14:30:00.000Z",
+    "home": "VfL Wolfsburg",
+    "away": "FC Augsburg"
+   },
+   {
+    "id": 1181625347,
+    "date": "2026-02-21T14:30:00.000Z",
+    "home": "Union Berlin",
+    "away": "Bayer Leverkusen"
+   },
+   {
+    "id": 1181620241,
+    "date": "2026-02-21T14:30:00.000Z",
+    "home": "FC Koln",
+    "away": "1899 Hoffenheim"
+   },
+   {
+    "id": 1181619390,
+    "date": "2026-02-21T14:30:00.000Z",
+    "home": "Bayern Munich",
+    "away": "Eintracht Frankfurt"
+   }
+  ],
+  "119924|2026-02-20": [
+   {
+    "id": 1183792844,
+    "date": "2026-02-20T20:00:00.000Z",
+    "home": "Athletic Club",
+    "away": "Elche"
+   }
+  ],
+  "115669|2026-02-20": [
+   {
+    "id": 1172783457,
+    "date": "2026-02-20T19:45:00.000Z",
+    "home": "Sassuolo",
+    "away": "Verona"
+   }
+  ],
+  "52695|2026-02-20": [
+   {
+    "id": 1181101982,
+    "date": "2026-02-20T19:45:00.000Z",
+    "home": "Stade Brestois 29",
+    "away": "Marseille"
+   }
+  ],
+  "67162|2026-02-20": [
+   {
+    "id": 1181622794,
+    "date": "2026-02-20T19:30:00.000Z",
+    "home": "FSV Mainz 05",
+    "away": "Hamburger SV"
+   }
+  ],
+  "33973|2026-02-18": [
+   {
+    "id": 1173766362,
+    "date": "2026-02-18T20:00:00.000Z",
+    "home": "Wolves",
+    "away": "Arsenal"
+   }
+  ],
+  "2486|2026-02-18": [
+   {
+    "id": 1289709155,
+    "date": "2026-02-18T20:00:00.000Z",
+    "home": "Olympiakos Piraeus",
+    "away": "Bayer Leverkusen"
+   },
+   {
+    "id": 1289708304,
+    "date": "2026-02-18T20:00:00.000Z",
+    "home": "Club Brugge KV",
+    "away": "Atlético Madrid"
+   },
+   {
+    "id": 1289707453,
+    "date": "2026-02-18T20:00:00.000Z",
+    "home": "Bodø/Glimt",
+    "away": "Inter"
+   },
+   {
+    "id": 1289706602,
+    "date": "2026-02-18T17:45:00.000Z",
+    "home": "Qarabağ FK",
+    "away": "Newcastle United"
+   }
+  ],
+  "115669|2026-02-18": [
+   {
+    "id": 1172763884,
+    "date": "2026-02-18T19:45:00.000Z",
+    "home": "AC Milan",
+    "away": "Como"
+   }
+  ],
+  "119924|2026-02-18": [
+   {
+    "id": 1183719658,
+    "date": "2026-02-18T19:00:00.000Z",
+    "home": "Levante",
+    "away": "Villarreal"
+   }
+  ],
+  "2486|2026-02-17": [
+   {
+    "id": 1289705751,
+    "date": "2026-02-17T20:00:00.000Z",
+    "home": "Monaco",
+    "away": "Paris Saint Germain"
+   },
+   {
+    "id": 1289704900,
+    "date": "2026-02-17T20:00:00.000Z",
+    "home": "Borussia Dortmund",
+    "away": "Atalanta"
+   },
+   {
+    "id": 1289704049,
+    "date": "2026-02-17T20:00:00.000Z",
+    "home": "Benfica",
+    "away": "Real Madrid"
+   },
+   {
+    "id": 1289703198,
+    "date": "2026-02-17T17:45:00.000Z",
+    "home": "Galatasaray",
+    "away": "Juventus"
+   }
+  ],
+  "119924|2026-02-16": [
+   {
+    "id": 1183786036,
+    "date": "2026-02-16T20:00:00.000Z",
+    "home": "Girona",
+    "away": "Barcelona"
+   }
+  ],
+  "115669|2026-02-16": [
+   {
+    "id": 1172767288,
+    "date": "2026-02-16T19:45:00.000Z",
+    "home": "Cagliari",
+    "away": "Lecce"
+   }
+  ],
+  "119924|2026-02-15": [
+   {
+    "id": 1183787738,
+    "date": "2026-02-15T20:00:00.000Z",
+    "home": "Mallorca",
+    "away": "Real Betis"
+   },
+   {
+    "id": 1183786887,
+    "date": "2026-02-15T17:30:00.000Z",
+    "home": "Levante",
+    "away": "Valencia"
+   },
+   {
+    "id": 1183788589,
+    "date": "2026-02-15T15:15:00.000Z",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid"
+   },
+   {
+    "id": 1183790291,
+    "date": "2026-02-15T13:00:00.000Z",
+    "home": "Oviedo",
+    "away": "Athletic Club"
+   }
+  ],
+  "115669|2026-02-15": [
+   {
+    "id": 1172771543,
+    "date": "2026-02-15T19:45:00.000Z",
+    "home": "Napoli",
+    "away": "AS Roma"
+   },
+   {
+    "id": 1172774096,
+    "date": "2026-02-15T17:00:00.000Z",
+    "home": "Torino",
+    "away": "Bologna"
+   },
+   {
+    "id": 1172772394,
+    "date": "2026-02-15T14:00:00.000Z",
+    "home": "Parma",
+    "away": "Verona"
+   },
+   {
+    "id": 1172768990,
+    "date": "2026-02-15T14:00:00.000Z",
+    "home": "Cremonese",
+    "away": "Genoa"
+   },
+   {
+    "id": 1172774947,
+    "date": "2026-02-15T11:30:00.000Z",
+    "home": "Udinese",
+    "away": "Sassuolo"
+   }
+  ],
+  "52695|2026-02-15": [
+   {
+    "id": 1181095174,
+    "date": "2026-02-15T19:45:00.000Z",
+    "home": "Lyon",
+    "away": "Nice"
+   },
+   {
+    "id": 1181096876,
+    "date": "2026-02-15T16:15:00.000Z",
+    "home": "Metz",
+    "away": "Auxerre"
+   },
+   {
+    "id": 1181094323,
+    "date": "2026-02-15T16:15:00.000Z",
+    "home": "Lorient",
+    "away": "Angers"
+   },
+   {
+    "id": 1181092621,
+    "date": "2026-02-15T14:00:00.000Z",
+    "home": "LE Havre AC",
+    "away": "Toulouse"
+   }
+  ],
+  "67162|2026-02-15": [
+   {
+    "id": 1181616837,
+    "date": "2026-02-15T16:30:00.000Z",
+    "home": "RB Leipzig",
+    "away": "VfL Wolfsburg"
+   },
+   {
+    "id": 1181611731,
+    "date": "2026-02-15T14:30:00.000Z",
+    "home": "FC Augsburg",
+    "away": "FC Heidenheim"
+   }
+  ],
+  "52695|2026-02-14": [
+   {
+    "id": 1181098578,
+    "date": "2026-02-14T20:05:00.000Z",
+    "home": "Paris FC",
+    "away": "Lens"
+   },
+   {
+    "id": 1181093472,
+    "date": "2026-02-14T18:00:00.000Z",
+    "home": "Lille",
+    "away": "Stade Brestois 29"
+   },
+   {
+    "id": 1181096025,
+    "date": "2026-02-14T16:00:00.000Z",
+    "home": "Marseille",
+    "away": "Strasbourg"
+   }
+  ],
+  "119924|2026-02-14": [
+   {
+    "id": 1183789440,
+    "date": "2026-02-14T20:00:00.000Z",
+    "home": "Real Madrid",
+    "away": "Real Sociedad"
+   },
+   {
+    "id": 1183791142,
+    "date": "2026-02-14T17:30:00.000Z",
+    "home": "Sevilla FC",
+    "away": "Alavés"
+   },
+   {
+    "id": 1183785185,
+    "date": "2026-02-14T15:15:00.000Z",
+    "home": "Getafe",
+    "away": "Villarreal"
+   },
+   {
+    "id": 1183784334,
+    "date": "2026-02-14T13:00:00.000Z",
+    "home": "Espanyol",
+    "away": "Celta de Vigo"
+   }
+  ],
+  "115669|2026-02-14": [
+   {
+    "id": 1172769841,
+    "date": "2026-02-14T19:45:00.000Z",
+    "home": "Inter",
+    "away": "Juventus"
+   },
+   {
+    "id": 1172770692,
+    "date": "2026-02-14T17:00:00.000Z",
+    "home": "Lazio",
+    "away": "Atalanta"
+   },
+   {
+    "id": 1172768139,
+    "date": "2026-02-14T14:00:00.000Z",
+    "home": "Como",
+    "away": "Fiorentina"
+   }
+  ],
+  "67162|2026-02-14": [
+   {
+    "id": 1181617688,
+    "date": "2026-02-14T17:30:00.000Z",
+    "home": "VfB Stuttgart",
+    "away": "FC Koln"
+   },
+   {
+    "id": 1181618539,
+    "date": "2026-02-14T14:30:00.000Z",
+    "home": "Werder Bremen",
+    "away": "Bayern Munich"
+   },
+   {
+    "id": 1181615986,
+    "date": "2026-02-14T14:30:00.000Z",
+    "home": "1899 Hoffenheim",
+    "away": "SC Freiburg"
+   },
+   {
+    "id": 1181615135,
+    "date": "2026-02-14T14:30:00.000Z",
+    "home": "Hamburger SV",
+    "away": "Union Berlin"
+   },
+   {
+    "id": 1181614284,
+    "date": "2026-02-14T14:30:00.000Z",
+    "home": "Eintracht Frankfurt",
+    "away": "Borussia Mönchengladbach"
+   },
+   {
+    "id": 1181612582,
+    "date": "2026-02-14T14:30:00.000Z",
+    "home": "Bayer Leverkusen",
+    "away": "FC St. Pauli"
+   }
+  ],
+  "52695|2026-02-13": [
+   {
+    "id": 1181097727,
+    "date": "2026-02-13T20:05:00.000Z",
+    "home": "Monaco",
+    "away": "Nantes"
+   },
+   {
+    "id": 1181099429,
+    "date": "2026-02-13T18:00:00.000Z",
+    "home": "Rennes FC",
+    "away": "Paris Saint Germain"
+   }
+  ],
+  "119924|2026-02-13": [
+   {
+    "id": 1183783483,
+    "date": "2026-02-13T20:00:00.000Z",
+    "home": "Elche",
+    "away": "Osasuna"
+   }
+  ],
+  "115669|2026-02-13": [
+   {
+    "id": 1172773245,
+    "date": "2026-02-13T19:45:00.000Z",
+    "home": "Pisa",
+    "away": "AC Milan"
+   }
+  ],
+  "67162|2026-02-13": [
+   {
+    "id": 1181613433,
+    "date": "2026-02-13T19:30:00.000Z",
+    "home": "Borussia Dortmund",
+    "away": "FSV Mainz 05"
+   }
+  ],
+  "33973|2026-02-12": [
+   {
+    "id": 1173717004,
+    "date": "2026-02-12T20:00:00.000Z",
+    "home": "Brentford",
+    "away": "Arsenal"
+   }
+  ],
+  "33973|2026-02-11": [
+   {
+    "id": 1173722110,
+    "date": "2026-02-11T20:15:00.000Z",
+    "home": "Sunderland",
+    "away": "Liverpool"
+   },
+   {
+    "id": 1173721259,
+    "date": "2026-02-11T19:30:00.000Z",
+    "home": "Nottingham Forest",
+    "away": "Wolves"
+   },
+   {
+    "id": 1173720408,
+    "date": "2026-02-11T19:30:00.000Z",
+    "home": "Manchester City",
+    "away": "Fulham"
+   },
+   {
+    "id": 1173718706,
+    "date": "2026-02-11T19:30:00.000Z",
+    "home": "Crystal Palace",
+    "away": "Burnley"
+   },
+   {
+    "id": 1173716153,
+    "date": "2026-02-11T19:30:00.000Z",
+    "home": "Aston Villa",
+    "away": "Brighton"
+   }
+  ],
+  "33973|2026-02-10": [
+   {
+    "id": 1173723812,
+    "date": "2026-02-10T20:15:00.000Z",
+    "home": "West Ham",
+    "away": "Manchester United"
+   },
+   {
+    "id": 1173722961,
+    "date": "2026-02-10T19:30:00.000Z",
+    "home": "Tottenham",
+    "away": "Newcastle United"
+   },
+   {
+    "id": 1173719557,
+    "date": "2026-02-10T19:30:00.000Z",
+    "home": "Everton",
+    "away": "Bournemouth"
+   },
+   {
+    "id": 1173717855,
+    "date": "2026-02-10T19:30:00.000Z",
+    "home": "Chelsea",
+    "away": "Leeds"
+   }
+  ],
+  "119924|2026-02-09": [
+   {
+    "id": 1183782632,
+    "date": "2026-02-09T20:00:00.000Z",
+    "home": "Villarreal",
+    "away": "Espanyol"
+   }
+  ],
+  "115669|2026-02-09": [
+   {
+    "id": 1172764735,
+    "date": "2026-02-09T19:45:00.000Z",
+    "home": "AS Roma",
+    "away": "Cagliari"
+   },
+   {
+    "id": 1172758778,
+    "date": "2026-02-09T17:30:00.000Z",
+    "home": "Atalanta",
+    "away": "Cremonese"
+   }
+  ],
+  "119924|2026-02-08": [
+   {
+    "id": 1183781781,
+    "date": "2026-02-08T20:00:00.000Z",
+    "home": "Valencia",
+    "away": "Real Madrid"
+   },
+   {
+    "id": 1183776675,
+    "date": "2026-02-08T17:30:00.000Z",
+    "home": "Atlético Madrid",
+    "away": "Real Betis"
+   },
+   {
+    "id": 1183780930,
+    "date": "2026-02-08T15:15:00.000Z",
+    "home": "Sevilla FC",
+    "away": "Girona"
+   },
+   {
+    "id": 1183775824,
+    "date": "2026-02-08T15:15:00.000Z",
+    "home": "Athletic Club",
+    "away": "Levante"
+   },
+   {
+    "id": 1183774973,
+    "date": "2026-02-08T13:00:00.000Z",
+    "home": "Alavés",
+    "away": "Getafe"
+   }
+  ],
+  "115669|2026-02-08": [
+   {
+    "id": 1172762182,
+    "date": "2026-02-08T19:45:00.000Z",
+    "home": "Juventus",
+    "away": "Lazio"
+   },
+   {
+    "id": 1172765586,
+    "date": "2026-02-08T17:00:00.000Z",
+    "home": "Sassuolo",
+    "away": "Inter"
+   },
+   {
+    "id": 1172763033,
+    "date": "2026-02-08T14:00:00.000Z",
+    "home": "Lecce",
+    "away": "Udinese"
+   },
+   {
+    "id": 1172759629,
+    "date": "2026-02-08T11:30:00.000Z",
+    "home": "Bologna",
+    "away": "Parma"
+   }
+  ],
+  "52695|2026-02-08": [
+   {
+    "id": 1181091770,
+    "date": "2026-02-08T19:45:00.000Z",
+    "home": "Paris Saint Germain",
+    "away": "Marseille"
+   },
+   {
+    "id": 1181087515,
+    "date": "2026-02-08T16:15:00.000Z",
+    "home": "LE Havre AC",
+    "away": "Strasbourg"
+   },
+   {
+    "id": 1181085813,
+    "date": "2026-02-08T16:15:00.000Z",
+    "home": "Auxerre",
+    "away": "Paris FC"
+   },
+   {
+    "id": 1181084962,
+    "date": "2026-02-08T16:15:00.000Z",
+    "home": "Angers",
+    "away": "Toulouse"
+   },
+   {
+    "id": 1181090919,
+    "date": "2026-02-08T14:00:00.000Z",
+    "home": "Nice",
+    "away": "Monaco"
+   }
+  ],
+  "33973|2026-02-08": [
+   {
+    "id": 1173712749,
+    "date": "2026-02-08T16:30:00.000Z",
+    "home": "Liverpool",
+    "away": "Manchester City"
+   },
+   {
+    "id": 1173709345,
+    "date": "2026-02-08T14:00:00.000Z",
+    "home": "Brighton",
+    "away": "Crystal Palace"
+   }
+  ],
+  "67162|2026-02-08": [
+   {
+    "id": 1181604072,
+    "date": "2026-02-08T16:30:00.000Z",
+    "home": "Bayern Munich",
+    "away": "1899 Hoffenheim"
+   },
+   {
+    "id": 1181605774,
+    "date": "2026-02-08T14:30:00.000Z",
+    "home": "FC Koln",
+    "away": "RB Leipzig"
+   }
+  ],
+  "52695|2026-02-07": [
+   {
+    "id": 1181090068,
+    "date": "2026-02-07T20:05:00.000Z",
+    "home": "Nantes",
+    "away": "Lyon"
+   },
+   {
+    "id": 1181086664,
+    "date": "2026-02-07T18:00:00.000Z",
+    "home": "Stade Brestois 29",
+    "away": "Lorient"
+   },
+   {
+    "id": 1181088366,
+    "date": "2026-02-07T16:00:00.000Z",
+    "home": "Lens",
+    "away": "Rennes FC"
+   }
+  ],
+  "119924|2026-02-07": [
+   {
+    "id": 1183780079,
+    "date": "2026-02-07T20:00:00.000Z",
+    "home": "Real Sociedad",
+    "away": "Elche"
+   },
+   {
+    "id": 1183777526,
+    "date": "2026-02-07T15:15:00.000Z",
+    "home": "Barcelona",
+    "away": "Mallorca"
+   }
+  ],
+  "115669|2026-02-07": [
+   {
+    "id": 1172760480,
+    "date": "2026-02-07T19:45:00.000Z",
+    "home": "Fiorentina",
+    "away": "Torino"
+   },
+   {
+    "id": 1172761331,
+    "date": "2026-02-07T17:00:00.000Z",
+    "home": "Genoa",
+    "away": "Napoli"
+   }
+  ],
+  "33973|2026-02-07": [
+   {
+    "id": 1173714451,
+    "date": "2026-02-07T17:30:00.000Z",
+    "home": "Newcastle United",
+    "away": "Brentford"
+   },
+   {
+    "id": 1173715302,
+    "date": "2026-02-07T15:00:00.000Z",
+    "home": "Wolves",
+    "away": "Chelsea"
+   },
+   {
+    "id": 1173711047,
+    "date": "2026-02-07T15:00:00.000Z",
+    "home": "Fulham",
+    "away": "Everton"
+   },
+   {
+    "id": 1173710196,
+    "date": "2026-02-07T15:00:00.000Z",
+    "home": "Burnley",
+    "away": "West Ham"
+   },
+   {
+    "id": 1173708494,
+    "date": "2026-02-07T15:00:00.000Z",
+    "home": "Bournemouth",
+    "away": "Aston Villa"
+   },
+   {
+    "id": 1173707643,
+    "date": "2026-02-07T15:00:00.000Z",
+    "home": "Arsenal",
+    "away": "Sunderland"
+   },
+   {
+    "id": 1173713600,
+    "date": "2026-02-07T12:30:00.000Z",
+    "home": "Manchester United",
+    "away": "Tottenham"
+   }
+  ],
+  "67162|2026-02-07": [
+   {
+    "id": 1181604923,
+    "date": "2026-02-07T17:30:00.000Z",
+    "home": "Borussia Mönchengladbach",
+    "away": "Bayer Leverkusen"
+   },
+   {
+    "id": 1181610880,
+    "date": "2026-02-07T14:30:00.000Z",
+    "home": "VfL Wolfsburg",
+    "away": "Borussia Dortmund"
+   },
+   {
+    "id": 1181609178,
+    "date": "2026-02-07T14:30:00.000Z",
+    "home": "FC St. Pauli",
+    "away": "VfB Stuttgart"
+   },
+   {
+    "id": 1181608327,
+    "date": "2026-02-07T14:30:00.000Z",
+    "home": "FSV Mainz 05",
+    "away": "FC Augsburg"
+   },
+   {
+    "id": 1181607476,
+    "date": "2026-02-07T14:30:00.000Z",
+    "home": "FC Heidenheim",
+    "away": "Hamburger SV"
+   },
+   {
+    "id": 1181606625,
+    "date": "2026-02-07T14:30:00.000Z",
+    "home": "SC Freiburg",
+    "away": "Werder Bremen"
+   }
+  ],
+  "33973|2026-02-06": [
+   {
+    "id": 1173711898,
+    "date": "2026-02-06T20:00:00.000Z",
+    "home": "Leeds",
+    "away": "Nottingham Forest"
+   }
+  ],
+  "119924|2026-02-06": [
+   {
+    "id": 1183778377,
+    "date": "2026-02-06T20:00:00.000Z",
+    "home": "Celta de Vigo",
+    "away": "Osasuna"
+   }
+  ],
+  "115669|2026-02-06": [
+   {
+    "id": 1172766437,
+    "date": "2026-02-06T19:45:00.000Z",
+    "home": "Verona",
+    "away": "Pisa"
+   }
+  ],
+  "52695|2026-02-06": [
+   {
+    "id": 1181089217,
+    "date": "2026-02-06T19:45:00.000Z",
+    "home": "Metz",
+    "away": "Lille"
+   }
+  ],
+  "67162|2026-02-06": [
+   {
+    "id": 1181610029,
+    "date": "2026-02-06T19:30:00.000Z",
+    "home": "Union Berlin",
+    "away": "Eintracht Frankfurt"
+   }
+  ],
+  "115669|2026-02-03": [
+   {
+    "id": 1172750268,
+    "date": "2026-02-03T19:45:00.000Z",
+    "home": "Bologna",
+    "away": "AC Milan"
+   }
+  ],
+  "33973|2026-02-02": [
+   {
+    "id": 1173705090,
+    "date": "2026-02-02T20:00:00.000Z",
+    "home": "Sunderland",
+    "away": "Burnley"
+   }
+  ],
+  "119924|2026-02-02": [
+   {
+    "id": 1183771569,
+    "date": "2026-02-02T20:00:00.000Z",
+    "home": "Mallorca",
+    "away": "Sevilla FC"
+   }
+  ],
+  "115669|2026-02-02": [
+   {
+    "id": 1172757927,
+    "date": "2026-02-02T19:45:00.000Z",
+    "home": "Udinese",
+    "away": "AS Roma"
+   }
+  ],
+  "119924|2026-02-01": [
+   {
+    "id": 1183766463,
+    "date": "2026-02-01T20:00:00.000Z",
+    "home": "Athletic Club",
+    "away": "Real Sociedad"
+   },
+   {
+    "id": 1183769867,
+    "date": "2026-02-01T17:30:00.000Z",
+    "home": "Getafe",
+    "away": "Celta de Vigo"
+   },
+   {
+    "id": 1183767314,
+    "date": "2026-02-01T15:15:00.000Z",
+    "home": "Real Betis",
+    "away": "Valencia"
+   },
+   {
+    "id": 1183773271,
+    "date": "2026-02-01T13:00:00.000Z",
+    "home": "Real Madrid",
+    "away": "Rayo Vallecano"
+   }
+  ],
+  "115669|2026-02-01": [
+   {
+    "id": 1172755374,
+    "date": "2026-02-01T19:45:00.000Z",
+    "home": "Parma",
+    "away": "Juventus"
+   },
+   {
+    "id": 1172752821,
+    "date": "2026-02-01T17:00:00.000Z",
+    "home": "Cremonese",
+    "away": "Inter"
+   },
+   {
+    "id": 1172751970,
+    "date": "2026-02-01T14:00:00.000Z",
+    "home": "Como",
+    "away": "Atalanta"
+   },
+   {
+    "id": 1172757076,
+    "date": "2026-02-01T11:30:00.000Z",
+    "home": "Torino",
+    "away": "Lecce"
+   }
+  ],
+  "52695|2026-02-01": [
+   {
+    "id": 1181083260,
+    "date": "2026-02-01T19:45:00.000Z",
+    "home": "Strasbourg",
+    "away": "Paris Saint Germain"
+   },
+   {
+    "id": 1181084111,
+    "date": "2026-02-01T16:15:00.000Z",
+    "home": "Toulouse",
+    "away": "Auxerre"
+   },
+   {
+    "id": 1181081558,
+    "date": "2026-02-01T16:15:00.000Z",
+    "home": "Nice",
+    "away": "Stade Brestois 29"
+   },
+   {
+    "id": 1181077303,
+    "date": "2026-02-01T16:15:00.000Z",
+    "home": "Angers",
+    "away": "Metz"
+   },
+   {
+    "id": 1181079856,
+    "date": "2026-02-01T14:00:00.000Z",
+    "home": "Lyon",
+    "away": "Lille"
+   }
+  ],
+  "33973|2026-02-01": [
+   {
+    "id": 1173705941,
+    "date": "2026-02-01T16:30:00.000Z",
+    "home": "Tottenham",
+    "away": "Manchester City"
+   },
+   {
+    "id": 1173704239,
+    "date": "2026-02-01T14:00:00.000Z",
+    "home": "Nottingham Forest",
+    "away": "Crystal Palace"
+   },
+   {
+    "id": 1173703388,
+    "date": "2026-02-01T14:00:00.000Z",
+    "home": "Manchester United",
+    "away": "Fulham"
+   },
+   {
+    "id": 1173699133,
+    "date": "2026-02-01T14:00:00.000Z",
+    "home": "Aston Villa",
+    "away": "Brentford"
+   }
+  ],
+  "67162|2026-02-01": [
+   {
+    "id": 1181597264,
+    "date": "2026-02-01T16:30:00.000Z",
+    "home": "Borussia Dortmund",
+    "away": "FC Heidenheim"
+   },
+   {
+    "id": 1181602370,
+    "date": "2026-02-01T14:30:00.000Z",
+    "home": "VfB Stuttgart",
+    "away": "SC Freiburg"
+   }
   ]
  },
  "league_ids": {
@@ -9198,7 +9744,7 @@
   "CL": 2486
  },
  "bf_day": "2026-12-16",
- "bf_used": 1831,
+ "bf_used": 2131,
  "hl_tries": {},
  "hl_map": {
   "560684": 1325443496,
