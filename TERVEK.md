@@ -64,6 +64,24 @@ ingyen az NB I-ben (van-e xG), és erre építeni.
 - **Korlát**: másik eszközről/böngészőből újra lehet tippelni; csalásbiztos változat (becenév,
   bejelentkezés, ranglista) csak később, ha beindul.
 
+## Modell-ellenőrzés (2027. január közepe, kb. 150–200 éles meccsnél)
+
+- 2026-12-11 állapot: 65 éles meccs, 40% kimenetel-találat (a modell saját esélyei alapján várt: 51%),
+  éles Brier 0,676 (egyenletes 1/3-os becslés: 0,667), visszamenőleg (2962 meccs) 50,2% / Brier 0,603.
+  Sok döntetlen: 20/65 (31%, szokásos 24–26%); a modell sosem tippel X-et. PL élesben 2/10.
+- Teendő: éles vs. visszamenőleges eltérés oka (döntetlenek kezelése, forma súlya/half_life, kalibráció
+  bajnokságonként); csak akkor változtatni, ha hosszú távon is egyértelmű a javulás.
+
+## CS2 (ötlet, később)
+
+- PandaScore ingyenes „Fixtures” csomag: menetrend + eredmények (1000 kérés/óra), részletes statisztika fizetős.
+- Saját Elo-típusú modell Bo1/Bo3/Bo5-re, külön rovat. Akkor, ha a foci már stabilan hozza a látogatókat.
+
+## Apró javítások (függőben)
+
+- Tippjáték: a böngésző Vissza gombja után a főoldal a régi (tipp előtti) állapotot mutatja (bfcache). Javítás: tips.js
+  „pageshow” eseményre olvassa újra a localStorage-t és kérje le újra a számokat (+ „storage” esemény más fülekhez).
+
 ## Saját cikkek (elkészült: v20)
 
 - cikkek/ mappa, egy cikk egy .md fájl (minta: cikkek/minta.md); szerző: GoalScoreLab; magyar + opcionális angol rész (===EN===).

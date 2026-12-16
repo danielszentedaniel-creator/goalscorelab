@@ -352,6 +352,12 @@ def main():
         it = articles_mod.as_news(a)
         it["teams"] = [by_slug[sl] for sl in a["teams"] if sl in by_slug]
         art_news.append(it)
+    # Facebook/Instagram: esedékes posztok sorba állítása (a kiposztolás a workflow-ban, az oldal kirakása után)
+    try:
+        import social
+        social.prepare(matches, teams, hist, {int(k) for k, v in featured.items() if v.get("on")}, news_list, arts)
+    except Exception as exc:
+        print("Közösségi posztok előkészítése kihagyva:", exc)
     news_view = sorted(news_list + art_news, key=lambda n: datetime.fromisoformat(n["date"].replace("Z", "+00:00")),
                        reverse=True)
     write_if_changed(nstate_path, json.dumps(nstate, ensure_ascii=False, sort_keys=True))
