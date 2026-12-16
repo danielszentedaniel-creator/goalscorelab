@@ -19,18 +19,26 @@ MDIR = DATA_DIR / "market"
 PRE_WINDOW = timedelta(hours=6)     # kezdés előtt ennyivel kezdjük figyelni (futásonként frissül)
 BACK_DAYS = 26                      # a forrás 28 napig őrzi a szorzókat; kis tartalékkal
 PER_RUN = 250
-MIN_BOOKS = 2
+MIN_BOOKS = 1                       # a forrás gyakran csak egy-két irodát ad
+
+
+MARKETS = {"full time result", "fulltime result", "match winner", "1x2", "full-time result", "match result", "3way result"}
+KEYS = {"home": 0, "1": 0, "draw": 1, "x": 1, "away": 2, "2": 2}
 
 
 def implied(odds):
     """Irodánkénti 1X2 szorzókból medián valószínűség (haszonkulcs nélkül)."""
     per = []
     for o in odds or []:
-        if (o.get("market") or "").lower() != "full time result":
+        if (o.get("market") or o.get("name") or "").strip().lower() not in MARKETS:
             continue
-        v = {x.get("value"): x.get("odd") for x in o.get("values") or []}
+        v = {}
+        for x in o.get("values") or o.get("selections") or []:
+            k = KEYS.get(str(x.get("value") or x.get("name") or "").strip().lower())
+            if k is not None:
+                v[k] = x.get("odd") or x.get("odds")
         try:
-            h, d, a = float(v["Home"]), float(v["Draw"]), float(v["Away"])
+            h, d, a = float(v[0]), float(v[1]), float(v[2])
         except (KeyError, TypeError, ValueError):
             continue
         if min(h, d, a) <= 1.0:
@@ -60,7 +68,10 @@ def fetch(season):
     st = hl._state()
     now = datetime.now(timezone.utc)
     hmap = st.setdefault("hl_map", {})
+    if st.get("mk_ver") != 2:          # új feldolgozás: a korábbi sikertelen próbálkozások törlése
+        st["mk_tries"], st["mk_ver"] = {}, 2
     tries = st.setdefault("mk_tries", {})
+    sample_saved = (DATA_DIR / "market_sample.json").exists()
     todo = []
     for code in COMPETITIONS:
         for m in details._load(f"matches_{code}_{season}.json", []):
@@ -95,11 +106,16 @@ def fetch(season):
                 break
             tries[key] = tries.get(key, 0) + 1
             continue
+        rows = (data.get("data") if isinstance(data, dict) else data) or []
         odds = []
-        for row in (data or {}).get("data") or [] if isinstance(data, dict) else []:
-            if str(row.get("matchId")) == str(hid):
+        for row in rows if isinstance(rows, list) else []:
+            if isinstance(row, dict) and str(row.get("matchId", hid)) == str(hid):
                 odds += row.get("odds") or []
         p, books = implied(odds)
+        if not p and not sample_saved:   # egy minta a válaszból, hogy lássuk a formátumot (szorzó, iroda – nem kerül az oldalra)
+            (DATA_DIR / "market_sample.json").write_text(json.dumps(
+                {"matchId": hid, "response": json.dumps(data, ensure_ascii=False)[:6000]}, ensure_ascii=False), encoding="utf-8")
+            sample_saved = True
         if p:
             (MDIR / f"{key}.json").write_text(json.dumps(
                 {"p": p, "books": books, "at": now.isoformat(timespec="minutes"), "closing": past or False},
