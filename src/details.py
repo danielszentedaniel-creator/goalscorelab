@@ -14,10 +14,10 @@ import fetch_highlightly as hl
 from config import COMPETITIONS, DATA_DIR
 
 DDIR = DATA_DIR / "match_details"
-RESERVE = 12            # ennyi lekérést mindig meghagyunk a menetrend-frissítésnek
+RESERVE = 100           # ennyi lekérést mindig meghagyunk a menetrend-frissítésnek
 MAX_AGE_DAYS = 3        # ennél régebbi meccsek már csak a visszamenőleges gyűjtésbe kerülnek
-BACKFILL_PER_DAY = 30   # régebbi meccsek (xG-adatok a modell méréséhez): legfeljebb ennyi lekérés naponta,
-                        # csak hétköznap, és csak a friss meccsek után – így a friss beszámolóknak mindig marad keret
+BACKFILL_PER_DAY = 3000  # régebbi meccsek (xG-adatok a modell méréséhez, az előző szezon is): naponta legfeljebb
+BACKFILL_PER_RUN = 300   # ennyi lekérés, futásonként legfeljebb ennyi – mindig a friss meccsek után
 MIN_AFTER = timedelta(hours=2, minutes=30)
 MAX_TRIES = 4           # ennyiszer próbáljuk párosítani, utána feladjuk
 
@@ -137,7 +137,7 @@ def fetch(season):
     tries = st.setdefault("detail_tries", {})
     recent = (now - timedelta(days=MAX_AGE_DAYS + 1)).date().isoformat()
     dl = st.get("day_lists", {})
-    old_keep = [k for k in dl if k.split("|")[1] < recent][-150:]   # a visszamenőleges gyűjtés napjai
+    old_keep = [k for k in dl if k.split("|")[1] < recent][-400:]   # a visszamenőleges gyűjtés napjai
     st["day_lists"] = {k: v for k, v in dl.items() if k.split("|")[1] >= recent or k in old_keep}
     done = 0
     for prio, _, code, m in cands:
@@ -167,14 +167,15 @@ def fetch(season):
             tries[key] = tries.get(key, 0) + 1
     # régi próbálkozások takarítása
     st["detail_tries"] = {k: v for k, v in tries.items() if v < MAX_TRIES or len(tries) < 500}
-# visszamenőleges gyűjtés (hétköznap, napi kerettel)
+    # visszamenőleges gyűjtés (napi és futásonkénti kerettel)
     today = st.get("day") or now.date().isoformat()
     if st.get("bf_day") != today:
         st["bf_day"], st["bf_used"] = today, 0
-    if now.weekday() < 5 and st.get("used", 0) < hl.HL_DAILY_BUDGET - RESERVE:
+    run_start = st.get("bf_used", 0)
+    if st.get("used", 0) < hl.HL_DAILY_BUDGET - RESERVE:
         old = []
-        for code in COMPETITIONS:
-            for m in _load(f"matches_{code}_{season}.json", []):
+        for code, ssn in [(c, y) for y in (season, season - 1) for c in COMPETITIONS]:
+            for m in _load(f"matches_{code}_{ssn}.json", []):
                 if m.get("status") != "FINISHED":
                     continue
                 kick = datetime.fromisoformat(m["utcDate"].replace("Z", "+00:00"))
@@ -183,7 +184,8 @@ def fetch(season):
                     old.append((m["utcDate"], code, m))
         old.sort(key=lambda c: c[0], reverse=True)   # a legfrissebbektől visszafelé
         for _, code, m in old:
-            if st.get("bf_used", 0) >= BACKFILL_PER_DAY or st.get("used", 0) >= hl.HL_DAILY_BUDGET - RESERVE:
+            if st.get("bf_used", 0) >= BACKFILL_PER_DAY or st.get("bf_used", 0) - run_start >= BACKFILL_PER_RUN \
+                    or st.get("used", 0) >= hl.HL_DAILY_BUDGET - RESERVE:
                 break
             key = str(m["id"])
             before = st.get("used", 0)
