@@ -133,6 +133,16 @@ def fetch_all():
     try:
         import details   # meccsrészletek a beszámolókhoz (mind a 7 sorozat, a napi kereten belül)
         details.fetch(season)
+        try:
+            import highlights   # videós összefoglalók (csak ellenőrzött videók)
+            highlights.fetch(season)
+        except Exception as exc:
+            print("Videók kihagyva:", exc)
+        try:
+            import market       # fogadóirodai becslés – csak a modell méréséhez
+            market.fetch(season)
+        except Exception as exc:
+            print("Szorzók kihagyva:", exc)
         import fetch_highlightly
         if fetch_highlightly.LOG:
             print("Highlightly:", " | ".join(fetch_highlightly.LOG[-6:]))

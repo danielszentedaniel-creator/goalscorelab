@@ -929,6 +929,46 @@ def report_html(lang, m, det, p):
     return out + f'<p class="note">{E(src)} <a href="{PATHS[lang]["method"]}">{E(T[lang]["method"])}</a></p></div>'
 
 
+VIDEO_JS = ("<script>document.addEventListener('click',function(e){var b=e.target.closest('.vplay');if(!b)return;"
+            "e.preventDefault();var f=document.createElement('iframe');f.src=b.dataset.embed;f.title=b.dataset.title||'';"
+            "f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;"
+            "f.referrerPolicy='strict-origin-when-cross-origin';f.loading='lazy';b.replaceWith(f);});</script>")
+VIDEO_CSS = ("<style>.vids{display:grid;gap:14px}.vid{padding:0;overflow:hidden}.vid .vbox{position:relative;"
+             "aspect-ratio:16/9;background:#000}.vid iframe,.vid .vplay{position:absolute;inset:0;width:100%;height:100%;border:0}"
+             ".vid .vplay{cursor:pointer;padding:0;background:#000 center/cover no-repeat;display:flex;align-items:center;"
+             "justify-content:center}.vid .vplay span{width:68px;height:48px;border-radius:14px;background:rgba(0,0,0,.72);"
+             "display:flex;align-items:center;justify-content:center}.vid .vplay span:after{content:'';border-left:20px solid #fff;"
+             "border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:4px}"
+             ".vid .vt{padding:10px 14px 12px;font-size:14px}.vid .vt small{display:block;color:var(--muted);margin-top:3px}</style>")
+
+
+def videos_html(lang, mid):
+    import highlights
+    items = highlights.load(mid)
+    if not items:
+        return ""
+    hu = lang == "hu"
+    cat = {"match-highlights": ("Összefoglaló", "Highlights"), "goal-clip": ("Gól", "Goal"),
+           "post-match-content": ("Meccs után", "After the match")}
+    out = f'<h2>{"Videós összefoglaló" if hu else "Video highlights"}</h2>{VIDEO_CSS}<div class="vids">'
+    for h in items:
+        src = h.get("channel") or (h.get("source") or "").capitalize()
+        label = cat.get(h["category"], ("Videó", "Video"))[0 if hu else 1]
+        if h.get("embed"):
+            bg = f' style="background-image:url({E(h["img"])})"' if h.get("img") else ""
+            box = (f'<div class="vbox"><button type="button" class="vplay" data-embed="{E(h["embed"])}" data-title="{E(h["title"])}"'
+                   f' aria-label="{E(("Lejátszás: " if hu else "Play: ") + h["title"])}"{bg}><span></span></button></div>')
+        else:
+            box = ""
+        out += (f'<div class="card vid">{box}<div class="vt"><a href="{E(h["url"])}" rel="noopener nofollow" target="_blank">'
+                f'{E(h["title"] or label)}</a><small>{E(label)} · {E(src)}'
+                + (" · a lejátszás a videó oldaláról tölt be" if hu and box else " · plays from the video site" if box else "")
+                + "</small></div></div>")
+    note = ("A videókat a jogtulajdonosok tették közzé; az oldal csak beágyazza őket. Egyes videók egyes országokban nem érhetők el."
+            if hu else "Videos are published by their rights holders; this site only embeds them. Some may be unavailable in some countries.")
+    return out + f'</div><p class="note">{E(note)}</p>{VIDEO_JS}'
+
+
 def match_page(lang, m, ctx):
     t = T[lang]
     hist, model, matches, slugs = ctx["hist"], ctx["model"], ctx["matches"], ctx["slugs"]
@@ -1003,6 +1043,7 @@ def match_page(lang, m, ctx):
             if sl:
                 body += f'<p class="note" style="text-align:center">{E(sl)}</p>'
             body += report_html(lang, m, det, p)
+        body += videos_html(lang, m["id"])
     if article and fin:
         body += render_blocks(article, t, lang)
     if p and not p.get("void"):

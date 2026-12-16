@@ -338,6 +338,13 @@ def main():
         print("Közösségi tippek kihagyva:", exc)
     write_if_changed(comm_path, json.dumps(comm, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
     community_stats = community.stats(comm, matches, hist)
+    try:
+        import market
+        market_stats, market_rep = market.stats(matches, hist)
+        write_if_changed(DATA_DIR / "market_report.json", json.dumps(market_rep, ensure_ascii=False, indent=1))
+    except Exception as exc:
+        print("Piaci összevetés kihagyva:", exc)
+        market_stats = {}
     write_if_changed(news_path, json.dumps(news_list, ensure_ascii=False, indent=0))
     # Saját cikkek (cikkek/ mappa) – a hírlistába is bekerülnek, de a news.json-ba nem
     import articles as articles_mod
@@ -381,7 +388,7 @@ def main():
 
     payload = {"competitions": COMPETITIONS, "matches": shown, "standings": standings,
                "stats": stats, "stats_live": stats_live, "miss_stats": miss_stats, "forecast": forecast,
-               "streaks": streaks, "buckets": buckets, "news": news_view[:40], "community": community_stats,
+               "streaks": streaks, "buckets": buckets, "news": news_view[:40], "community": community_stats, "market": market_stats,
                "badges": {t["slug"]: list(t["badge"]) for t in teams.values() if t["comps"]},
                "order": {lg: comp_order(lg) for lg in ("hu", "en")}}
     if "--demo" in sys.argv:
