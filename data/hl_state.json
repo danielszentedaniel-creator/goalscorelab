@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "used": 12,
+ "used": 43,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-16T11:20:16+00:00",
@@ -297,6 +297,166 @@
     "home": "Espanyol",
     "away": "Celta de Vigo"
    }
+  ],
+  "119924|2026-12-04": [
+   {
+    "id": 1336473307,
+    "date": "2026-12-04T20:00:00.000Z",
+    "home": "Alavés",
+    "away": "Espanyol"
+   }
+  ],
+  "115669|2026-12-04": [
+   {
+    "id": 1319236302,
+    "date": "2026-12-04T19:45:00.000Z",
+    "home": "Bologna",
+    "away": "AS Roma"
+   }
+  ],
+  "52695|2026-12-04": [
+   {
+    "id": 1321471028,
+    "date": "2026-12-04T19:45:00.000Z",
+    "home": "Toulouse",
+    "away": "Paris Saint Germain"
+   }
+  ],
+  "67162|2026-12-04": [
+   {
+    "id": 1340529173,
+    "date": "2026-12-04T19:30:00.000Z",
+    "home": "Bayern Munich",
+    "away": "SC Paderborn 07"
+   }
+  ],
+  "33973|2026-12-03": [
+   {
+    "id": 1325429880,
+    "date": "2026-12-03T20:00:00.000Z",
+    "home": "Tottenham",
+    "away": "Fulham"
+   }
+  ],
+  "119924|2026-12-02": [
+   {
+    "id": 1336543089,
+    "date": "2026-12-02T20:30:00.000Z",
+    "home": "Barcelona",
+    "away": "Atlético Madrid"
+   },
+   {
+    "id": 1336548195,
+    "date": "2026-12-02T18:00:00.000Z",
+    "home": "Real Sociedad",
+    "away": "Real Madrid"
+   }
+  ],
+  "33973|2026-12-02": [
+   {
+    "id": 1325429029,
+    "date": "2026-12-02T20:15:00.000Z",
+    "home": "Newcastle United",
+    "away": "Manchester United"
+   },
+   {
+    "id": 1325423923,
+    "date": "2026-12-02T20:15:00.000Z",
+    "home": "Brentford",
+    "away": "Arsenal"
+   },
+   {
+    "id": 1325423072,
+    "date": "2026-12-02T20:15:00.000Z",
+    "home": "Bournemouth",
+    "away": "Brighton"
+   },
+   {
+    "id": 1325422221,
+    "date": "2026-12-02T20:15:00.000Z",
+    "home": "Aston Villa",
+    "away": "Everton"
+   },
+   {
+    "id": 1325428178,
+    "date": "2026-12-02T19:30:00.000Z",
+    "home": "Manchester City",
+    "away": "Leeds"
+   },
+   {
+    "id": 1325427327,
+    "date": "2026-12-02T19:30:00.000Z",
+    "home": "Liverpool",
+    "away": "Sunderland"
+   },
+   {
+    "id": 1325426476,
+    "date": "2026-12-02T19:30:00.000Z",
+    "home": "Hull City",
+    "away": "Nottingham Forest"
+   },
+   {
+    "id": 1325424774,
+    "date": "2026-12-02T19:30:00.000Z",
+    "home": "Chelsea",
+    "away": "Crystal Palace"
+   }
+  ],
+  "33973|2026-12-01": [
+   {
+    "id": 1325425625,
+    "date": "2026-12-01T20:00:00.000Z",
+    "home": "Coventry",
+    "away": "Ipswich"
+   }
+  ],
+  "119924|2026-11-30": [
+   {
+    "id": 1336468201,
+    "date": "2026-11-30T20:00:00.000Z",
+    "home": "Espanyol",
+    "away": "Getafe"
+   }
+  ],
+  "115669|2026-11-30": [
+   {
+    "id": 1319227792,
+    "date": "2026-11-30T19:45:00.000Z",
+    "home": "Cagliari",
+    "away": "AC Milan"
+   },
+   {
+    "id": 1319231196,
+    "date": "2026-11-30T17:30:00.000Z",
+    "home": "Lecce",
+    "away": "Atalanta"
+   }
+  ],
+  "119924|2026-11-29": [
+   {
+    "id": 1336471605,
+    "date": "2026-11-29T20:00:00.000Z",
+    "home": "Real Sociedad",
+    "away": "Sevilla FC"
+   },
+   {
+    "id": 1336465648,
+    "date": "2026-11-29T17:30:00.000Z",
+    "home": "Celta de Vigo",
+    "away": "Villarreal"
+   },
+   {
+    "id": 1336466499,
+    "date": "2026-11-29T15:15:00.000Z",
+    "home": "Deportivo La Coruña",
+    "away": "Barcelona"
+   },
+   {
+    "id": 1336472456,
+    "date": "2026-11-29T13:00:00.000Z",
+    "home": "Valencia",
+    "away": "Osasuna"
+   }
   ]
  },
  "league_ids": {
@@ -306,5 +466,7 @@
   "SA": 115669,
   "FL1": 52695,
   "CL": 2486
- }
+ },
+ "bf_day": "2026-12-16",
+ "bf_used": 31
 }
