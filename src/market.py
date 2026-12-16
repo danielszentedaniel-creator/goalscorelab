@@ -68,8 +68,8 @@ def fetch(season):
     st = hl._state()
     now = datetime.now(timezone.utc)
     hmap = st.setdefault("hl_map", {})
-    if st.get("mk_ver") != 2:          # új feldolgozás: a korábbi sikertelen próbálkozások törlése
-        st["mk_tries"], st["mk_ver"] = {}, 2
+    if st.get("mk_ver") != 3:          # új feldolgozás: a korábbi sikertelen próbálkozások törlése
+        st["mk_tries"], st["mk_ver"] = {}, 3
     tries = st.setdefault("mk_tries", {})
     sample_saved = (DATA_DIR / "market_sample.json").exists()
     todo = []
@@ -98,10 +98,14 @@ def fetch(season):
             if not hid:
                 tries[key] = tries.get(key, 0) + 1
                 continue
-            data = hl._get("/odds", {"matchId": hid, "oddsType": "prematch", "limit": 100}, st)
+            data = hl._get("/odds", {"matchId": hid, "oddsType": "prematch"}, st)
             n += 1
         except Exception as exc:
             hl.LOG.append(f"szorzó hiba ({code} {key}): {str(exc)[:160]}")
+            if not sample_saved:   # a hibaüzenet mentése, hogy lássuk az okát
+                (DATA_DIR / "market_sample.json").write_text(json.dumps(
+                    {"matchId": hid, "error": str(exc)[:1500]}, ensure_ascii=False), encoding="utf-8")
+                sample_saved = True
             if "keret" in str(exc):
                 break
             tries[key] = tries.get(key, 0) + 1
