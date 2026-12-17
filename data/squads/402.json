@@ -1,0 +1,185 @@
+{
+ "id": 402,
+ "name": "Brentford FC",
+ "venue": "Griffin Park",
+ "founded": 1889,
+ "clubColors": "Red / White / Black",
+ "area": "England",
+ "coach": null,
+ "squad": [
+  {
+   "name": "Ellery Balcombe",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-10-15",
+   "nationality": "England"
+  },
+  {
+   "name": "Caoimhin Kelleher",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-11-23",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Hákon Rafn Valdimarsson",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-10-13",
+   "nationality": "Iceland"
+  },
+  {
+   "name": "Rico Henry",
+   "position": "Defence",
+   "dateOfBirth": "1997-07-08",
+   "nationality": "Jamaica"
+  },
+  {
+   "name": "Sepp van den Berg",
+   "position": "Defence",
+   "dateOfBirth": "2001-12-20",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Kristoffer Ajer",
+   "position": "Defence",
+   "dateOfBirth": "1998-04-17",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Aaron Hickey",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-01",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Keane Lewis-Potter",
+   "position": "Defence",
+   "dateOfBirth": "2001-02-22",
+   "nationality": "England"
+  },
+  {
+   "name": "Nathan Collins",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-30",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "El Hadji Malick Diouf",
+   "position": "Defence",
+   "dateOfBirth": "2004-12-29",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Michael Kayode",
+   "position": "Defence",
+   "dateOfBirth": "2004-07-10",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Ji-soo Kim",
+   "position": "Defence",
+   "dateOfBirth": "2004-12-24",
+   "nationality": "South Korea"
+  },
+  {
+   "name": "Jannik Schuster",
+   "position": "Defence",
+   "dateOfBirth": "2006-05-16",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Benjamin Fredrick",
+   "position": "Defence",
+   "dateOfBirth": "2005-05-28",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Josh Dasilva",
+   "position": "Midfield",
+   "dateOfBirth": "1998-10-23",
+   "nationality": "England"
+  },
+  {
+   "name": "Vitaly Janelt",
+   "position": "Midfield",
+   "dateOfBirth": "1998-05-10",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Mathias Jensen",
+   "position": "Midfield",
+   "dateOfBirth": "1996-01-01",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Mikkel Damsgaard",
+   "position": "Midfield",
+   "dateOfBirth": "2000-07-03",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Mamadou Sangare",
+   "position": "Midfield",
+   "dateOfBirth": "2002-06-26",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Fabio Carvalho",
+   "position": "Midfield",
+   "dateOfBirth": "2002-08-30",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Antoni Milambo",
+   "position": "Midfield",
+   "dateOfBirth": "2005-04-03",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Yegor Yarmolyuk",
+   "position": "Midfield",
+   "dateOfBirth": "2004-03-01",
+   "nationality": "Ukraine"
+  },
+  {
+   "name": "Callum Wilson",
+   "position": "Offence",
+   "dateOfBirth": "1992-02-27",
+   "nationality": "England"
+  },
+  {
+   "name": "Kevin Schade",
+   "position": "Offence",
+   "dateOfBirth": "2001-11-27",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Thiago",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-26",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Jaidon Anthony",
+   "position": "Offence",
+   "dateOfBirth": "1999-12-01",
+   "nationality": "England"
+  },
+  {
+   "name": "Dango Ouattara",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-11",
+   "nationality": "Burkina Faso"
+  },
+  {
+   "name": "Gustavo Gomes",
+   "position": "Offence",
+   "dateOfBirth": "2005-11-20",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Kaye Furo",
+   "position": "Offence",
+   "dateOfBirth": "2007-02-06",
+   "nationality": "Belgium"
+  }
+ ]
+}

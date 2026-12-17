@@ -25,8 +25,8 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2025-02-17T16:53:31Z"
   },
-  "playedMatches": 13,
-  "goals": 13,
+  "playedMatches": 14,
+  "goals": 14,
   "assists": 3,
   "penalties": null
  },
@@ -56,8 +56,8 @@
    "venue": "Stadio Comunale Brianteo",
    "lastUpdated": "2025-02-17T16:54:02Z"
   },
-  "playedMatches": 12,
-  "goals": 11,
+  "playedMatches": 14,
+  "goals": 12,
   "assists": 1,
   "penalties": 3
  },
@@ -87,40 +87,9 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "lastUpdated": "2024-04-09T16:20:48Z"
   },
-  "playedMatches": 13,
-  "goals": 8,
+  "playedMatches": 15,
+  "goals": 10,
   "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 169216,
-   "name": "Antonio Raimondo",
-   "firstName": "Antonio",
-   "lastName": "Raimondo",
-   "dateOfBirth": "2004-03-18",
-   "nationality": "Italy",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:15Z"
-  },
-  "team": {
-   "id": 470,
-   "name": "Frosinone Calcio",
-   "shortName": "Frosinone",
-   "tla": "FRO",
-   "crest": "https://crests.football-data.org/470.png",
-   "address": "Via Marittima, 2 Frosinone 03100",
-   "website": "http://www.frosinonecalcio.com",
-   "founded": 1912,
-   "clubColors": "Yellow / Blue",
-   "venue": "Stadio Benito Stirpe",
-   "lastUpdated": "2022-03-20T17:51:41Z"
-  },
-  "playedMatches": 11,
-  "goals": 8,
-  "assists": null,
   "penalties": null
  },
  {
@@ -149,40 +118,9 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2021-11-24T14:55:58Z"
   },
-  "playedMatches": 13,
-  "goals": 8,
+  "playedMatches": 15,
+  "goals": 9,
   "assists": 3,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 43285,
-   "name": "Anastasios Douvikas",
-   "firstName": "Anastasios",
-   "lastName": "Douvikas",
-   "dateOfBirth": "1999-08-02",
-   "nationality": "Greece",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:16Z"
-  },
-  "team": {
-   "id": 7397,
-   "name": "Como 1907",
-   "shortName": "Como 1907",
-   "tla": "COM",
-   "crest": "https://crests.football-data.org/7397.png",
-   "address": "Viale Sinigaglia 2 Como 22100",
-   "website": "http://www.como1907.net/",
-   "founded": 1907,
-   "clubColors": "Sky Blue / White",
-   "venue": "Stadio Giuseppe Sinigaglia",
-   "lastUpdated": "2025-02-17T16:52:41Z"
-  },
-  "playedMatches": 13,
-  "goals": 7,
-  "assists": null,
   "penalties": null
  },
  {
@@ -211,9 +149,133 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2021-11-24T14:55:58Z"
   },
-  "playedMatches": 13,
-  "goals": 6,
+  "playedMatches": 15,
+  "goals": 8,
   "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 169216,
+   "name": "Antonio Raimondo",
+   "firstName": "Antonio",
+   "lastName": "Raimondo",
+   "dateOfBirth": "2004-03-18",
+   "nationality": "Italy",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:15Z"
+  },
+  "team": {
+   "id": 470,
+   "name": "Frosinone Calcio",
+   "shortName": "Frosinone",
+   "tla": "FRO",
+   "crest": "https://crests.football-data.org/470.png",
+   "address": "Via Marittima, 2 Frosinone 03100",
+   "website": "http://www.frosinonecalcio.com",
+   "founded": 1912,
+   "clubColors": "Yellow / Blue",
+   "venue": "Stadio Benito Stirpe",
+   "lastUpdated": "2022-03-20T17:51:41Z"
+  },
+  "playedMatches": 13,
+  "goals": 8,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 43285,
+   "name": "Anastasios Douvikas",
+   "firstName": "Anastasios",
+   "lastName": "Douvikas",
+   "dateOfBirth": "1999-08-02",
+   "nationality": "Greece",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 7397,
+   "name": "Como 1907",
+   "shortName": "Como 1907",
+   "tla": "COM",
+   "crest": "https://crests.football-data.org/7397.png",
+   "address": "Viale Sinigaglia 2 Como 22100",
+   "website": "http://www.como1907.net/",
+   "founded": 1907,
+   "clubColors": "Sky Blue / White",
+   "venue": "Stadio Giuseppe Sinigaglia",
+   "lastUpdated": "2025-02-17T16:52:41Z"
+  },
+  "playedMatches": 15,
+  "goals": 7,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 3220,
+   "name": "Lautaro Martínez",
+   "firstName": "Lautaro",
+   "lastName": "Martínez",
+   "dateOfBirth": "1997-08-22",
+   "nationality": "Argentina",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:29Z"
+  },
+  "team": {
+   "id": 108,
+   "name": "FC Internazionale Milano",
+   "shortName": "Inter",
+   "tla": "INT",
+   "crest": "https://crests.football-data.org/108.png",
+   "address": "Corso Vittorio Emanuele II 9 Milano 20122",
+   "website": "http://www.inter.it",
+   "founded": 1908,
+   "clubColors": "Blue / Black",
+   "venue": "Stadio Giuseppe Meazza",
+   "lastUpdated": "2021-11-24T14:55:58Z"
+  },
+  "playedMatches": 10,
+  "goals": 7,
+  "assists": 3,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 171448,
+   "name": "Tijjani Noslin",
+   "firstName": "Tijjani",
+   "lastName": "Noslin",
+   "dateOfBirth": "1999-07-07",
+   "nationality": "Netherlands",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 110,
+   "name": "SS Lazio",
+   "shortName": "Lazio",
+   "tla": "LAZ",
+   "crest": "https://crests.football-data.org/110.png",
+   "address": "Via di Santa Cornelia, 1000 Formello 00060",
+   "website": "http://www.sslazio.it",
+   "founded": 1900,
+   "clubColors": "White / Sky Blue",
+   "venue": "Stadio Olimpico",
+   "lastUpdated": "2024-04-09T16:20:32Z"
+  },
+  "playedMatches": 15,
+  "goals": 7,
+  "assists": 5,
   "penalties": null
  },
  {
@@ -242,7 +304,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2024-04-09T16:20:58Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 15,
   "goals": 6,
   "assists": null,
   "penalties": null
@@ -273,71 +335,9 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2024-04-09T16:20:58Z"
   },
-  "playedMatches": 11,
-  "goals": 6,
-  "assists": 6,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 67743,
-   "name": "Milutin Osmajić",
-   "firstName": "Milutin",
-   "lastName": "Osmajić",
-   "dateOfBirth": "1999-07-25",
-   "nationality": "Montenegro",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:33:21Z"
-  },
-  "team": {
-   "id": 107,
-   "name": "Genoa CFC",
-   "shortName": "Genoa",
-   "tla": "GEN",
-   "crest": "https://crests.football-data.org/107.png",
-   "address": "Via Ronchi, 67 Genova 16155",
-   "website": "http://www.genoacfc.it",
-   "founded": 1893,
-   "clubColors": "Red / Navy Blue",
-   "venue": "Stadio Comunale Luigi Ferraris",
-   "lastUpdated": "2024-04-09T16:20:41Z"
-  },
   "playedMatches": 12,
   "goals": 6,
-  "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 171448,
-   "name": "Tijjani Noslin",
-   "firstName": "Tijjani",
-   "lastName": "Noslin",
-   "dateOfBirth": "1999-07-07",
-   "nationality": "Netherlands",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:16Z"
-  },
-  "team": {
-   "id": 110,
-   "name": "SS Lazio",
-   "shortName": "Lazio",
-   "tla": "LAZ",
-   "crest": "https://crests.football-data.org/110.png",
-   "address": "Via di Santa Cornelia, 1000 Formello 00060",
-   "website": "http://www.sslazio.it",
-   "founded": 1900,
-   "clubColors": "White / Sky Blue",
-   "venue": "Stadio Olimpico",
-   "lastUpdated": "2024-04-09T16:20:32Z"
-  },
-  "playedMatches": 13,
-  "goals": 6,
-  "assists": 4,
+  "assists": 6,
   "penalties": null
  },
  {
@@ -366,9 +366,102 @@
    "venue": "Stadio Olimpico di Torino",
    "lastUpdated": "2024-04-09T16:20:07Z"
   },
-  "playedMatches": 11,
-  "goals": 5,
+  "playedMatches": 13,
+  "goals": 6,
   "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 67743,
+   "name": "Milutin Osmajić",
+   "firstName": "Milutin",
+   "lastName": "Osmajić",
+   "dateOfBirth": "1999-07-25",
+   "nationality": "Montenegro",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:33:21Z"
+  },
+  "team": {
+   "id": 107,
+   "name": "Genoa CFC",
+   "shortName": "Genoa",
+   "tla": "GEN",
+   "crest": "https://crests.football-data.org/107.png",
+   "address": "Via Ronchi, 67 Genova 16155",
+   "website": "http://www.genoacfc.it",
+   "founded": 1893,
+   "clubColors": "Red / Navy Blue",
+   "venue": "Stadio Comunale Luigi Ferraris",
+   "lastUpdated": "2024-04-09T16:20:41Z"
+  },
+  "playedMatches": 14,
+  "goals": 6,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 157538,
+   "name": "Mateo Pellegrino",
+   "firstName": "Mateo",
+   "lastName": "Pellegrino",
+   "dateOfBirth": "2001-10-22",
+   "nationality": "Argentina",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 99,
+   "name": "ACF Fiorentina",
+   "shortName": "Fiorentina",
+   "tla": "FIO",
+   "crest": "https://crests.football-data.org/99.png",
+   "address": "Viale Manfredo Fanti 4 Firenze 50137",
+   "website": "http://www.acffiorentina.it",
+   "founded": 1926,
+   "clubColors": "Purple / White",
+   "venue": "Stadio Artemio Franchi",
+   "lastUpdated": "2024-04-09T16:20:54Z"
+  },
+  "playedMatches": 15,
+  "goals": 6,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 145,
+   "name": "Christian Pulisic",
+   "firstName": "Christian",
+   "lastName": "Pulišić",
+   "dateOfBirth": "1998-09-18",
+   "nationality": "USA",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:31Z"
+  },
+  "team": {
+   "id": 98,
+   "name": "AC Milan",
+   "shortName": "Milan",
+   "tla": "MIL",
+   "crest": "https://crests.football-data.org/98.png",
+   "address": "Via Filippo Turati 3 Milano 20121",
+   "website": "http://www.acmilan.com",
+   "founded": 1899,
+   "clubColors": "Red / Black",
+   "venue": "Stadio Giuseppe Meazza",
+   "lastUpdated": "2024-04-09T16:20:58Z"
+  },
+  "playedMatches": 15,
+  "goals": 6,
+  "assists": 1,
   "penalties": null
  },
  {
@@ -397,7 +490,7 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2024-04-09T16:20:32Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 15,
   "goals": 5,
   "assists": null,
   "penalties": null
@@ -428,7 +521,7 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2025-02-17T16:53:31Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 5,
   "assists": 3,
   "penalties": null
@@ -459,38 +552,7 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2025-02-17T16:53:31Z"
   },
-  "playedMatches": 14,
-  "goals": 5,
-  "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 3220,
-   "name": "Lautaro Martínez",
-   "firstName": "Lautaro",
-   "lastName": "Martínez",
-   "dateOfBirth": "1997-08-22",
-   "nationality": "Argentina",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 108,
-   "name": "FC Internazionale Milano",
-   "shortName": "Inter",
-   "tla": "INT",
-   "crest": "https://crests.football-data.org/108.png",
-   "address": "Corso Vittorio Emanuele II 9 Milano 20122",
-   "website": "http://www.inter.it",
-   "founded": 1908,
-   "clubColors": "Blue / Black",
-   "venue": "Stadio Giuseppe Meazza",
-   "lastUpdated": "2021-11-24T14:55:58Z"
-  },
-  "playedMatches": 8,
+  "playedMatches": 15,
   "goals": 5,
   "assists": 1,
   "penalties": null
@@ -521,9 +583,9 @@
    "venue": "Sardegna Arena",
    "lastUpdated": "2024-04-09T16:20:43Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 15,
   "goals": 5,
-  "assists": null,
+  "assists": 1,
   "penalties": 1
  },
  {
@@ -552,41 +614,10 @@
    "venue": "Stadio Benito Stirpe",
    "lastUpdated": "2022-03-20T17:51:41Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 15,
   "goals": 5,
-  "assists": 1,
+  "assists": 2,
   "penalties": 1
- },
- {
-  "player": {
-   "id": 145,
-   "name": "Christian Pulisic",
-   "firstName": "Christian",
-   "lastName": "Pulišić",
-   "dateOfBirth": "1998-09-18",
-   "nationality": "USA",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 98,
-   "name": "AC Milan",
-   "shortName": "Milan",
-   "tla": "MIL",
-   "crest": "https://crests.football-data.org/98.png",
-   "address": "Via Filippo Turati 3 Milano 20121",
-   "website": "http://www.acmilan.com",
-   "founded": 1899,
-   "clubColors": "Red / Black",
-   "venue": "Stadio Giuseppe Meazza",
-   "lastUpdated": "2024-04-09T16:20:58Z"
-  },
-  "playedMatches": 13,
-  "goals": 5,
-  "assists": 1,
-  "penalties": null
  },
  {
   "player": {
@@ -614,9 +645,9 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2024-04-09T16:20:32Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 15,
   "goals": 5,
-  "assists": 2,
+  "assists": 3,
   "penalties": null
  },
  {
@@ -645,9 +676,9 @@
    "venue": "Stadio San Paolo",
    "lastUpdated": "2025-02-17T16:51:11Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 13,
   "goals": 4,
-  "assists": 1,
+  "assists": 2,
   "penalties": 1
  },
  {
@@ -676,40 +707,9 @@
    "venue": "Stadio Giuseppe Sinigaglia",
    "lastUpdated": "2025-02-17T16:52:41Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 15,
   "goals": 4,
-  "assists": 4,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 157538,
-   "name": "Mateo Pellegrino",
-   "firstName": "Mateo",
-   "lastName": "Pellegrino",
-   "dateOfBirth": "2001-10-22",
-   "nationality": "Argentina",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:16Z"
-  },
-  "team": {
-   "id": 99,
-   "name": "ACF Fiorentina",
-   "shortName": "Fiorentina",
-   "tla": "FIO",
-   "crest": "https://crests.football-data.org/99.png",
-   "address": "Viale Manfredo Fanti 4 Firenze 50137",
-   "website": "http://www.acffiorentina.it",
-   "founded": 1926,
-   "clubColors": "Purple / White",
-   "venue": "Stadio Artemio Franchi",
-   "lastUpdated": "2024-04-09T16:20:54Z"
-  },
-  "playedMatches": 13,
-  "goals": 4,
-  "assists": null,
+  "assists": 5,
   "penalties": null
  },
  {
@@ -738,7 +738,7 @@
    "venue": "Stadio Artemio Franchi",
    "lastUpdated": "2024-04-09T16:20:54Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 15,
   "goals": 4,
   "assists": null,
   "penalties": null
@@ -769,54 +769,147 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2024-04-09T16:20:58Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 4,
   "assists": 4,
   "penalties": null
  },
  {
   "player": {
-   "id": 1754,
-   "name": "Hakan Çalhanoğlu",
-   "firstName": "Hakan",
-   "lastName": "Çalhanoğlu",
-   "dateOfBirth": "1994-02-08",
-   "nationality": "Turkey",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 108,
-   "name": "FC Internazionale Milano",
-   "shortName": "Inter",
-   "tla": "INT",
-   "crest": "https://crests.football-data.org/108.png",
-   "address": "Corso Vittorio Emanuele II 9 Milano 20122",
-   "website": "http://www.inter.it",
-   "founded": 1908,
-   "clubColors": "Blue / Black",
-   "venue": "Stadio Giuseppe Meazza",
-   "lastUpdated": "2021-11-24T14:55:58Z"
-  },
-  "playedMatches": 10,
-  "goals": 3,
-  "assists": null,
-  "penalties": 1
- },
- {
-  "player": {
-   "id": 1106,
-   "name": "Bremer",
+   "id": 247056,
+   "name": "Jacobo Ramón",
    "firstName": "",
-   "lastName": "Bremer",
-   "dateOfBirth": "1997-03-18",
-   "nationality": "Brazil",
+   "lastName": "Jacobo Ramón",
+   "dateOfBirth": "2005-06-06",
+   "nationality": "Spain",
    "section": "Defence",
    "position": null,
    "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 7397,
+   "name": "Como 1907",
+   "shortName": "Como 1907",
+   "tla": "COM",
+   "crest": "https://crests.football-data.org/7397.png",
+   "address": "Viale Sinigaglia 2 Como 22100",
+   "website": "http://www.como1907.net/",
+   "founded": 1907,
+   "clubColors": "Sky Blue / White",
+   "venue": "Stadio Giuseppe Sinigaglia",
+   "lastUpdated": "2025-02-17T16:52:41Z"
+  },
+  "playedMatches": 15,
+  "goals": 4,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 2158,
+   "name": "Mattia Zaccagni",
+   "firstName": "Mattia",
+   "lastName": "Zaccagni",
+   "dateOfBirth": "1995-06-16",
+   "nationality": "Italy",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 110,
+   "name": "SS Lazio",
+   "shortName": "Lazio",
+   "tla": "LAZ",
+   "crest": "https://crests.football-data.org/110.png",
+   "address": "Via di Santa Cornelia, 1000 Formello 00060",
+   "website": "http://www.sslazio.it",
+   "founded": 1900,
+   "clubColors": "White / Sky Blue",
+   "venue": "Stadio Olimpico",
+   "lastUpdated": "2024-04-09T16:20:32Z"
+  },
+  "playedMatches": 13,
+  "goals": 4,
+  "assists": 7,
+  "penalties": 2
+ },
+ {
+  "player": {
+   "id": 7905,
+   "name": "Scott McTominay",
+   "firstName": "Scott",
+   "lastName": "McTominay",
+   "dateOfBirth": "1996-12-08",
+   "nationality": "Scotland",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
    "lastUpdated": "2026-06-01T11:16:32Z"
+  },
+  "team": {
+   "id": 113,
+   "name": "SSC Napoli",
+   "shortName": "Napoli",
+   "tla": "NAP",
+   "crest": "https://crests.football-data.org/113.png",
+   "address": "Centro Tecnico di Castel Volturno, Via S.S. Domitana, Km 35 Castel Volturno 81030",
+   "website": "http://www.sscnapoli.it",
+   "founded": 1904,
+   "clubColors": "Sky Blue / White",
+   "venue": "Stadio San Paolo",
+   "lastUpdated": "2025-02-17T16:51:11Z"
+  },
+  "playedMatches": 12,
+  "goals": 4,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 30629,
+   "name": "Eljif Elmas",
+   "firstName": "Eljif",
+   "lastName": "Elmas",
+   "dateOfBirth": "1999-09-24",
+   "nationality": "North Macedonia",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-20T16:51:41Z"
+  },
+  "team": {
+   "id": 102,
+   "name": "Atalanta BC",
+   "shortName": "Atalanta",
+   "tla": "ATA",
+   "crest": "https://crests.football-data.org/102.png",
+   "address": "Corso Europa, 46, Zingonia Ciserano 24040",
+   "website": "http://www.atalanta.it",
+   "founded": 1904,
+   "clubColors": "Black / Blue",
+   "venue": "Stadio Atleti Azzurri d'Italia",
+   "lastUpdated": "2024-04-09T16:20:48Z"
+  },
+  "playedMatches": 14,
+  "goals": 4,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 133547,
+   "name": "Nick Woltemade",
+   "firstName": "Nick",
+   "lastName": "Woltemade",
+   "dateOfBirth": "2002-02-14",
+   "nationality": "Germany",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2025-06-24T09:41:51Z"
   },
   "team": {
    "id": 109,
@@ -832,100 +925,7 @@
    "lastUpdated": "2024-04-09T16:20:37Z"
   },
   "playedMatches": 13,
-  "goals": 3,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 192382,
-   "name": "Niccolo Pisilli",
-   "firstName": "Niccolò",
-   "lastName": "Pisilli",
-   "dateOfBirth": "2004-09-23",
-   "nationality": "Italy",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:16Z"
-  },
-  "team": {
-   "id": 100,
-   "name": "AS Roma",
-   "shortName": "Roma",
-   "tla": "ROM",
-   "crest": "https://crests.football-data.org/100.png",
-   "address": "Via di Trigoria km. 3,600 Roma 00128",
-   "website": "http://www.asroma.it",
-   "founded": 1927,
-   "clubColors": "Maroon / Orange / White",
-   "venue": "Stadio Olimpico",
-   "lastUpdated": "2025-02-17T16:53:31Z"
-  },
-  "playedMatches": 14,
-  "goals": 3,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 101431,
-   "name": "Gonçalo Ramos",
-   "firstName": "",
-   "lastName": "Gonçalo Ramos",
-   "dateOfBirth": "2001-06-20",
-   "nationality": "Portugal",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 98,
-   "name": "AC Milan",
-   "shortName": "Milan",
-   "tla": "MIL",
-   "crest": "https://crests.football-data.org/98.png",
-   "address": "Via Filippo Turati 3 Milano 20121",
-   "website": "http://www.acmilan.com",
-   "founded": 1899,
-   "clubColors": "Red / Black",
-   "venue": "Stadio Giuseppe Meazza",
-   "lastUpdated": "2024-04-09T16:20:58Z"
-  },
-  "playedMatches": 13,
-  "goals": 3,
-  "assists": 2,
-  "penalties": 1
- },
- {
-  "player": {
-   "id": 7567,
-   "name": "Jurgen Ekkelenkamp",
-   "firstName": "Jurgen",
-   "lastName": "Ekkelenkamp",
-   "dateOfBirth": "2000-04-05",
-   "nationality": "Netherlands",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:15Z"
-  },
-  "team": {
-   "id": 115,
-   "name": "Udinese Calcio",
-   "shortName": "Udinese",
-   "tla": "UDI",
-   "crest": "https://crests.football-data.org/115.png",
-   "address": "Via Agostino e Angelo Candolini 2 Udine 33100",
-   "website": "http://www.udinese.it",
-   "founded": 1896,
-   "clubColors": "White / Black",
-   "venue": "Dacia Arena",
-   "lastUpdated": "2022-02-24T07:45:52Z"
-  },
-  "playedMatches": 13,
-  "goals": 3,
+  "goals": 4,
   "assists": 1,
   "penalties": null
  }

@@ -1,0 +1,221 @@
+{
+ "id": 454,
+ "name": "Venezia FC",
+ "venue": "Stadio Pierluigi Penzo",
+ "founded": 1907,
+ "clubColors": "Orange / Black / Green",
+ "area": "Italy",
+ "coach": "Davide  Nicola",
+ "squad": [
+  {
+   "name": "Alessio Pozzi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-12-14",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lorenzo Montipò",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-02-20",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Matteo Grandi",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-10-12",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Filip Stankovic",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-02-25",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Pasquale Mazzocchi",
+   "position": "Defence",
+   "dateOfBirth": "1995-07-27",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Marin Šverko",
+   "position": "Defence",
+   "dateOfBirth": "1998-02-04",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Armel Bella Kotchap",
+   "position": "Defence",
+   "dateOfBirth": "2001-12-11",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Bartol Franjić",
+   "position": "Defence",
+   "dateOfBirth": "2000-01-14",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Juan Jesus",
+   "position": "Defence",
+   "dateOfBirth": "1991-06-10",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Redouane Halhal",
+   "position": "Defence",
+   "dateOfBirth": "2003-03-05",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Joel Schingtienne",
+   "position": "Defence",
+   "dateOfBirth": "2002-08-14",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Matias Moreno",
+   "position": "Defence",
+   "dateOfBirth": "2003-09-24",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Rufai Mohammed",
+   "position": "Defence",
+   "dateOfBirth": "2006-03-15",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Ale Gomes",
+   "position": "Defence",
+   "dateOfBirth": "2008-01-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Alfred Duncan",
+   "position": "Midfield",
+   "dateOfBirth": "1993-03-10",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Ridgeciano Haps",
+   "position": "Midfield",
+   "dateOfBirth": "1993-06-12",
+   "nationality": "Suriname"
+  },
+  {
+   "name": "Þórir Jóhann Helgason",
+   "position": "Midfield",
+   "dateOfBirth": "2000-09-28",
+   "nationality": "Iceland"
+  },
+  {
+   "name": "Toma Bašić",
+   "position": "Midfield",
+   "dateOfBirth": "1996-11-25",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Kike Pérez",
+   "position": "Midfield",
+   "dateOfBirth": "1997-02-14",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Gianluca Busio",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-28",
+   "nationality": "USA"
+  },
+  {
+   "name": "Simon Sohm",
+   "position": "Midfield",
+   "dateOfBirth": "2001-04-11",
+   "nationality": "Switzerland"
+  },
+  {
+   "name": "Thierry Correia",
+   "position": "Midfield",
+   "dateOfBirth": "1999-03-09",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Simone Panada",
+   "position": "Midfield",
+   "dateOfBirth": "2002-06-02",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Richie Sagrado",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-30",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Antoine Hainaut",
+   "position": "Midfield",
+   "dateOfBirth": "2002-02-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Matteo Dagasso",
+   "position": "Midfield",
+   "dateOfBirth": "2004-04-01",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lamine Dabo",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-30",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Toni Fernández",
+   "position": "Midfield",
+   "dateOfBirth": "2008-07-15",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Lorenzo Berardi",
+   "position": "Midfield",
+   "dateOfBirth": "2006-04-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lion Lauberbach",
+   "position": "Offence",
+   "dateOfBirth": "1998-02-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Akor Adams",
+   "position": "Offence",
+   "dateOfBirth": "2000-01-29",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "John Yeboah",
+   "position": "Offence",
+   "dateOfBirth": "2000-06-23",
+   "nationality": "Ecuador"
+  },
+  {
+   "name": "Andrea Adorante",
+   "position": "Offence",
+   "dateOfBirth": "2000-02-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Albion Rrahmani",
+   "position": "Offence",
+   "dateOfBirth": "2000-08-31",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Kornel Lisman",
+   "position": "Offence",
+   "dateOfBirth": "2006-02-20",
+   "nationality": "Poland"
+  }
+ ]
+}

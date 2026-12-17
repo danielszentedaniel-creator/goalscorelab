@@ -1,37 +1,6 @@
 [
  {
   "player": {
-   "id": 8476,
-   "name": "Amine Gouiri",
-   "firstName": "Amine",
-   "lastName": "Gouiri",
-   "dateOfBirth": "2000-02-16",
-   "nationality": "Algeria",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 11,
-   "lastUpdated": "2026-06-01T11:09:21Z"
-  },
-  "team": {
-   "id": 516,
-   "name": "Olympique de Marseille",
-   "shortName": "Marseille",
-   "tla": "MAR",
-   "crest": "https://crests.football-data.org/516.png",
-   "address": "La Commanderie, 33, traverse de La Martine Marseille 13012",
-   "website": "http://www.om.net",
-   "founded": 1898,
-   "clubColors": "White / Blue",
-   "venue": "Orange Vélodrome",
-   "lastUpdated": "2022-02-19T08:35:12Z"
-  },
-  "playedMatches": 12,
-  "goals": 9,
-  "assists": 4,
-  "penalties": 1
- },
- {
-  "player": {
    "id": 149850,
    "name": "Esteban Lepaul",
    "firstName": "Esteban",
@@ -56,10 +25,41 @@
    "venue": "Roazhon Park",
    "lastUpdated": "2022-03-20T11:21:26Z"
   },
-  "playedMatches": 9,
-  "goals": 9,
-  "assists": null,
+  "playedMatches": 11,
+  "goals": 12,
+  "assists": 2,
   "penalties": 5
+ },
+ {
+  "player": {
+   "id": 8476,
+   "name": "Amine Gouiri",
+   "firstName": "Amine",
+   "lastName": "Gouiri",
+   "dateOfBirth": "2000-02-16",
+   "nationality": "Algeria",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 11,
+   "lastUpdated": "2026-06-01T11:09:21Z"
+  },
+  "team": {
+   "id": 516,
+   "name": "Olympique de Marseille",
+   "shortName": "Marseille",
+   "tla": "MAR",
+   "crest": "https://crests.football-data.org/516.png",
+   "address": "La Commanderie, 33, traverse de La Martine Marseille 13012",
+   "website": "http://www.om.net",
+   "founded": 1898,
+   "clubColors": "White / Blue",
+   "venue": "Orange Vélodrome",
+   "lastUpdated": "2022-02-19T08:35:12Z"
+  },
+  "playedMatches": 14,
+  "goals": 11,
+  "assists": 4,
+  "penalties": 2
  },
  {
   "player": {
@@ -87,7 +87,7 @@
    "venue": "Stade Sébastien Charléty",
    "lastUpdated": "2022-06-19T00:04:35Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
   "goals": 9,
   "assists": 5,
   "penalties": 3
@@ -118,10 +118,72 @@
    "venue": "Stade de Nice",
    "lastUpdated": "2022-02-19T08:51:11Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 9,
   "assists": 2,
   "penalties": 2
+ },
+ {
+  "player": {
+   "id": 128242,
+   "name": "Cameron Archer",
+   "firstName": "Cameron",
+   "lastName": "Archer",
+   "dateOfBirth": "2001-07-21",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:33:22Z"
+  },
+  "team": {
+   "id": 519,
+   "name": "AJ Auxerre",
+   "shortName": "Auxerre",
+   "tla": "AJA",
+   "crest": "https://crests.football-data.org/519.png",
+   "address": "Route de Vaux BP 349 Auxerre 89006",
+   "website": "http://www.aja.fr",
+   "founded": 1905,
+   "clubColors": "White / Blue",
+   "venue": "Stade de l'Abbé Deschamps",
+   "lastUpdated": "2022-07-26T18:03:55Z"
+  },
+  "playedMatches": 12,
+  "goals": 7,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 98299,
+   "name": "Boulaye Dia",
+   "firstName": "Boulaye",
+   "lastName": "Dia",
+   "dateOfBirth": "1996-11-16",
+   "nationality": "Senegal",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 11,
+   "lastUpdated": "2026-06-01T11:16:31Z"
+  },
+  "team": {
+   "id": 529,
+   "name": "Stade Rennais FC 1901",
+   "shortName": "Stade Rennais",
+   "tla": "REN",
+   "crest": "https://crests.football-data.org/529.png",
+   "address": "La Piverdière - Chemin de la Taupinais CS 5390 Rennes 35039",
+   "website": "http://www.staderennais.com",
+   "founded": 1901,
+   "clubColors": "Red / Black",
+   "venue": "Roazhon Park",
+   "lastUpdated": "2022-03-20T11:21:26Z"
+  },
+  "playedMatches": 12,
+  "goals": 7,
+  "assists": null,
+  "penalties": 1
  },
  {
   "player": {
@@ -149,7 +211,7 @@
    "venue": "MMArena",
    "lastUpdated": "2026-09-21T11:19:51Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
   "goals": 6,
   "assists": null,
   "penalties": 1
@@ -180,41 +242,72 @@
    "venue": "Parc des Princes",
    "lastUpdated": "2022-02-10T19:07:11Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 6,
-  "assists": 1,
+  "assists": 2,
   "penalties": null
  },
  {
   "player": {
-   "id": 128242,
-   "name": "Cameron Archer",
-   "firstName": "Cameron",
-   "lastName": "Archer",
-   "dateOfBirth": "2001-07-21",
-   "nationality": "England",
+   "id": 137515,
+   "name": "Amine El Ouazzani",
+   "firstName": "Amine",
+   "lastName": "El Ouazzani",
+   "dateOfBirth": "2001-07-15",
+   "nationality": "France",
    "section": "Offence",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:33:22Z"
+   "lastUpdated": "2026-04-22T09:42:19Z"
   },
   "team": {
-   "id": 519,
-   "name": "AJ Auxerre",
-   "shortName": "Auxerre",
-   "tla": "AJA",
-   "crest": "https://crests.football-data.org/519.png",
-   "address": "Route de Vaux BP 349 Auxerre 89006",
-   "website": "http://www.aja.fr",
-   "founded": 1905,
-   "clubColors": "White / Blue",
-   "venue": "Stade de l'Abbé Deschamps",
-   "lastUpdated": "2022-07-26T18:03:55Z"
+   "id": 532,
+   "name": "Angers SCO",
+   "shortName": "Angers SCO",
+   "tla": "ANG",
+   "crest": "https://crests.football-data.org/532.png",
+   "address": "73 boulevard Jacques Portet, BP 20212 Angers 49002",
+   "website": "http://www.angers-sco.fr",
+   "founded": 1919,
+   "clubColors": "Black / White / Gold",
+   "venue": "Stade Raymond Kopa",
+   "lastUpdated": "2024-07-29T17:20:31Z"
   },
-  "playedMatches": 10,
+  "playedMatches": 12,
   "goals": 6,
-  "assists": null,
-  "penalties": null
+  "assists": 1,
+  "penalties": 1
+ },
+ {
+  "player": {
+   "id": 723,
+   "name": "Ludovic Ajorque",
+   "firstName": "Ludovic",
+   "lastName": "Ajorque",
+   "dateOfBirth": "1994-02-25",
+   "nationality": "France",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 25,
+   "lastUpdated": "2026-07-27T19:57:39Z"
+  },
+  "team": {
+   "id": 512,
+   "name": "Stade Brestois 29",
+   "shortName": "Brest",
+   "tla": "BRE",
+   "crest": "https://crests.football-data.org/512.png",
+   "address": "Port de Plaisance, 470 bis rue Alain Colas Brest 29200",
+   "website": "http://www.stade-brestois.com",
+   "founded": 1903,
+   "clubColors": "White / Red",
+   "venue": "Stade Francis-Le Blé",
+   "lastUpdated": "2026-07-04T12:08:19Z"
+  },
+  "playedMatches": 14,
+  "goals": 6,
+  "assists": 2,
+  "penalties": 1
  },
  {
   "player": {
@@ -242,7 +335,7 @@
    "venue": "Stadium Municipal",
    "lastUpdated": "2026-07-04T12:07:20Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 12,
   "goals": 6,
   "assists": 2,
   "penalties": 3
@@ -273,38 +366,38 @@
    "venue": "Stade Bollaert-Delelis",
    "lastUpdated": "2026-01-19T12:05:38Z"
   },
-  "playedMatches": 7,
+  "playedMatches": 9,
   "goals": 6,
   "assists": 1,
   "penalties": null
  },
  {
   "player": {
-   "id": 98299,
-   "name": "Boulaye Dia",
-   "firstName": "Boulaye",
-   "lastName": "Dia",
-   "dateOfBirth": "1996-11-16",
-   "nationality": "Senegal",
+   "id": 4072,
+   "name": "Josh Maja",
+   "firstName": "Josh",
+   "lastName": "Maja",
+   "dateOfBirth": "1998-12-27",
+   "nationality": "Nigeria",
    "section": "Offence",
    "position": null,
-   "shirtNumber": 11,
-   "lastUpdated": "2026-06-01T11:16:31Z"
+   "shirtNumber": 9,
+   "lastUpdated": "2026-07-15T09:33:22Z"
   },
   "team": {
-   "id": 529,
-   "name": "Stade Rennais FC 1901",
-   "shortName": "Stade Rennais",
-   "tla": "REN",
-   "crest": "https://crests.football-data.org/529.png",
-   "address": "La Piverdière - Chemin de la Taupinais CS 5390 Rennes 35039",
-   "website": "http://www.staderennais.com",
-   "founded": 1901,
-   "clubColors": "Red / Black",
-   "venue": "Roazhon Park",
-   "lastUpdated": "2022-03-20T11:21:26Z"
+   "id": 533,
+   "name": "Le Havre AC",
+   "shortName": "Le Havre",
+   "tla": "HAC",
+   "crest": "https://crests.football-data.org/533.png",
+   "address": "2 route du château BP 90 Saint-Laurent-de-Brèvedent 76700",
+   "website": "http://www.hac-foot.com",
+   "founded": 1872,
+   "clubColors": "Sky Blue / Navy Blue",
+   "venue": "Stade Océane",
+   "lastUpdated": "2022-06-19T00:03:33Z"
   },
-  "playedMatches": 10,
+  "playedMatches": 14,
   "goals": 6,
   "assists": null,
   "penalties": 1
@@ -335,72 +428,10 @@
    "venue": "Stade Bollaert-Delelis",
    "lastUpdated": "2026-01-19T12:05:38Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
   "goals": 5,
-  "assists": 9,
+  "assists": 10,
   "penalties": 3
- },
- {
-  "player": {
-   "id": 723,
-   "name": "Ludovic Ajorque",
-   "firstName": "Ludovic",
-   "lastName": "Ajorque",
-   "dateOfBirth": "1994-02-25",
-   "nationality": "France",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 25,
-   "lastUpdated": "2026-07-27T19:57:39Z"
-  },
-  "team": {
-   "id": 512,
-   "name": "Stade Brestois 29",
-   "shortName": "Brest",
-   "tla": "BRE",
-   "crest": "https://crests.football-data.org/512.png",
-   "address": "Port de Plaisance, 470 bis rue Alain Colas Brest 29200",
-   "website": "http://www.stade-brestois.com",
-   "founded": 1903,
-   "clubColors": "White / Red",
-   "venue": "Stade Francis-Le Blé",
-   "lastUpdated": "2026-07-04T12:08:19Z"
-  },
-  "playedMatches": 12,
-  "goals": 5,
-  "assists": 1,
-  "penalties": 1
- },
- {
-  "player": {
-   "id": 4072,
-   "name": "Josh Maja",
-   "firstName": "Josh",
-   "lastName": "Maja",
-   "dateOfBirth": "1998-12-27",
-   "nationality": "Nigeria",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 9,
-   "lastUpdated": "2026-07-15T09:33:22Z"
-  },
-  "team": {
-   "id": 533,
-   "name": "Le Havre AC",
-   "shortName": "Le Havre",
-   "tla": "HAC",
-   "crest": "https://crests.football-data.org/533.png",
-   "address": "2 route du château BP 90 Saint-Laurent-de-Brèvedent 76700",
-   "website": "http://www.hac-foot.com",
-   "founded": 1872,
-   "clubColors": "Sky Blue / Navy Blue",
-   "venue": "Stade Océane",
-   "lastUpdated": "2022-06-19T00:03:33Z"
-  },
-  "playedMatches": 12,
-  "goals": 5,
-  "assists": null,
-  "penalties": 1
  },
  {
   "player": {
@@ -428,7 +459,7 @@
    "venue": "Stade Francis-Le Blé",
    "lastUpdated": "2026-07-04T12:08:19Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 4,
   "assists": 3,
   "penalties": 1
@@ -459,9 +490,9 @@
    "venue": "Roazhon Park",
    "lastUpdated": "2022-03-20T11:21:26Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
   "goals": 4,
-  "assists": 1,
+  "assists": 2,
   "penalties": null
  },
  {
@@ -490,41 +521,10 @@
    "venue": "Stade de la Meinau",
    "lastUpdated": "2022-02-19T08:40:46Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
   "goals": 4,
   "assists": 4,
   "penalties": null
- },
- {
-  "player": {
-   "id": 137515,
-   "name": "Amine El Ouazzani",
-   "firstName": "Amine",
-   "lastName": "El Ouazzani",
-   "dateOfBirth": "2001-07-15",
-   "nationality": "France",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-04-22T09:42:19Z"
-  },
-  "team": {
-   "id": 532,
-   "name": "Angers SCO",
-   "shortName": "Angers SCO",
-   "tla": "ANG",
-   "crest": "https://crests.football-data.org/532.png",
-   "address": "73 boulevard Jacques Portet, BP 20212 Angers 49002",
-   "website": "http://www.angers-sco.fr",
-   "founded": 1919,
-   "clubColors": "Black / White / Gold",
-   "venue": "Stade Raymond Kopa",
-   "lastUpdated": "2024-07-29T17:20:31Z"
-  },
-  "playedMatches": 10,
-  "goals": 4,
-  "assists": 1,
-  "penalties": 1
  },
  {
   "player": {
@@ -559,6 +559,37 @@
  },
  {
   "player": {
+   "id": 119460,
+   "name": "Ayase Ueda",
+   "firstName": "Ayase",
+   "lastName": "Ueda",
+   "dateOfBirth": "1998-08-28",
+   "nationality": "Japan",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 36,
+   "lastUpdated": "2026-06-03T10:06:38Z"
+  },
+  "team": {
+   "id": 521,
+   "name": "Lille OSC",
+   "shortName": "Lille",
+   "tla": "LIL",
+   "crest": "https://crests.football-data.org/521.png",
+   "address": "Grand Rue 59, 780 Camphin-en-Pévèle Lille null",
+   "website": "http://www.losc.fr",
+   "founded": 1944,
+   "clubColors": "White / Red",
+   "venue": "Stade Pierre-Mauroy",
+   "lastUpdated": "2024-07-29T17:19:48Z"
+  },
+  "playedMatches": 8,
+  "goals": 4,
+  "assists": null,
+  "penalties": 1
+ },
+ {
+  "player": {
    "id": 184726,
    "name": "Ernest Nuamah",
    "firstName": "Ernest",
@@ -583,7 +614,7 @@
    "venue": "Groupama Stadium",
    "lastUpdated": "2024-07-29T17:19:54Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
   "goals": 4,
   "assists": 1,
   "penalties": null
@@ -614,9 +645,71 @@
    "venue": "Stadium Municipal",
    "lastUpdated": "2026-07-04T12:07:20Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 4,
   "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 170412,
+   "name": "Matthis Abline",
+   "firstName": "Matthis",
+   "lastName": "Abline",
+   "dateOfBirth": "2003-03-28",
+   "nationality": "France",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-27T20:01:50Z"
+  },
+  "team": {
+   "id": 548,
+   "name": "AS Monaco FC",
+   "shortName": "Monaco",
+   "tla": "ASM",
+   "crest": "https://crests.football-data.org/548.png",
+   "address": "Avenue des Castellans Monaco 98000",
+   "website": "http://www.asmonaco.com",
+   "founded": 1919,
+   "clubColors": "Red / White",
+   "venue": "Stade Louis II.",
+   "lastUpdated": "2021-11-06T13:27:09Z"
+  },
+  "playedMatches": 13,
+  "goals": 4,
+  "assists": 2,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 1023,
+   "name": "Jonathan Clauss",
+   "firstName": "Jonathan",
+   "lastName": "Clauss",
+   "dateOfBirth": "1992-09-25",
+   "nationality": "France",
+   "section": "Defence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-27T19:57:39Z"
+  },
+  "team": {
+   "id": 522,
+   "name": "OGC Nice",
+   "shortName": "Nice",
+   "tla": "NIC",
+   "crest": "https://crests.football-data.org/522.png",
+   "address": "35, avenue du Ray Nice 06100",
+   "website": "http://www.ogcnice.com",
+   "founded": 1904,
+   "clubColors": "Red / Black",
+   "venue": "Stade de Nice",
+   "lastUpdated": "2022-02-19T08:51:11Z"
+  },
+  "playedMatches": 14,
+  "goals": 4,
+  "assists": 4,
   "penalties": null
  },
  {
@@ -645,7 +738,7 @@
    "venue": "Orange Vélodrome",
    "lastUpdated": "2022-02-19T08:35:12Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
   "goals": 4,
   "assists": 1,
   "penalties": 1
@@ -683,6 +776,37 @@
  },
  {
   "player": {
+   "id": 131040,
+   "name": "Folarin Balogun",
+   "firstName": "Folarin",
+   "lastName": "Balogun",
+   "dateOfBirth": "2001-07-03",
+   "nationality": "USA",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:31Z"
+  },
+  "team": {
+   "id": 548,
+   "name": "AS Monaco FC",
+   "shortName": "Monaco",
+   "tla": "ASM",
+   "crest": "https://crests.football-data.org/548.png",
+   "address": "Avenue des Castellans Monaco 98000",
+   "website": "http://www.asmonaco.com",
+   "founded": 1919,
+   "clubColors": "Red / White",
+   "venue": "Stade Louis II.",
+   "lastUpdated": "2021-11-06T13:27:09Z"
+  },
+  "playedMatches": 11,
+  "goals": 4,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 4289,
    "name": "Daniel Namaso",
    "firstName": "Danny",
@@ -707,7 +831,7 @@
    "venue": "Stade de l'Abbé Deschamps",
    "lastUpdated": "2022-07-26T18:03:55Z"
   },
-  "playedMatches": 10,
+  "playedMatches": 11,
   "goals": 3,
   "assists": 2,
   "penalties": 1
@@ -738,7 +862,7 @@
    "venue": "Stade Pierre-Mauroy",
    "lastUpdated": "2024-07-29T17:19:48Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
   "goals": 3,
   "assists": 2,
   "penalties": 1
@@ -769,7 +893,7 @@
    "venue": "Parc des Princes",
    "lastUpdated": "2022-02-10T19:07:11Z"
   },
-  "playedMatches": 9,
+  "playedMatches": 10,
   "goals": 3,
   "assists": null,
   "penalties": null
@@ -800,131 +924,7 @@
    "venue": "Stadium Municipal",
    "lastUpdated": "2026-07-04T12:07:20Z"
   },
-  "playedMatches": 13,
-  "goals": 3,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 119460,
-   "name": "Ayase Ueda",
-   "firstName": "Ayase",
-   "lastName": "Ueda",
-   "dateOfBirth": "1998-08-28",
-   "nationality": "Japan",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 36,
-   "lastUpdated": "2026-06-03T10:06:38Z"
-  },
-  "team": {
-   "id": 521,
-   "name": "Lille OSC",
-   "shortName": "Lille",
-   "tla": "LIL",
-   "crest": "https://crests.football-data.org/521.png",
-   "address": "Grand Rue 59, 780 Camphin-en-Pévèle Lille null",
-   "website": "http://www.losc.fr",
-   "founded": 1944,
-   "clubColors": "White / Red",
-   "venue": "Stade Pierre-Mauroy",
-   "lastUpdated": "2024-07-29T17:19:48Z"
-  },
-  "playedMatches": 6,
-  "goals": 3,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 292172,
-   "name": "Adil Bourabaa",
-   "firstName": "Adil",
-   "lastName": "Bourabaa",
-   "dateOfBirth": "2005-03-09",
-   "nationality": "Algeria",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-05-09T09:46:41Z"
-  },
-  "team": {
-   "id": 535,
-   "name": "Le Mans FC",
-   "shortName": "Le Mans",
-   "tla": "LMF",
-   "crest": "https://crests.football-data.org/535.png",
-   "address": "La Pincenardière Le Mans 72230",
-   "website": "http://www.lemansfc.fr/",
-   "founded": 1985,
-   "clubColors": "Red / Yellow",
-   "venue": "MMArena",
-   "lastUpdated": "2026-09-21T11:19:51Z"
-  },
-  "playedMatches": 5,
-  "goals": 3,
-  "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 134600,
-   "name": "Antoine Mille",
-   "firstName": "Antoine",
-   "lastName": "Mille",
-   "dateOfBirth": "1997-08-14",
-   "nationality": "France",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-27T19:57:38Z"
-  },
-  "team": {
-   "id": 531,
-   "name": "ES Troyes AC",
-   "shortName": "Troyes",
-   "tla": "ETR",
-   "crest": "https://crests.football-data.org/531.png",
-   "address": "29bis Rue Saint-Exupéry Pont-Sainte-Marie 10158",
-   "website": "http://www.estac.fr",
-   "founded": 1986,
-   "clubColors": "Blue / White",
-   "venue": "Stade de l'Aube",
-   "lastUpdated": "2024-07-29T17:20:22Z"
-  },
-  "playedMatches": 12,
-  "goals": 3,
-  "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 136733,
-   "name": "Gio Reyna",
-   "firstName": "Gio",
-   "lastName": "Reyna",
-   "dateOfBirth": "2002-11-13",
-   "nationality": "USA",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 576,
-   "name": "RC Strasbourg Alsace",
-   "shortName": "Strasbourg",
-   "tla": "RC ",
-   "crest": "https://crests.football-data.org/576.png",
-   "address": "12 Rue Extenwoerth Strasbourg 67000",
-   "website": "http://www.rcstrasbourgalsace.fr",
-   "founded": 1906,
-   "clubColors": "Blue / White",
-   "venue": "Stade de la Meinau",
-   "lastUpdated": "2022-02-19T08:40:46Z"
-  },
-  "playedMatches": 11,
+  "playedMatches": 14,
   "goals": 3,
   "assists": null,
   "penalties": null

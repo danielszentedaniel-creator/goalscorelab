@@ -25,10 +25,10 @@
    "venue": "Camp Nou",
    "lastUpdated": "2024-07-29T17:09:22Z"
   },
-  "playedMatches": 14,
-  "goals": 19,
-  "assists": 2,
-  "penalties": 4
+  "playedMatches": 16,
+  "goals": 22,
+  "assists": 3,
+  "penalties": 5
  },
  {
   "player": {
@@ -56,10 +56,10 @@
    "venue": "Estadio Santiago Bernabéu",
    "lastUpdated": "2022-02-19T08:59:31Z"
   },
-  "playedMatches": 15,
-  "goals": 14,
+  "playedMatches": 17,
+  "goals": 15,
   "assists": 3,
-  "penalties": 3
+  "penalties": 4
  },
  {
   "player": {
@@ -87,8 +87,8 @@
    "venue": "Campos de Sport de El Sardinero",
    "lastUpdated": "2023-04-28T08:38:16Z"
   },
-  "playedMatches": 14,
-  "goals": 12,
+  "playedMatches": 16,
+  "goals": 13,
   "assists": null,
   "penalties": null
  },
@@ -125,6 +125,37 @@
  },
  {
   "player": {
+   "id": 214533,
+   "name": "Fermín López",
+   "firstName": "",
+   "lastName": "Fermín López",
+   "dateOfBirth": "2003-05-11",
+   "nationality": "Spain",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-09T17:00:05Z"
+  },
+  "team": {
+   "id": 81,
+   "name": "FC Barcelona",
+   "shortName": "Barça",
+   "tla": "FCB",
+   "crest": "https://crests.football-data.org/81.png",
+   "address": "Avenida Arístides Maillol s/n Barcelona 08028",
+   "website": "http://www.fcbarcelona.com",
+   "founded": 1899,
+   "clubColors": "Red / Navy Blue / Orange",
+   "venue": "Camp Nou",
+   "lastUpdated": "2024-07-29T17:09:22Z"
+  },
+  "playedMatches": 15,
+  "goals": 10,
+  "assists": 6,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 2237,
    "name": "Ante Budimir",
    "firstName": "Ante",
@@ -149,10 +180,10 @@
    "venue": "Estadio El Sadar",
    "lastUpdated": "2024-07-29T17:09:06Z"
   },
-  "playedMatches": 14,
-  "goals": 9,
+  "playedMatches": 16,
+  "goals": 10,
   "assists": null,
-  "penalties": 4
+  "penalties": 5
  },
  {
   "player": {
@@ -180,40 +211,102 @@
    "venue": "RCDE Stadium",
    "lastUpdated": "2024-07-29T17:09:12Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 8,
-  "assists": null,
+  "assists": 1,
   "penalties": null
  },
  {
   "player": {
-   "id": 214533,
-   "name": "Fermín López",
+   "id": 16739,
+   "name": "Alejandro Grimaldo",
    "firstName": "",
-   "lastName": "Fermín López",
-   "dateOfBirth": "2003-05-11",
+   "lastName": "Álex Grimaldo",
+   "dateOfBirth": "1995-09-20",
+   "nationality": "Spain",
+   "section": "Defence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:30Z"
+  },
+  "team": {
+   "id": 78,
+   "name": "Club Atlético de Madrid",
+   "shortName": "Atleti",
+   "tla": "ATL",
+   "crest": "https://crests.football-data.org/78.png",
+   "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
+   "website": "http://www.clubatleticodemadrid.com",
+   "founded": 1903,
+   "clubColors": "Red / White / Blue",
+   "venue": "Estadio Wanda Metropolitano",
+   "lastUpdated": "2026-07-04T11:58:34Z"
+  },
+  "playedMatches": 17,
+  "goals": 8,
+  "assists": 2,
+  "penalties": 5
+ },
+ {
+  "player": {
+   "id": 7801,
+   "name": "Pierre-Emerick Aubameyang",
+   "firstName": "Pierre-Emerick",
+   "lastName": "Aubameyang",
+   "dateOfBirth": "1989-06-18",
+   "nationality": "Gabon",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-09T17:00:06Z"
+  },
+  "team": {
+   "id": 560,
+   "name": "RC Deportivo La Coruña",
+   "shortName": "Deportivo",
+   "tla": "DEP",
+   "crest": "https://crests.football-data.org/560.png",
+   "address": "Plaza de Pontevedra, 19 A Coruña 15003",
+   "website": "http://www.rcdeportivo.es",
+   "founded": 1906,
+   "clubColors": "Blue / White",
+   "venue": "Estadio Abanca-Riazor",
+   "lastUpdated": "2024-07-29T17:11:14Z"
+  },
+  "playedMatches": 13,
+  "goals": 7,
+  "assists": 2,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 213278,
+   "name": "Álex Baena",
+   "firstName": "",
+   "lastName": "Álex Baena",
+   "dateOfBirth": "2001-07-20",
    "nationality": "Spain",
    "section": "Midfield",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-08-09T17:00:05Z"
+   "lastUpdated": "2026-06-01T11:16:30Z"
   },
   "team": {
-   "id": 81,
-   "name": "FC Barcelona",
-   "shortName": "Barça",
-   "tla": "FCB",
-   "crest": "https://crests.football-data.org/81.png",
-   "address": "Avenida Arístides Maillol s/n Barcelona 08028",
-   "website": "http://www.fcbarcelona.com",
-   "founded": 1899,
-   "clubColors": "Red / Navy Blue / Orange",
-   "venue": "Camp Nou",
-   "lastUpdated": "2024-07-29T17:09:22Z"
+   "id": 78,
+   "name": "Club Atlético de Madrid",
+   "shortName": "Atleti",
+   "tla": "ATL",
+   "crest": "https://crests.football-data.org/78.png",
+   "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
+   "website": "http://www.clubatleticodemadrid.com",
+   "founded": 1903,
+   "clubColors": "Red / White / Blue",
+   "venue": "Estadio Wanda Metropolitano",
+   "lastUpdated": "2026-07-04T11:58:34Z"
   },
-  "playedMatches": 13,
-  "goals": 8,
-  "assists": 5,
+  "playedMatches": 16,
+  "goals": 7,
+  "assists": 4,
   "penalties": null
  },
  {
@@ -242,7 +335,7 @@
    "venue": "Estadio del Rayo Vallecano",
    "lastUpdated": "2024-07-29T17:10:35Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 7,
   "assists": 2,
   "penalties": null
@@ -273,7 +366,7 @@
    "venue": "Estadio de Mendizorroza",
    "lastUpdated": "2022-02-19T08:23:45Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 7,
   "assists": 1,
   "penalties": 2
@@ -304,164 +397,9 @@
    "venue": "Estadio La Rosaleda",
    "lastUpdated": "2022-07-26T17:35:29Z"
   },
-  "playedMatches": 10,
+  "playedMatches": 12,
   "goals": 7,
   "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 7801,
-   "name": "Pierre-Emerick Aubameyang",
-   "firstName": "Pierre-Emerick",
-   "lastName": "Aubameyang",
-   "dateOfBirth": "1989-06-18",
-   "nationality": "Gabon",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-09T17:00:06Z"
-  },
-  "team": {
-   "id": 560,
-   "name": "RC Deportivo La Coruña",
-   "shortName": "Deportivo",
-   "tla": "DEP",
-   "crest": "https://crests.football-data.org/560.png",
-   "address": "Plaza de Pontevedra, 19 A Coruña 15003",
-   "website": "http://www.rcdeportivo.es",
-   "founded": 1906,
-   "clubColors": "Blue / White",
-   "venue": "Estadio Abanca-Riazor",
-   "lastUpdated": "2024-07-29T17:11:14Z"
-  },
-  "playedMatches": 11,
-  "goals": 6,
-  "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 213278,
-   "name": "Álex Baena",
-   "firstName": "",
-   "lastName": "Álex Baena",
-   "dateOfBirth": "2001-07-20",
-   "nationality": "Spain",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:30Z"
-  },
-  "team": {
-   "id": 78,
-   "name": "Club Atlético de Madrid",
-   "shortName": "Atleti",
-   "tla": "ATL",
-   "crest": "https://crests.football-data.org/78.png",
-   "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
-   "website": "http://www.clubatleticodemadrid.com",
-   "founded": 1903,
-   "clubColors": "Red / White / Blue",
-   "venue": "Estadio Wanda Metropolitano",
-   "lastUpdated": "2026-07-04T11:58:34Z"
-  },
-  "playedMatches": 15,
-  "goals": 6,
-  "assists": 4,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 214497,
-   "name": "Fer Niño",
-   "firstName": "",
-   "lastName": "Fer Niño",
-   "dateOfBirth": "2000-10-24",
-   "nationality": "Spain",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2023-09-18T09:02:26Z"
-  },
-  "team": {
-   "id": 285,
-   "name": "Elche CF",
-   "shortName": "Elche",
-   "tla": "ELC",
-   "crest": "https://crests.football-data.org/285.png",
-   "address": "Avenida Manuel Martínez Valero, 3 Elche 03208",
-   "website": "http://www.elchecf.es",
-   "founded": 1923,
-   "clubColors": "White / Green",
-   "venue": "Estadio Manuel Martínez Valero",
-   "lastUpdated": "2022-02-24T07:42:28Z"
-  },
-  "playedMatches": 14,
-  "goals": 6,
-  "assists": null,
-  "penalties": 1
- },
- {
-  "player": {
-   "id": 16739,
-   "name": "Alejandro Grimaldo",
-   "firstName": "",
-   "lastName": "Álex Grimaldo",
-   "dateOfBirth": "1995-09-20",
-   "nationality": "Spain",
-   "section": "Defence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:30Z"
-  },
-  "team": {
-   "id": 78,
-   "name": "Club Atlético de Madrid",
-   "shortName": "Atleti",
-   "tla": "ATL",
-   "crest": "https://crests.football-data.org/78.png",
-   "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
-   "website": "http://www.clubatleticodemadrid.com",
-   "founded": 1903,
-   "clubColors": "Red / White / Blue",
-   "venue": "Estadio Wanda Metropolitano",
-   "lastUpdated": "2026-07-04T11:58:34Z"
-  },
-  "playedMatches": 15,
-  "goals": 6,
-  "assists": 2,
-  "penalties": 4
- },
- {
-  "player": {
-   "id": 125010,
-   "name": "Jude Bellingham",
-   "firstName": "Jude",
-   "lastName": "Bellingham",
-   "dateOfBirth": "2003-06-29",
-   "nationality": "England",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 86,
-   "name": "Real Madrid CF",
-   "shortName": "Real Madrid",
-   "tla": "RMA",
-   "crest": "https://crests.football-data.org/86.png",
-   "address": "Avenida Concha Espina, 1 Madrid 28036",
-   "website": "http://www.realmadrid.com",
-   "founded": 1902,
-   "clubColors": "White / Purple",
-   "venue": "Estadio Santiago Bernabéu",
-   "lastUpdated": "2022-02-19T08:59:31Z"
-  },
-  "playedMatches": 14,
-  "goals": 5,
-  "assists": 4,
   "penalties": null
  },
  {
@@ -490,8 +428,8 @@
    "venue": "Estadio de la Cerámica",
    "lastUpdated": "2022-02-22T18:26:04Z"
   },
-  "playedMatches": 14,
-  "goals": 5,
+  "playedMatches": 16,
+  "goals": 6,
   "assists": 1,
   "penalties": 2
  },
@@ -521,41 +459,41 @@
    "venue": "Estadio Municipal de Anoeta",
    "lastUpdated": "2024-07-29T17:10:27Z"
   },
-  "playedMatches": 15,
-  "goals": 5,
+  "playedMatches": 17,
+  "goals": 6,
   "assists": null,
   "penalties": null
  },
  {
   "player": {
-   "id": 180282,
-   "name": "Brugui",
+   "id": 214497,
+   "name": "Fer Niño",
    "firstName": "",
-   "lastName": "Roger Brugué",
-   "dateOfBirth": "1996-11-04",
+   "lastName": "Fer Niño",
+   "dateOfBirth": "2000-10-24",
    "nationality": "Spain",
    "section": "Offence",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2024-08-25T09:45:46Z"
+   "lastUpdated": "2023-09-18T09:02:26Z"
   },
   "team": {
-   "id": 88,
-   "name": "Levante UD",
-   "shortName": "Levante",
-   "tla": "LEV",
-   "crest": "https://crests.football-data.org/88.png",
-   "address": "Calle San Vicente de Paúl, 44 Valencia 46019",
-   "website": "http://www.levanteud.com",
-   "founded": 1909,
-   "clubColors": "Crimson / Blue",
-   "venue": "Estadio Ciudad de Valencia",
-   "lastUpdated": "2024-07-29T17:11:36Z"
+   "id": 285,
+   "name": "Elche CF",
+   "shortName": "Elche",
+   "tla": "ELC",
+   "crest": "https://crests.football-data.org/285.png",
+   "address": "Avenida Manuel Martínez Valero, 3 Elche 03208",
+   "website": "http://www.elchecf.es",
+   "founded": 1923,
+   "clubColors": "White / Green",
+   "venue": "Estadio Manuel Martínez Valero",
+   "lastUpdated": "2022-02-24T07:42:28Z"
   },
-  "playedMatches": 13,
-  "goals": 5,
-  "assists": 1,
-  "penalties": null
+  "playedMatches": 16,
+  "goals": 6,
+  "assists": null,
+  "penalties": 1
  },
  {
   "player": {
@@ -583,41 +521,10 @@
    "venue": "San Mamés",
    "lastUpdated": "2022-03-06T09:31:27Z"
   },
-  "playedMatches": 14,
-  "goals": 5,
-  "assists": 4,
+  "playedMatches": 16,
+  "goals": 6,
+  "assists": 6,
   "penalties": 2
- },
- {
-  "player": {
-   "id": 8474,
-   "name": "Mariano Díaz",
-   "firstName": "Mariano",
-   "lastName": "Díaz",
-   "dateOfBirth": "1993-08-01",
-   "nationality": "Dominican Republic",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-09T17:00:04Z"
-  },
-  "team": {
-   "id": 263,
-   "name": "Deportivo Alavés",
-   "shortName": "Alavés",
-   "tla": "ALA",
-   "crest": "https://crests.football-data.org/263.png",
-   "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
-   "website": "http://www.alaves.com",
-   "founded": 1921,
-   "clubColors": "Blue / White",
-   "venue": "Estadio de Mendizorroza",
-   "lastUpdated": "2022-02-19T08:23:45Z"
-  },
-  "playedMatches": 15,
-  "goals": 4,
-  "assists": 5,
-  "penalties": null
  },
  {
   "player": {
@@ -645,9 +552,40 @@
    "venue": "Estadio Ramón Sánchez Pizjuán",
    "lastUpdated": "2024-07-29T17:09:57Z"
   },
-  "playedMatches": 13,
-  "goals": 4,
+  "playedMatches": 15,
+  "goals": 5,
   "assists": 2,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 125010,
+   "name": "Jude Bellingham",
+   "firstName": "Jude",
+   "lastName": "Bellingham",
+   "dateOfBirth": "2003-06-29",
+   "nationality": "England",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:29Z"
+  },
+  "team": {
+   "id": 86,
+   "name": "Real Madrid CF",
+   "shortName": "Real Madrid",
+   "tla": "RMA",
+   "crest": "https://crests.football-data.org/86.png",
+   "address": "Avenida Concha Espina, 1 Madrid 28036",
+   "website": "http://www.realmadrid.com",
+   "founded": 1902,
+   "clubColors": "White / Purple",
+   "venue": "Estadio Santiago Bernabéu",
+   "lastUpdated": "2022-02-19T08:59:31Z"
+  },
+  "playedMatches": 16,
+  "goals": 5,
+  "assists": 6,
   "penalties": null
  },
  {
@@ -676,71 +614,40 @@
    "venue": "Estadio Wanda Metropolitano",
    "lastUpdated": "2026-07-04T11:58:34Z"
   },
-  "playedMatches": 15,
-  "goals": 4,
-  "assists": 2,
+  "playedMatches": 17,
+  "goals": 5,
+  "assists": 3,
   "penalties": null
  },
  {
   "player": {
-   "id": 274546,
-   "name": "Pablo García",
+   "id": 180282,
+   "name": "Brugui",
    "firstName": "",
-   "lastName": "Pablo García",
-   "dateOfBirth": "2006-08-15",
+   "lastName": "Roger Brugué",
+   "dateOfBirth": "1996-11-04",
    "nationality": "Spain",
    "section": "Offence",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2025-09-23T09:42:15Z"
+   "lastUpdated": "2024-08-25T09:45:46Z"
   },
   "team": {
-   "id": 5335,
-   "name": "Real Racing Club de Santander",
-   "shortName": "Santander",
-   "tla": "SAN",
-   "crest": "https://crests.football-data.org/5335.png",
-   "address": "Calle Real Racing Club, s/n Santander 39005",
-   "website": "http://www.realracingclub.com",
-   "founded": 1913,
-   "clubColors": "White / Black / Green",
-   "venue": "Campos de Sport de El Sardinero",
-   "lastUpdated": "2023-04-28T08:38:16Z"
+   "id": 88,
+   "name": "Levante UD",
+   "shortName": "Levante",
+   "tla": "LEV",
+   "crest": "https://crests.football-data.org/88.png",
+   "address": "Calle San Vicente de Paúl, 44 Valencia 46019",
+   "website": "http://www.levanteud.com",
+   "founded": 1909,
+   "clubColors": "Crimson / Blue",
+   "venue": "Estadio Ciudad de Valencia",
+   "lastUpdated": "2024-07-29T17:11:36Z"
   },
-  "playedMatches": 14,
-  "goals": 4,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 182319,
-   "name": "Orri Oskarsson",
-   "firstName": "Orri",
-   "lastName": "Óskarsson",
-   "dateOfBirth": "2004-08-29",
-   "nationality": "Iceland",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2025-02-05T09:42:25Z"
-  },
-  "team": {
-   "id": 92,
-   "name": "Real Sociedad de Fútbol",
-   "shortName": "Real Sociedad",
-   "tla": "RSO",
-   "crest": "https://crests.football-data.org/92.png",
-   "address": "Anoeta Pasalekua, 1 San Sebastián 20014",
-   "website": "http://www.realsociedad.com",
-   "founded": 1903,
-   "clubColors": "Blue / White",
-   "venue": "Estadio Municipal de Anoeta",
-   "lastUpdated": "2024-07-29T17:10:27Z"
-  },
-  "playedMatches": 13,
-  "goals": 4,
-  "assists": null,
+  "playedMatches": 15,
+  "goals": 5,
+  "assists": 1,
   "penalties": null
  },
  {
@@ -769,40 +676,9 @@
    "venue": "Estadio Santiago Bernabéu",
    "lastUpdated": "2022-02-19T08:59:31Z"
   },
-  "playedMatches": 15,
-  "goals": 4,
-  "assists": 6,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 156746,
-   "name": "Iván Romero",
-   "firstName": "",
-   "lastName": "Iván Romero",
-   "dateOfBirth": "2001-04-10",
-   "nationality": "Spain",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2024-08-05T08:21:34Z"
-  },
-  "team": {
-   "id": 88,
-   "name": "Levante UD",
-   "shortName": "Levante",
-   "tla": "LEV",
-   "crest": "https://crests.football-data.org/88.png",
-   "address": "Calle San Vicente de Paúl, 44 Valencia 46019",
-   "website": "http://www.levanteud.com",
-   "founded": 1909,
-   "clubColors": "Crimson / Blue",
-   "venue": "Estadio Ciudad de Valencia",
-   "lastUpdated": "2024-07-29T17:11:36Z"
-  },
-  "playedMatches": 14,
-  "goals": 4,
-  "assists": null,
+  "playedMatches": 17,
+  "goals": 5,
+  "assists": 7,
   "penalties": null
  },
  {
@@ -831,9 +707,133 @@
    "venue": "Estadio Wanda Metropolitano",
    "lastUpdated": "2026-07-04T11:58:34Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 14,
+  "goals": 5,
+  "assists": 3,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 3236,
+   "name": "Gabriel Jesus",
+   "firstName": "",
+   "lastName": "Gabriel Jesus",
+   "dateOfBirth": "1997-04-03",
+   "nationality": "Brazil",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:43Z"
+  },
+  "team": {
+   "id": 81,
+   "name": "FC Barcelona",
+   "shortName": "Barça",
+   "tla": "FCB",
+   "crest": "https://crests.football-data.org/81.png",
+   "address": "Avenida Arístides Maillol s/n Barcelona 08028",
+   "website": "http://www.fcbarcelona.com",
+   "founded": 1899,
+   "clubColors": "Red / Navy Blue / Orange",
+   "venue": "Camp Nou",
+   "lastUpdated": "2024-07-29T17:09:22Z"
+  },
+  "playedMatches": 14,
+  "goals": 5,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 175941,
+   "name": "Abdessamad Ezzalzouli",
+   "firstName": "Abde",
+   "lastName": "Ezzalzouli",
+   "dateOfBirth": "2001-12-17",
+   "nationality": "Morocco",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2024-01-11T10:31:49Z"
+  },
+  "team": {
+   "id": 90,
+   "name": "Real Betis Balompié",
+   "shortName": "Real Betis",
+   "tla": "BET",
+   "crest": "https://crests.football-data.org/90.png",
+   "address": "Avenida de Heliópolis, s/n Sevilla 41012",
+   "website": "http://www.realbetisbalompie.es",
+   "founded": 1907,
+   "clubColors": "Green / White",
+   "venue": "Estadio Benito Villamarín",
+   "lastUpdated": "2022-05-03T08:22:26Z"
+  },
+  "playedMatches": 13,
+  "goals": 5,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 11733,
+   "name": "Toni Martínez",
+   "firstName": "",
+   "lastName": "Toni Martínez",
+   "dateOfBirth": "1997-06-30",
+   "nationality": "Spain",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-09T17:00:04Z"
+  },
+  "team": {
+   "id": 263,
+   "name": "Deportivo Alavés",
+   "shortName": "Alavés",
+   "tla": "ALA",
+   "crest": "https://crests.football-data.org/263.png",
+   "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
+   "website": "http://www.alaves.com",
+   "founded": 1921,
+   "clubColors": "Blue / White",
+   "venue": "Estadio de Mendizorroza",
+   "lastUpdated": "2022-02-19T08:23:45Z"
+  },
+  "playedMatches": 15,
+  "goals": 5,
+  "assists": null,
+  "penalties": 3
+ },
+ {
+  "player": {
+   "id": 8474,
+   "name": "Mariano Díaz",
+   "firstName": "Mariano",
+   "lastName": "Díaz",
+   "dateOfBirth": "1993-08-01",
+   "nationality": "Dominican Republic",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-09T17:00:04Z"
+  },
+  "team": {
+   "id": 263,
+   "name": "Deportivo Alavés",
+   "shortName": "Alavés",
+   "tla": "ALA",
+   "crest": "https://crests.football-data.org/263.png",
+   "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
+   "website": "http://www.alaves.com",
+   "founded": 1921,
+   "clubColors": "Blue / White",
+   "venue": "Estadio de Mendizorroza",
+   "lastUpdated": "2022-02-19T08:23:45Z"
+  },
+  "playedMatches": 16,
   "goals": 4,
-  "assists": 2,
+  "assists": 5,
   "penalties": null
  },
  {
@@ -862,8 +862,8 @@
    "venue": "Estadio del Rayo Vallecano",
    "lastUpdated": "2024-07-29T17:10:35Z"
   },
-  "playedMatches": 13,
-  "goals": 3,
+  "playedMatches": 15,
+  "goals": 4,
   "assists": 2,
   "penalties": null
  },
@@ -893,40 +893,40 @@
    "venue": "Estadio de la Cerámica",
    "lastUpdated": "2022-02-22T18:26:04Z"
   },
-  "playedMatches": 13,
-  "goals": 3,
-  "assists": null,
+  "playedMatches": 15,
+  "goals": 4,
+  "assists": 1,
   "penalties": 1
  },
  {
   "player": {
-   "id": 213217,
-   "name": "Kang-in Lee",
-   "firstName": "Kang-in",
-   "lastName": "Lee",
-   "dateOfBirth": "2001-02-19",
-   "nationality": "South Korea",
-   "section": "Midfield",
+   "id": 247061,
+   "name": "Carlos Espí",
+   "firstName": "",
+   "lastName": "Carlos Espí",
+   "dateOfBirth": "2005-07-24",
+   "nationality": "Spain",
+   "section": "Offence",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2023-11-16T09:48:50Z"
+   "lastUpdated": "2025-02-14T09:44:57Z"
   },
   "team": {
-   "id": 78,
-   "name": "Club Atlético de Madrid",
-   "shortName": "Atleti",
-   "tla": "ATL",
-   "crest": "https://crests.football-data.org/78.png",
-   "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
-   "website": "http://www.clubatleticodemadrid.com",
-   "founded": 1903,
-   "clubColors": "Red / White / Blue",
-   "venue": "Estadio Wanda Metropolitano",
-   "lastUpdated": "2026-07-04T11:58:34Z"
+   "id": 86,
+   "name": "Real Madrid CF",
+   "shortName": "Real Madrid",
+   "tla": "RMA",
+   "crest": "https://crests.football-data.org/86.png",
+   "address": "Avenida Concha Espina, 1 Madrid 28036",
+   "website": "http://www.realmadrid.com",
+   "founded": 1902,
+   "clubColors": "White / Purple",
+   "venue": "Estadio Santiago Bernabéu",
+   "lastUpdated": "2022-02-19T08:59:31Z"
   },
-  "playedMatches": 15,
-  "goals": 3,
-  "assists": 1,
+  "playedMatches": 17,
+  "goals": 4,
+  "assists": null,
   "penalties": null
  }
 ]

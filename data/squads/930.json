@@ -1,0 +1,185 @@
+{
+ "id": 930,
+ "name": "SK Slavia Praha",
+ "venue": "Sinobo Stadium",
+ "founded": 1892,
+ "clubColors": "Red / White",
+ "area": "Czech Republic",
+ "coach": "Jindřich Trpišovský",
+ "squad": [
+  {
+   "name": "Ondřej Kolar",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-10-17",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Jakub Markovič",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-07-13",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Nazar Domchak",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2007-04-06",
+   "nationality": "Ukraine"
+  },
+  {
+   "name": "Tomáš Holeš",
+   "position": "Defence",
+   "dateOfBirth": "1993-03-31",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Tomáš Vlček",
+   "position": "Defence",
+   "dateOfBirth": "2001-02-28",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "David Zima",
+   "position": "Defence",
+   "dateOfBirth": "2000-11-08",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "David Jurásek",
+   "position": "Defence",
+   "dateOfBirth": "2000-08-07",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Igoh Ogbu",
+   "position": "Defence",
+   "dateOfBirth": "2000-02-08",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Ange N'Guessan",
+   "position": "Defence",
+   "dateOfBirth": "2003-09-01",
+   "nationality": "France"
+  },
+  {
+   "name": "Mikuláš Konečný",
+   "position": "Defence",
+   "dateOfBirth": "2006-06-02",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Štěpán Chaloupek",
+   "position": "Defence",
+   "dateOfBirth": "2003-03-08",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Jakub Kolísek",
+   "position": "Defence",
+   "dateOfBirth": "2007-08-14",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Eliáš Piták",
+   "position": "Defence",
+   "dateOfBirth": "2006-03-28",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Hamidou Kante",
+   "position": "Defence",
+   "dateOfBirth": "2004-12-18",
+   "nationality": "Senegal"
+  },
+  {
+   "name": "Samuel Isife",
+   "position": "Defence",
+   "dateOfBirth": "2004-07-13",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Michal Sadílek",
+   "position": "Midfield",
+   "dateOfBirth": "1999-05-31",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "David Moses",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-20",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Toumani Diakité",
+   "position": "Midfield",
+   "dateOfBirth": "2006-01-19",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Mubarak Suleiman",
+   "position": "Midfield",
+   "dateOfBirth": "2007-04-13",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Oskar Kubiak",
+   "position": "Midfield",
+   "dateOfBirth": "2006-09-25",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Wiktor Nowak",
+   "position": "Midfield",
+   "dateOfBirth": "2004-09-20",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Tomáš Chorý",
+   "position": "Offence",
+   "dateOfBirth": "1995-01-26",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Ivan Schranz",
+   "position": "Offence",
+   "dateOfBirth": "1993-09-13",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Mojmír Chytil",
+   "position": "Offence",
+   "dateOfBirth": "1999-04-29",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Lukáš Provod",
+   "position": "Offence",
+   "dateOfBirth": "1996-10-23",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Danijel Sturm",
+   "position": "Offence",
+   "dateOfBirth": "1999-01-04",
+   "nationality": "Slovenia"
+  },
+  {
+   "name": "Pavel Kačor",
+   "position": "Offence",
+   "dateOfBirth": "2006-09-12",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Emmanuel Ayaosi",
+   "position": "Offence",
+   "dateOfBirth": "2004-10-28",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Adonija Ouanda",
+   "position": "Offence",
+   "dateOfBirth": "2005-04-30",
+   "nationality": "Canada"
+  }
+ ]
+}

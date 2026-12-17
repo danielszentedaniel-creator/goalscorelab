@@ -1,37 +1,6 @@
 [
  {
   "player": {
-   "id": 304,
-   "name": "Niclas Füllkrug",
-   "firstName": "Niclas",
-   "lastName": "Füllkrug",
-   "dateOfBirth": "1993-02-09",
-   "nationality": "Germany",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:33:22Z"
-  },
-  "team": {
-   "id": 12,
-   "name": "SV Werder Bremen",
-   "shortName": "Bremen",
-   "tla": "SVW",
-   "crest": "https://crests.football-data.org/12.png",
-   "address": "Franz-Böhmert-Str. 1c Bremen 28205",
-   "website": "http://www.werder.de",
-   "founded": 1899,
-   "clubColors": "Green / White",
-   "venue": "Weserstadion",
-   "lastUpdated": "2024-07-29T17:13:29Z"
-  },
-  "playedMatches": 11,
-  "goals": 11,
-  "assists": 1,
-  "penalties": 3
- },
- {
-  "player": {
    "id": 1826,
    "name": "Patrik Schick",
    "firstName": "Patrik",
@@ -56,9 +25,133 @@
    "venue": "BayArena",
    "lastUpdated": "2022-02-25T16:43:07Z"
   },
-  "playedMatches": 11,
-  "goals": 10,
+  "playedMatches": 13,
+  "goals": 13,
   "assists": 2,
+  "penalties": 2
+ },
+ {
+  "player": {
+   "id": 304,
+   "name": "Niclas Füllkrug",
+   "firstName": "Niclas",
+   "lastName": "Füllkrug",
+   "dateOfBirth": "1993-02-09",
+   "nationality": "Germany",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:33:22Z"
+  },
+  "team": {
+   "id": 12,
+   "name": "SV Werder Bremen",
+   "shortName": "Bremen",
+   "tla": "SVW",
+   "crest": "https://crests.football-data.org/12.png",
+   "address": "Franz-Böhmert-Str. 1c Bremen 28205",
+   "website": "http://www.werder.de",
+   "founded": 1899,
+   "clubColors": "Green / White",
+   "venue": "Weserstadion",
+   "lastUpdated": "2024-07-29T17:13:29Z"
+  },
+  "playedMatches": 13,
+  "goals": 11,
+  "assists": 1,
+  "penalties": 3
+ },
+ {
+  "player": {
+   "id": 192207,
+   "name": "Younes Ebnoutalib",
+   "firstName": "Younes",
+   "lastName": "Ebnoutalib",
+   "dateOfBirth": "2003-09-13",
+   "nationality": "Germany",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2023-05-01T19:39:32Z"
+  },
+  "team": {
+   "id": 19,
+   "name": "Eintracht Frankfurt",
+   "shortName": "Frankfurt",
+   "tla": "SGE",
+   "crest": "https://crests.football-data.org/19.png",
+   "address": "Mörfelder Landstraße 362 Frankfurt am Main 60528",
+   "website": "http://www.eintracht.de",
+   "founded": 1899,
+   "clubColors": "Red / Black",
+   "venue": "Deutsche Bank Park",
+   "lastUpdated": "2024-07-29T17:13:52Z"
+  },
+  "playedMatches": 13,
+  "goals": 8,
+  "assists": 2,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 156629,
+   "name": "Igor Matanovic",
+   "firstName": "Igor",
+   "lastName": "Matanović",
+   "dateOfBirth": "2003-03-31",
+   "nationality": "Croatia",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:29Z"
+  },
+  "team": {
+   "id": 17,
+   "name": "SC Freiburg",
+   "shortName": "Freiburg",
+   "tla": "SCF",
+   "crest": "https://crests.football-data.org/17.png",
+   "address": "Schwarzwaldstraße 193 Freiburg 79117",
+   "website": "http://www.scfreiburg.com",
+   "founded": 1912,
+   "clubColors": "Red / White",
+   "venue": "Schwarzwald-Stadion",
+   "lastUpdated": "2024-07-29T17:13:41Z"
+  },
+  "playedMatches": 13,
+  "goals": 8,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 45593,
+   "name": "Phillip Tietz",
+   "firstName": "Phillip",
+   "lastName": "Tietz",
+   "dateOfBirth": "1997-07-09",
+   "nationality": "Germany",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-20T16:51:42Z"
+  },
+  "team": {
+   "id": 15,
+   "name": "1. FSV Mainz 05",
+   "shortName": "Mainz",
+   "tla": "M05",
+   "crest": "https://crests.football-data.org/15.png",
+   "address": "Dr.-Martin-Luther-King-Weg 20 Mainz 55122",
+   "website": "http://www.mainz05.de",
+   "founded": 1905,
+   "clubColors": "Red / White",
+   "venue": "Opel Arena",
+   "lastUpdated": "2023-02-28T07:59:34Z"
+  },
+  "playedMatches": 13,
+  "goals": 8,
+  "assists": null,
   "penalties": null
  },
  {
@@ -94,37 +187,6 @@
  },
  {
   "player": {
-   "id": 192207,
-   "name": "Younes Ebnoutalib",
-   "firstName": "Younes",
-   "lastName": "Ebnoutalib",
-   "dateOfBirth": "2003-09-13",
-   "nationality": "Germany",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2023-05-01T19:39:32Z"
-  },
-  "team": {
-   "id": 19,
-   "name": "Eintracht Frankfurt",
-   "shortName": "Frankfurt",
-   "tla": "SGE",
-   "crest": "https://crests.football-data.org/19.png",
-   "address": "Mörfelder Landstraße 362 Frankfurt am Main 60528",
-   "website": "http://www.eintracht.de",
-   "founded": 1899,
-   "clubColors": "Red / Black",
-   "venue": "Deutsche Bank Park",
-   "lastUpdated": "2024-07-29T17:13:52Z"
-  },
-  "playedMatches": 11,
-  "goals": 7,
-  "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
    "id": 6661,
    "name": "Michael Gregoritsch",
    "firstName": "Michael",
@@ -149,54 +211,85 @@
    "venue": "WWK Arena",
    "lastUpdated": "2023-02-28T07:59:40Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 7,
   "assists": null,
   "penalties": 1
  },
  {
   "player": {
-   "id": 45593,
-   "name": "Phillip Tietz",
-   "firstName": "Phillip",
-   "lastName": "Tietz",
-   "dateOfBirth": "1997-07-09",
+   "id": 101074,
+   "name": "Felix Kalu Nmecha",
+   "firstName": "Felix",
+   "lastName": "Nmecha",
+   "dateOfBirth": "2000-10-10",
    "nationality": "Germany",
-   "section": "Offence",
+   "section": "Midfield",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-07-20T16:51:42Z"
+   "lastUpdated": "2026-06-01T11:16:31Z"
   },
   "team": {
-   "id": 15,
-   "name": "1. FSV Mainz 05",
-   "shortName": "Mainz",
-   "tla": "M05",
-   "crest": "https://crests.football-data.org/15.png",
-   "address": "Dr.-Martin-Luther-King-Weg 20 Mainz 55122",
-   "website": "http://www.mainz05.de",
-   "founded": 1905,
-   "clubColors": "Red / White",
-   "venue": "Opel Arena",
-   "lastUpdated": "2023-02-28T07:59:34Z"
+   "id": 4,
+   "name": "Borussia Dortmund",
+   "shortName": "Dortmund",
+   "tla": "BVB",
+   "crest": "https://crests.football-data.org/4.png",
+   "address": "Rheinlanddamm 207-209 Dortmund 44137",
+   "website": "http://www.bvb.de",
+   "founded": 1909,
+   "clubColors": "Black / Yellow",
+   "venue": "Signal Iduna Park",
+   "lastUpdated": "2022-02-25T16:50:16Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 7,
   "assists": null,
   "penalties": null
  },
  {
   "player": {
-   "id": 156629,
-   "name": "Igor Matanovic",
-   "firstName": "Igor",
-   "lastName": "Matanović",
-   "dateOfBirth": "2003-03-31",
-   "nationality": "Croatia",
+   "id": 247659,
+   "name": "Said El Mala",
+   "firstName": "Saïd",
+   "lastName": "El Mala",
+   "dateOfBirth": "2006-08-26",
+   "nationality": "Germany",
    "section": "Offence",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
+   "lastUpdated": "2026-03-31T09:41:39Z"
+  },
+  "team": {
+   "id": 1,
+   "name": "1. FC Köln",
+   "shortName": "1. FC Köln",
+   "tla": "KOE",
+   "crest": "https://crests.football-data.org/1.png",
+   "address": "Franz-Kremer-Allee 1 Köln 50937",
+   "website": "http://www.fc-koeln.de",
+   "founded": 1948,
+   "clubColors": "Red / White",
+   "venue": "RheinEnergieSTADION",
+   "lastUpdated": "2022-02-25T16:49:46Z"
+  },
+  "playedMatches": 12,
+  "goals": 6,
+  "assists": 4,
+  "penalties": 1
+ },
+ {
+  "player": {
+   "id": 145293,
+   "name": "Yuito Suzuki",
+   "firstName": "Yuito",
+   "lastName": "Suzuki",
+   "dateOfBirth": "2001-10-25",
+   "nationality": "Japan",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 37,
+   "lastUpdated": "2026-07-20T16:51:42Z"
   },
   "team": {
    "id": 17,
@@ -211,9 +304,9 @@
    "venue": "Schwarzwald-Stadion",
    "lastUpdated": "2024-07-29T17:13:41Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 12,
   "goals": 6,
-  "assists": 1,
+  "assists": null,
   "penalties": null
  },
  {
@@ -242,40 +335,9 @@
    "venue": "Deutsche Bank Park",
    "lastUpdated": "2024-07-29T17:13:52Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 6,
   "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 101074,
-   "name": "Felix Kalu Nmecha",
-   "firstName": "Felix",
-   "lastName": "Nmecha",
-   "dateOfBirth": "2000-10-10",
-   "nationality": "Germany",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 4,
-   "name": "Borussia Dortmund",
-   "shortName": "Dortmund",
-   "tla": "BVB",
-   "crest": "https://crests.football-data.org/4.png",
-   "address": "Rheinlanddamm 207-209 Dortmund 44137",
-   "website": "http://www.bvb.de",
-   "founded": 1909,
-   "clubColors": "Black / Yellow",
-   "venue": "Signal Iduna Park",
-   "lastUpdated": "2022-02-25T16:50:16Z"
-  },
-  "playedMatches": 11,
-  "goals": 6,
-  "assists": null,
   "penalties": null
  },
  {
@@ -304,7 +366,7 @@
    "venue": "Red Bull Arena",
    "lastUpdated": "2022-02-19T09:03:00Z"
   },
-  "playedMatches": 10,
+  "playedMatches": 12,
   "goals": 6,
   "assists": 3,
   "penalties": 1
@@ -335,7 +397,7 @@
    "venue": "Red Bull Arena",
    "lastUpdated": "2022-02-19T09:03:00Z"
   },
-  "playedMatches": 9,
+  "playedMatches": 11,
   "goals": 6,
   "assists": null,
   "penalties": null
@@ -366,71 +428,40 @@
    "venue": "Red Bull Arena",
    "lastUpdated": "2022-02-19T09:03:00Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 5,
   "assists": 7,
   "penalties": 2
  },
  {
   "player": {
-   "id": 247659,
-   "name": "Said El Mala",
-   "firstName": "Saïd",
-   "lastName": "El Mala",
-   "dateOfBirth": "2006-08-26",
-   "nationality": "Germany",
+   "id": 211,
+   "name": "Sehrou Guirassy",
+   "firstName": "Serhou",
+   "lastName": "Guirassy",
+   "dateOfBirth": "1996-03-12",
+   "nationality": "Guinea",
    "section": "Offence",
    "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-03-31T09:41:39Z"
+   "shirtNumber": 9,
+   "lastUpdated": "2026-07-20T16:51:43Z"
   },
   "team": {
-   "id": 1,
-   "name": "1. FC Köln",
-   "shortName": "1. FC Köln",
-   "tla": "KOE",
-   "crest": "https://crests.football-data.org/1.png",
-   "address": "Franz-Kremer-Allee 1 Köln 50937",
-   "website": "http://www.fc-koeln.de",
-   "founded": 1948,
-   "clubColors": "Red / White",
-   "venue": "RheinEnergieSTADION",
-   "lastUpdated": "2022-02-25T16:49:46Z"
+   "id": 4,
+   "name": "Borussia Dortmund",
+   "shortName": "Dortmund",
+   "tla": "BVB",
+   "crest": "https://crests.football-data.org/4.png",
+   "address": "Rheinlanddamm 207-209 Dortmund 44137",
+   "website": "http://www.bvb.de",
+   "founded": 1909,
+   "clubColors": "Black / Yellow",
+   "venue": "Signal Iduna Park",
+   "lastUpdated": "2022-02-25T16:50:16Z"
   },
-  "playedMatches": 10,
+  "playedMatches": 11,
   "goals": 5,
   "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 145293,
-   "name": "Yuito Suzuki",
-   "firstName": "Yuito",
-   "lastName": "Suzuki",
-   "dateOfBirth": "2001-10-25",
-   "nationality": "Japan",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 37,
-   "lastUpdated": "2026-07-20T16:51:42Z"
-  },
-  "team": {
-   "id": 17,
-   "name": "SC Freiburg",
-   "shortName": "Freiburg",
-   "tla": "SCF",
-   "crest": "https://crests.football-data.org/17.png",
-   "address": "Schwarzwaldstraße 193 Freiburg 79117",
-   "website": "http://www.scfreiburg.com",
-   "founded": 1912,
-   "clubColors": "Red / White",
-   "venue": "Schwarzwald-Stadion",
-   "lastUpdated": "2024-07-29T17:13:41Z"
-  },
-  "playedMatches": 10,
-  "goals": 5,
-  "assists": null,
   "penalties": null
  },
  {
@@ -459,9 +490,40 @@
    "venue": "Mercedes-Benz Arena",
    "lastUpdated": "2026-01-26T10:51:52Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 5,
   "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 183780,
+   "name": "Maurice Krattenmacher",
+   "firstName": "Maurice",
+   "lastName": "Krattenmacher",
+   "dateOfBirth": "2005-08-11",
+   "nationality": "Germany",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-20T16:51:42Z"
+  },
+  "team": {
+   "id": 719,
+   "name": "SV 07 Elversberg",
+   "shortName": "Elversberg",
+   "tla": "ELV",
+   "crest": "https://crests.football-data.org/719.png",
+   "address": "St. Ingberter Straße 8 Spiesen-Elversberg 66583",
+   "website": "http://www.sv07elversberg.de",
+   "founded": 1907,
+   "clubColors": "Black / White",
+   "venue": "Ursapharm-Arena an der Kaiserlinde",
+   "lastUpdated": "2022-07-22T08:44:52Z"
+  },
+  "playedMatches": 13,
+  "goals": 5,
+  "assists": 2,
   "penalties": null
  },
  {
@@ -490,7 +552,7 @@
    "venue": "Benteler-Arena",
    "lastUpdated": "2022-07-12T12:09:44Z"
   },
-  "playedMatches": 12,
+  "playedMatches": 13,
   "goals": 5,
   "assists": null,
   "penalties": null
@@ -521,7 +583,7 @@
    "venue": "Allianz Arena",
    "lastUpdated": "2024-07-09T17:26:37Z"
   },
-  "playedMatches": 8,
+  "playedMatches": 9,
   "goals": 4,
   "assists": 1,
   "penalties": null
@@ -552,9 +614,40 @@
    "venue": "Weserstadion",
    "lastUpdated": "2024-07-29T17:13:29Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 4,
   "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 125151,
+   "name": "Fábio Silva",
+   "firstName": "",
+   "lastName": "Fábio Silva",
+   "dateOfBirth": "2002-07-19",
+   "nationality": "Portugal",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-20T16:51:43Z"
+  },
+  "team": {
+   "id": 4,
+   "name": "Borussia Dortmund",
+   "shortName": "Dortmund",
+   "tla": "BVB",
+   "crest": "https://crests.football-data.org/4.png",
+   "address": "Rheinlanddamm 207-209 Dortmund 44137",
+   "website": "http://www.bvb.de",
+   "founded": 1909,
+   "clubColors": "Black / Yellow",
+   "venue": "Signal Iduna Park",
+   "lastUpdated": "2022-02-25T16:50:16Z"
+  },
+  "playedMatches": 13,
+  "goals": 4,
+  "assists": 2,
   "penalties": null
  },
  {
@@ -583,38 +676,7 @@
    "venue": "Stadion im Borussia-Park",
    "lastUpdated": "2023-02-28T07:59:45Z"
   },
-  "playedMatches": 11,
-  "goals": 4,
-  "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 183780,
-   "name": "Maurice Krattenmacher",
-   "firstName": "Maurice",
-   "lastName": "Krattenmacher",
-   "dateOfBirth": "2005-08-11",
-   "nationality": "Germany",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-20T16:51:42Z"
-  },
-  "team": {
-   "id": 719,
-   "name": "SV 07 Elversberg",
-   "shortName": "Elversberg",
-   "tla": "ELV",
-   "crest": "https://crests.football-data.org/719.png",
-   "address": "St. Ingberter Straße 8 Spiesen-Elversberg 66583",
-   "website": "http://www.sv07elversberg.de",
-   "founded": 1907,
-   "clubColors": "Black / White",
-   "venue": "Ursapharm-Arena an der Kaiserlinde",
-   "lastUpdated": "2022-07-22T08:44:52Z"
-  },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 4,
   "assists": 1,
   "penalties": null
@@ -645,9 +707,71 @@
    "venue": "Schwarzwald-Stadion",
    "lastUpdated": "2024-07-29T17:13:41Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 4,
   "assists": null,
+  "penalties": 1
+ },
+ {
+  "player": {
+   "id": 152692,
+   "name": "Fabian Rieder",
+   "firstName": "Fabian",
+   "lastName": "Rieder",
+   "dateOfBirth": "2002-02-16",
+   "nationality": "Switzerland",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:32Z"
+  },
+  "team": {
+   "id": 16,
+   "name": "FC Augsburg",
+   "shortName": "Augsburg",
+   "tla": "FCA",
+   "crest": "https://crests.football-data.org/16.png",
+   "address": "Donauwörther Straße 170 Augsburg 86154",
+   "website": "http://www.fcaugsburg.de",
+   "founded": 1907,
+   "clubColors": "Red / Green / White",
+   "venue": "WWK Arena",
+   "lastUpdated": "2023-02-28T07:59:40Z"
+  },
+  "playedMatches": 13,
+  "goals": 4,
+  "assists": 6,
+  "penalties": 1
+ },
+ {
+  "player": {
+   "id": 99042,
+   "name": "Adam Hložek",
+   "firstName": "Adam",
+   "lastName": "Hložek",
+   "dateOfBirth": "2002-07-25",
+   "nationality": "Czech Republic",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 20,
+   "lastUpdated": "2023-07-30T16:25:21Z"
+  },
+  "team": {
+   "id": 2,
+   "name": "TSG 1899 Hoffenheim",
+   "shortName": "Hoffenheim",
+   "tla": "TSG",
+   "crest": "https://crests.football-data.org/2.png",
+   "address": "Horrenberger Straße 58 Zuzenhausen 74939",
+   "website": "http://www.achtzehn99.de",
+   "founded": 1921,
+   "clubColors": "Blue / White",
+   "venue": "PreZero Arena",
+   "lastUpdated": "2022-02-25T16:49:58Z"
+  },
+  "playedMatches": 13,
+  "goals": 4,
+  "assists": 1,
   "penalties": 1
  },
  {
@@ -707,54 +831,54 @@
    "venue": "Opel Arena",
    "lastUpdated": "2023-02-28T07:59:34Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 13,
   "goals": 4,
   "assists": 3,
   "penalties": null
  },
  {
   "player": {
-   "id": 9541,
-   "name": "Dayot Upamecano",
-   "firstName": "Dayot",
-   "lastName": "Upamecano",
-   "dateOfBirth": "1998-10-27",
-   "nationality": "France",
-   "section": "Defence",
+   "id": 282450,
+   "name": "Wael Mohya",
+   "firstName": "Wael",
+   "lastName": "Mohya",
+   "dateOfBirth": "2008-12-31",
+   "nationality": "Germany",
+   "section": "Midfield",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:30Z"
+   "lastUpdated": "2026-03-08T09:41:16Z"
   },
   "team": {
-   "id": 5,
-   "name": "FC Bayern München",
-   "shortName": "Bayern",
-   "tla": "FCB",
-   "crest": "https://crests.football-data.org/5.png",
-   "address": "Säbenerstr. 51 München 81547",
-   "website": "http://www.fcbayern.de",
+   "id": 18,
+   "name": "Borussia Mönchengladbach",
+   "shortName": "M'gladbach",
+   "tla": "BMG",
+   "crest": "https://crests.football-data.org/18.png",
+   "address": "Hennes-Weisweiler-Allee 1 Mönchengladbach 41179",
+   "website": "http://www.borussia.de",
    "founded": 1900,
-   "clubColors": "Red / White / Blue",
-   "venue": "Allianz Arena",
-   "lastUpdated": "2024-07-09T17:26:37Z"
+   "clubColors": "Black / White / Green",
+   "venue": "Stadion im Borussia-Park",
+   "lastUpdated": "2023-02-28T07:59:45Z"
   },
-  "playedMatches": 11,
-  "goals": 3,
-  "assists": null,
+  "playedMatches": 13,
+  "goals": 4,
+  "assists": 2,
   "penalties": null
  },
  {
   "player": {
-   "id": 6634,
-   "name": "Ridle Baku",
-   "firstName": "Ridle",
-   "lastName": "Baku",
-   "dateOfBirth": "1998-04-08",
-   "nationality": "Germany",
-   "section": "Defence",
+   "id": 56829,
+   "name": "Christoph Baumgartner",
+   "firstName": "Christoph",
+   "lastName": "Baumgartner",
+   "dateOfBirth": "1999-08-01",
+   "nationality": "Austria",
+   "section": "Midfield",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-07-20T16:51:41Z"
+   "lastUpdated": "2026-06-01T11:16:29Z"
   },
   "team": {
    "id": 721,
@@ -769,164 +893,40 @@
    "venue": "Red Bull Arena",
    "lastUpdated": "2022-02-19T09:03:00Z"
   },
-  "playedMatches": 11,
-  "goals": 3,
+  "playedMatches": 7,
+  "goals": 4,
   "assists": null,
   "penalties": null
  },
  {
   "player": {
-   "id": 211,
-   "name": "Sehrou Guirassy",
-   "firstName": "Serhou",
-   "lastName": "Guirassy",
-   "dateOfBirth": "1996-03-12",
-   "nationality": "Guinea",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 9,
-   "lastUpdated": "2026-07-20T16:51:43Z"
-  },
-  "team": {
-   "id": 4,
-   "name": "Borussia Dortmund",
-   "shortName": "Dortmund",
-   "tla": "BVB",
-   "crest": "https://crests.football-data.org/4.png",
-   "address": "Rheinlanddamm 207-209 Dortmund 44137",
-   "website": "http://www.bvb.de",
-   "founded": 1909,
-   "clubColors": "Black / Yellow",
-   "venue": "Signal Iduna Park",
-   "lastUpdated": "2022-02-25T16:50:16Z"
-  },
-  "playedMatches": 9,
-  "goals": 3,
-  "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 125151,
-   "name": "Fábio Silva",
-   "firstName": "",
-   "lastName": "Fábio Silva",
-   "dateOfBirth": "2002-07-19",
-   "nationality": "Portugal",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-20T16:51:43Z"
-  },
-  "team": {
-   "id": 4,
-   "name": "Borussia Dortmund",
-   "shortName": "Dortmund",
-   "tla": "BVB",
-   "crest": "https://crests.football-data.org/4.png",
-   "address": "Rheinlanddamm 207-209 Dortmund 44137",
-   "website": "http://www.bvb.de",
-   "founded": 1909,
-   "clubColors": "Black / Yellow",
-   "venue": "Signal Iduna Park",
-   "lastUpdated": "2022-02-25T16:50:16Z"
-  },
-  "playedMatches": 11,
-  "goals": 3,
-  "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 154228,
-   "name": "Nicolás Ezequiel Fernández",
-   "firstName": "Ezequiel",
-   "lastName": "Fernández",
-   "dateOfBirth": "2002-07-25",
-   "nationality": "Argentina",
-   "section": "Defence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-01-11T17:43:02Z"
-  },
-  "team": {
-   "id": 3,
-   "name": "Bayer 04 Leverkusen",
-   "shortName": "Leverkusen",
-   "tla": "B04",
-   "crest": "https://crests.football-data.org/3.png",
-   "address": "Bismarckstr. 122-124 Leverkusen 51373",
-   "website": "http://www.bayer04.de",
-   "founded": 1904,
-   "clubColors": "Red / White / Black",
-   "venue": "BayArena",
-   "lastUpdated": "2022-02-25T16:43:07Z"
-  },
-  "playedMatches": 11,
-  "goals": 3,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 202532,
-   "name": "Ibrahim Maza",
-   "firstName": "Ibrahim",
-   "lastName": "Maza",
-   "dateOfBirth": "2005-11-24",
-   "nationality": "Algeria",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:09:21Z"
-  },
-  "team": {
-   "id": 3,
-   "name": "Bayer 04 Leverkusen",
-   "shortName": "Leverkusen",
-   "tla": "B04",
-   "crest": "https://crests.football-data.org/3.png",
-   "address": "Bismarckstr. 122-124 Leverkusen 51373",
-   "website": "http://www.bayer04.de",
-   "founded": 1904,
-   "clubColors": "Red / White / Black",
-   "venue": "BayArena",
-   "lastUpdated": "2022-02-25T16:43:07Z"
-  },
-  "playedMatches": 11,
-  "goals": 3,
-  "assists": 3,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 65692,
-   "name": "Robin Fellhauer",
-   "firstName": "Robin",
-   "lastName": "Fellhauer",
-   "dateOfBirth": "1998-01-21",
+   "id": 245832,
+   "name": "Francis Onyeka",
+   "firstName": "Francis",
+   "lastName": "Onyeka",
+   "dateOfBirth": "2007-04-29",
    "nationality": "Germany",
    "section": "Midfield",
    "position": null,
-   "shirtNumber": 14,
-   "lastUpdated": "2026-07-20T16:51:41Z"
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-20T16:51:42Z"
   },
   "team": {
-   "id": 16,
-   "name": "FC Augsburg",
-   "shortName": "Augsburg",
-   "tla": "FCA",
-   "crest": "https://crests.football-data.org/16.png",
-   "address": "Donauwörther Straße 170 Augsburg 86154",
-   "website": "http://www.fcaugsburg.de",
+   "id": 719,
+   "name": "SV 07 Elversberg",
+   "shortName": "Elversberg",
+   "tla": "ELV",
+   "crest": "https://crests.football-data.org/719.png",
+   "address": "St. Ingberter Straße 8 Spiesen-Elversberg 66583",
+   "website": "http://www.sv07elversberg.de",
    "founded": 1907,
-   "clubColors": "Red / Green / White",
-   "venue": "WWK Arena",
-   "lastUpdated": "2023-02-28T07:59:40Z"
+   "clubColors": "Black / White",
+   "venue": "Ursapharm-Arena an der Kaiserlinde",
+   "lastUpdated": "2022-07-22T08:44:52Z"
   },
   "playedMatches": 11,
-  "goals": 3,
-  "assists": null,
+  "goals": 4,
+  "assists": 1,
   "penalties": null
  }
 ]

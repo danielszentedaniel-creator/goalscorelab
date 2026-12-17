@@ -25,9 +25,71 @@
    "venue": "Estadio Santiago Bernabéu",
    "lastUpdated": "2022-02-19T08:59:31Z"
   },
-  "playedMatches": 5,
-  "goals": 6,
+  "playedMatches": 6,
+  "goals": 8,
   "assists": 2,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 177321,
+   "name": "Nicolo Tresoldi",
+   "firstName": "Nicolo",
+   "lastName": "Tresoldi",
+   "dateOfBirth": "2004-08-20",
+   "nationality": "Italy",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-27T20:30:33Z"
+  },
+  "team": {
+   "id": 851,
+   "name": "Club Brugge KV",
+   "shortName": "Club Brugge",
+   "tla": "BRU",
+   "crest": "https://crests.football-data.org/851.png",
+   "address": "Olympialaan 74 Brugge 8200",
+   "website": "http://www.clubbrugge.be",
+   "founded": 1894,
+   "clubColors": "Blue / Black",
+   "venue": "Jan Breydelstadion",
+   "lastUpdated": "2025-12-12T17:33:04Z"
+  },
+  "playedMatches": 6,
+  "goals": 6,
+  "assists": null,
+  "penalties": 2
+ },
+ {
+  "player": {
+   "id": 38101,
+   "name": "Erling Haaland",
+   "firstName": "Erling",
+   "lastName": "Haaland",
+   "dateOfBirth": "2000-07-21",
+   "nationality": "Norway",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:30Z"
+  },
+  "team": {
+   "id": 65,
+   "name": "Manchester City FC",
+   "shortName": "Man City",
+   "tla": "MCI",
+   "crest": "https://crests.football-data.org/65.png",
+   "address": "SportCity Manchester M11 3FF",
+   "website": "https://www.mancity.com",
+   "founded": 1880,
+   "clubColors": "Sky Blue / White",
+   "venue": "Etihad Stadium",
+   "lastUpdated": "2022-02-10T19:48:37Z"
+  },
+  "playedMatches": 6,
+  "goals": 6,
+  "assists": null,
   "penalties": null
  },
  {
@@ -56,7 +118,7 @@
    "venue": "Estádio José Alvalade",
    "lastUpdated": "2022-07-26T17:38:53Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 6,
   "assists": null,
   "penalties": 3
@@ -87,67 +149,67 @@
    "venue": "Stadio Giuseppe Sinigaglia",
    "lastUpdated": "2025-02-17T16:52:41Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 6,
   "assists": 1,
   "penalties": null
  },
  {
   "player": {
-   "id": 177321,
-   "name": "Nicolo Tresoldi",
-   "firstName": "Nicolo",
-   "lastName": "Tresoldi",
-   "dateOfBirth": "2004-08-20",
-   "nationality": "Italy",
+   "id": 211,
+   "name": "Sehrou Guirassy",
+   "firstName": "Serhou",
+   "lastName": "Guirassy",
+   "dateOfBirth": "1996-03-12",
+   "nationality": "Guinea",
    "section": "Offence",
    "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-27T20:30:33Z"
+   "shirtNumber": 9,
+   "lastUpdated": "2026-07-20T16:51:43Z"
   },
   "team": {
-   "id": 851,
-   "name": "Club Brugge KV",
-   "shortName": "Club Brugge",
-   "tla": "BRU",
-   "crest": "https://crests.football-data.org/851.png",
-   "address": "Olympialaan 74 Brugge 8200",
-   "website": "http://www.clubbrugge.be",
-   "founded": 1894,
-   "clubColors": "Blue / Black",
-   "venue": "Jan Breydelstadion",
-   "lastUpdated": "2025-12-12T17:33:04Z"
+   "id": 4,
+   "name": "Borussia Dortmund",
+   "shortName": "Dortmund",
+   "tla": "BVB",
+   "crest": "https://crests.football-data.org/4.png",
+   "address": "Rheinlanddamm 207-209 Dortmund 44137",
+   "website": "http://www.bvb.de",
+   "founded": 1909,
+   "clubColors": "Black / Yellow",
+   "venue": "Signal Iduna Park",
+   "lastUpdated": "2022-02-25T16:50:16Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 5,
   "assists": null,
   "penalties": 2
  },
  {
   "player": {
-   "id": 38101,
-   "name": "Erling Haaland",
-   "firstName": "Erling",
-   "lastName": "Haaland",
-   "dateOfBirth": "2000-07-21",
-   "nationality": "Norway",
+   "id": 37428,
+   "name": "Raphinha",
+   "firstName": "",
+   "lastName": "Raphinha",
+   "dateOfBirth": "1996-12-14",
+   "nationality": "Brazil",
    "section": "Offence",
    "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:30Z"
+   "shirtNumber": 7,
+   "lastUpdated": "2026-06-01T11:16:32Z"
   },
   "team": {
-   "id": 65,
-   "name": "Manchester City FC",
-   "shortName": "Man City",
-   "tla": "MCI",
-   "crest": "https://crests.football-data.org/65.png",
-   "address": "SportCity Manchester M11 3FF",
-   "website": "https://www.mancity.com",
-   "founded": 1880,
-   "clubColors": "Sky Blue / White",
-   "venue": "Etihad Stadium",
-   "lastUpdated": "2022-02-10T19:48:37Z"
+   "id": 81,
+   "name": "FC Barcelona",
+   "shortName": "Barça",
+   "tla": "FCB",
+   "crest": "https://crests.football-data.org/81.png",
+   "address": "Avenida Arístides Maillol s/n Barcelona 08028",
+   "website": "http://www.fcbarcelona.com",
+   "founded": 1899,
+   "clubColors": "Red / Navy Blue / Orange",
+   "venue": "Camp Nou",
+   "lastUpdated": "2024-07-29T17:09:22Z"
   },
   "playedMatches": 5,
   "goals": 5,
@@ -180,72 +242,10 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2025-02-17T16:53:31Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 5,
   "assists": 2,
   "penalties": 3
- },
- {
-  "player": {
-   "id": 211,
-   "name": "Sehrou Guirassy",
-   "firstName": "Serhou",
-   "lastName": "Guirassy",
-   "dateOfBirth": "1996-03-12",
-   "nationality": "Guinea",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 9,
-   "lastUpdated": "2026-07-20T16:51:43Z"
-  },
-  "team": {
-   "id": 4,
-   "name": "Borussia Dortmund",
-   "shortName": "Dortmund",
-   "tla": "BVB",
-   "crest": "https://crests.football-data.org/4.png",
-   "address": "Rheinlanddamm 207-209 Dortmund 44137",
-   "website": "http://www.bvb.de",
-   "founded": 1909,
-   "clubColors": "Black / Yellow",
-   "venue": "Signal Iduna Park",
-   "lastUpdated": "2022-02-25T16:50:16Z"
-  },
-  "playedMatches": 5,
-  "goals": 4,
-  "assists": null,
-  "penalties": 1
- },
- {
-  "player": {
-   "id": 37428,
-   "name": "Raphinha",
-   "firstName": "",
-   "lastName": "Raphinha",
-   "dateOfBirth": "1996-12-14",
-   "nationality": "Brazil",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 7,
-   "lastUpdated": "2026-06-01T11:16:32Z"
-  },
-  "team": {
-   "id": 81,
-   "name": "FC Barcelona",
-   "shortName": "Barça",
-   "tla": "FCB",
-   "crest": "https://crests.football-data.org/81.png",
-   "address": "Avenida Arístides Maillol s/n Barcelona 08028",
-   "website": "http://www.fcbarcelona.com",
-   "founded": 1899,
-   "clubColors": "Red / Navy Blue / Orange",
-   "venue": "Camp Nou",
-   "lastUpdated": "2024-07-29T17:09:22Z"
-  },
-  "playedMatches": 4,
-  "goals": 4,
-  "assists": null,
-  "penalties": null
  },
  {
   "player": {
@@ -273,7 +273,7 @@
    "venue": "Mercedes-Benz Arena",
    "lastUpdated": "2026-01-26T10:51:52Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 4,
   "assists": null,
   "penalties": null
@@ -304,7 +304,7 @@
    "venue": "Parc des Princes",
    "lastUpdated": "2022-02-10T19:07:11Z"
   },
-  "playedMatches": 4,
+  "playedMatches": 5,
   "goals": 4,
   "assists": 3,
   "penalties": 1
@@ -397,7 +397,7 @@
    "venue": "Old Trafford",
    "lastUpdated": "2022-02-10T19:27:46Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 4,
   "assists": null,
   "penalties": 2
@@ -428,9 +428,9 @@
    "venue": "Türk Telekom Arena",
    "lastUpdated": "2026-02-25T08:38:42Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 4,
-  "assists": null,
+  "assists": 2,
   "penalties": null
  },
  {
@@ -459,7 +459,7 @@
    "venue": "Villa Park",
    "lastUpdated": "2022-04-03T16:22:14Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 3,
   "assists": null,
   "penalties": null
@@ -490,7 +490,38 @@
    "venue": "Estadio Santiago Bernabéu",
    "lastUpdated": "2022-02-19T08:59:31Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
+  "goals": 3,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 119460,
+   "name": "Ayase Ueda",
+   "firstName": "Ayase",
+   "lastName": "Ueda",
+   "dateOfBirth": "1998-08-28",
+   "nationality": "Japan",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 36,
+   "lastUpdated": "2026-06-03T10:06:38Z"
+  },
+  "team": {
+   "id": 521,
+   "name": "Lille OSC",
+   "shortName": "Lille",
+   "tla": "LIL",
+   "crest": "https://crests.football-data.org/521.png",
+   "address": "Grand Rue 59, 780 Camphin-en-Pévèle Lille null",
+   "website": "http://www.losc.fr",
+   "founded": 1944,
+   "clubColors": "White / Red",
+   "venue": "Stade Pierre-Mauroy",
+   "lastUpdated": "2024-07-29T17:19:48Z"
+  },
+  "playedMatches": 4,
   "goals": 3,
   "assists": null,
   "penalties": null
@@ -521,7 +552,7 @@
    "venue": "Camp Nou",
    "lastUpdated": "2024-07-29T17:09:22Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 3,
   "assists": null,
   "penalties": null
@@ -583,7 +614,7 @@
    "venue": "Anfield",
    "lastUpdated": "2022-02-10T19:30:22Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 3,
   "assists": null,
   "penalties": null
@@ -614,9 +645,40 @@
    "venue": "Parc des Princes",
    "lastUpdated": "2022-02-10T19:07:11Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 3,
   "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 113765,
+   "name": "Michael Olise",
+   "firstName": "Michael",
+   "lastName": "Olise",
+   "dateOfBirth": "2001-12-12",
+   "nationality": "France",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:30Z"
+  },
+  "team": {
+   "id": 5,
+   "name": "FC Bayern München",
+   "shortName": "Bayern",
+   "tla": "FCB",
+   "crest": "https://crests.football-data.org/5.png",
+   "address": "Säbenerstr. 51 München 81547",
+   "website": "http://www.fcbayern.de",
+   "founded": 1900,
+   "clubColors": "Red / White / Blue",
+   "venue": "Allianz Arena",
+   "lastUpdated": "2024-07-09T17:26:37Z"
+  },
+  "playedMatches": 4,
+  "goals": 3,
+  "assists": 1,
   "penalties": null
  },
  {
@@ -645,9 +707,40 @@
    "venue": "Old Trafford",
    "lastUpdated": "2022-02-10T19:27:46Z"
   },
-  "playedMatches": 4,
+  "playedMatches": 5,
   "goals": 3,
   "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 3370,
+   "name": "Florian Thauvin",
+   "firstName": "Florian",
+   "lastName": "Thauvin",
+   "dateOfBirth": "1993-01-26",
+   "nationality": "France",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 26,
+   "lastUpdated": "2025-02-18T17:35:56Z"
+  },
+  "team": {
+   "id": 546,
+   "name": "Racing Club de Lens",
+   "shortName": "RC Lens",
+   "tla": "RCL",
+   "crest": "https://crests.football-data.org/546.png",
+   "address": "33 rue Arthur Lamendin Avion 62210",
+   "website": "http://www.rclens.fr",
+   "founded": 1906,
+   "clubColors": "Red / Yellow",
+   "venue": "Stade Bollaert-Delelis",
+   "lastUpdated": "2026-01-19T12:05:38Z"
+  },
+  "playedMatches": 6,
+  "goals": 3,
+  "assists": 3,
   "penalties": null
  },
  {
@@ -676,9 +769,9 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2021-11-24T14:55:58Z"
   },
-  "playedMatches": 3,
+  "playedMatches": 4,
   "goals": 3,
-  "assists": 1,
+  "assists": 2,
   "penalties": null
  },
  {
@@ -707,9 +800,71 @@
    "venue": "Camp Nou",
    "lastUpdated": "2024-07-29T17:09:22Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 3,
   "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 81019,
+   "name": "Peter Christiansen",
+   "firstName": "Peter",
+   "lastName": "Christiansen",
+   "dateOfBirth": "1999-12-02",
+   "nationality": "Denmark",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2024-03-24T09:47:27Z"
+  },
+  "team": {
+   "id": 5720,
+   "name": "Viking FK",
+   "shortName": "Viking",
+   "tla": "VIK",
+   "crest": "https://crests.football-data.org/5720.png",
+   "address": "Jåttåvågveien 11A Stavanger 4020",
+   "website": "http://www.viking-fk.no",
+   "founded": 1899,
+   "clubColors": "Dark Blue / White",
+   "venue": "SR-Bank Arena",
+   "lastUpdated": "2022-04-09T17:05:43Z"
+  },
+  "playedMatches": 6,
+  "goals": 3,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 136646,
+   "name": "Georges Mikautadze",
+   "firstName": "Georges",
+   "lastName": "Mikautadze",
+   "dateOfBirth": "2000-10-31",
+   "nationality": "Georgia",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 18,
+   "lastUpdated": "2026-08-09T17:00:04Z"
+  },
+  "team": {
+   "id": 94,
+   "name": "Villarreal CF",
+   "shortName": "Villarreal",
+   "tla": "VIL",
+   "crest": "https://crests.football-data.org/94.png",
+   "address": "Camino Miralcamp, s/n Villarreal 12540",
+   "website": "http://www.villarrealcf.es",
+   "founded": 1923,
+   "clubColors": "Yellow / Blue",
+   "venue": "Estadio de la Cerámica",
+   "lastUpdated": "2022-02-22T18:26:04Z"
+  },
+  "playedMatches": 6,
+  "goals": 3,
+  "assists": 2,
   "penalties": null
  },
  {
@@ -738,9 +893,9 @@
    "venue": "Anfield",
    "lastUpdated": "2022-02-10T19:30:22Z"
   },
-  "playedMatches": 5,
+  "playedMatches": 6,
   "goals": 3,
-  "assists": null,
+  "assists": 1,
   "penalties": null
  },
  {
@@ -772,161 +927,6 @@
   "playedMatches": 4,
   "goals": 3,
   "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 7817,
-   "name": "Ross Barkley",
-   "firstName": "Ross",
-   "lastName": "Barkley",
-   "dateOfBirth": "1993-12-05",
-   "nationality": "England",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:42Z"
-  },
-  "team": {
-   "id": 58,
-   "name": "Aston Villa FC",
-   "shortName": "Aston Villa",
-   "tla": "AVL",
-   "crest": "https://crests.football-data.org/58.png",
-   "address": "Villa Park Birmingham B6 6HE",
-   "website": "http://www.avfc.co.uk",
-   "founded": 1872,
-   "clubColors": "Claret / Sky Blue",
-   "venue": "Villa Park",
-   "lastUpdated": "2022-04-03T16:22:14Z"
-  },
-  "playedMatches": 5,
-  "goals": 3,
-  "assists": 1,
-  "penalties": 1
- },
- {
-  "player": {
-   "id": 32415,
-   "name": "Cucho Hernández",
-   "firstName": "Cucho",
-   "lastName": "Hernández",
-   "dateOfBirth": "1999-04-20",
-   "nationality": "Colombia",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 90,
-   "name": "Real Betis Balompié",
-   "shortName": "Real Betis",
-   "tla": "BET",
-   "crest": "https://crests.football-data.org/90.png",
-   "address": "Avenida de Heliópolis, s/n Sevilla 41012",
-   "website": "http://www.realbetisbalompie.es",
-   "founded": 1907,
-   "clubColors": "Green / White",
-   "venue": "Estadio Benito Villamarín",
-   "lastUpdated": "2022-05-03T08:22:26Z"
-  },
-  "playedMatches": 3,
-  "goals": 3,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 7888,
-   "name": "Phil Foden",
-   "firstName": "Phil",
-   "lastName": "Foden",
-   "dateOfBirth": "2000-05-28",
-   "nationality": "England",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:43Z"
-  },
-  "team": {
-   "id": 65,
-   "name": "Manchester City FC",
-   "shortName": "Man City",
-   "tla": "MCI",
-   "crest": "https://crests.football-data.org/65.png",
-   "address": "SportCity Manchester M11 3FF",
-   "website": "https://www.mancity.com",
-   "founded": 1880,
-   "clubColors": "Sky Blue / White",
-   "venue": "Etihad Stadium",
-   "lastUpdated": "2022-02-10T19:48:37Z"
-  },
-  "playedMatches": 5,
-  "goals": 3,
-  "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 7905,
-   "name": "Scott McTominay",
-   "firstName": "Scott",
-   "lastName": "McTominay",
-   "dateOfBirth": "1996-12-08",
-   "nationality": "Scotland",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:32Z"
-  },
-  "team": {
-   "id": 113,
-   "name": "SSC Napoli",
-   "shortName": "Napoli",
-   "tla": "NAP",
-   "crest": "https://crests.football-data.org/113.png",
-   "address": "Centro Tecnico di Castel Volturno, Via S.S. Domitana, Km 35 Castel Volturno 81030",
-   "website": "http://www.sscnapoli.it",
-   "founded": 1904,
-   "clubColors": "Sky Blue / White",
-   "venue": "Stadio San Paolo",
-   "lastUpdated": "2025-02-17T16:51:11Z"
-  },
-  "playedMatches": 4,
-  "goals": 3,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 203511,
-   "name": "Nico Paz",
-   "firstName": "",
-   "lastName": "Nico Paz",
-   "dateOfBirth": "2004-09-08",
-   "nationality": "Argentina",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 7397,
-   "name": "Como 1907",
-   "shortName": "Como 1907",
-   "tla": "COM",
-   "crest": "https://crests.football-data.org/7397.png",
-   "address": "Viale Sinigaglia 2 Como 22100",
-   "website": "http://www.como1907.net/",
-   "founded": 1907,
-   "clubColors": "Sky Blue / White",
-   "venue": "Stadio Giuseppe Sinigaglia",
-   "lastUpdated": "2025-02-17T16:52:41Z"
-  },
-  "playedMatches": 5,
-  "goals": 3,
-  "assists": 5,
   "penalties": null
  }
 ]

@@ -1,0 +1,191 @@
+{
+ "id": 397,
+ "name": "Brighton & Hove Albion FC",
+ "venue": "The American Express Community Stadium",
+ "founded": 1898,
+ "clubColors": "Blue / White",
+ "area": "England",
+ "coach": null,
+ "squad": [
+  {
+   "name": "Jason Steele",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1990-08-18",
+   "nationality": "England"
+  },
+  {
+   "name": "Bart Verbruggen",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-08-18",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Thomas McGill",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2000-03-25",
+   "nationality": "England"
+  },
+  {
+   "name": "Olivier Boscagli",
+   "position": "Defence",
+   "dateOfBirth": "1997-11-18",
+   "nationality": "France"
+  },
+  {
+   "name": "Pascal Struijk",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-11",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Lewis Dunk",
+   "position": "Defence",
+   "dateOfBirth": "1991-11-21",
+   "nationality": "England"
+  },
+  {
+   "name": "Ferdi Kadıoğlu",
+   "position": "Defence",
+   "dateOfBirth": "1999-10-07",
+   "nationality": "Turkey"
+  },
+  {
+   "name": "Michael Svoboda",
+   "position": "Defence",
+   "dateOfBirth": "1998-10-15",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Mats Wieffer",
+   "position": "Defence",
+   "dateOfBirth": "1999-11-16",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Jaouen Hadjam",
+   "position": "Defence",
+   "dateOfBirth": "2003-03-26",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Costinha",
+   "position": "Defence",
+   "dateOfBirth": "2000-03-26",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Luka Vušković",
+   "position": "Defence",
+   "dateOfBirth": "2007-02-24",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Matt O'Riley",
+   "position": "Midfield",
+   "dateOfBirth": "2000-11-21",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Pascal Groß",
+   "position": "Midfield",
+   "dateOfBirth": "1991-06-15",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Maxim De Cuyper",
+   "position": "Midfield",
+   "dateOfBirth": "2000-12-22",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Yasin Ayari",
+   "position": "Midfield",
+   "dateOfBirth": "2003-10-06",
+   "nationality": "Sweden"
+  },
+  {
+   "name": "Diego Gómez",
+   "position": "Midfield",
+   "dateOfBirth": "2003-03-27",
+   "nationality": "Paraguay"
+  },
+  {
+   "name": "Jack Hinshelwood",
+   "position": "Midfield",
+   "dateOfBirth": "2005-04-11",
+   "nationality": "England"
+  },
+  {
+   "name": "Malick Yalcouyé",
+   "position": "Midfield",
+   "dateOfBirth": "2005-11-18",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Chema Andrés",
+   "position": "Midfield",
+   "dateOfBirth": "2005-04-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Femi Azeez",
+   "position": "Offence",
+   "dateOfBirth": "2001-06-05",
+   "nationality": "England"
+  },
+  {
+   "name": "Georginio Rutter",
+   "position": "Offence",
+   "dateOfBirth": "2002-04-20",
+   "nationality": "France"
+  },
+  {
+   "name": "Evan Ferguson",
+   "position": "Offence",
+   "dateOfBirth": "2004-10-19",
+   "nationality": "Ireland"
+  },
+  {
+   "name": "Kaoru Mitoma",
+   "position": "Offence",
+   "dateOfBirth": "1997-05-20",
+   "nationality": "Japan"
+  },
+  {
+   "name": "Yankubah Minteh",
+   "position": "Offence",
+   "dateOfBirth": "2004-07-22",
+   "nationality": "Gambia"
+  },
+  {
+   "name": "Ibrahim Osman",
+   "position": "Offence",
+   "dateOfBirth": "2004-12-14",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Stefanos Tzimas",
+   "position": "Offence",
+   "dateOfBirth": "2006-01-06",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Promise Akinpelu",
+   "position": "Offence",
+   "dateOfBirth": "2001-07-03",
+   "nationality": "Canada"
+  },
+  {
+   "name": "Charalampos Kostoulas",
+   "position": "Offence",
+   "dateOfBirth": "2007-05-30",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Zadok Yohanna",
+   "position": "Offence",
+   "dateOfBirth": "2007-06-29",
+   "nationality": "Nigeria"
+  }
+ ]
+}
