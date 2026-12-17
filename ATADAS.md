@@ -1,0 +1,56 @@
+# GoalScoreLab – átadás új beszélgetéshez
+
+Állapot: 2026. december 17. Ezt a fájlt az új Claude-beszélgetés elején kell elolvastatni
+(„Olvasd el a github.com/danielszentedaniel-creator/goalscorelab repó ATADAS.md és TERVEK.md fájlját”).
+
+## Közös szabályok (a tulajdonos kérése)
+
+- Magyarul beszélünk. Az oldal elsősorban magyar közönségnek szól (az angol változat másodlagos).
+- **Javításba vagy új funkcióba csak akkor kezdünk, ha a tulajdonos azt írja: „mehet”.** Előtte javaslat, kérdés.
+- Csak hosszú távon biztos változtatások. A modellen csak visszaméréssel igazolt javulás után változtatunk.
+- Statisztikai előrejelző oldal, **nem fogadási tippoldal**: szorzó, irodanév, fogadási link nem jelenik meg.
+- **Kulcs, jelszó soha nem kerül a chatbe**: csak GitHub Secrets. Személyes adatot (telefonszám stb.) nem ismétlünk.
+- Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
+  a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
+  A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
+- Az utolsó kiadott csomag: **v27**.
+
+## Az oldal felépítése
+
+- Repó: `danielszentedaniel-creator/goalscorelab` (publikus). Domain: goalscorelab.com (Porkbun), kiszolgálás: GitHub Pages.
+- Workflow (`update.yml`): ütemezett + kézi futás, `python src/run.py`, commit (`data`, `docs`, kivéve `docs/og`, `docs/social`),
+  Pages-deploy 3 próbálkozással, utána Facebook/Instagram posztoló lépés (`src/social_post.py`).
+- Bajnokságok: NB I (magyar oldalon elöl), PL, BL, La Liga, Serie A, Bundesliga, Ligue 1.
+- Adatforrások:
+  - **football-data.org** (ingyenes): menetrend, eredmény, tabella (NB I kivételével). Secret: `FOOTBALL_DATA_API_KEY`.
+  - **Highlightly Pro** (előfizetve 2026-12-16, havi 9,49 $, napi 7500 lekérés, belső keret 7000): NB I adatok,
+    meccsrészletek (`src/details.py`, xG is, NB I-ben nincs xG), videók (`src/highlights.py`, csak VERIFIED),
+    szorzók (`src/market.py`, csak összehasonlításra). Secret: `HIGHLIGHTLY_API_KEY`. Állapot: `data/hl_state.json`.
+- Modell: Poisson / Dixon–Coles (`src/model.py`), hangolás `data/tuning.json`. Előrejelzés kezdéskor befagy.
+- Tartalom: meccsbeszámolók (`src/texts_report.py`), hírek (`src/news.py`), saját cikkek (`cikkek/*.md`, minta: `cikkek/minta.md`).
+- Közösségi tippjáték: Cloudflare Worker `goalscorelab-tips` + D1 (`cloudflare/worker.js`), cím: GitHub változó `TIPS_API_URL`.
+- Facebook/Instagram automatikus posztolás (`src/social.py`): kész, de **a `META_PAGE_TOKEN` még nincs megadva**.
+- Látogatottság: GoatCounter. Fiókok listája: Claude Doc „GoalScoreLab – fiókok és szolgáltatások”.
+
+## Mérések (2026-12-16)
+
+- Élesben: 119 meccs, 43,7% kimenetel-találat, Brier 0,648 (visszamenőleg ~3000 meccs: 50%, Brier 0,60).
+- Modell vs. fogadóirodák (260 közös meccs, kb. 4 hét): találat 123 vs. 126, Brier 0,614 vs. 0,604.
+- Sok döntetlen az utóbbi hetekben (kb. 29–31%); a modell sosem tippel X-et.
+- xG-gyűjtés: két szezon visszamenőleg, napi 3000 / futásonként 300 lekérés; 2026-12-17-én ~3050 meccs megvan (szinte kész).
+
+## Nyitott teendők
+
+1. **Meta-beállítás** (tulajdonossal, gépről): fejlesztői alkalmazás + lejárat nélküli kulcs → `META_PAGE_TOKEN`.
+1b. **Posztok meccs nélküli napokra** (a Meta-beállítás után; „mehet” kell): ha aznap nincs meccs, most semmi nem
+   megy ki. Javaslat: „Holnapi meccsek” előzetes; heti mérleg (modell találatai, modell vs. fogadóirodák);
+   tabella-pillanatkép (pl. NB I élmezőny + bajnoki esélyek). Főleg válogatott- és téli szünetben számít.
+2. **Meglepetés-hírek** a piaci esély figyelembevételével (jóváhagyva, a szorzók stabil működése után).
+3. **Kis csomag** (még „mehet” kell): lábléc „© GoalScoreLab – minden jog fenntartva” + LICENSE; tippjáték: Vissza gomb
+   után régi állapot (bfcache → `pageshow`); a privát repó + Cloudflare Pages kimérése (Actions-percek).
+4. **Január közepe: modell-ellenőrzés** – xG beépítése, döntetlenek kezelése, kalibráció; `data/market_report.json`
+   mutatja, merre tér el a modell a piactól bajnokságonként.
+5. Később: saját cikkek a tulajdonostól (Claude formázza, fordítja), CS2 ötlet (TERVEK.md), cron-job.org.
+6. Tulajdonos saját teendői: kétlépcsős azonosítás (Gmail, GitHub, Porkbun, Cloudflare, Facebook), Porkbun auto-renew.
+
+Részletes tervek és háttér: `TERVEK.md`.

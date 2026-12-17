@@ -2,28 +2,26 @@
 
 Ez a fájl a repó gyökerében van, az oldalon nem jelenik meg.
 
-## Highlightly előfizetés (később, ha az oldal beindul)
+## Highlightly előfizetés (ELŐFIZETVE: 2026. december 16.)
 
-Döntés (2026. december 6.): egyelőre **nem fizetünk elő**, de előfizetés esetén ez a terv.
+- **Football API · Pro**, havi fizetés: 9,49 $/hó (évesen 5,69 $/hó lenne, 40% kedvezmény; egy hónap próba után
+  érdemes évesre váltani). Napi 7500 lekérés, a programban 7000 a belső keret. A kulcs ugyanaz maradt.
+- Közvetlenül a highlightly.net-en (nem RapidAPI-n), a cím továbbra is `soccer.highlightly.net`.
 
-**Felállás előfizetéssel**
-- **Highlightly = elsődleges forrás**: minden bajnokság menetrendje, eredménye, tabellája, és minden meccs
-  részletes adata (gólok perccel és szerzővel, lapok, cserék, összeállítás, statisztika, videós összefoglaló).
-- **football-data.org (ingyenes) = tartalék**: akkor használjuk, ha a Highlightly akadozik, illetve ellenőrzésre;
-  góllövőlisták és keretek.
-- A legkisebb fizetős csomag (PRO) várhatóan elég. Éves fizetésnél akár 40% kedvezmény.
+**Ami már kész az előfizetéssel (v23–v27)**
+- Minden meccs részletes adata (`src/details.py`), azonnali beszámolók.
+- **xG-gyűjtés két szezonra visszamenőleg** (napi 3000, futásonként 300 lekérés): 2026-12-17-én ~3050 meccs megvan.
+- **Videós összefoglalók** (`src/highlights.py`): csak ellenőrzött (VERIFIED) videók, kattintásra töltődnek be,
+  YouTube süti nélküli módban; legfeljebb 3 videó meccsenként.
+- **Fogadóirodai becslés csak összehasonlításra** (`src/market.py`): a Pontosság fülön „Modell vs. fogadóirodák”
+  (találat + Brier, ugyanazokon a meccseken), szorzó és irodanév nem jelenik meg; belső jelentés:
+  `data/market_report.json`. 2026-12-17: 260 közös meccs, találat 123 vs. 126, Brier 0,614 vs. 0,604.
 
-**Mit hoz**
-- Napi 100 helyett több ezer lekérés: minden meccsről azonnali beszámoló (nem 1–2 nap késéssel).
-- Videós összefoglalók a top bajnokságokból is (ingyen csak kb. 25 kisebb bajnokságból).
-- Több tartalom: „A forduló legjobbjai”, „A meccs számokban”, statisztikával alátámasztott
-  „Miért nem talált a modell?”, játékosszintű sorozatok és rekordok.
-
-**Átállás (egyszeri munka)**
-- A két szolgáltató másképp azonosítja a csapatokat és a meccseket: párosítás kell, hogy a meglévő
-  előrejelzések, a pontosság és a meccsoldalak címei megmaradjanak.
-- A kódot úgy készítjük elő, hogy előfizetéskor egy beállítással át lehessen kapcsolni
-  (napi keret + elsődleges forrás).
+**Még nyitva (nem sürgős)**
+- Highlightly mint elsődleges forrás minden bajnokságban, football-data.org tartaléknak. Nagyobb átállás
+  (csapat- és meccsazonosítók párosítása, a meglévő meccsoldal-címek megtartása).
+- Több tartalom: „A forduló legjobbjai”, „A meccs számokban”, „Miért nem talált a modell?” (xG-vel).
+- Pontosabb meglepetés-hírek a piaci esély figyelembevételével (jóváhagyva).
 
 ## Highlightly meccsrészletek kihasználása (forrás: highlightly.net/blogs/data-analysis-on-football-stats)
 
@@ -42,10 +40,9 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 - A Highlightly saját „predictions” esélyeit **nem tesszük ki** az oldalra (a mi értékünk a saját modell),
   legfeljebb háttér-összehasonlításra.
 
-**Teendő**: az első letöltött NB I-meccsek (data/match_details/) alapján megnézni, mely mezők érhetők el
-ingyen az NB I-ben (van-e xG), és erre építeni.
+**Megállapítva**: az NB I-ben nincs xG (0 értékek), a hat külföldi bajnokságban van.
 
-## Közösségi tippjáték (elkészült: v20, 2026. december 8. – élesítéshez Cloudflare Worker + TIPS_API_URL változó kell)
+## Közösségi tippjáték (élesben: 2026. december 8. óta – Cloudflare Worker „goalscorelab-tips” + D1, TIPS_API_URL változó)
 
 - **Hol**: főoldali meccskártyák („Te mit tippelsz? Hazai / Döntetlen / Vendég”, egy koppintás);
   meccsoldal „Tippeld meg!” doboz (pontos eredmény is); saját mérleg (gépen oldalsáv, mobilon Pontosság fül).
@@ -56,7 +53,6 @@ ingyen az NB I-ben (van-e xG), és erre építeni.
 - **Technika**: névtelen darabszámok egy ingyenes Cloudflare Worker + adatbázis szolgáltatásban
   (napi 100 000 kérés ingyen, nem áll le inaktivitás miatt). Személyes adatot nem tárolunk.
   A GitHub-os frissítés átveszi és befagyasztja az összesítést.
-- **Felhasználói teendő**: ingyenes Cloudflare-fiók (végigvezetés), kulcs a GitHub Secrets-be.
 - **Rólunk oldal**: rövid megjegyzés: a tippeket névtelenül, csak darabszámként tároljuk, a saját tippeket a
   böngésző jegyzi meg. Az ÁSZF és adatvédelmi tájékoztató csak a regisztrációs változathoz kellene
   (akkor külön dokumentumként, saját szöveggel, korhatárral, adateladás és partnermarketing nélkül;
@@ -69,8 +65,10 @@ ingyen az NB I-ben (van-e xG), és erre építeni.
 - 2026-12-11 állapot: 65 éles meccs, 40% kimenetel-találat (a modell saját esélyei alapján várt: 51%),
   éles Brier 0,676 (egyenletes 1/3-os becslés: 0,667), visszamenőleg (2962 meccs) 50,2% / Brier 0,603.
   Sok döntetlen: 20/65 (31%, szokásos 24–26%); a modell sosem tippel X-et. PL élesben 2/10.
+- 2026-12-16 állapot: 119 éles meccs, 43,7%, Brier 0,648; a fogadóirodák ugyanazokon a hetekben is csak ~47%-ot találtak.
 - Teendő: éles vs. visszamenőleges eltérés oka (döntetlenek kezelése, forma súlya/half_life, kalibráció
-  bajnokságonként); csak akkor változtatni, ha hosszú távon is egyértelmű a javulás.
+  bajnokságonként), az xG beépítése (két szezon adata már megvan), a piactól való eltérés
+  (`data/market_report.json`). Csak akkor változtatni, ha visszaméréssel egyértelmű a javulás.
 
 ## CS2 (ötlet, később)
 
@@ -79,20 +77,22 @@ ingyen az NB I-ben (van-e xG), és erre építeni.
 
 ## Apró javítások (függőben)
 
+- Lábléc „© GoalScoreLab – minden jog fenntartva” + LICENSE fájl; privát repó + Cloudflare Pages kimérése
+  (Actions-percek). („mehet” kell.)
 - Tippjáték: a böngésző Vissza gombja után a főoldal a régi (tipp előtti) állapotot mutatja (bfcache). Javítás: tips.js
   „pageshow” eseményre olvassa újra a localStorage-t és kérje le újra a számokat (+ „storage” esemény más fülekhez).
 
 ## Saját cikkek (elkészült: v20)
 
 - cikkek/ mappa, egy cikk egy .md fájl (minta: cikkek/minta.md); szerző: GoalScoreLab; magyar + opcionális angol rész (===EN===).
-- Meccsbeszámolók: v19 (mind a 7 bajnokság, Highlightly napi kereten belül).
+- Meccsbeszámolók: v19 (mind a 7 bajnokság).
 
 ## Egyéb ötletek (még nem kértük)
 - cron-job.org külső időzítő a valódi 10 perces frissítéshez (külön végigvezetés).
 - Közösségi fiókok (létrehozva 2026. december 7.): Facebook-oldal **facebook.com/goalscorelab** (név: Goalscorelab),
   Instagram **@goal.scorelab** (megjelenített név: GoalScoreLab, Vállalkozás típusú szakmai fiók, a Facebook-oldalhoz
   kötve, nyilvános e-mail: goalscorelab@gmail.com). Egy magyar nyelvű fiók platformonként.
-  Következő lépés (a tippjáték után): automatikus posztolás a Meta Graph API-val (Meta fejlesztői alkalmazás,
-  oldal-hozzáférési kulcs a GitHub Secretsbe), négyzetes JPG posztképek, napi 1–3 poszt (reggeli előzetes,
-  esti összefoglaló / kiemelt eredmény, heti összefoglaló). Addig kézi posztolás.
+  **Automatikus posztolás kész (v21, `src/social.py`)**: reggel 9–12 „Mai meccsek”, 23 után „Ez történt ma”,
+  meglepetés és új cikk, napi max. 4. Élesítéshez a `META_PAGE_TOKEN` kell (Meta-beállítás a tulajdonossal).
+  Meccs nélküli napokra még nincs poszt (javaslat: holnapi előzetes, heti mérleg, tabella-pillanatkép).
 - Matematikai döntések hírei (bajnoki cím, kiesés, nemzetközi helyek) a szezon második felében.
