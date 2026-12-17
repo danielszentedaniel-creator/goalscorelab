@@ -1119,15 +1119,33 @@ def match_page(lang, m, ctx):
         {"@type": "ListItem", "position": 2, "name": comp, "item": BASE_URL + PATHS[lang]["home"]},
         {"@type": "ListItem", "position": 3, "name": f"{H} – {A}", "item": BASE_URL + p_self}]}]}
     d = fmt_date(m["date"], lang, False)
-    if lang == "hu":
-        kind = ("eredmény és elemzés" if fin else "elemzés és előrejelzés") if article else ("eredmény" if fin else "előrejelzés")
-        title = f"{H} – {A} {kind} ({d}) | {SITE_NAME}"
+    # Cím és leírás a keresőkhöz: lejátszott meccsnél rögtön a végeredmény, előtte az esélyek
+    hu = lang == "hu"
+    score = f'{m["hg"]}–{m["ag"]}' if fin and m["hg"] is not None else None
+    if score:
+        goals = (m["hg"] + m["ag"]) > 0
+        what = (("gólok, statisztikák, beszámoló" if goals else "statisztikák, beszámoló") if det else "eredmény, statisztikák") \
+            if hu else (("goals, stats, match report" if goals else "stats, match report") if det else "result and stats")
+        title = f"{H} – {A} {score}: {what} ({d}) | {SITE_NAME}" if hu else f"{H} vs {A} {score}: {what} ({d}) | {SITE_NAME}"
+        desc = f"{H} – {A} {score} ({d})." if hu else f"{H} {score} {A} ({d})."
+        if det:
+            import texts_report
+            sl = texts_report.scorers_line(lang, m, det)
+            if sl:
+                desc += " " + sl
+        desc += (" Statisztikák, meccsbeszámoló, és hogy mit várt a statisztikai modell." if hu
+                 else " Stats, match report and what the statistical model expected.")
     else:
-        kind = ("result and analysis" if fin else "preview and prediction") if article else ("result" if fin else "prediction")
-        title = f"{H} vs {A} {kind} ({d}) | {SITE_NAME}"
+        title = (f"{H} – {A} előrejelzés, esélyek, statisztikák ({d}) | {SITE_NAME}" if hu
+                 else f"{H} vs {A} prediction and stats ({d}) | {SITE_NAME}")
+        desc = t["match_desc"].format(h=H, a=A, d=d)
+        if p and not p.get("void"):
+            ph, pd, pa = (round(p[k] * 100) for k in ("p_home", "p_draw", "p_away"))
+            desc += (f" A modell esélyei: hazai {ph}%, döntetlen {pd}%, vendég {pa}%." if hu
+                     else f" Model probabilities: home {ph}%, draw {pd}%, away {pa}%.")
     thin = not p and not fin
     og = f'/og/{m["slug"]}.png' if m["slug"] in ctx.get("og", ()) else None
-    return page(lang, title, t["match_desc"].format(h=H, a=A, d=d), p_self, p_alt, body, "home", jsonld, noindex=thin, og=og)
+    return page(lang, title, desc, p_self, p_alt, body, "home", jsonld, noindex=thin, og=og)
 
 
 # ---------------------------------------------------------------- bajnokságoldal
