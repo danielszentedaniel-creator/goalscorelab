@@ -15,6 +15,7 @@ KEEP = 400            # ennyi hírt őrzünk meg
 RECENT_DAYS = 3       # ennyi napon belüli meccsekből írunk hírt
 UPSET_P = 0.20        # győzelem: a tényleges kimenetel esélye ez alatt -> meglepetés
 UPSET_P_DRAW = 0.17   # döntetlen: ez alatt (a döntetlen esélye ritkán megy 20% alá)
+MAX_SCORER_NEWS = 6   # ennél több góllövő-hír egy futásban = lista-újraszinkron, kihagyjuk
 SWING = 0.10          # ekkora változás a szezonvégi esélyben már hír
 
 ZONE_TXT = {
@@ -138,6 +139,8 @@ def _scorers(add, state, now, first_run, tslug):
     import json
     from config import COMPETITIONS, DATA_DIR
     known, leaders = state.setdefault("scorers", {}), state.setdefault("scorer_leaders", {})
+    pending = []
+    real_add, add = add, (lambda *a, **k: pending.append((a, k)))
     for comp in COMPETITIONS:
         try:
             rows = json.loads((DATA_DIR / f"scorers_{comp}.json").read_text(encoding="utf-8"))
@@ -173,6 +176,13 @@ def _scorers(add, state, now, first_run, tslug):
                         f"New top scorer: {pname} ({tname}) leads the scoring charts outright with {g} goals.",
                         {"t": tslug(tid)} if tslug(tid) else None)
                 leaders[comp] = pid
+    # Ha egyszerre túl sok góllövő-hír jönne (pl. hosszabb kimaradás után frissült a lista), nem árasztjuk el a
+    # rovatot: az állapotot átvesszük, de ezekből most nem írunk hírt.
+    if len(pending) > MAX_SCORER_NEWS:
+        print(f"Góllövő-hírek kihagyva: {len(pending)} egyszerre (lista-újraszinkron)")
+        return
+    for a, k in pending:
+        real_add(*a, **k)
 
 
 def update(news, state, matches, hist, featured, pos_by_comp, fhist, teams, now, today):

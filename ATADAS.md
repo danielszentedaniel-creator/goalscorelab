@@ -13,7 +13,7 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v28** (keresőbarát meccsoldal-címek).
+- Az utolsó kiadott csomag: **v29** (góllövőlisták és keretek frissítésének javítása, 2026-12-17).
 
 ## Az oldal felépítése
 
@@ -39,7 +39,19 @@
 - Sok döntetlen az utóbbi hetekben (kb. 29–31%); a modell sosem tippel X-et.
 - xG-gyűjtés: két szezon visszamenőleg, napi 3000 / futásonként 300 lekérés; 2026-12-17-én ~3050 meccs megvan (szinte kész).
 
+## Javítva v29-ben (2026-12-17)
+
+- A góllövőlisták **dec. 5. óta nem frissültek**, a keretek sem: a program a fájl dátumából döntött, de a GitHub
+  letöltéskor minden fájlt „mainak” lát. Most a lekérések ideje a `data/players_state.json`-ban van.
+- A keretlekérés az NB I-es (Highlightly-) csapatokat is a football-data.org-tól kérte → 400-as hiba, ami minden
+  futásban megállította a többi keretet is (11 csapat kerete hiányzott). Most az NB I kimarad, és egy csapat hibája
+  nem állítja meg a többit (hibák: `players_state.json` → `errors`).
+- Góllövő-hírek: ha egy futásban 6-nál több jönne (pl. hosszabb kimaradás utáni újraszinkron), nem írunk belőlük hírt.
+- A dec. 15–17-i „hírszünet” nem hiba volt: nem volt meccs a követett bajnokságokban.
+
 ## Nyitott teendők
+
+0. **Automatikus állapotellenőrzés** (javaslat, „mehet” kell): csendben elromló részek jelzése (TERVEK.md).
 
 1. **Meta-beállítás** (tulajdonossal, gépről): fejlesztői alkalmazás + lejárat nélküli kulcs → `META_PAGE_TOKEN`.
 1b. **Posztok meccs nélküli napokra** (a Meta-beállítás után; „mehet” kell): ha aznap nincs meccs, most semmi nem
