@@ -1,0 +1,167 @@
+{
+ "id": 2016,
+ "name": "LASK Linz",
+ "venue": "Raiffeisen Arena",
+ "founded": 1908,
+ "clubColors": "Black / White",
+ "area": "Austria",
+ "coach": "Dietmar Kühbauer",
+ "squad": [
+  {
+   "name": "Tobias Schützenauer",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1997-05-19",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Lukas Jungwirth",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-04-30",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Fabian Schillinger",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2007-05-24",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Andrés Andrade",
+   "position": "Defence",
+   "dateOfBirth": "1998-10-16",
+   "nationality": "Panama"
+  },
+  {
+   "name": "George Bello",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-22",
+   "nationality": "USA"
+  },
+  {
+   "name": "Kasper Mølgaard Jørgensen",
+   "position": "Defence",
+   "dateOfBirth": "1999-11-07",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Xavier Mbuyamba",
+   "position": "Defence",
+   "dateOfBirth": "2001-12-31",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Ivan Dibango",
+   "position": "Defence",
+   "dateOfBirth": "2002-03-10",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Alemao",
+   "position": "Defence",
+   "dateOfBirth": "2002-11-06",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Miguel Freckleton",
+   "position": "Defence",
+   "dateOfBirth": "2003-08-06",
+   "nationality": "England"
+  },
+  {
+   "name": "Manoël Verhaeghe",
+   "position": "Defence",
+   "dateOfBirth": "2008-03-25",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Cheikne Kébé",
+   "position": "Defence",
+   "dateOfBirth": "2005-11-26",
+   "nationality": "Mali"
+  },
+  {
+   "name": "Alessandro Schöpf",
+   "position": "Midfield",
+   "dateOfBirth": "1994-02-07",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Sascha Horvath",
+   "position": "Midfield",
+   "dateOfBirth": "1996-08-22",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Florian Flecker",
+   "position": "Midfield",
+   "dateOfBirth": "1995-10-29",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Robert Ljubicic",
+   "position": "Midfield",
+   "dateOfBirth": "1999-07-14",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Melayro Bogarde",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-28",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Krystof Daněk",
+   "position": "Midfield",
+   "dateOfBirth": "2005-01-27",
+   "nationality": "Czech Republic"
+  },
+  {
+   "name": "Art Smakaj",
+   "position": "Midfield",
+   "dateOfBirth": "2003-02-04",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Saša Kalajdžić",
+   "position": "Offence",
+   "dateOfBirth": "1997-07-07",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Samuel Adeniran",
+   "position": "Offence",
+   "dateOfBirth": "1998-09-30",
+   "nationality": "USA"
+  },
+  {
+   "name": "Christoph Lang",
+   "position": "Offence",
+   "dateOfBirth": "2002-01-07",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Moses Usor",
+   "position": "Offence",
+   "dateOfBirth": "2002-02-05",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Ramiz Harakaté",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-13",
+   "nationality": "France"
+  },
+  {
+   "name": "Paul Krapf",
+   "position": null,
+   "dateOfBirth": "2008-08-29",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Amin Ibrahim",
+   "position": null,
+   "dateOfBirth": "2008-06-23",
+   "nationality": "USA"
+  }
+ ]
+}

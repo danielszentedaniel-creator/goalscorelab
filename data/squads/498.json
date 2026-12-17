@@ -1,0 +1,179 @@
+{
+ "id": 498,
+ "name": "Sporting Clube de Portugal",
+ "venue": "Estádio José Alvalade",
+ "founded": 1906,
+ "clubColors": "Green / White",
+ "area": "Portugal",
+ "coach": "Rui Borges",
+ "squad": [
+  {
+   "name": "Rui Silva",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1994-02-07",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Diego Callai",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-07-18",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Kaique",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-04-16",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Maximiliano Araújo",
+   "position": "Defence",
+   "dateOfBirth": "2000-02-15",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Nuno Santos",
+   "position": "Defence",
+   "dateOfBirth": "1995-02-13",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Georgios Vagiannidis",
+   "position": "Defence",
+   "dateOfBirth": "2001-09-12",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Eduardo Simões",
+   "position": "Defence",
+   "dateOfBirth": "2002-03-02",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Gonçalo Inácio",
+   "position": "Defence",
+   "dateOfBirth": "2001-08-25",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Zeno Debast",
+   "position": "Defence",
+   "dateOfBirth": "2003-10-24",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Ivan Fresneda",
+   "position": "Defence",
+   "dateOfBirth": "2004-09-28",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Moncef Zekri",
+   "position": "Defence",
+   "dateOfBirth": "2008-09-20",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Salvador Blopa",
+   "position": "Defence",
+   "dateOfBirth": "2007-06-13",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Rodrigo Dias",
+   "position": "Defence",
+   "dateOfBirth": "2005-07-12",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Rodrigo Zalazar",
+   "position": "Midfield",
+   "dateOfBirth": "1999-08-12",
+   "nationality": "Uruguay"
+  },
+  {
+   "name": "Sotiris Alexandropoulos",
+   "position": "Midfield",
+   "dateOfBirth": "2001-11-26",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Issa Doumbia",
+   "position": "Midfield",
+   "dateOfBirth": "2003-10-16",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Pedro Lima",
+   "position": "Midfield",
+   "dateOfBirth": "2003-03-27",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Sergi Altimira",
+   "position": "Midfield",
+   "dateOfBirth": "2001-08-25",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Silas Andersen",
+   "position": "Midfield",
+   "dateOfBirth": "2004-06-13",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "João Simões",
+   "position": "Midfield",
+   "dateOfBirth": "2007-01-06",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Luis Suárez",
+   "position": "Offence",
+   "dateOfBirth": "1997-12-02",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Geny Catamo",
+   "position": "Offence",
+   "dateOfBirth": "2001-01-26",
+   "nationality": "Mozambique"
+  },
+  {
+   "name": "Nestor Irankunda",
+   "position": "Offence",
+   "dateOfBirth": "2006-02-09",
+   "nationality": "Australia"
+  },
+  {
+   "name": "Fotis Ioannidis",
+   "position": "Offence",
+   "dateOfBirth": "2000-01-10",
+   "nationality": "Greece"
+  },
+  {
+   "name": "Luis Guilherme",
+   "position": "Offence",
+   "dateOfBirth": "2006-02-09",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Rafael Nel",
+   "position": "Offence",
+   "dateOfBirth": "2005-04-03",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Flávio Gonçalves",
+   "position": "Offence",
+   "dateOfBirth": "2007-05-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Jesse Derry",
+   "position": "Offence",
+   "dateOfBirth": "2007-06-30",
+   "nationality": "England"
+  }
+ ]
+}

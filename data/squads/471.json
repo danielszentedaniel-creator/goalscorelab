@@ -1,0 +1,203 @@
+{
+ "id": 471,
+ "name": "US Sassuolo Calcio",
+ "venue": "Mapei Stadium - Città del Tricolore",
+ "founded": 1920,
+ "clubColors": "Green / Black",
+ "area": "Italy",
+ "coach": "Roberto D'Aversa",
+ "squad": [
+  {
+   "name": "Giacomo Satalino",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-05-20",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Stefano Turati",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2001-09-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Arijanet Muric",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1998-11-07",
+   "nationality": "Kosovo"
+  },
+  {
+   "name": "Duje Ćaleta-Car",
+   "position": "Defence",
+   "dateOfBirth": "1996-09-17",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Jay Idzes",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-02",
+   "nationality": "Indonesia"
+  },
+  {
+   "name": "Sebastian Walukiewicz",
+   "position": "Defence",
+   "dateOfBirth": "2000-04-05",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Fali Candé",
+   "position": "Defence",
+   "dateOfBirth": "1998-01-24",
+   "nationality": "Guinea-Bissau"
+  },
+  {
+   "name": "Josh Doig",
+   "position": "Defence",
+   "dateOfBirth": "2002-01-01",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Cas Odenthal",
+   "position": "Defence",
+   "dateOfBirth": "2000-09-26",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Ignace Van Der Brempt",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-01",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Fedde Leysen",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-09",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Edoardo Pieragnolo",
+   "position": "Defence",
+   "dateOfBirth": "2003-01-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Yeferson Paz",
+   "position": "Defence",
+   "dateOfBirth": "2002-06-13",
+   "nationality": "Colombia"
+  },
+  {
+   "name": "Simone Cinquegrano",
+   "position": "Defence",
+   "dateOfBirth": "2004-06-25",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Rafa Obrador",
+   "position": "Defence",
+   "dateOfBirth": "2004-02-24",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Nemanja Matić",
+   "position": "Midfield",
+   "dateOfBirth": "1988-08-01",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Kristian Thorstvedt",
+   "position": "Midfield",
+   "dateOfBirth": "1999-03-13",
+   "nationality": "Norway"
+  },
+  {
+   "name": "Andrea Ghion",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Daniel Boloca",
+   "position": "Midfield",
+   "dateOfBirth": "1998-12-22",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Ismaël Koné",
+   "position": "Midfield",
+   "dateOfBirth": "2002-06-16",
+   "nationality": "Canada"
+  },
+  {
+   "name": "Vasilije Adzic",
+   "position": "Midfield",
+   "dateOfBirth": "2006-05-12",
+   "nationality": "Montenegro"
+  },
+  {
+   "name": "Ibrahim Sulemana",
+   "position": "Midfield",
+   "dateOfBirth": "2003-05-22",
+   "nationality": "Ghana"
+  },
+  {
+   "name": "Luca Lipani",
+   "position": "Midfield",
+   "dateOfBirth": "2005-05-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Darryl Bakola",
+   "position": "Midfield",
+   "dateOfBirth": "2007-11-30",
+   "nationality": "France"
+  },
+  {
+   "name": "Domenico Berardi",
+   "position": "Offence",
+   "dateOfBirth": "1994-08-01",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nicholas Pierini",
+   "position": "Offence",
+   "dateOfBirth": "1998-08-06",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Armand Lauriente",
+   "position": "Offence",
+   "dateOfBirth": "1998-12-04",
+   "nationality": "France"
+  },
+  {
+   "name": "Kieron Bowie",
+   "position": "Offence",
+   "dateOfBirth": "2002-09-21",
+   "nationality": "Scotland"
+  },
+  {
+   "name": "Sebastiano Esposito",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-02",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Cristian Volpato",
+   "position": "Offence",
+   "dateOfBirth": "2003-11-15",
+   "nationality": "Australia"
+  },
+  {
+   "name": "Benjamín Domínguez",
+   "position": "Offence",
+   "dateOfBirth": "2003-09-19",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Laurs Skjellerup",
+   "position": "Offence",
+   "dateOfBirth": "2002-08-12",
+   "nationality": "Denmark"
+  }
+ ]
+}

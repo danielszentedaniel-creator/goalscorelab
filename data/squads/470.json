@@ -1,0 +1,185 @@
+{
+ "id": 470,
+ "name": "Frosinone Calcio",
+ "venue": "Stadio Benito Stirpe",
+ "founded": 1912,
+ "clubColors": "Yellow / Blue",
+ "area": "Italy",
+ "coach": "Massimiliano Alvini",
+ "squad": [
+  {
+   "name": "Matteo Pisseri",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-11-21",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Sebastiano Desplanches",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-03-11",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Lorenzo Palmisani",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2004-01-01",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Kevin Akpoguma",
+   "position": "Defence",
+   "dateOfBirth": "1995-04-19",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Aleksa Terzić",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-17",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Ilario Monterisi",
+   "position": "Defence",
+   "dateOfBirth": "2001-12-19",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Anthony Oyono",
+   "position": "Defence",
+   "dateOfBirth": "2001-04-12",
+   "nationality": "Gabon"
+  },
+  {
+   "name": "Wisdom Amey",
+   "position": "Defence",
+   "dateOfBirth": "2005-08-11",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Giorgio Cittadini",
+   "position": "Defence",
+   "dateOfBirth": "2002-04-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Enzo Tchato",
+   "position": "Defence",
+   "dateOfBirth": "2002-11-23",
+   "nationality": "Cameroon"
+  },
+  {
+   "name": "Gabriele Bracaglia",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-19",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Gabriele Calvani",
+   "position": "Defence",
+   "dateOfBirth": "2004-01-12",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Omar Fayed",
+   "position": "Defence",
+   "dateOfBirth": "2003-07-04",
+   "nationality": "Egypt"
+  },
+  {
+   "name": "Florian Grillitsch",
+   "position": "Midfield",
+   "dateOfBirth": "1995-08-07",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Ben Lhassine Kone",
+   "position": "Midfield",
+   "dateOfBirth": "2000-03-14",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Romano Schmid",
+   "position": "Midfield",
+   "dateOfBirth": "2000-01-27",
+   "nationality": "Austria"
+  },
+  {
+   "name": "Francesco Gelli",
+   "position": "Midfield",
+   "dateOfBirth": "1996-10-15",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Giacomo Calò",
+   "position": "Midfield",
+   "dateOfBirth": "1997-02-05",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Patrizio Masini",
+   "position": "Midfield",
+   "dateOfBirth": "2001-01-27",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Anouar El Azzouzi",
+   "position": "Midfield",
+   "dateOfBirth": "2001-05-29",
+   "nationality": "Morocco"
+  },
+  {
+   "name": "Luis Hasa",
+   "position": "Midfield",
+   "dateOfBirth": "2004-01-06",
+   "nationality": "Albania"
+  },
+  {
+   "name": "Matteo Cichella",
+   "position": "Midfield",
+   "dateOfBirth": "2005-10-04",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Alessio Zerbin",
+   "position": "Offence",
+   "dateOfBirth": "1999-03-03",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Tomáš Bobček",
+   "position": "Offence",
+   "dateOfBirth": "2001-09-08",
+   "nationality": "Slovakia"
+  },
+  {
+   "name": "Daniel Birligea",
+   "position": "Offence",
+   "dateOfBirth": "2000-04-19",
+   "nationality": "Romania"
+  },
+  {
+   "name": "Antonio Raimondo",
+   "position": "Offence",
+   "dateOfBirth": "2004-03-18",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Seydou Fini",
+   "position": "Offence",
+   "dateOfBirth": "2006-06-02",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Giorgi Kvernadze",
+   "position": "Offence",
+   "dateOfBirth": "2003-02-07",
+   "nationality": "Georgia"
+  },
+  {
+   "name": "Farés Ghedjemis",
+   "position": "Offence",
+   "dateOfBirth": "2002-09-06",
+   "nationality": "Algeria"
+  }
+ ]
+}
