@@ -5,7 +5,7 @@
  "founded": 1926,
  "clubColors": "Purple / White",
  "area": "Italy",
- "coach": "Fabio Grosso",
+ "coach": "Paolo Vanoli",
  "squad": [
   {
    "name": "Luca Lezzerini",
@@ -80,12 +80,6 @@
    "nationality": "Spain"
   },
   {
-   "name": "Antonín Barák",
-   "position": "Midfield",
-   "dateOfBirth": "1994-12-03",
-   "nationality": "Czech Republic"
-  },
-  {
    "name": "Nicolò Fagioli",
    "position": "Midfield",
    "dateOfBirth": "2001-02-12",
@@ -156,12 +150,6 @@
    "position": "Offence",
    "dateOfBirth": "2007-08-14",
    "nationality": "Argentina"
-  },
-  {
-   "name": "Dennis Beldenti",
-   "position": null,
-   "dateOfBirth": "2010-05-18",
-   "nationality": "Italy"
   }
  ]
 }

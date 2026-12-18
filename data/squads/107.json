@@ -26,10 +26,22 @@
    "nationality": "Austria"
   },
   {
+   "name": "Rendijs Mihelsons",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2008-04-23",
+   "nationality": "Latvia"
+  },
+  {
    "name": "Stefano Sabelli",
    "position": "Defence",
    "dateOfBirth": "1993-01-13",
    "nationality": "Italy"
+  },
+  {
+   "name": "Kingsley Ehizibue",
+   "position": "Defence",
+   "dateOfBirth": "1995-05-25",
+   "nationality": "Netherlands"
   },
   {
    "name": "Johan Vásquez",
@@ -80,10 +92,22 @@
    "nationality": "France"
   },
   {
+   "name": "Lukas Klisys",
+   "position": "Defence",
+   "dateOfBirth": "2007-01-04",
+   "nationality": "Lithuania"
+  },
+  {
    "name": "Marcelo Vaz",
    "position": "Defence",
    "dateOfBirth": "2007-07-31",
    "nationality": "Guinea-Bissau"
+  },
+  {
+   "name": "Hamed Traoré",
+   "position": "Midfield",
+   "dateOfBirth": "2000-02-16",
+   "nationality": "Ivory Coast"
   },
   {
    "name": "Djibril Sow",
@@ -128,10 +152,10 @@
    "nationality": "Italy"
   },
   {
-   "name": "Hamed Traoré",
+   "name": "Stephan El Shaarawy",
    "position": "Offence",
-   "dateOfBirth": "2000-02-16",
-   "nationality": "Ivory Coast"
+   "dateOfBirth": "1992-10-27",
+   "nationality": "Italy"
   },
   {
    "name": "Milutin Osmajić",

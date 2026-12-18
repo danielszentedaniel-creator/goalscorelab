@@ -10940,13 +10940,72 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565947,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
+  "id": 565952,
+  "utcDate": "2027-02-05T19:30:00Z",
+  "status": "TIMED",
   "matchday": 20,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
+  "homeTeam": {
+   "id": 12,
+   "name": "SV Werder Bremen",
+   "shortName": "Bremen",
+   "tla": "SVW",
+   "crest": "https://crests.football-data.org/12.png"
+  },
+  "awayTeam": {
+   "id": 1,
+   "name": "1. FC Köln",
+   "shortName": "1. FC Köln",
+   "tla": "KOE",
+   "crest": "https://crests.football-data.org/1.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
+  "id": 565947,
+  "utcDate": "2027-02-06T14:30:00Z",
+  "status": "TIMED",
+  "matchday": 20,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 19,
    "name": "Eintracht Frankfurt",
@@ -11000,12 +11059,12 @@
    "winner": null
   },
   "id": 565948,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-06T14:30:00Z",
+  "status": "TIMED",
   "matchday": 20,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 18,
    "name": "Borussia Mönchengladbach",
@@ -11059,12 +11118,12 @@
    "winner": null
   },
   "id": 565949,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-06T14:30:00Z",
+  "status": "TIMED",
   "matchday": 20,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 6,
    "name": "FC Schalke 04",
@@ -11117,72 +11176,13 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565950,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 20,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 7,
-   "name": "Hamburger SV",
-   "shortName": "HSV",
-   "tla": "HSV",
-   "crest": "https://crests.football-data.org/7.png"
-  },
-  "awayTeam": {
-   "id": 721,
-   "name": "RB Leipzig",
-   "shortName": "RB Leipzig",
-   "tla": "RBL",
-   "crest": "https://crests.football-data.org/721.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
   "id": 565951,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-06T14:30:00Z",
+  "status": "TIMED",
   "matchday": 20,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 3,
    "name": "Bayer 04 Leverkusen",
@@ -11235,72 +11235,13 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565952,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 20,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 12,
-   "name": "SV Werder Bremen",
-   "shortName": "Bremen",
-   "tla": "SVW",
-   "crest": "https://crests.football-data.org/12.png"
-  },
-  "awayTeam": {
-   "id": 1,
-   "name": "1. FC Köln",
-   "shortName": "1. FC Köln",
-   "tla": "KOE",
-   "crest": "https://crests.football-data.org/1.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
   "id": 565953,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-06T14:30:00Z",
+  "status": "TIMED",
   "matchday": 20,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 10,
    "name": "VfB Stuttgart",
@@ -11353,13 +11294,72 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565954,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
+  "id": 565950,
+  "utcDate": "2027-02-06T17:30:00Z",
+  "status": "TIMED",
   "matchday": 20,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
+  "homeTeam": {
+   "id": 7,
+   "name": "Hamburger SV",
+   "shortName": "HSV",
+   "tla": "HSV",
+   "crest": "https://crests.football-data.org/7.png"
+  },
+  "awayTeam": {
+   "id": 721,
+   "name": "RB Leipzig",
+   "shortName": "RB Leipzig",
+   "tla": "RBL",
+   "crest": "https://crests.football-data.org/721.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
+  "id": 565954,
+  "utcDate": "2027-02-07T14:30:00Z",
+  "status": "TIMED",
+  "matchday": 20,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 5,
    "name": "FC Bayern München",
@@ -11413,12 +11413,12 @@
    "winner": null
   },
   "id": 565955,
-  "utcDate": "2027-02-06T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-07T16:30:00Z",
+  "status": "TIMED",
   "matchday": 20,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 29,
    "name": "SC Paderborn 07",
@@ -11471,26 +11471,26 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565956,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
+  "id": 565959,
+  "utcDate": "2027-02-12T19:30:00Z",
+  "status": "TIMED",
   "matchday": 21,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
-   "id": 1,
-   "name": "1. FC Köln",
-   "shortName": "1. FC Köln",
-   "tla": "KOE",
-   "crest": "https://crests.football-data.org/1.png"
+   "id": 719,
+   "name": "SV 07 Elversberg",
+   "shortName": "Elversberg",
+   "tla": "ELV",
+   "crest": "https://crests.football-data.org/719.png"
   },
   "awayTeam": {
-   "id": 7,
-   "name": "Hamburger SV",
-   "shortName": "HSV",
-   "tla": "HSV",
-   "crest": "https://crests.football-data.org/7.png"
+   "id": 6,
+   "name": "FC Schalke 04",
+   "shortName": "Schalke",
+   "tla": "S04",
+   "crest": "https://crests.football-data.org/6.png"
   },
   "score": {
    "winner": null,
@@ -11531,12 +11531,12 @@
    "winner": null
   },
   "id": 565957,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-13T14:30:00Z",
+  "status": "TIMED",
   "matchday": 21,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 15,
    "name": "1. FSV Mainz 05",
@@ -11590,12 +11590,12 @@
    "winner": null
   },
   "id": 565958,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-13T14:30:00Z",
+  "status": "TIMED",
   "matchday": 21,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 28,
    "name": "1. FC Union Berlin",
@@ -11648,72 +11648,13 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565959,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 21,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 719,
-   "name": "SV 07 Elversberg",
-   "shortName": "Elversberg",
-   "tla": "ELV",
-   "crest": "https://crests.football-data.org/719.png"
-  },
-  "awayTeam": {
-   "id": 6,
-   "name": "FC Schalke 04",
-   "shortName": "Schalke",
-   "tla": "S04",
-   "crest": "https://crests.football-data.org/6.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
   "id": 565960,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-13T14:30:00Z",
+  "status": "TIMED",
   "matchday": 21,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 4,
    "name": "Borussia Dortmund",
@@ -11767,12 +11708,12 @@
    "winner": null
   },
   "id": 565961,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-13T14:30:00Z",
+  "status": "TIMED",
   "matchday": 21,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 2,
    "name": "TSG 1899 Hoffenheim",
@@ -11825,131 +11766,13 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565962,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 21,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 17,
-   "name": "SC Freiburg",
-   "shortName": "Freiburg",
-   "tla": "SCF",
-   "crest": "https://crests.football-data.org/17.png"
-  },
-  "awayTeam": {
-   "id": 19,
-   "name": "Eintracht Frankfurt",
-   "shortName": "Frankfurt",
-   "tla": "SGE",
-   "crest": "https://crests.football-data.org/19.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
-  "id": 565963,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 21,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 16,
-   "name": "FC Augsburg",
-   "shortName": "Augsburg",
-   "tla": "FCA",
-   "crest": "https://crests.football-data.org/16.png"
-  },
-  "awayTeam": {
-   "id": 12,
-   "name": "SV Werder Bremen",
-   "shortName": "Bremen",
-   "tla": "SVW",
-   "crest": "https://crests.football-data.org/12.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
   "id": 565964,
-  "utcDate": "2027-02-13T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-13T14:30:00Z",
+  "status": "TIMED",
   "matchday": 21,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:02Z",
   "homeTeam": {
    "id": 721,
    "name": "RB Leipzig",
@@ -12002,13 +11825,190 @@
    "currentMatchday": 14,
    "winner": null
   },
+  "id": 565956,
+  "utcDate": "2027-02-13T17:30:00Z",
+  "status": "TIMED",
+  "matchday": 21,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:03Z",
+  "homeTeam": {
+   "id": 1,
+   "name": "1. FC Köln",
+   "shortName": "1. FC Köln",
+   "tla": "KOE",
+   "crest": "https://crests.football-data.org/1.png"
+  },
+  "awayTeam": {
+   "id": 7,
+   "name": "Hamburger SV",
+   "shortName": "HSV",
+   "tla": "HSV",
+   "crest": "https://crests.football-data.org/7.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
+  "id": 565963,
+  "utcDate": "2027-02-14T14:30:00Z",
+  "status": "TIMED",
+  "matchday": 21,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:03Z",
+  "homeTeam": {
+   "id": 16,
+   "name": "FC Augsburg",
+   "shortName": "Augsburg",
+   "tla": "FCA",
+   "crest": "https://crests.football-data.org/16.png"
+  },
+  "awayTeam": {
+   "id": 12,
+   "name": "SV Werder Bremen",
+   "shortName": "Bremen",
+   "tla": "SVW",
+   "crest": "https://crests.football-data.org/12.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
+  "id": 565962,
+  "utcDate": "2027-02-14T16:30:00Z",
+  "status": "TIMED",
+  "matchday": 21,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:03Z",
+  "homeTeam": {
+   "id": 17,
+   "name": "SC Freiburg",
+   "shortName": "Freiburg",
+   "tla": "SCF",
+   "crest": "https://crests.football-data.org/17.png"
+  },
+  "awayTeam": {
+   "id": 19,
+   "name": "Eintracht Frankfurt",
+   "shortName": "Frankfurt",
+   "tla": "SGE",
+   "crest": "https://crests.football-data.org/19.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
   "id": 565965,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-19T19:30:00Z",
+  "status": "TIMED",
   "matchday": 22,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:03Z",
   "homeTeam": {
    "id": 6,
    "name": "FC Schalke 04",
@@ -12062,12 +12062,12 @@
    "winner": null
   },
   "id": 565966,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-20T14:30:00Z",
+  "status": "TIMED",
   "matchday": 22,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:03Z",
   "homeTeam": {
    "id": 10,
    "name": "VfB Stuttgart",
@@ -12120,72 +12120,13 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565967,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 22,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 18,
-   "name": "Borussia Mönchengladbach",
-   "shortName": "M'gladbach",
-   "tla": "BMG",
-   "crest": "https://crests.football-data.org/18.png"
-  },
-  "awayTeam": {
-   "id": 1,
-   "name": "1. FC Köln",
-   "shortName": "1. FC Köln",
-   "tla": "KOE",
-   "crest": "https://crests.football-data.org/1.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
   "id": 565968,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-20T14:30:00Z",
+  "status": "TIMED",
   "matchday": 22,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:03Z",
   "homeTeam": {
    "id": 12,
    "name": "SV Werder Bremen",
@@ -12238,190 +12179,13 @@
    "currentMatchday": 14,
    "winner": null
   },
-  "id": 565969,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 22,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 7,
-   "name": "Hamburger SV",
-   "shortName": "HSV",
-   "tla": "HSV",
-   "crest": "https://crests.football-data.org/7.png"
-  },
-  "awayTeam": {
-   "id": 2,
-   "name": "TSG 1899 Hoffenheim",
-   "shortName": "Hoffenheim",
-   "tla": "TSG",
-   "crest": "https://crests.football-data.org/2.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
-  "id": 565970,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 22,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 3,
-   "name": "Bayer 04 Leverkusen",
-   "shortName": "Leverkusen",
-   "tla": "B04",
-   "crest": "https://crests.football-data.org/3.png"
-  },
-  "awayTeam": {
-   "id": 15,
-   "name": "1. FSV Mainz 05",
-   "shortName": "Mainz",
-   "tla": "M05",
-   "crest": "https://crests.football-data.org/15.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
-  "id": 565971,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
-  "matchday": 22,
-  "stage": "REGULAR_SEASON",
-  "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
-  "homeTeam": {
-   "id": 19,
-   "name": "Eintracht Frankfurt",
-   "shortName": "Frankfurt",
-   "tla": "SGE",
-   "crest": "https://crests.football-data.org/19.png"
-  },
-  "awayTeam": {
-   "id": 721,
-   "name": "RB Leipzig",
-   "shortName": "RB Leipzig",
-   "tla": "RBL",
-   "crest": "https://crests.football-data.org/721.png"
-  },
-  "score": {
-   "winner": null,
-   "duration": "REGULAR",
-   "fullTime": {
-    "home": null,
-    "away": null
-   },
-   "halfTime": {
-    "home": null,
-    "away": null
-   }
-  },
-  "odds": {
-   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-  },
-  "referees": []
- },
- {
-  "area": {
-   "id": 2088,
-   "name": "Germany",
-   "code": "DEU",
-   "flag": "https://crests.football-data.org/759.svg"
-  },
-  "competition": {
-   "id": 2002,
-   "name": "Bundesliga",
-   "code": "BL1",
-   "type": "LEAGUE",
-   "emblem": "https://crests.football-data.org/BL1.png"
-  },
-  "season": {
-   "id": 2522,
-   "startDate": "2026-08-28",
-   "endDate": "2027-05-22",
-   "currentMatchday": 14,
-   "winner": null
-  },
   "id": 565972,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-20T14:30:00Z",
+  "status": "TIMED",
   "matchday": 22,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:03Z",
   "homeTeam": {
    "id": 5,
    "name": "FC Bayern München",
@@ -12475,12 +12239,12 @@
    "winner": null
   },
   "id": 565973,
-  "utcDate": "2027-02-20T00:00:00Z",
-  "status": "SCHEDULED",
+  "utcDate": "2027-02-20T14:30:00Z",
+  "status": "TIMED",
   "matchday": 22,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:28Z",
+  "lastUpdated": "2026-12-18T14:25:03Z",
   "homeTeam": {
    "id": 719,
    "name": "SV 07 Elversberg",
@@ -12494,6 +12258,242 @@
    "shortName": "Union Berlin",
    "tla": "UNB",
    "crest": "https://crests.football-data.org/28.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
+  "id": 565971,
+  "utcDate": "2027-02-20T17:30:00Z",
+  "status": "TIMED",
+  "matchday": 22,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:03Z",
+  "homeTeam": {
+   "id": 19,
+   "name": "Eintracht Frankfurt",
+   "shortName": "Frankfurt",
+   "tla": "SGE",
+   "crest": "https://crests.football-data.org/19.png"
+  },
+  "awayTeam": {
+   "id": 721,
+   "name": "RB Leipzig",
+   "shortName": "RB Leipzig",
+   "tla": "RBL",
+   "crest": "https://crests.football-data.org/721.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
+  "id": 565967,
+  "utcDate": "2027-02-21T14:30:00Z",
+  "status": "TIMED",
+  "matchday": 22,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:03Z",
+  "homeTeam": {
+   "id": 18,
+   "name": "Borussia Mönchengladbach",
+   "shortName": "M'gladbach",
+   "tla": "BMG",
+   "crest": "https://crests.football-data.org/18.png"
+  },
+  "awayTeam": {
+   "id": 1,
+   "name": "1. FC Köln",
+   "shortName": "1. FC Köln",
+   "tla": "KOE",
+   "crest": "https://crests.football-data.org/1.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
+  "id": 565969,
+  "utcDate": "2027-02-21T16:30:00Z",
+  "status": "TIMED",
+  "matchday": 22,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:03Z",
+  "homeTeam": {
+   "id": 7,
+   "name": "Hamburger SV",
+   "shortName": "HSV",
+   "tla": "HSV",
+   "crest": "https://crests.football-data.org/7.png"
+  },
+  "awayTeam": {
+   "id": 2,
+   "name": "TSG 1899 Hoffenheim",
+   "shortName": "Hoffenheim",
+   "tla": "TSG",
+   "crest": "https://crests.football-data.org/2.png"
+  },
+  "score": {
+   "winner": null,
+   "duration": "REGULAR",
+   "fullTime": {
+    "home": null,
+    "away": null
+   },
+   "halfTime": {
+    "home": null,
+    "away": null
+   }
+  },
+  "odds": {
+   "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+  },
+  "referees": []
+ },
+ {
+  "area": {
+   "id": 2088,
+   "name": "Germany",
+   "code": "DEU",
+   "flag": "https://crests.football-data.org/759.svg"
+  },
+  "competition": {
+   "id": 2002,
+   "name": "Bundesliga",
+   "code": "BL1",
+   "type": "LEAGUE",
+   "emblem": "https://crests.football-data.org/BL1.png"
+  },
+  "season": {
+   "id": 2522,
+   "startDate": "2026-08-28",
+   "endDate": "2027-05-22",
+   "currentMatchday": 14,
+   "winner": null
+  },
+  "id": 565970,
+  "utcDate": "2027-02-21T18:30:00Z",
+  "status": "TIMED",
+  "matchday": 22,
+  "stage": "REGULAR_SEASON",
+  "group": null,
+  "lastUpdated": "2026-12-18T14:25:03Z",
+  "homeTeam": {
+   "id": 3,
+   "name": "Bayer 04 Leverkusen",
+   "shortName": "Leverkusen",
+   "tla": "B04",
+   "crest": "https://crests.football-data.org/3.png"
+  },
+  "awayTeam": {
+   "id": 15,
+   "name": "1. FSV Mainz 05",
+   "shortName": "Mainz",
+   "tla": "M05",
+   "crest": "https://crests.football-data.org/15.png"
   },
   "score": {
    "winner": null,
