@@ -20,16 +20,16 @@
    "nationality": "Germany"
   },
   {
+   "name": "Karl Jakob Hein",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2002-04-13",
+   "nationality": "Estonia"
+  },
+  {
    "name": "Stefan Smarkalev",
    "position": "Goalkeeper",
    "dateOfBirth": "2007-05-14",
    "nationality": "Bulgaria"
-  },
-  {
-   "name": "Mitchell Weiser",
-   "position": "Defence",
-   "dateOfBirth": "1994-04-21",
-   "nationality": "Germany"
   },
   {
    "name": "Niklas Stark",
@@ -62,12 +62,6 @@
    "nationality": "Belgium"
   },
   {
-   "name": "Julián Malatini",
-   "position": "Defence",
-   "dateOfBirth": "2001-05-31",
-   "nationality": "Argentina"
-  },
-  {
    "name": "Moussa N'Diaye",
    "position": "Defence",
    "dateOfBirth": "2002-07-18",
@@ -90,6 +84,12 @@
    "position": "Defence",
    "dateOfBirth": "2003-07-21",
    "nationality": "Poland"
+  },
+  {
+   "name": "Mitchell Weiser",
+   "position": "Midfield",
+   "dateOfBirth": "1994-04-21",
+   "nationality": "Germany"
   },
   {
    "name": "Ludovit Reis",
@@ -138,12 +138,6 @@
    "position": "Offence",
    "dateOfBirth": "1993-02-09",
    "nationality": "Germany"
-  },
-  {
-   "name": "Dawid Kownacki",
-   "position": "Offence",
-   "dateOfBirth": "1997-03-14",
-   "nationality": "Poland"
   },
   {
    "name": "Cédric Itten",

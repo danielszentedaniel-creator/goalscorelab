@@ -80,12 +80,6 @@
    "nationality": "France"
   },
   {
-   "name": "Kristijan Jakić",
-   "position": "Midfield",
-   "dateOfBirth": "1997-05-14",
-   "nationality": "Croatia"
-  },
-  {
    "name": "Robin Fellhauer",
    "position": "Midfield",
    "dateOfBirth": "1998-01-21",
@@ -122,6 +116,12 @@
    "nationality": "Germany"
   },
   {
+   "name": "Arijon Ibrahimovic",
+   "position": "Midfield",
+   "dateOfBirth": "2005-12-11",
+   "nationality": "Germany"
+  },
+  {
    "name": "Mert Kömür",
    "position": "Midfield",
    "dateOfBirth": "2005-07-17",
@@ -140,6 +140,12 @@
    "nationality": "Germany"
   },
   {
+   "name": "Loris Husic",
+   "position": "Midfield",
+   "dateOfBirth": "2008-01-17",
+   "nationality": "Austria"
+  },
+  {
    "name": "Michael Gregoritsch",
    "position": "Offence",
    "dateOfBirth": "1994-04-18",
@@ -150,18 +156,6 @@
    "position": "Offence",
    "dateOfBirth": "1994-09-29",
    "nationality": "Benin"
-  },
-  {
-   "name": "Nathanael Mbuku",
-   "position": "Offence",
-   "dateOfBirth": "2002-03-16",
-   "nationality": "Congo DR"
-  },
-  {
-   "name": "Arijon Ibrahimovic",
-   "position": "Offence",
-   "dateOfBirth": "2005-12-11",
-   "nationality": "Germany"
   },
   {
    "name": "Rodrigo Ribeiro",
