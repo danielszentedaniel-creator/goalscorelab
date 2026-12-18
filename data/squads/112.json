@@ -5,7 +5,7 @@
  "founded": 1913,
  "clubColors": "White / Black",
  "area": "Italy",
- "coach": "Carlos Cuesta",
+ "coach": "Alberto Gilardino",
  "squad": [
   {
    "name": "Simone Ghidotti",
@@ -68,12 +68,6 @@
    "nationality": "Argentina"
   },
   {
-   "name": "Ousmane Diallo",
-   "position": "Defence",
-   "dateOfBirth": "2007-06-12",
-   "nationality": "Spain"
-  },
-  {
    "name": "Sascha Britschgi",
    "position": "Defence",
    "dateOfBirth": "2006-08-27",
@@ -84,6 +78,12 @@
    "position": "Defence",
    "dateOfBirth": "2007-04-05",
    "nationality": "Slovenia"
+  },
+  {
+   "name": "Vincent Sierro",
+   "position": "Midfield",
+   "dateOfBirth": "1995-10-08",
+   "nationality": "Switzerland"
   },
   {
    "name": "Adrián Bernabé",
@@ -152,6 +152,12 @@
    "nationality": "France"
   },
   {
+   "name": "Ousmane Diallo",
+   "position": "Offence",
+   "dateOfBirth": "2007-06-12",
+   "nationality": "Spain"
+  },
+  {
    "name": "Thomas de Martis",
    "position": "Offence",
    "dateOfBirth": "2008-06-26",
@@ -161,12 +167,6 @@
    "name": "Simone Lontani",
    "position": "Offence",
    "dateOfBirth": "2008-01-18",
-   "nationality": "Italy"
-  },
-  {
-   "name": "Djibril Diallo",
-   "position": null,
-   "dateOfBirth": "2009-03-09",
    "nationality": "Italy"
   }
  ]

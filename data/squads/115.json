@@ -5,7 +5,7 @@
  "founded": 1896,
  "clubColors": "White / Black",
  "area": "Italy",
- "coach": "Kosta Runjaić",
+ "coach": "Paolo Zanetti",
  "squad": [
   {
    "name": "Daniele Padelli",
@@ -26,10 +26,10 @@
    "nationality": "Poland"
   },
   {
-   "name": "Edoardo Piana",
-   "position": "Goalkeeper",
-   "dateOfBirth": "2003-09-29",
-   "nationality": "Italy"
+   "name": "David Alaba",
+   "position": "Defence",
+   "dateOfBirth": "1992-06-24",
+   "nationality": "Austria"
   },
   {
    "name": "Enzo Ebosse",
@@ -138,12 +138,6 @@
    "position": "Midfield",
    "dateOfBirth": "2005-10-10",
    "nationality": "Colombia"
-  },
-  {
-   "name": "David Pejičić",
-   "position": "Midfield",
-   "dateOfBirth": "2007-06-14",
-   "nationality": "Slovenia"
   },
   {
    "name": "Nicolò Zaniolo",

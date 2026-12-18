@@ -38,22 +38,10 @@
    "nationality": "Spain"
   },
   {
-   "name": "Alessio Romagnoli",
-   "position": "Defence",
-   "dateOfBirth": "1995-01-12",
-   "nationality": "Italy"
-  },
-  {
    "name": "Luca Pellegrini",
    "position": "Defence",
    "dateOfBirth": "1999-03-07",
    "nationality": "Italy"
-  },
-  {
-   "name": "Patric",
-   "position": "Defence",
-   "dateOfBirth": "1993-04-17",
-   "nationality": "Spain"
   },
   {
    "name": "Adam Marušić",
@@ -72,6 +60,12 @@
    "position": "Defence",
    "dateOfBirth": "1993-11-29",
    "nationality": "Italy"
+  },
+  {
+   "name": "Diogo Leite",
+   "position": "Defence",
+   "dateOfBirth": "1999-01-23",
+   "nationality": "Portugal"
   },
   {
    "name": "Danilho Doekhi",
@@ -107,6 +101,12 @@
    "name": "Filipe",
    "position": "Defence",
    "dateOfBirth": "2005-06-24",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Ricardo Bordon",
+   "position": "Defence",
+   "dateOfBirth": "2006-11-02",
    "nationality": "Brazil"
   },
   {
