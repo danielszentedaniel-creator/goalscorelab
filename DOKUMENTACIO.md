@@ -231,6 +231,12 @@ A hibájuk csak naplóüzenet, az oldal ettől még frissül. Ezeket az üzenete
 
 - A főoldal előre kirajzolt HTML (a Google-nek), és a `data.json`-ból frissíti magát a böngészőben.
 - Meccsoldal a −21 és +14 nap közötti meccsekhez készül. A régiek archívumként megmaradnak, és a sitemapben is benne vannak.
+- **Belső linkek a meccsoldalon (v32)**: „A forduló többi meccse” (ugyanaz a bajnokság és forduló, forduló nélkül ±3 nap)
+  és „A csapatok következő meccsei” (csapatonként a következő 2). Csak létező meccsoldalra linkel (`related_matches_html`).
+- **Sablonverzió (v32)**: `MATCH_PAGE_VERSION` a `site_builder.py`-ban. Ha a meccsoldal sablonja változik, növeld eggyel:
+  az archív oldalak egyszer újragenerálódnak (így kapták meg a nov. 20–25-i oldalak is az eredményes címet).
+- **Sitemap-dátum (`lastmod.json`)**: egy oldal dátuma csak akkor lép mára, ha a tartalma változott. A kiemelt meccsek
+  cikk-adatában a `dateModified` is a valódi utolsó változás napja (korábban minden nap „ma” volt, ezért az oldal naponta változott).
 - Megosztási képek: 1200×630, `docs/og/`, minden futás újrarajzolja. Pillow nélkül az alapkép (`static/assets/og-image.png`) megy.
 - Címerek helyett monogramok (a címerek jogvédettek).
 - A szöveg végén mindenhol ott van: „Az előrejelzések statisztikai becslések, nem fogadási ajánlások.”

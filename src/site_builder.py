@@ -969,6 +969,58 @@ def videos_html(lang, mid):
     return out + f'</div><p class="note">{E(note)}</p>{VIDEO_JS}'
 
 
+# A meccsoldal sablonjának változata. Ha a sablon változik (pl. új blokk), növeld: a már archivált
+# (nem frissülő) meccsoldalak egyszer újragenerálódnak, így a régi oldalak is megkapják az új részeket.
+MATCH_PAGE_VERSION = 32
+MATCH_PAGE_MARK = f"<!-- gsl-match-v{MATCH_PAGE_VERSION} -->"
+# A cikk-adatban a „dateModified” helyére a build() írja be a valódi utolsó változás napját.
+DATEMOD_TOKEN = "@@DATEMOD@@"
+
+
+def related_matches_html(lang, m, ctx):
+    """Belső linkek: a forduló többi meccse és a két csapat következő meccsei (csak létező meccsoldalra)."""
+    t = T[lang]
+    hu = lang == "hu"
+    slugs, matches = ctx["slugs"], ctx["matches"]
+    d0 = datetime.fromisoformat(m["date"].replace("Z", "+00:00"))
+
+    def when(x):
+        return datetime.fromisoformat(x["date"].replace("Z", "+00:00"))
+
+    def row(x, note):
+        fin = x["status"] == "FINISHED" and x.get("hg") is not None
+        right = f'{x["hg"]}–{x["ag"]}' if fin else fmt_date(x["date"], lang)
+        return (f'<tr><td>{match_link(x, lang, E(x["home_name"] + " – " + x["away_name"]))}'
+                f'<div class="note" style="margin:0">{E(note)}</div></td><td class="r">{E(right)}</td></tr>')
+
+    def table(rows):
+        return '<div class="card"><table><tbody>' + "".join(rows) + "</tbody></table></div>"
+
+    out = ""
+    # a forduló többi meccse: ugyanaz a bajnokság és forduló (forduló nélkül: ±3 nap)
+    same = [x for x in matches if x is not m and x.get("slug") and x["comp"] == m["comp"]
+            and x["status"] != "CANCELLED"
+            and ((x.get("matchday") == m.get("matchday") and x.get("stage") == m.get("stage")
+                  and abs((when(x) - d0).days) <= 10) if m.get("matchday")
+                 else abs((when(x) - d0).total_seconds()) <= 3 * 86400)]
+    same.sort(key=lambda x: x["date"])
+    if same:
+        out += (f'<h2>{"A forduló többi meccse" if hu else "Other matches this round"}</h2>'
+                + table(row(x, fmt_date(x["date"], lang, False)) for x in same[:12]))
+    # a két csapat következő meccsei (ennél a meccsnél későbbiek)
+    rows, seen = [], {id(x) for x in same}
+    for tid, nm in ((m["home"], m["home_name"]), (m["away"], m["away_name"])):
+        nxt = sorted((x for x in matches if x.get("slug") and x is not m and id(x) not in seen
+                      and x["date"] > m["date"] and tid in (x["home"], x["away"]) and x["status"] != "CANCELLED"),
+                     key=lambda x: x["date"])[:2]
+        for x in nxt:
+            seen.add(id(x))
+            rows.append(row(x, f'{nm} · {comp_name(x["comp"], lang)} · {fmt_date(x["date"], lang, False)}'))
+    if rows:
+        out += f'<h2>{"A csapatok következő meccsei" if hu else "Next matches of both teams"}</h2>' + table(rows)
+    return out
+
+
 def match_page(lang, m, ctx):
     t = T[lang]
     hist, model, matches, slugs = ctx["hist"], ctx["model"], ctx["matches"], ctx["slugs"]
@@ -1083,6 +1135,7 @@ def match_page(lang, m, ctx):
         body += f'<h2>{E(t["h2h"])}</h2><div class="card"><table><tbody>' + "".join(
             f'<tr><td>{E(x["date"])}<div class="note" style="margin:0">{E(comp_name(x["m"]["comp"], lang))}</div></td>'
             f'<td class="r">{match_link(x["m"], lang, E(x["score"]))}</td></tr>' for x in reversed(h2h[-6:])) + "</tbody></table></div>"
+    body += related_matches_html(lang, m, ctx)
     # kulcsjátékosok
     kp = [dict(r, name=f'{r["name"]} ({nm})') for tid, nm in ((m["home"], H), (m["away"], A))
           for r in sorted(ctx["scorers"].get(tid, []), key=lambda r: -r["goals"])[:2]]
@@ -1109,7 +1162,7 @@ def match_page(lang, m, ctx):
     graph_extra = []
     if article:
         graph_extra.append({"@type": "Article", "headline": f"{H} – {A}: " + ("elemzés" if lang == "hu" else "match analysis"),
-                            "datePublished": feat.get("decided"), "dateModified": ctx["now"].date().isoformat(),
+                            "datePublished": feat.get("decided"), "dateModified": DATEMOD_TOKEN,
                             "inLanguage": lang, "about": {"@id": ev_id},
                             "author": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
                             "publisher": {"@type": "Organization", "name": SITE_NAME, "url": BASE_URL},
@@ -1145,6 +1198,7 @@ def match_page(lang, m, ctx):
                      else f" Model probabilities: home {ph}%, draw {pd}%, away {pa}%.")
     thin = not p and not fin
     og = f'/og/{m["slug"]}.png' if m["slug"] in ctx.get("og", ()) else None
+    body += MATCH_PAGE_MARK
     return page(lang, title, desc, p_self, p_alt, body, "home", jsonld, noindex=thin, og=og)
 
 
@@ -1367,6 +1421,18 @@ def copy_static():
     return n
 
 
+def settle_datemod(f, text, today):
+    """A „dateModified” csak valódi tartalmi változáskor lép a mai napra (különben marad a régi dátum)."""
+    if DATEMOD_TOKEN not in text:
+        return text
+    if f.exists():
+        old = f.read_text(encoding="utf-8")
+        mm = re.search(r'"dateModified": "(\d{4}-\d{2}-\d{2})"', old)
+        if mm and text.replace(DATEMOD_TOKEN, mm.group(1)) == old:
+            return old
+    return text.replace(DATEMOD_TOKEN, today)
+
+
 def build(payload, matches, teams, model, hist, fhist, season_start, now, scorers=None, squads=None, featured=None, news=None,
           articles=None):
     from run import load_json, write_if_changed
@@ -1434,6 +1500,7 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
                 text = team_page(lang, kind[1], ctx)
             else:
                 text = match_page(lang, kind[1], ctx)
+            text = settle_datemod(SITE_DIR / path.strip("/") / "index.html", text, today)
             if write_if_changed(SITE_DIR / path.strip("/") / "index.html", text):
                 changed += 1
                 lastmod[path] = today
@@ -1449,6 +1516,15 @@ def build(payload, matches, teams, model, hist, fhist, season_start, now, scorer
     for m in matches:
         if m.get("slug") and m["slug"] not in active_slugs and (SITE_DIR / "meccs" / m["slug"] / "index.html").exists():
             sitemap_items.append((PATHS["hu"]["match"].format(m["slug"]), PATHS["en"]["match"].format(m["slug"])))
+            # régebbi sablonnal készült archív oldal: egyszer újrageneráljuk (cím, leírás, belső linkek)
+            for lg in ("hu", "en"):
+                path = PATHS[lg]["match"].format(m["slug"])
+                f = SITE_DIR / path.strip("/") / "index.html"
+                if f.exists() and MATCH_PAGE_MARK not in f.read_text(encoding="utf-8"):
+                    text = settle_datemod(f, match_page(lg, m, ctx), today)
+                    if write_if_changed(f, text):
+                        changed += 1
+                        lastmod[path] = today
             # archív oldal: a megosztási képe már nem készül el, ezért az általános képre állítjuk
             for lg in ("hu", "en"):
                 f = SITE_DIR / PATHS[lg]["match"].format(m["slug"]).strip("/") / "index.html"

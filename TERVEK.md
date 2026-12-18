@@ -85,6 +85,11 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 - `DOKUMENTACIO.md`: teljes műszaki leírás és újraépítési útmutató. Nagyobb változásnál ezt is frissíteni kell.
 - Javasolt szokás: havonta egyszer a repó letöltése mentésnek (Code → Download ZIP), főleg a `data/` mappa miatt.
 
+## Keresőoptimalizálás (v32 kész: belső linkek, archív oldalak, sitemap-dátumok)
+
+- Következő lépések („mehet” kell): főoldal cím/leírás NB I-gyel; csapatoldal-címek; lejátszott meccsek strukturált
+  adata (helyszín, leírás, breadcrumb). Mérés: Search Console, 3–4 hét múlva összevetni a dec. 4–16-i számokkal.
+
 ## Apró javítások (függőben)
 
 - Lábléc „© GoalScoreLab – minden jog fenntartva” + LICENSE fájl; privát repó + Cloudflare Pages kimérése

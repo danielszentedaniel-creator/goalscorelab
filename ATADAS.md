@@ -14,7 +14,7 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v31** (dokumentáció: DOKUMENTACIO.md, javított ATADAS/TERVEK/README, 2026-12-18).
+- Az utolsó kiadott csomag: **v32** (keresőoptimalizálás: belső linkek, régi meccsoldalak, sitemap-dátumok, 2026-12-18).
 
 ## Az oldal felépítése
 
@@ -50,6 +50,19 @@
   (2 óránál régebben sorban álló poszt). A `since` mező mutatja, mióta tart a hiba.
 - `.github/workflows/health.yml` + `src/health_check.py`: naponta 8:00-kor (magyar idő); ha egy hiba 6 óránál régebbi,
   vagy 8 órája nincs adatfrissítő commit, a futás hibával áll le → a GitHub e-mailt küld (naponta legfeljebb egyet).
+
+## Keresőoptimalizálás (v32, 2026-12-18)
+
+- Search Console (dec. 4–16.): 48 kattintás, 5,9 ezer megjelenés, átlagos pozíció 19,3; 491 oldal jelent meg.
+  A kattintások főleg az angol „X vs Y prediction” keresésekből és a meccsoldalakról jönnek; a csapatnevekre
+  sok a megjelenés, de ott a hivatalos oldalak és a Wikipédia vannak elöl.
+- v32: meccsoldalakon „A forduló többi meccse” + „A csapatok következő meccsei” (belső linkek);
+  a 72 nov. 20–25-i archív meccsoldal régi sablonú címe/leírása helyett most az eredményes cím szerepel
+  (a lapokon az eredmény eddig is ott volt, csak a cím és a leírás volt régi); a kiemelt meccsek `dateModified`
+  mezője nem lép naponta, így a sitemap dátuma csak valódi változáskor frissül.
+- Javasolt, még nem kért: főoldal címébe/leírásába NB I; csapatoldal-címek („meccsek, eredmények, tabella”);
+  lejátszott meccs strukturált adata (kitalált helyszín helyett semmi, eredmény a leírásban; breadcrumb 2. eleme
+  a bajnokságoldalra mutasson). Kb. január elején újra megnézni a Search Console-t (Lekérdezések, Oldalak).
 
 ## Javítva v29-ben (2026-12-17)
 
