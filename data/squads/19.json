@@ -68,6 +68,12 @@
    "nationality": "Japan"
   },
   {
+   "name": "Jeremiaha Maluze",
+   "position": "Defence",
+   "dateOfBirth": "2004-11-11",
+   "nationality": "Germany"
+  },
+  {
    "name": "Otávio",
    "position": "Defence",
    "dateOfBirth": "2005-11-25",
@@ -116,6 +122,12 @@
    "nationality": "Sweden"
   },
   {
+   "name": "Niko Iličević",
+   "position": "Midfield",
+   "dateOfBirth": "2010-10-31",
+   "nationality": "Germany"
+  },
+  {
    "name": "Ritsu Doan",
    "position": "Offence",
    "dateOfBirth": "1998-06-16",
@@ -156,12 +168,6 @@
    "position": "Offence",
    "dateOfBirth": "2008-01-01",
    "nationality": "Denmark"
-  },
-  {
-   "name": "Niko Iličević",
-   "position": null,
-   "dateOfBirth": "2010-10-30",
-   "nationality": "Germany"
   }
  ]
 }

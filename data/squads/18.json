@@ -5,7 +5,7 @@
  "founded": 1900,
  "clubColors": "Black / White / Green",
  "area": "Germany",
- "coach": "Eugen Polański",
+ "coach": "Alexander Blessin",
  "squad": [
   {
    "name": "Tobias Sippel",
@@ -162,12 +162,6 @@
    "position": "Offence",
    "dateOfBirth": "1998-09-08",
    "nationality": "Sweden"
-  },
-  {
-   "name": "Tomáš Čvančara",
-   "position": "Offence",
-   "dateOfBirth": "2000-08-13",
-   "nationality": "Czech Republic"
   },
   {
    "name": "Nicolas Kühn",
