@@ -9915,11 +9915,11 @@
   },
   "id": 558482,
   "utcDate": "2026-12-18T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T19:22:28Z",
+  "lastUpdated": "2026-12-18T19:27:48Z",
   "homeTeam": {
    "id": 470,
    "name": "Frosinone Calcio",
@@ -9981,11 +9981,11 @@
   },
   "id": 558486,
   "utcDate": "2026-12-18T19:45:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T00:20:29Z",
+  "lastUpdated": "2026-12-18T21:13:56Z",
   "homeTeam": {
    "id": 5890,
    "name": "US Lecce",
@@ -10001,15 +10001,15 @@
    "crest": "https://crests.football-data.org/108.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 3
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 3
    }
   },
   "odds": {

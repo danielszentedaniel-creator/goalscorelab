@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-SA-110-2026-12-18",
+"date": "2026-12-18T21:15+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+110
+],
+"hu": "Lazio esélye az első négy helyre 69%-ról 82%-ra nőtt.",
+"en": "Lazio's top-4 chance has risen from 69% to 82%.",
+"link": {
+"t": "lazio"
+}
+},
+{
 "id": "morning-2026-12-18",
 "date": "2026-12-18T06:00+01:00",
 "type": "morning",
