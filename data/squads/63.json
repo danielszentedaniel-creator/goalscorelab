@@ -5,7 +5,7 @@
  "founded": 1879,
  "clubColors": "White / Black",
  "area": "England",
- "coach": "Arbeloa",
+ "coach": null,
  "squad": [
   {
    "name": "Bernd Leno",
@@ -162,12 +162,6 @@
    "position": "Offence",
    "dateOfBirth": "2004-03-24",
    "nationality": "Spain"
-  },
-  {
-   "name": "Dino Kaiser",
-   "position": null,
-   "dateOfBirth": "2007-02-09",
-   "nationality": "England"
   }
  ]
 }

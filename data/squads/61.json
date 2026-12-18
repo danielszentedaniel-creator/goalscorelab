@@ -5,7 +5,7 @@
  "founded": 1905,
  "clubColors": "Royal Blue / White",
  "area": "England",
- "coach": "Xabi Alonso",
+ "coach": null,
  "squad": [
   {
    "name": "Emiliano Martínez",
@@ -98,12 +98,6 @@
    "nationality": "England"
   },
   {
-   "name": "Morgan Rogers",
-   "position": "Midfield",
-   "dateOfBirth": "2002-07-26",
-   "nationality": "England"
-  },
-  {
    "name": "Moisés Caicedo",
    "position": "Midfield",
    "dateOfBirth": "2001-11-02",
@@ -143,6 +137,12 @@
    "name": "Danny Welbeck",
    "position": "Offence",
    "dateOfBirth": "1990-11-26",
+   "nationality": "England"
+  },
+  {
+   "name": "Morgan Rogers",
+   "position": "Offence",
+   "dateOfBirth": "2002-07-26",
    "nationality": "England"
   },
   {
