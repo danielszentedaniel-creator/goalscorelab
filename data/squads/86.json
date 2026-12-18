@@ -122,12 +122,6 @@
    "nationality": "Spain"
   },
   {
-   "name": "Jorge Cestero",
-   "position": "Midfield",
-   "dateOfBirth": "2006-03-24",
-   "nationality": "Spain"
-  },
-  {
    "name": "Rodrygo",
    "position": "Offence",
    "dateOfBirth": "2001-01-09",
@@ -168,12 +162,6 @@
    "position": "Offence",
    "dateOfBirth": "2006-11-14",
    "nationality": "Ivory Coast"
-  },
-  {
-   "name": "Ilya Voloshyn",
-   "position": null,
-   "dateOfBirth": "2007-01-15",
-   "nationality": "Ukraine"
   }
  ]
 }

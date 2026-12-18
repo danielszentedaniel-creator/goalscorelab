@@ -20,12 +20,6 @@
    "nationality": "Argentina"
   },
   {
-   "name": "Morro",
-   "position": "Goalkeeper",
-   "dateOfBirth": "2000-09-11",
-   "nationality": "Spain"
-  },
-  {
    "name": "Dani Cárdenas",
    "position": "Goalkeeper",
    "dateOfBirth": "1997-03-28",
@@ -104,6 +98,12 @@
    "nationality": "Spain"
   },
   {
+   "name": "Isi Palazón",
+   "position": "Midfield",
+   "dateOfBirth": "1994-12-27",
+   "nationality": "Spain"
+  },
+  {
    "name": "Pathé Ciss",
    "position": "Midfield",
    "dateOfBirth": "1994-03-16",
@@ -114,6 +114,12 @@
    "position": "Midfield",
    "dateOfBirth": "1997-12-06",
    "nationality": "Angola"
+  },
+  {
+   "name": "Rayane Belaid",
+   "position": "Midfield",
+   "dateOfBirth": "2005-11-02",
+   "nationality": "Spain"
   },
   {
    "name": "Gnangoro Bouare",
@@ -131,12 +137,6 @@
    "name": "Álvaro García",
    "position": "Offence",
    "dateOfBirth": "1992-10-27",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Isi Palazón",
-   "position": "Offence",
-   "dateOfBirth": "1994-12-27",
    "nationality": "Spain"
   },
   {

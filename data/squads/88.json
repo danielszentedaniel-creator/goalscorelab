@@ -20,12 +20,6 @@
    "nationality": "Spain"
   },
   {
-   "name": "Álex Primo",
-   "position": "Goalkeeper",
-   "dateOfBirth": "2004-07-10",
-   "nationality": "Spain"
-  },
-  {
    "name": "Aïssa Mandi",
    "position": "Defence",
    "dateOfBirth": "1991-10-22",
@@ -47,12 +41,6 @@
    "name": "Manuel Sánchez",
    "position": "Defence",
    "dateOfBirth": "2000-08-24",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Xavi Grande",
-   "position": "Defence",
-   "dateOfBirth": "2005-05-28",
    "nationality": "Spain"
   },
   {
@@ -89,12 +77,6 @@
    "name": "Oriol Rey",
    "position": "Midfield",
    "dateOfBirth": "1998-02-25",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Carlos Álvarez",
-   "position": "Midfield",
-   "dateOfBirth": "2003-08-06",
    "nationality": "Spain"
   },
   {
@@ -168,12 +150,6 @@
    "position": "Offence",
    "dateOfBirth": "2007-06-26",
    "nationality": "Belgium"
-  },
-  {
-   "name": "Aldiyar Nurgali",
-   "position": null,
-   "dateOfBirth": "2008-03-11",
-   "nationality": "Kazakhstan"
   }
  ]
 }
