@@ -180,7 +180,7 @@
    "venue": "Stadio Benito Stirpe",
    "lastUpdated": "2022-03-20T17:51:41Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 8,
   "assists": null,
   "penalties": null
@@ -273,7 +273,7 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2024-04-09T16:20:32Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 7,
   "assists": 5,
   "penalties": null
@@ -466,6 +466,37 @@
  },
  {
   "player": {
+   "id": 128007,
+   "name": "Gustav Isaksen",
+   "firstName": "Gustav",
+   "lastName": "Isaksen",
+   "dateOfBirth": "2001-04-19",
+   "nationality": "Denmark",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 110,
+   "name": "SS Lazio",
+   "shortName": "Lazio",
+   "tla": "LAZ",
+   "crest": "https://crests.football-data.org/110.png",
+   "address": "Via di Santa Cornelia, 1000 Formello 00060",
+   "website": "http://www.sslazio.it",
+   "founded": 1900,
+   "clubColors": "White / Sky Blue",
+   "venue": "Stadio Olimpico",
+   "lastUpdated": "2024-04-09T16:20:32Z"
+  },
+  "playedMatches": 16,
+  "goals": 6,
+  "assists": 4,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 2200,
    "name": "Davide Frattesi",
    "firstName": "Davide",
@@ -490,7 +521,7 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2024-04-09T16:20:32Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": null,
   "penalties": null
@@ -614,41 +645,10 @@
    "venue": "Stadio Benito Stirpe",
    "lastUpdated": "2022-03-20T17:51:41Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 2,
   "penalties": 1
- },
- {
-  "player": {
-   "id": 128007,
-   "name": "Gustav Isaksen",
-   "firstName": "Gustav",
-   "lastName": "Isaksen",
-   "dateOfBirth": "2001-04-19",
-   "nationality": "Denmark",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:16Z"
-  },
-  "team": {
-   "id": 110,
-   "name": "SS Lazio",
-   "shortName": "Lazio",
-   "tla": "LAZ",
-   "crest": "https://crests.football-data.org/110.png",
-   "address": "Via di Santa Cornelia, 1000 Formello 00060",
-   "website": "http://www.sslazio.it",
-   "founded": 1900,
-   "clubColors": "White / Sky Blue",
-   "venue": "Stadio Olimpico",
-   "lastUpdated": "2024-04-09T16:20:32Z"
-  },
-  "playedMatches": 15,
-  "goals": 5,
-  "assists": 3,
-  "penalties": null
  },
  {
   "player": {
@@ -831,7 +831,7 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2024-04-09T16:20:32Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 4,
   "assists": 7,
   "penalties": 2

@@ -3,11 +3,11 @@
  "checks": {
   "fresh": {
    "items": [
-    "3 csapat kerete még nem frissült az új rendszerben (futásonként 4 frissül)."
+    "Góllövőlisták 3 napon, keretek 17 napon belül frissültek."
    ],
    "label": "Góllövőlisták és keretek frissessége",
    "since": null,
-   "status": "warn"
+   "status": "ok"
   },
   "log": {
    "items": [],
