@@ -5,7 +5,7 @@
  "founded": 1865,
  "clubColors": "Red / White",
  "area": "England",
- "coach": "Oliver Glasner",
+ "coach": null,
  "squad": [
   {
    "name": "John",
@@ -66,6 +66,12 @@
    "position": "Defence",
    "dateOfBirth": "2003-03-19",
    "nationality": "Italy"
+  },
+  {
+   "name": "Ousmane Diomande",
+   "position": "Defence",
+   "dateOfBirth": "2003-12-04",
+   "nationality": "Ivory Coast"
   },
   {
    "name": "Murillo",
@@ -144,12 +150,6 @@
    "position": "Offence",
    "dateOfBirth": "2001-02-25",
    "nationality": "Brazil"
-  },
-  {
-   "name": "Grady McDonnell",
-   "position": null,
-   "dateOfBirth": "2008-02-17",
-   "nationality": "Ireland"
   }
  ]
 }
