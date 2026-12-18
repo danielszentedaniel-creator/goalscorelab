@@ -56,6 +56,12 @@
    "nationality": "Spain"
   },
   {
+   "name": "Johaneko Louis-Jean",
+   "position": "Defence",
+   "dateOfBirth": "2004-06-28",
+   "nationality": "France"
+  },
+  {
    "name": "Hugo Rincón",
    "position": "Defence",
    "dateOfBirth": "2003-01-27",
@@ -155,18 +161,6 @@
    "name": "Sannadi",
    "position": "Offence",
    "dateOfBirth": "2001-02-01",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Beñat Larrea",
-   "position": null,
-   "dateOfBirth": "2006-02-12",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Christian Imga",
-   "position": null,
-   "dateOfBirth": "2009-02-17",
    "nationality": "Spain"
   }
  ]

@@ -5,7 +5,7 @@
  "founded": 1920,
  "clubColors": "Red / Navy Blue",
  "area": "Spain",
- "coach": "Luis Ramis",
+ "coach": "Jagoba Arrasate",
  "squad": [
   {
    "name": "Sergio Herrera",
@@ -68,6 +68,12 @@
    "nationality": "Spain"
   },
   {
+   "name": "Unai Santos",
+   "position": "Defence",
+   "dateOfBirth": "2005-11-03",
+   "nationality": "Spain"
+  },
+  {
    "name": "Lucas Torró",
    "position": "Midfield",
    "dateOfBirth": "1994-07-19",
@@ -101,6 +107,12 @@
    "name": "Asier Osambela",
    "position": "Midfield",
    "dateOfBirth": "2004-02-08",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Mauro Echegoyen",
+   "position": "Midfield",
+   "dateOfBirth": "2005-03-03",
    "nationality": "Spain"
   },
   {
@@ -143,12 +155,6 @@
    "name": "Jonathan Dubasin",
    "position": "Offence",
    "dateOfBirth": "2000-02-02",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Mikel Bermejo",
-   "position": null,
-   "dateOfBirth": "2009-02-16",
    "nationality": "Spain"
   }
  ]

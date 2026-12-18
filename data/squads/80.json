@@ -5,7 +5,7 @@
  "founded": 1900,
  "clubColors": "Blue / White",
  "area": "Spain",
- "coach": "Manolo González",
+ "coach": "Eder Sarabia",
  "squad": [
   {
    "name": "Marko Dmitrović",
@@ -42,6 +42,12 @@
    "position": "Defence",
    "dateOfBirth": "1999-10-30",
    "nationality": "Slovenia"
+  },
+  {
+   "name": "Omar El Hilali",
+   "position": "Defence",
+   "dateOfBirth": "2003-09-12",
+   "nationality": "Morocco"
   },
   {
    "name": "Clemens Riedel",
@@ -92,6 +98,12 @@
    "nationality": "Spain"
   },
   {
+   "name": "Rafael Bauzà",
+   "position": "Midfield",
+   "dateOfBirth": "2005-01-01",
+   "nationality": "Spain"
+  },
+  {
    "name": "Pere Milla",
    "position": "Offence",
    "dateOfBirth": "1992-09-23",
@@ -122,6 +134,12 @@
    "nationality": "Spain"
   },
   {
+   "name": "Bryan Zaragoza",
+   "position": "Offence",
+   "dateOfBirth": "2001-04-25",
+   "nationality": "Spain"
+  },
+  {
    "name": "Roberto Fernández",
    "position": "Offence",
    "dateOfBirth": "2002-07-03",
@@ -134,21 +152,9 @@
    "nationality": "Spain"
   },
   {
-   "name": "Makar Kotovshchikov",
-   "position": null,
-   "dateOfBirth": "2008-06-10",
-   "nationality": "Russia"
-  },
-  {
-   "name": "Muñeco",
-   "position": null,
+   "name": "Alejandro Santiago",
+   "position": "Offence",
    "dateOfBirth": "2007-05-26",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Víctor Mullerat",
-   "position": null,
-   "dateOfBirth": "2007-10-29",
    "nationality": "Spain"
   }
  ]

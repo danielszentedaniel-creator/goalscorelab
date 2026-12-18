@@ -98,6 +98,12 @@
    "nationality": "USA"
   },
   {
+   "name": "Pablo Barrios",
+   "position": "Midfield",
+   "dateOfBirth": "2003-06-15",
+   "nationality": "Spain"
+  },
+  {
    "name": "Rodrigo Mendoza",
    "position": "Midfield",
    "dateOfBirth": "2005-03-15",
@@ -149,12 +155,6 @@
    "name": "Arnau Ortiz",
    "position": "Offence",
    "dateOfBirth": "2001-10-29",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Carlos Martin",
-   "position": "Offence",
-   "dateOfBirth": "2002-04-22",
    "nationality": "Spain"
   }
  ]
