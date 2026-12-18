@@ -50,6 +50,12 @@
    "nationality": "Switzerland"
   },
   {
+   "name": "Mario Vušković",
+   "position": "Defence",
+   "dateOfBirth": "2001-11-16",
+   "nationality": "Croatia"
+  },
+  {
    "name": "Nicolás Capaldo",
    "position": "Defence",
    "dateOfBirth": "1997-09-14",
@@ -62,22 +68,10 @@
    "nationality": "Comoros"
   },
   {
-   "name": "Daniel Elfadli",
-   "position": "Defence",
-   "dateOfBirth": "1997-04-06",
-   "nationality": "Libya"
-  },
-  {
    "name": "David Wolfe",
    "position": "Defence",
    "dateOfBirth": "2002-04-23",
    "nationality": "Norway"
-  },
-  {
-   "name": "Joel Agyekum",
-   "position": "Defence",
-   "dateOfBirth": "2005-03-08",
-   "nationality": "Germany"
   },
   {
    "name": "Zakaria El Ouahdi",
@@ -95,6 +89,12 @@
    "name": "Louis Lemke",
    "position": "Defence",
    "dateOfBirth": "2009-10-08",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Jason-Dean Bissi Mouelle",
+   "position": "Defence",
+   "dateOfBirth": "2008-02-21",
    "nationality": "Germany"
   },
   {
