@@ -122,6 +122,12 @@
    "nationality": "Morocco"
   },
   {
+   "name": "Yanik Spalt",
+   "position": "Midfield",
+   "dateOfBirth": "2007-09-03",
+   "nationality": "Austria"
+  },
+  {
    "name": "Jarzinho Malanga",
    "position": "Midfield",
    "dateOfBirth": "2006-07-10",
@@ -170,22 +176,16 @@
    "nationality": "Germany"
   },
   {
-   "name": "Badredine Bouanani",
+   "name": "Justin Diehl",
    "position": "Offence",
-   "dateOfBirth": "2004-12-08",
-   "nationality": "Algeria"
+   "dateOfBirth": "2004-11-27",
+   "nationality": "Germany"
   },
   {
    "name": "Leo Sauer",
    "position": "Offence",
    "dateOfBirth": "2005-12-16",
    "nationality": "Slovakia"
-  },
-  {
-   "name": "Jeremy",
-   "position": "Offence",
-   "dateOfBirth": "2005-03-19",
-   "nationality": "Ecuador"
   }
  ]
 }
