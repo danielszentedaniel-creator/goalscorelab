@@ -44,6 +44,12 @@
    "nationality": "Burkina Faso"
   },
   {
+   "name": "Guela Doué",
+   "position": "Defence",
+   "dateOfBirth": "2002-10-17",
+   "nationality": "Ivory Coast"
+  },
+  {
    "name": "Loïc Bade",
    "position": "Defence",
    "dateOfBirth": "2000-04-11",
@@ -110,12 +116,6 @@
    "nationality": "Germany"
   },
   {
-   "name": "Naba Mensah",
-   "position": "Midfield",
-   "dateOfBirth": "2007-05-08",
-   "nationality": "Germany"
-  },
-  {
    "name": "Patrik Schick",
    "position": "Offence",
    "dateOfBirth": "1996-01-24",
@@ -174,12 +174,6 @@
    "position": "Offence",
    "dateOfBirth": "2008-03-12",
    "nationality": "Mali"
-  },
-  {
-   "name": "Dustin Buck",
-   "position": null,
-   "dateOfBirth": "2008-04-23",
-   "nationality": "Germany"
   }
  ]
 }
