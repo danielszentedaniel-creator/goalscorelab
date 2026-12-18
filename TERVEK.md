@@ -75,14 +75,10 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 - PandaScore ingyenes „Fixtures” csomag: menetrend + eredmények (1000 kérés/óra), részletes statisztika fizetős.
 - Saját Elo-típusú modell Bo1/Bo3/Bo5-re, külön rovat. Akkor, ha a foci már stabilan hozza a látogatókat.
 
-## Automatikus állapotellenőrzés (javaslat, 2026-12-17)
+## Automatikus állapotellenőrzés (KÉSZ: v30, 2026-12-18)
 
-Cél: ha valami csendben elromlik (egy lépés „kihagyva”, régóta nincs friss hír, elavult góllövőlista, hiányzó
-keret, Highlightly-hiba), a tulajdonos magától értesüljön. Terv:
-- `src/health.py` minden futás végén `data/health.json`-t ír: a futás „kihagyva”-üzenetei, és ellenőrzések
-  (pl. utolsó hír kora meccsnapon, góllövőlista/keret kora, data.json frissítése, API-keret).
-- Külön napi workflow (`health.yml`) reggel: ha egy hiba régóta (pl. 6+ órája) fennáll, a futás „pirosra” vált,
-  és a GitHub e-mailt küld róla (naponta legfeljebb egyet). Mellé rejtett állapotoldal is lehet.
+- Részletek: ATADAS.md. Lehetséges bővítés később: Highlightly napi keret közelében figyelmeztetés,
+  az oldal elérhetőségének külső mérése (pl. cron-job.org), Telegram-értesítés e-mail helyett.
 
 ## Apró javítások (függőben)
 

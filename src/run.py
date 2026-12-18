@@ -118,6 +118,8 @@ def build_teams(matches, season_start):
 
 
 def main():
+    import health
+    health.capture()   # a futás üzeneteit az állapotellenőrzés is látja
     offline = "--offline" in sys.argv
     if not offline:
         from fetch import fetch_all
@@ -433,6 +435,12 @@ def main():
             telegram.maybe_post(matches, hist, teams, now)
         except Exception as exc:  # a Telegram-poszt nem kötelező: hiba esetén az oldal ettől még frissül
             print("Telegram kihagyva:", exc)
+
+    # Állapotellenőrzés (data/health.json + rejtett állapotlap); soha nem állítja meg a futást
+    try:
+        health.evaluate(now, matches, news_list, payload.get("updated_at"))
+    except Exception as exc:
+        print("Állapotellenőrzés kihagyva:", exc)
 
 
 if __name__ == "__main__":

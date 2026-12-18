@@ -13,7 +13,7 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v29** (góllövőlisták és keretek frissítésének javítása, 2026-12-17).
+- Az utolsó kiadott csomag: **v30** (automatikus állapotellenőrzés, 2026-12-18).
 
 ## Az oldal felépítése
 
@@ -39,6 +39,15 @@
 - Sok döntetlen az utóbbi hetekben (kb. 29–31%); a modell sosem tippel X-et.
 - xG-gyűjtés: két szezon visszamenőleg, napi 3000 / futásonként 300 lekérés; 2026-12-17-én ~3050 meccs megvan (szinte kész).
 
+## Állapotellenőrzés (v30, 2026-12-18)
+
+- `src/health.py` minden futás végén: `data/health.json` + rejtett állapotlap: **goalscorelab.com/allapot-gsl7k3/**
+  (noindex, nincs a sitemapben). Öt pont: kihagyott lépés/hibaüzenet a naplóban; meccs után 24 órán belül nincs hír;
+  góllövőlista 3 napnál, keret 17 napnál régebbi; hiányzó keret vagy eredmény (kezdés +4 óra); FB/IG poszt nem ment ki
+  (token nélkül „kikapcsolva”). A `since` mező mutatja, mióta tart a hiba.
+- `.github/workflows/health.yml` + `src/health_check.py`: naponta 8:00-kor (magyar idő); ha egy hiba 6 óránál régebbi,
+  vagy 8 órája nincs adatfrissítő commit, a futás hibával áll le → a GitHub e-mailt küld (naponta legfeljebb egyet).
+
 ## Javítva v29-ben (2026-12-17)
 
 - A góllövőlisták **dec. 5. óta nem frissültek**, a keretek sem: a program a fájl dátumából döntött, de a GitHub
@@ -51,7 +60,6 @@
 
 ## Nyitott teendők
 
-0. **Automatikus állapotellenőrzés** (javaslat, „mehet” kell): csendben elromló részek jelzése (TERVEK.md).
 
 1. **Meta-beállítás** (tulajdonossal, gépről): fejlesztői alkalmazás + lejárat nélküli kulcs → `META_PAGE_TOKEN`.
 1b. **Posztok meccs nélküli napokra** (a Meta-beállítás után; „mehet” kell): ha aznap nincs meccs, most semmi nem
