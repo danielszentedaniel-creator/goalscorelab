@@ -80,6 +80,12 @@
    "nationality": "France"
   },
   {
+   "name": "Valeri Vladimirov",
+   "position": "Defence",
+   "dateOfBirth": "2008-06-05",
+   "nationality": "Bulgaria"
+  },
+  {
    "name": "Luka Modrić",
    "position": "Midfield",
    "dateOfBirth": "1985-09-09",
@@ -167,36 +173,6 @@
    "name": "Francesco Camarda",
    "position": "Offence",
    "dateOfBirth": "2008-03-10",
-   "nationality": "Italy"
-  },
-  {
-   "name": "Fabio Pandolfi",
-   "position": null,
-   "dateOfBirth": "2008-05-24",
-   "nationality": "Italy"
-  },
-  {
-   "name": "Lorenzo Ossola",
-   "position": null,
-   "dateOfBirth": "2007-02-13",
-   "nationality": "Italy"
-  },
-  {
-   "name": "El Hadji Cissé",
-   "position": null,
-   "dateOfBirth": "2008-01-05",
-   "nationality": "Senegal"
-  },
-  {
-   "name": "Luca Menon",
-   "position": null,
-   "dateOfBirth": "2009-03-07",
-   "nationality": "Italy"
-  },
-  {
-   "name": "Nirash Perera",
-   "position": null,
-   "dateOfBirth": "2007-01-02",
    "nationality": "Italy"
   }
  ]

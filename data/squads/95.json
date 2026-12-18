@@ -5,7 +5,7 @@
  "founded": 1919,
  "clubColors": "White / Orange / Black",
  "area": "Spain",
- "coach": "Carlos Corberán",
+ "coach": "Javier Aguirre",
  "squad": [
   {
    "name": "Cristian",
@@ -122,6 +122,12 @@
    "nationality": "Mali"
   },
   {
+   "name": "Aaron Mayol",
+   "position": "Midfield",
+   "dateOfBirth": "2008-03-04",
+   "nationality": "Spain"
+  },
+  {
    "name": "Sergi Canós",
    "position": "Offence",
    "dateOfBirth": "1997-02-02",
@@ -170,9 +176,15 @@
    "nationality": "Japan"
   },
   {
-   "name": "Rodrigo Gamón",
-   "position": null,
-   "dateOfBirth": "2008-07-04",
+   "name": "David Otorbi",
+   "position": "Offence",
+   "dateOfBirth": "2007-10-16",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Aimar Blázquez",
+   "position": "Offence",
+   "dateOfBirth": "2006-03-19",
    "nationality": "Spain"
   }
  ]

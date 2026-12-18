@@ -62,12 +62,6 @@
    "nationality": "Argentina"
   },
   {
-   "name": "Anass Salah-Eddine",
-   "position": "Defence",
-   "dateOfBirth": "2002-01-18",
-   "nationality": "Morocco"
-  },
-  {
    "name": "Devyne Rensch",
    "position": "Defence",
    "dateOfBirth": "2003-01-18",
@@ -158,9 +152,9 @@
    "nationality": "Argentina"
   },
   {
-   "name": "Alessandro Di Nunzio",
-   "position": null,
-   "dateOfBirth": "2007-04-21",
+   "name": "Antonio Arena",
+   "position": "Offence",
+   "dateOfBirth": null,
    "nationality": "Italy"
   }
  ]
