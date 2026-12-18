@@ -26,6 +26,12 @@
    "nationality": "Togo"
   },
   {
+   "name": "Dani Carvajal",
+   "position": "Defence",
+   "dateOfBirth": "1992-01-11",
+   "nationality": "Spain"
+  },
+  {
    "name": "Johan Mojica",
    "position": "Defence",
    "dateOfBirth": "1992-08-21",
@@ -92,12 +98,6 @@
    "nationality": "Serbia"
   },
   {
-   "name": "Yvan Neyou",
-   "position": "Midfield",
-   "dateOfBirth": "1997-01-03",
-   "nationality": "Cameroon"
-  },
-  {
    "name": "Francho Serrano",
    "position": "Midfield",
    "dateOfBirth": "2001-10-17",
@@ -113,6 +113,12 @@
    "name": "Mario Martin",
    "position": "Midfield",
    "dateOfBirth": "2004-03-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Alberto Risco",
+   "position": "Midfield",
+   "dateOfBirth": "2005-08-30",
    "nationality": "Spain"
   },
   {
@@ -150,24 +156,6 @@
    "position": "Offence",
    "dateOfBirth": "2003-05-19",
    "nationality": "Nigeria"
-  },
-  {
-   "name": "Bafode Gassama",
-   "position": null,
-   "dateOfBirth": "2008-01-25",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Mady",
-   "position": null,
-   "dateOfBirth": "2007-01-01",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Ibra Danfakha",
-   "position": null,
-   "dateOfBirth": "2008-12-11",
-   "nationality": "Spain"
   }
  ]
 }

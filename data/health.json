@@ -3,7 +3,7 @@
  "checks": {
   "fresh": {
    "items": [
-    "47 csapat kerete még nem frissült az új rendszerben (futásonként 4 frissül)."
+    "43 csapat kerete még nem frissült az új rendszerben (futásonként 4 frissül)."
    ],
    "label": "Góllövőlisták és keretek frissessége",
    "since": null,
