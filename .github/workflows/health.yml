@@ -1,0 +1,23 @@
+name: Napi állapotellenőrzés
+
+on:
+  schedule:
+    - cron: "0 7 * * *"   # minden nap 7:00 UTC = 8:00 magyar idő (nyáron 9:00)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 200
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Állapot ellenőrzése (hiba esetén a GitHub e-mailt küld)
+        run: python src/health_check.py
