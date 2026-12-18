@@ -92,12 +92,6 @@
    "nationality": "Germany"
   },
   {
-   "name": "Vernon Addo",
-   "position": "Defence",
-   "dateOfBirth": "2005-05-24",
-   "nationality": "Netherlands"
-  },
-  {
    "name": "Marlon Ubani",
    "position": "Defence",
    "dateOfBirth": "2005-03-26",
@@ -192,18 +186,6 @@
    "position": "Offence",
    "dateOfBirth": "2000-10-27",
    "nationality": "Ivory Coast"
-  },
-  {
-   "name": "Miloš Jović",
-   "position": "Offence",
-   "dateOfBirth": "2006-05-22",
-   "nationality": "Serbia"
-  },
-  {
-   "name": "Hjalte Laerke",
-   "position": "Offence",
-   "dateOfBirth": "2007-04-23",
-   "nationality": "Denmark"
   },
   {
    "name": "Paco Esteban",

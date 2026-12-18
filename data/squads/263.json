@@ -62,6 +62,12 @@
    "nationality": "Spain"
   },
   {
+   "name": "Xanet Oláiz",
+   "position": "Defence",
+   "dateOfBirth": "2005-07-18",
+   "nationality": "Spain"
+  },
+  {
    "name": "Aleñà",
    "position": "Midfield",
    "dateOfBirth": "1998-01-05",
@@ -95,12 +101,6 @@
    "name": "Pablo Ibáñez Tébar",
    "position": "Midfield",
    "dateOfBirth": "1998-09-20",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Tomas Mendes",
-   "position": "Midfield",
-   "dateOfBirth": "2004-11-21",
    "nationality": "Spain"
   },
   {
@@ -155,12 +155,6 @@
    "name": "Ángel Pérez",
    "position": "Offence",
    "dateOfBirth": "2002-06-08",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Ibón Martínez",
-   "position": null,
-   "dateOfBirth": null,
    "nationality": "Spain"
   }
  ]

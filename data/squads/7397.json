@@ -86,12 +86,6 @@
    "nationality": "Spain"
   },
   {
-   "name": "Luca Mazzitelli",
-   "position": "Midfield",
-   "dateOfBirth": "1995-11-15",
-   "nationality": "Italy"
-  },
-  {
    "name": "Luis Milla",
    "position": "Midfield",
    "dateOfBirth": "1994-10-07",
@@ -158,12 +152,6 @@
    "nationality": "Greece"
   },
   {
-   "name": "Suliman Mustapha",
-   "position": "Offence",
-   "dateOfBirth": "2001-05-24",
-   "nationality": "Austria"
-  },
-  {
    "name": "Jayden Addai",
    "position": "Offence",
    "dateOfBirth": "2005-08-26",
@@ -180,30 +168,6 @@
    "position": "Offence",
    "dateOfBirth": "2005-11-21",
    "nationality": "Spain"
-  },
-  {
-   "name": "Cristian Mazzara",
-   "position": null,
-   "dateOfBirth": "2007-01-19",
-   "nationality": "Italy"
-  },
-  {
-   "name": "Kevin Fustini",
-   "position": null,
-   "dateOfBirth": "2009-07-03",
-   "nationality": "Italy"
-  },
-  {
-   "name": "Federico Grilli",
-   "position": null,
-   "dateOfBirth": "2007-04-18",
-   "nationality": "Italy"
-  },
-  {
-   "name": "Lorenzo Ginelli",
-   "position": null,
-   "dateOfBirth": "2009-07-24",
-   "nationality": "Italy"
   }
  ]
 }
