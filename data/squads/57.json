@@ -5,7 +5,7 @@
  "founded": 1886,
  "clubColors": "Red / White",
  "area": "England",
- "coach": "Mikel Arteta",
+ "coach": null,
  "squad": [
   {
    "name": "Kepa Arrizabalaga",
@@ -149,12 +149,6 @@
    "name": "Max Dowman",
    "position": "Offence",
    "dateOfBirth": "2009-12-31",
-   "nationality": "England"
-  },
-  {
-   "name": "Maalik Hashi",
-   "position": null,
-   "dateOfBirth": "2008-09-03",
    "nationality": "England"
   }
  ]
