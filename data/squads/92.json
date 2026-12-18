@@ -74,6 +74,12 @@
    "nationality": "Spain"
   },
   {
+   "name": "Luken Beitia",
+   "position": "Defence",
+   "dateOfBirth": "2004-06-30",
+   "nationality": "Spain"
+  },
+  {
    "name": "Carlos Soler",
    "position": "Midfield",
    "dateOfBirth": "1997-01-02",
@@ -144,6 +150,12 @@
    "position": "Offence",
    "dateOfBirth": "2004-08-29",
    "nationality": "Iceland"
+  },
+  {
+   "name": "Alex Marchal",
+   "position": "Offence",
+   "dateOfBirth": "2007-09-17",
+   "nationality": "Spain"
   },
   {
    "name": "Ochieng",
