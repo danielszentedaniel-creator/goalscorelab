@@ -9981,11 +9981,11 @@
   },
   "id": 558486,
   "utcDate": "2026-12-18T19:45:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-18T21:13:56Z",
+  "lastUpdated": "2026-12-18T21:43:48Z",
   "homeTeam": {
    "id": 5890,
    "name": "US Lecce",
@@ -10005,7 +10005,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 3
+    "away": 5
    },
    "halfTime": {
     "home": 0,

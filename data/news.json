@@ -1,5 +1,15 @@
 [
 {
+"id": "evening-2026-12-18",
+"date": "2026-12-18T21:51+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 3 meccs ért véget, összesen 16 gól esett (meccsenként 5,3). A nap legnagyobb győzelme: Frosinone – Lazio 2–6. A modell 3 meccsből 2 kimenetelét találta el.",
+"en": "3 matches finished with 16 goals in total (5.3 per game). Biggest win: Frosinone 2–6 Lazio. The model called 2 of 3 outcomes correctly.",
+"link": null
+},
+{
 "id": "swing-SA-110-2026-12-18",
 "date": "2026-12-18T21:15+00:00",
 "type": "forecast",
