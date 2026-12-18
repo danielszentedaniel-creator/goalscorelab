@@ -1,0 +1,42 @@
+{
+ "alert_hours": 6,
+ "checks": {
+  "fresh": {
+   "items": [
+    "99 csapat kerete még nem frissült az új rendszerben (futásonként 4 frissül)."
+   ],
+   "label": "Góllövőlisták és keretek frissessége",
+   "since": null,
+   "status": "warn"
+  },
+  "log": {
+   "items": [],
+   "label": "Kihagyott lépés vagy hibaüzenet a futásban",
+   "since": null,
+   "status": "ok"
+  },
+  "missing": {
+   "items": [],
+   "label": "Hiányzó keret vagy eredmény",
+   "since": null,
+   "status": "ok"
+  },
+  "news": {
+   "items": [
+    "Utolsó meccs vége kb. 2026.12.14. 23:00, legfrissebb hír: 2026.12.14. 22:45."
+   ],
+   "label": "Hírek: meccs után 24 órán belül jön hír",
+   "since": null,
+   "status": "ok"
+  },
+  "social": {
+   "items": [
+    "Még nem ment ki poszt."
+   ],
+   "label": "Facebook / Instagram posztok",
+   "since": null,
+   "status": "ok"
+  }
+ },
+ "page": "/allapot-gsl7k3/"
+}

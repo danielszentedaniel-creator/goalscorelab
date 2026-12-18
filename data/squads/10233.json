@@ -1,0 +1,179 @@
+{
+ "id": 10233,
+ "name": "Sabah FK",
+ "venue": null,
+ "founded": null,
+ "clubColors": null,
+ "area": "Azerbaijan",
+ "coach": "Valdas Dambrauskas",
+ "squad": [
+  {
+   "name": "Stas Pokatilov",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1992-12-08",
+   "nationality": "Kazakhstan"
+  },
+  {
+   "name": "Amin Ramazanov",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2003-01-20",
+   "nationality": "Azerbaijan"
+  },
+  {
+   "name": "Ravan Mirzammadov",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2005-08-02",
+   "nationality": "Azerbaijan"
+  },
+  {
+   "name": "Akim Zedadka",
+   "position": "Defence",
+   "dateOfBirth": "1995-05-30",
+   "nationality": "Algeria"
+  },
+  {
+   "name": "Tymoteusz Puchacz",
+   "position": "Defence",
+   "dateOfBirth": "1999-01-23",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Steve Solvet",
+   "position": "Defence",
+   "dateOfBirth": "1996-03-20",
+   "nationality": "Guadeloupe"
+  },
+  {
+   "name": "Almeida",
+   "position": "Defence",
+   "dateOfBirth": "2000-01-15",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Tellur Mutallimov",
+   "position": "Defence",
+   "dateOfBirth": "1995-04-08",
+   "nationality": "Azerbaijan"
+  },
+  {
+   "name": "Rahman Dashdamirov",
+   "position": "Defence",
+   "dateOfBirth": "1999-10-20",
+   "nationality": "Azerbaijan"
+  },
+  {
+   "name": "Godfred Boakye",
+   "position": "Defence",
+   "dateOfBirth": "2006-01-12",
+   "nationality": "Belgium"
+  },
+  {
+   "name": "Aden Mccarthy",
+   "position": "Defence",
+   "dateOfBirth": "2003-12-04",
+   "nationality": "South Africa"
+  },
+  {
+   "name": "Ivan Lepinjica",
+   "position": "Midfield",
+   "dateOfBirth": "1999-07-09",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Rodrigo Fernandes",
+   "position": "Midfield",
+   "dateOfBirth": "2001-03-23",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Zinédine Ould Khaled",
+   "position": "Midfield",
+   "dateOfBirth": "2000-01-14",
+   "nationality": "France"
+  },
+  {
+   "name": "Du Queiroz",
+   "position": "Midfield",
+   "dateOfBirth": "2000-01-07",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Rauf Rustamli",
+   "position": "Midfield",
+   "dateOfBirth": "2003-11-01",
+   "nationality": "Azerbaijan"
+  },
+  {
+   "name": "Aleksei Isayev",
+   "position": "Midfield",
+   "dateOfBirth": "1995-11-09",
+   "nationality": "Azerbaijan"
+  },
+  {
+   "name": "Umarali Rahmonaliyev",
+   "position": "Midfield",
+   "dateOfBirth": "2003-08-18",
+   "nationality": "Uzbekistan"
+  },
+  {
+   "name": "Abdulla Xaybulayev",
+   "position": "Midfield",
+   "dateOfBirth": "2001-08-19",
+   "nationality": "Azerbaijan"
+  },
+  {
+   "name": "Veljko Simić",
+   "position": "Offence",
+   "dateOfBirth": "1995-02-17",
+   "nationality": "Serbia"
+  },
+  {
+   "name": "Joy Lance Mickels",
+   "position": "Offence",
+   "dateOfBirth": "1994-03-29",
+   "nationality": "Germany"
+  },
+  {
+   "name": "Kaheem Parris",
+   "position": "Offence",
+   "dateOfBirth": "2000-01-06",
+   "nationality": "Jamaica"
+  },
+  {
+   "name": "Carlos Eduardo",
+   "position": "Offence",
+   "dateOfBirth": "2002-08-10",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Xander Severina",
+   "position": "Offence",
+   "dateOfBirth": "2001-04-12",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Christian Nwachukwu",
+   "position": "Offence",
+   "dateOfBirth": "2005-12-27",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Patrick Orphé Mbina",
+   "position": "Offence",
+   "dateOfBirth": "2000-11-02",
+   "nationality": "Gabon"
+  },
+  {
+   "name": "Xayal Əliyev",
+   "position": "Offence",
+   "dateOfBirth": "2004-02-18",
+   "nationality": "Azerbaijan"
+  },
+  {
+   "name": "Younes Lachaab",
+   "position": "Offence",
+   "dateOfBirth": "2005-01-06",
+   "nationality": "France"
+  }
+ ]
+}

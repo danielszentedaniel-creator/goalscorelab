@@ -1,0 +1,179 @@
+{
+ "id": 503,
+ "name": "FC Porto",
+ "venue": "Estádio Do Dragão",
+ "founded": 1893,
+ "clubColors": "Blue / White",
+ "area": "Portugal",
+ "coach": "Francesco Farioli",
+ "squad": [
+  {
+   "name": "Diogo Costa",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1999-09-19",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Cláudio Ramos",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1991-11-16",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "João Costa Gomes",
+   "position": "Goalkeeper",
+   "dateOfBirth": "1996-02-02",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "João Afonso",
+   "position": "Goalkeeper",
+   "dateOfBirth": "2007-04-30",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Jan Bednarek",
+   "position": "Defence",
+   "dateOfBirth": "1996-04-12",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Nehuén Pérez",
+   "position": "Defence",
+   "dateOfBirth": "2000-06-24",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "Moura",
+   "position": "Defence",
+   "dateOfBirth": "1999-08-16",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Zaidu Sanusi",
+   "position": "Defence",
+   "dateOfBirth": "1997-06-13",
+   "nationality": "Nigeria"
+  },
+  {
+   "name": "Jakub Kiwior",
+   "position": "Defence",
+   "dateOfBirth": "2000-02-15",
+   "nationality": "Poland"
+  },
+  {
+   "name": "Alberto Baio",
+   "position": "Defence",
+   "dateOfBirth": "2003-09-29",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Dominik Prpić",
+   "position": "Defence",
+   "dateOfBirth": "2004-05-19",
+   "nationality": "Croatia"
+  },
+  {
+   "name": "Martim Fernandes",
+   "position": "Defence",
+   "dateOfBirth": "2006-01-18",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Souza",
+   "position": "Defence",
+   "dateOfBirth": "2006-06-16",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Seko Fofana",
+   "position": "Midfield",
+   "dateOfBirth": "1995-05-07",
+   "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Pablo Rosario",
+   "position": "Midfield",
+   "dateOfBirth": "1997-01-07",
+   "nationality": "Netherlands"
+  },
+  {
+   "name": "Gabriel Veiga",
+   "position": "Midfield",
+   "dateOfBirth": "2002-05-27",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Alan Varela",
+   "position": "Midfield",
+   "dateOfBirth": "2001-07-04",
+   "nationality": "Argentina"
+  },
+  {
+   "name": "In-beom Hwang",
+   "position": "Midfield",
+   "dateOfBirth": "1996-09-20",
+   "nationality": "South Korea"
+  },
+  {
+   "name": "Vasco Sousa",
+   "position": "Midfield",
+   "dateOfBirth": "2003-04-03",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "Victor Froholdt",
+   "position": "Midfield",
+   "dateOfBirth": "2006-02-25",
+   "nationality": "Denmark"
+  },
+  {
+   "name": "Pepê",
+   "position": "Offence",
+   "dateOfBirth": "1997-02-24",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "André Silva",
+   "position": "Offence",
+   "dateOfBirth": "1995-11-06",
+   "nationality": "Portugal"
+  },
+  {
+   "name": "William da Silva",
+   "position": "Offence",
+   "dateOfBirth": "2006-03-15",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Santiago Giménez",
+   "position": "Offence",
+   "dateOfBirth": "2001-04-18",
+   "nationality": "Mexico"
+  },
+  {
+   "name": "Borja Sainz",
+   "position": "Offence",
+   "dateOfBirth": "2001-02-01",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Gabriel Veron",
+   "position": "Offence",
+   "dateOfBirth": "2002-09-03",
+   "nationality": "Brazil"
+  },
+  {
+   "name": "Samu Aghehowa",
+   "position": "Offence",
+   "dateOfBirth": "2004-05-05",
+   "nationality": "Spain"
+  },
+  {
+   "name": "Oskar Pietuszewski",
+   "position": "Offence",
+   "dateOfBirth": "2008-05-20",
+   "nationality": "Poland"
+  }
+ ]
+}
