@@ -74,6 +74,12 @@
    "nationality": "Italy"
   },
   {
+   "name": "Nicola Grandu",
+   "position": "Defence",
+   "dateOfBirth": "2006-07-15",
+   "nationality": "Italy"
+  },
+  {
    "name": "Alessandro Deiola",
    "position": "Midfield",
    "dateOfBirth": "1995-08-01",
@@ -128,12 +134,6 @@
    "nationality": "Zambia"
   },
   {
-   "name": "Nicola Grandu",
-   "position": "Midfield",
-   "dateOfBirth": "2006-07-15",
-   "nationality": "Italy"
-  },
-  {
    "name": "Ivan Sulev",
    "position": "Midfield",
    "dateOfBirth": "2006-09-11",
@@ -149,12 +149,6 @@
    "name": "Mattia Felici",
    "position": "Offence",
    "dateOfBirth": "2001-04-17",
-   "nationality": "Italy"
-  },
-  {
-   "name": "Gennaro Borrelli",
-   "position": "Offence",
-   "dateOfBirth": "2000-03-10",
    "nationality": "Italy"
   },
   {
@@ -174,12 +168,6 @@
    "position": "Offence",
    "dateOfBirth": "2001-11-03",
    "nationality": "Gambia"
-  },
-  {
-   "name": "Kingstone Mutandwa",
-   "position": "Offence",
-   "dateOfBirth": "2003-01-05",
-   "nationality": "Zambia"
   },
   {
    "name": "Yael Trepy",

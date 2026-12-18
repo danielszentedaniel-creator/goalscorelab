@@ -5,7 +5,7 @@
  "founded": 1909,
  "clubColors": "Red / Blue / White",
  "area": "Italy",
- "coach": "Domenico Tedesco",
+ "coach": "Raffaele Palladino",
  "squad": [
   {
    "name": "Łukasz Skorupski",
@@ -29,6 +29,12 @@
    "name": "Lorenzo De Silvestri",
    "position": "Defence",
    "dateOfBirth": "1988-05-23",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Matteo Darmian",
+   "position": "Defence",
+   "dateOfBirth": "1989-12-02",
    "nationality": "Italy"
   },
   {
@@ -122,6 +128,12 @@
    "nationality": "Argentina"
   },
   {
+   "name": "Marco Libra",
+   "position": "Midfield",
+   "dateOfBirth": "2008-03-21",
+   "nationality": "Venezuela"
+  },
+  {
    "name": "Riccardo Orsolini",
    "position": "Offence",
    "dateOfBirth": "1997-01-24",
@@ -140,15 +152,15 @@
    "nationality": "Ukraine"
   },
   {
-   "name": "Jesper Karlsson",
-   "position": "Offence",
-   "dateOfBirth": "1998-07-25",
-   "nationality": "Sweden"
-  },
-  {
    "name": "Roberto Piccoli",
    "position": "Offence",
    "dateOfBirth": "2001-01-27",
+   "nationality": "Italy"
+  },
+  {
+   "name": "Nicolò Cambiaghi",
+   "position": "Offence",
+   "dateOfBirth": "2000-12-28",
    "nationality": "Italy"
   },
   {
@@ -162,12 +174,6 @@
    "position": "Offence",
    "dateOfBirth": "2004-01-16",
    "nationality": "Belgium"
-  },
-  {
-   "name": "Kwesi Badori",
-   "position": null,
-   "dateOfBirth": "2008-01-01",
-   "nationality": "Ghana"
   }
  ]
 }
