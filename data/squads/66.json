@@ -5,7 +5,7 @@
  "founded": 1878,
  "clubColors": "Red / White",
  "area": "England",
- "coach": "Michael Carrick",
+ "coach": null,
  "squad": [
   {
    "name": "Karl Darlow",
@@ -179,12 +179,6 @@
    "name": "Shea Lacey",
    "position": "Offence",
    "dateOfBirth": "2007-04-14",
-   "nationality": "England"
-  },
-  {
-   "name": "Daniel Armer",
-   "position": null,
-   "dateOfBirth": "2007-10-22",
    "nationality": "England"
   }
  ]

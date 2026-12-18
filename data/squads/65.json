@@ -5,7 +5,7 @@
  "founded": 1880,
  "clubColors": "Sky Blue / White",
  "area": "England",
- "coach": "Enzo Maresca",
+ "coach": null,
  "squad": [
   {
    "name": "Géronimo Rulli",
@@ -80,6 +80,12 @@
    "nationality": "Brazil"
   },
   {
+   "name": "Kaden Braithwaite",
+   "position": "Defence",
+   "dateOfBirth": "2008-03-25",
+   "nationality": "England"
+  },
+  {
    "name": "Mateo Kovačić",
    "position": "Midfield",
    "dateOfBirth": "1994-05-06",
@@ -113,6 +119,12 @@
    "name": "Ayyoub Bouaddi",
    "position": "Midfield",
    "dateOfBirth": "2007-10-02",
+   "nationality": "France"
+  },
+  {
+   "name": "Floyd Samba",
+   "position": "Midfield",
+   "dateOfBirth": "2009-01-15",
    "nationality": "France"
   },
   {
