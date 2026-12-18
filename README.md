@@ -2,7 +2,9 @@
 
 Élő oldal: https://goalscorelab.com (angolul: https://goalscorelab.com/en/)
 
-Az oldal 10 percenként magától frissül. Hat sorozatot követ: Premier League, Bajnokok Ligája, La Liga, Serie A, Bundesliga és Ligue 1. Minden meccsre statisztikai előrejelzést készít, kiszámolja a szezonvégi esélyeket, és nyilvánosan méri a saját pontosságát. Magyar és angol nyelven is elérhető. Minden csapatnak és minden meccsnek saját oldala van, automatikusan generált elemző szöveggel, és ha beállítod, minden reggel posztol egy Telegram-csatornára.
+Az oldal 10 percenként magától frissül. Hét sorozatot követ: NB I, Premier League, Bajnokok Ligája, La Liga, Serie A, Bundesliga és Ligue 1. Minden meccsre statisztikai előrejelzést készít, kiszámolja a szezonvégi esélyeket, és nyilvánosan méri a saját pontosságát. Magyar és angol nyelven is elérhető. Minden csapatnak és minden meccsnek saját oldala van, automatikusan generált elemző szöveggel. Automatikusan posztol a Facebook-oldalra és az Instagramra, és ha beállítod, egy Telegram-csatornára is.
+
+**A teljes műszaki leírás és az újraépítési útmutató: [DOKUMENTACIO.md](DOKUMENTACIO.md).**
 
 ---
 
@@ -10,7 +12,7 @@ Az oldal 10 percenként magától frissül. Hat sorozatot követ: Premier League
 
 ```
  10 percenként (GitHub Actions)
-   1. Lekéri az eredményeket            ← football-data.org
+   1. Lekéri az eredményeket            ← football-data.org, Highlightly (NB I, meccsrészletek, videók)
    2. Újratanítja a modellt
    3. Előrejelzést készít (kezdéskor befagy)
    4. Kiértékeli a lejátszott meccseket
@@ -18,6 +20,7 @@ Az oldal 10 percenként magától frissül. Hat sorozatot követ: Premier League
    6. Elkészíti az oldalakat magyarul és angolul (főoldal, csapatoldalak, módszertan, sitemap)
    7. Naponta egyszer posztol Telegramra (ha be van állítva)
    8. Közzéteszi az oldalt                → GitHub Pages → goalscorelab.com
+   9. Kiteszi az esedékes posztokat       → Facebook, Instagram
 ```
 
 **Mappák:**
@@ -46,7 +49,7 @@ Egy fájlt úgy módosíthatsz, hogy megnyitod a GitHubon, és a ceruza ikonra k
 
 ## NB I (Highlightly API)
 
-Az NB I adatai a Highlightly ingyenes BASIC csomagjából jönnek (napi 100 lekérés). A kulcsot `HIGHLIGHTLY_API_KEY` néven kell a GitHub titkos beállításai közé tenni, és az update.yml `env:` részében is szerepelnie kell. A program takarékosan bánik a kerettel: a teljes frissítés legfeljebb 3 óránként fut, meccs idején kb. 20 percenként. Ha a kulcs hiányzik, vagy az adat nem érhető el, az oldal NB I nélkül fut tovább. Az állapotot és az esetleges hibát a `data/hl_state.json` mutatja.
+Az NB I adatai a Highlightly Pro előfizetéséből jönnek (napi 7500 lekérés, a program belső kerete 7000). Ugyanez a kulcs adja mind a hét sorozat meccsrészleteit, a videókat és az xG-adatokat. A kulcsot `HIGHLIGHTLY_API_KEY` néven kell a GitHub titkos beállításai közé tenni, és az update.yml `env:` részében is szerepelnie kell. A program takarékosan bánik a kerettel: a teljes frissítés legfeljebb 3 óránként fut, meccs idején kb. 20 percenként. Ha a kulcs hiányzik, vagy az adat nem érhető el, az oldal NB I nélkül fut tovább. Az állapotot és az esetleges hibát a `data/hl_state.json` mutatja.
 
 ## 1. Google Search Console (hogy a Google megtalálja az oldalt)
 

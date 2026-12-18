@@ -1,7 +1,8 @@
 # GoalScoreLab – átadás új beszélgetéshez
 
-Állapot: 2026. december 17. Ezt a fájlt az új Claude-beszélgetés elején kell elolvastatni
+Állapot: 2026. december 18. Ezt a fájlt az új Claude-beszélgetés elején kell elolvastatni
 („Olvasd el a github.com/danielszentedaniel-creator/goalscorelab repó ATADAS.md és TERVEK.md fájlját”).
+**Teljes műszaki leírás és újraépítési útmutató: `DOKUMENTACIO.md`** (minden rész működése, adatfájlok, titkok, hibaelhárítás).
 
 ## Közös szabályok (a tulajdonos kérése)
 
@@ -13,7 +14,7 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v30** (automatikus állapotellenőrzés, 2026-12-18).
+- Az utolsó kiadott csomag: **v31** (dokumentáció: DOKUMENTACIO.md, javított ATADAS/TERVEK/README, 2026-12-18).
 
 ## Az oldal felépítése
 
@@ -29,7 +30,9 @@
 - Modell: Poisson / Dixon–Coles (`src/model.py`), hangolás `data/tuning.json`. Előrejelzés kezdéskor befagy.
 - Tartalom: meccsbeszámolók (`src/texts_report.py`), hírek (`src/news.py`), saját cikkek (`cikkek/*.md`, minta: `cikkek/minta.md`).
 - Közösségi tippjáték: Cloudflare Worker `goalscorelab-tips` + D1 (`cloudflare/worker.js`), cím: GitHub változó `TIPS_API_URL`.
-- Facebook/Instagram automatikus posztolás (`src/social.py`): kész, de **a `META_PAGE_TOKEN` még nincs megadva**.
+- Facebook/Instagram automatikus posztolás (`src/social.py`): **élesben 2026-12-18 óta** (`META_PAGE_TOKEN` megadva,
+  első poszt 9:42 „Mai meccsek”, FB + IG). Működése: DOKUMENTACIO.md 11. pont.
+- Telegram-poszt (`src/telegram.py`): **nincs beállítva** (nincs `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID`), kikapcsolva.
 - Látogatottság: GoatCounter. Fiókok listája: Claude Doc „GoalScoreLab – fiókok és szolgáltatások”.
 
 ## Mérések (2026-12-16)
@@ -44,7 +47,7 @@
 - `src/health.py` minden futás végén: `data/health.json` + rejtett állapotlap: **goalscorelab.com/allapot-gsl7k3/**
   (noindex, nincs a sitemapben). Öt pont: kihagyott lépés/hibaüzenet a naplóban; meccs után 24 órán belül nincs hír;
   góllövőlista 3 napnál, keret 17 napnál régebbi; hiányzó keret vagy eredmény (kezdés +4 óra); FB/IG poszt nem ment ki
-  (token nélkül „kikapcsolva”). A `since` mező mutatja, mióta tart a hiba.
+  (2 óránál régebben sorban álló poszt). A `since` mező mutatja, mióta tart a hiba.
 - `.github/workflows/health.yml` + `src/health_check.py`: naponta 8:00-kor (magyar idő); ha egy hiba 6 óránál régebbi,
   vagy 8 órája nincs adatfrissítő commit, a futás hibával áll le → a GitHub e-mailt küld (naponta legfeljebb egyet).
 
@@ -61,8 +64,8 @@
 ## Nyitott teendők
 
 
-1. **Meta-beállítás** (tulajdonossal, gépről): fejlesztői alkalmazás + lejárat nélküli kulcs → `META_PAGE_TOKEN`.
-1b. **Posztok meccs nélküli napokra** (a Meta-beállítás után; „mehet” kell): ha aznap nincs meccs, most semmi nem
+1. ~~Meta-beállítás~~ – kész (2026-12-18), a posztok kimennek.
+1b. **Posztok meccs nélküli napokra** („mehet” kell): ha aznap nincs meccs, most semmi nem
    megy ki. Javaslat: „Holnapi meccsek” előzetes; heti mérleg (modell találatai, modell vs. fogadóirodák);
    tabella-pillanatkép (pl. NB I élmezőny + bajnoki esélyek). Főleg válogatott- és téli szünetben számít.
 2. **Meglepetés-hírek** a piaci esély figyelembevételével (jóváhagyva, a szorzók stabil működése után).

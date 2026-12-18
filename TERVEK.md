@@ -80,6 +80,11 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 - Részletek: ATADAS.md. Lehetséges bővítés később: Highlightly napi keret közelében figyelmeztetés,
   az oldal elérhetőségének külső mérése (pl. cron-job.org), Telegram-értesítés e-mail helyett.
 
+## Dokumentáció (KÉSZ: v31, 2026-12-18)
+
+- `DOKUMENTACIO.md`: teljes műszaki leírás és újraépítési útmutató. Nagyobb változásnál ezt is frissíteni kell.
+- Javasolt szokás: havonta egyszer a repó letöltése mentésnek (Code → Download ZIP), főleg a `data/` mappa miatt.
+
 ## Apró javítások (függőben)
 
 - Lábléc „© GoalScoreLab – minden jog fenntartva” + LICENSE fájl; privát repó + Cloudflare Pages kimérése
@@ -97,7 +102,7 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 - Közösségi fiókok (létrehozva 2026. december 7.): Facebook-oldal **facebook.com/goalscorelab** (név: Goalscorelab),
   Instagram **@goal.scorelab** (megjelenített név: GoalScoreLab, Vállalkozás típusú szakmai fiók, a Facebook-oldalhoz
   kötve, nyilvános e-mail: goalscorelab@gmail.com). Egy magyar nyelvű fiók platformonként.
-  **Automatikus posztolás kész (v21, `src/social.py`)**: reggel 9–12 „Mai meccsek”, 23 után „Ez történt ma”,
-  meglepetés és új cikk, napi max. 4. Élesítéshez a `META_PAGE_TOKEN` kell (Meta-beállítás a tulajdonossal).
+  **Automatikus posztolás élesben (v21 kód, 2026-12-18 óta kimegy)**: reggel 9–12 „Mai meccsek”, 23 után „Ez történt ma”,
+  meglepetés és új cikk, napi max. 4. Működése: DOKUMENTACIO.md 11. pont.
   Meccs nélküli napokra még nincs poszt (javaslat: holnapi előzetes, heti mérleg, tabella-pillanatkép).
 - Matematikai döntések hírei (bajnoki cím, kiesés, nemzetközi helyek) a szezon második felében.
