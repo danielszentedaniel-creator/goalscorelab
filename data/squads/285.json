@@ -44,6 +44,12 @@
    "nationality": "Argentina"
   },
   {
+   "name": "Ruben Sanchez",
+   "position": "Defence",
+   "dateOfBirth": "2001-02-04",
+   "nationality": "Spain"
+  },
+  {
    "name": "Roy Revivo",
    "position": "Defence",
    "dateOfBirth": "2003-05-22",
@@ -167,18 +173,6 @@
    "name": "Adam",
    "position": "Offence",
    "dateOfBirth": "2005-10-13",
-   "nationality": "Spain"
-  },
-  {
-   "name": "Mínguez",
-   "position": null,
-   "dateOfBirth": null,
-   "nationality": "Spain"
-  },
-  {
-   "name": "Ruben Sanchez",
-   "position": "null",
-   "dateOfBirth": "2001-02-04",
    "nationality": "Spain"
   }
  ]
