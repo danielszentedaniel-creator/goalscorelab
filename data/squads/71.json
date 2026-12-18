@@ -5,7 +5,7 @@
  "founded": 1879,
  "clubColors": "Red / White",
  "area": "England",
- "coach": "Regis Le Bris",
+ "coach": null,
  "squad": [
   {
    "name": "Simon Moore",
@@ -164,6 +164,12 @@
    "nationality": "Ecuador"
   },
   {
+   "name": "Timur Tuterov",
+   "position": "Offence",
+   "dateOfBirth": "2005-06-11",
+   "nationality": "Ukraine"
+  },
+  {
    "name": "Chemsdine Talbi",
    "position": "Offence",
    "dateOfBirth": "2005-05-09",
@@ -174,12 +180,6 @@
    "position": "Offence",
    "dateOfBirth": "2005-02-09",
    "nationality": "Ivory Coast"
-  },
-  {
-   "name": "Joe Cowan",
-   "position": null,
-   "dateOfBirth": "2008-09-12",
-   "nationality": "England"
   }
  ]
 }

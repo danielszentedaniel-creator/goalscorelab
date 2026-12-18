@@ -14,12 +14,6 @@
    "nationality": "Brazil"
   },
   {
-   "name": "Alberto Paleari",
-   "position": "Goalkeeper",
-   "dateOfBirth": "1992-08-29",
-   "nationality": "Italy"
-  },
-  {
    "name": "Franco Israel",
    "position": "Goalkeeper",
    "dateOfBirth": "2000-04-22",
@@ -36,6 +30,12 @@
    "position": "Goalkeeper",
    "dateOfBirth": "2006-09-26",
    "nationality": "Italy"
+  },
+  {
+   "name": "Ricardo Rodriguez",
+   "position": "Defence",
+   "dateOfBirth": "1992-08-25",
+   "nationality": "Switzerland"
   },
   {
    "name": "Cristiano Biraghi",
@@ -102,12 +102,6 @@
    "position": "Midfield",
    "dateOfBirth": "1999-05-27",
    "nationality": "Portugal"
-  },
-  {
-   "name": "Faustino Anjorin",
-   "position": "Midfield",
-   "dateOfBirth": "2001-11-23",
-   "nationality": "England"
   },
   {
    "name": "Kian Fitz-Jim",

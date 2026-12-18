@@ -3,7 +3,7 @@
  "checks": {
   "fresh": {
    "items": [
-    "55 csapat kerete még nem frissült az új rendszerben (futásonként 4 frissül)."
+    "51 csapat kerete még nem frissült az új rendszerben (futásonként 4 frissül)."
    ],
    "label": "Góllövőlisták és keretek frissessége",
    "since": null,
@@ -31,7 +31,7 @@
   },
   "social": {
    "items": [
-    "Még nem ment ki poszt."
+    "Utolsó kiposztolt: 2026.12.18. 09:42"
    ],
    "label": "Facebook / Instagram posztok",
    "since": null,
