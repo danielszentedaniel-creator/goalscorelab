@@ -56,7 +56,7 @@
    "venue": "Weserstadion",
    "lastUpdated": "2024-07-29T17:13:29Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 11,
   "assists": 1,
   "penalties": 3
@@ -180,7 +180,7 @@
    "venue": "Allianz Arena",
    "lastUpdated": "2024-07-09T17:26:37Z"
   },
-  "playedMatches": 11,
+  "playedMatches": 12,
   "goals": 7,
   "assists": 3,
   "penalties": null
@@ -404,6 +404,37 @@
  },
  {
   "player": {
+   "id": 22396,
+   "name": "Luis Díaz",
+   "firstName": "Luis",
+   "lastName": "Díaz",
+   "dateOfBirth": "1997-01-13",
+   "nationality": "Colombia",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-03T11:15:40Z"
+  },
+  "team": {
+   "id": 5,
+   "name": "FC Bayern München",
+   "shortName": "Bayern",
+   "tla": "FCB",
+   "crest": "https://crests.football-data.org/5.png",
+   "address": "Säbenerstr. 51 München 81547",
+   "website": "http://www.fcbayern.de",
+   "founded": 1900,
+   "clubColors": "Red / White / Blue",
+   "venue": "Allianz Arena",
+   "lastUpdated": "2024-07-09T17:26:37Z"
+  },
+  "playedMatches": 10,
+  "goals": 5,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 169295,
    "name": "Antonio Nusa",
    "firstName": "Antonio",
@@ -559,16 +590,16 @@
  },
  {
   "player": {
-   "id": 22396,
-   "name": "Luis Díaz",
-   "firstName": "Luis",
-   "lastName": "Díaz",
-   "dateOfBirth": "1997-01-13",
-   "nationality": "Colombia",
-   "section": "Offence",
+   "id": 9541,
+   "name": "Dayot Upamecano",
+   "firstName": "Dayot",
+   "lastName": "Upamecano",
+   "dateOfBirth": "1998-10-27",
+   "nationality": "France",
+   "section": "Defence",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-06-03T11:15:40Z"
+   "lastUpdated": "2026-06-01T11:16:30Z"
   },
   "team": {
    "id": 5,
@@ -583,9 +614,9 @@
    "venue": "Allianz Arena",
    "lastUpdated": "2024-07-09T17:26:37Z"
   },
-  "playedMatches": 9,
+  "playedMatches": 13,
   "goals": 4,
-  "assists": 1,
+  "assists": null,
   "penalties": null
  },
  {
@@ -614,7 +645,7 @@
    "venue": "Weserstadion",
    "lastUpdated": "2024-07-29T17:13:29Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 4,
   "assists": 1,
   "penalties": null
@@ -896,37 +927,6 @@
   "playedMatches": 7,
   "goals": 4,
   "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 245832,
-   "name": "Francis Onyeka",
-   "firstName": "Francis",
-   "lastName": "Onyeka",
-   "dateOfBirth": "2007-04-29",
-   "nationality": "Germany",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-20T16:51:42Z"
-  },
-  "team": {
-   "id": 719,
-   "name": "SV 07 Elversberg",
-   "shortName": "Elversberg",
-   "tla": "ELV",
-   "crest": "https://crests.football-data.org/719.png",
-   "address": "St. Ingberter Straße 8 Spiesen-Elversberg 66583",
-   "website": "http://www.sv07elversberg.de",
-   "founded": 1907,
-   "clubColors": "Black / White",
-   "venue": "Ursapharm-Arena an der Kaiserlinde",
-   "lastUpdated": "2022-07-22T08:44:52Z"
-  },
-  "playedMatches": 11,
-  "goals": 4,
-  "assists": 1,
   "penalties": null
  }
 ]

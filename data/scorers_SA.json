@@ -118,8 +118,8 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2021-11-24T14:55:58Z"
   },
-  "playedMatches": 15,
-  "goals": 9,
+  "playedMatches": 16,
+  "goals": 10,
   "assists": 3,
   "penalties": null
  },
@@ -149,9 +149,9 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2021-11-24T14:55:58Z"
   },
-  "playedMatches": 15,
-  "goals": 8,
-  "assists": 1,
+  "playedMatches": 16,
+  "goals": 9,
+  "assists": 2,
   "penalties": null
  },
  {
@@ -181,9 +181,9 @@
    "lastUpdated": "2022-03-20T17:51:41Z"
   },
   "playedMatches": 14,
-  "goals": 8,
+  "goals": 9,
   "assists": null,
-  "penalties": null
+  "penalties": 1
  },
  {
   "player": {
@@ -242,9 +242,9 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2021-11-24T14:55:58Z"
   },
-  "playedMatches": 10,
+  "playedMatches": 11,
   "goals": 7,
-  "assists": 3,
+  "assists": 5,
   "penalties": null
  },
  {
@@ -373,6 +373,37 @@
  },
  {
   "player": {
+   "id": 2200,
+   "name": "Davide Frattesi",
+   "firstName": "Davide",
+   "lastName": "Frattesi",
+   "dateOfBirth": "1999-09-22",
+   "nationality": "Italy",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 110,
+   "name": "SS Lazio",
+   "shortName": "Lazio",
+   "tla": "LAZ",
+   "crest": "https://crests.football-data.org/110.png",
+   "address": "Via di Santa Cornelia, 1000 Formello 00060",
+   "website": "http://www.sslazio.it",
+   "founded": 1900,
+   "clubColors": "White / Sky Blue",
+   "venue": "Stadio Olimpico",
+   "lastUpdated": "2024-04-09T16:20:32Z"
+  },
+  "playedMatches": 16,
+  "goals": 6,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 67743,
    "name": "Milutin Osmajić",
    "firstName": "Milutin",
@@ -497,37 +528,6 @@
  },
  {
   "player": {
-   "id": 2200,
-   "name": "Davide Frattesi",
-   "firstName": "Davide",
-   "lastName": "Frattesi",
-   "dateOfBirth": "1999-09-22",
-   "nationality": "Italy",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:16Z"
-  },
-  "team": {
-   "id": 110,
-   "name": "SS Lazio",
-   "shortName": "Lazio",
-   "tla": "LAZ",
-   "crest": "https://crests.football-data.org/110.png",
-   "address": "Via di Santa Cornelia, 1000 Formello 00060",
-   "website": "http://www.sslazio.it",
-   "founded": 1900,
-   "clubColors": "White / Sky Blue",
-   "venue": "Stadio Olimpico",
-   "lastUpdated": "2024-04-09T16:20:32Z"
-  },
-  "playedMatches": 16,
-  "goals": 5,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
    "id": 171121,
    "name": "Matias Soule",
    "firstName": "Matías",
@@ -618,6 +618,37 @@
   "goals": 5,
   "assists": 1,
   "penalties": 1
+ },
+ {
+  "player": {
+   "id": 2158,
+   "name": "Mattia Zaccagni",
+   "firstName": "Mattia",
+   "lastName": "Zaccagni",
+   "dateOfBirth": "1995-06-16",
+   "nationality": "Italy",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 110,
+   "name": "SS Lazio",
+   "shortName": "Lazio",
+   "tla": "LAZ",
+   "crest": "https://crests.football-data.org/110.png",
+   "address": "Via di Santa Cornelia, 1000 Formello 00060",
+   "website": "http://www.sslazio.it",
+   "founded": 1900,
+   "clubColors": "White / Sky Blue",
+   "venue": "Stadio Olimpico",
+   "lastUpdated": "2024-04-09T16:20:32Z"
+  },
+  "playedMatches": 14,
+  "goals": 5,
+  "assists": 7,
+  "penalties": 2
  },
  {
   "player": {
@@ -807,34 +838,34 @@
  },
  {
   "player": {
-   "id": 2158,
-   "name": "Mattia Zaccagni",
-   "firstName": "Mattia",
-   "lastName": "Zaccagni",
-   "dateOfBirth": "1995-06-16",
+   "id": 1911,
+   "name": "Nicolò Barella",
+   "firstName": "Nicolò",
+   "lastName": "Barella",
+   "dateOfBirth": "1997-02-07",
    "nationality": "Italy",
-   "section": "Offence",
+   "section": "Midfield",
    "position": null,
    "shirtNumber": null,
    "lastUpdated": "2026-08-19T06:54:16Z"
   },
   "team": {
-   "id": 110,
-   "name": "SS Lazio",
-   "shortName": "Lazio",
-   "tla": "LAZ",
-   "crest": "https://crests.football-data.org/110.png",
-   "address": "Via di Santa Cornelia, 1000 Formello 00060",
-   "website": "http://www.sslazio.it",
-   "founded": 1900,
-   "clubColors": "White / Sky Blue",
-   "venue": "Stadio Olimpico",
-   "lastUpdated": "2024-04-09T16:20:32Z"
+   "id": 108,
+   "name": "FC Internazionale Milano",
+   "shortName": "Inter",
+   "tla": "INT",
+   "crest": "https://crests.football-data.org/108.png",
+   "address": "Corso Vittorio Emanuele II 9 Milano 20122",
+   "website": "http://www.inter.it",
+   "founded": 1908,
+   "clubColors": "Blue / Black",
+   "venue": "Stadio Giuseppe Meazza",
+   "lastUpdated": "2021-11-24T14:55:58Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 16,
   "goals": 4,
-  "assists": 7,
-  "penalties": 2
+  "assists": 3,
+  "penalties": null
  },
  {
   "player": {
@@ -869,64 +900,33 @@
  },
  {
   "player": {
-   "id": 30629,
-   "name": "Eljif Elmas",
-   "firstName": "Eljif",
-   "lastName": "Elmas",
-   "dateOfBirth": "1999-09-24",
-   "nationality": "North Macedonia",
+   "id": 16346,
+   "name": "Romano Schmid",
+   "firstName": "Romano",
+   "lastName": "Schmid",
+   "dateOfBirth": "2000-01-27",
+   "nationality": "Austria",
    "section": "Midfield",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-07-20T16:51:41Z"
+   "lastUpdated": "2026-06-01T11:16:29Z"
   },
   "team": {
-   "id": 102,
-   "name": "Atalanta BC",
-   "shortName": "Atalanta",
-   "tla": "ATA",
-   "crest": "https://crests.football-data.org/102.png",
-   "address": "Corso Europa, 46, Zingonia Ciserano 24040",
-   "website": "http://www.atalanta.it",
-   "founded": 1904,
-   "clubColors": "Black / Blue",
-   "venue": "Stadio Atleti Azzurri d'Italia",
-   "lastUpdated": "2024-04-09T16:20:48Z"
+   "id": 470,
+   "name": "Frosinone Calcio",
+   "shortName": "Frosinone",
+   "tla": "FRO",
+   "crest": "https://crests.football-data.org/470.png",
+   "address": "Via Marittima, 2 Frosinone 03100",
+   "website": "http://www.frosinonecalcio.com",
+   "founded": 1912,
+   "clubColors": "Yellow / Blue",
+   "venue": "Stadio Benito Stirpe",
+   "lastUpdated": "2022-03-20T17:51:41Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 16,
   "goals": 4,
-  "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 133547,
-   "name": "Nick Woltemade",
-   "firstName": "Nick",
-   "lastName": "Woltemade",
-   "dateOfBirth": "2002-02-14",
-   "nationality": "Germany",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2025-06-24T09:41:51Z"
-  },
-  "team": {
-   "id": 109,
-   "name": "Juventus FC",
-   "shortName": "Juventus",
-   "tla": "JUV",
-   "crest": "https://crests.football-data.org/109.png",
-   "address": "Corso Galileo Ferraris, 32 Torino 10128",
-   "website": "http://www.juventus.com",
-   "founded": 1897,
-   "clubColors": "White / Black",
-   "venue": "Allianz Stadium",
-   "lastUpdated": "2024-04-09T16:20:37Z"
-  },
-  "playedMatches": 13,
-  "goals": 4,
-  "assists": 1,
+  "assists": 4,
   "penalties": null
  }
 ]

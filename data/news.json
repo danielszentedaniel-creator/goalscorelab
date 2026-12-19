@@ -1,5 +1,47 @@
 [
 {
+"id": "goals-SA-8685-10",
+"date": "2026-12-19T00:36+00:00",
+"type": "scorers",
+"comp": "SA",
+"teams": [
+108
+],
+"hu": "Marcus Thuram-Ulien (Inter) elérte a 10. gólját a szezonban, jelenleg 10 gólnál tart.",
+"en": "Marcus Thuram-Ulien (Inter) has reached 10 goals this season and now has 10.",
+"link": {
+"t": "inter"
+}
+},
+{
+"id": "goals-SA-2158-5",
+"date": "2026-12-19T00:36+00:00",
+"type": "scorers",
+"comp": "SA",
+"teams": [
+110
+],
+"hu": "Mattia Zaccagni (Lazio) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Mattia Zaccagni (Lazio) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "lazio"
+}
+},
+{
+"id": "goals-BL1-22396-5",
+"date": "2026-12-19T00:36+00:00",
+"type": "scorers",
+"comp": "BL1",
+"teams": [
+5
+],
+"hu": "Luis Díaz (Bayern) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Luis Díaz (Bayern) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "bayern"
+}
+},
+{
 "id": "evening-2026-12-18",
 "date": "2026-12-18T21:51+00:00",
 "type": "evening",
