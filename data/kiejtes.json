@@ -2,7 +2,9 @@
  "_leiras": "A videók hangalámondásának kiejtési szótára. csapatnevek: a képen látható név -> ahogy a hang mondja. kiejtes: szó vagy név -> kimondott alak (pl. idegen játékosnevek). Bővíthető; a változás a következő videótól él.",
  "csapatnevek": {
   "ZTE": "zé-té-é",
-  "MTK": "em-té-ká"
+  "MTK": "em-té-ká",
+  "Man United": "Manchester United",
+  "Man City": "Manchester City"
  },
  "kiejtes": {
   "goalscorelab.com": "gólszkórlab pont kom",
@@ -16,6 +18,11 @@
   "Juventus": "Juventusz",
   "Real Madrid": "Reál Madrid",
   "Paris Saint-Germain": "Pári Szen Zsermen",
-  "PSG": "pé-esz-zsé"
+  "PSG": "pé-esz-zsé",
+  "Arsenal": "Arszenál",
+  "Kai Havertz": "Káj Háverc",
+  "Martin Ødegaard": "Martin Ödegór",
+  "Bryan Mbeumo": "Brájen Embeumo",
+  "Bruno Fernandes": "Brúnó Fernandesz"
  }
 }

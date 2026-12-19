@@ -54,7 +54,7 @@ Tartalom:
 | football-data.org | menetrend, eredmény, tabella, góllövők, keretek (NB I kivételével) | ingyenes csomag, percenként 10 kérés |
 | Highlightly (highlightly.net), Football API Pro | NB I adatai, meccsrészletek, xG, videók, szorzók (csak méréshez) | 2026-12-16 óta előfizetve, havi 9,49 $, napi 7500 kérés |
 | Cloudflare | Worker `goalscorelab-tips` + D1 adatbázis | ingyenes csomag, közösségi tippek |
-| Microsoft Azure, Speech szolgáltatás (Free F0) | magyar hangalámondás a videókhoz | ingyenes szint: havi 500 ezer karakter, egy videó kb. 500; régió West Europe |
+| Microsoft Azure, Speech szolgáltatás (Free F0) | magyar hangalámondás a videókhoz | ingyenes szint: havi 500 ezer karakter, egy videó kb. 500; régió **North Europe** (`northeurope`; a West Europe nem fogadott új ügyfeleket) |
 | Meta (Facebook-oldal + Instagram) | automatikus posztok | facebook.com/goalscorelab, Instagram @goal.scorelab (szakmai fiók, az oldalhoz kötve) |
 | GoatCounter | látogatottság, süti nélkül | kód: `goalscorelab` (src/config.py) |
 | Google Search Console | keresőindexelés | sitemap: goalscorelab.com/sitemap.xml |
@@ -370,7 +370,7 @@ GitHub → repó → *Settings → Secrets and variables → Actions*. **Érték
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Secret | nem (most nincs megadva) | Telegram |
 | `TIPS_API_URL` | **Variable** | tippjátékhoz | a Cloudflare Worker címe |
 | `AZURE_SPEECH_KEY` | Secret | videóhoz (nélküle képes poszt megy) | Azure Speech, KEY 1 |
-| `AZURE_SPEECH_REGION` | Secret | videóhoz | `westeurope` (ha üres, ez az alap) |
+| `AZURE_SPEECH_REGION` | Secret | videóhoz | `northeurope` (ez van beállítva; ha üres, a kód `westeurope`-ot próbál) |
 | `AZURE_SPEECH_VOICE` | Variable | nem | más hang, pl. `hu-HU-TamasNeural` |
 
 A Cloudflare Workerhez nem kell kulcs a GitHubon. A Worker a D1 adatbázist a saját kötésén (binding) keresztül éri el.
