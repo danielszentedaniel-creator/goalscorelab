@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-PL-402-2026-12-19",
+"date": "2026-12-19T14:38+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+402
+],
+"hu": "Brentford esélye az első négy helyre 47%-ról 29%-ra csökkent.",
+"en": "Brentford's top-4 chance has fallen from 47% to 29%.",
+"link": {
+"t": "brentford"
+}
+},
+{
 "id": "rout-NB1-1002045737-2026-12-19",
 "date": "2026-12-19T12:51+00:00",
 "type": "table",

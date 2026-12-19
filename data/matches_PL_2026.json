@@ -9922,11 +9922,11 @@
   },
   "id": 560695,
   "utcDate": "2026-12-19T12:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T13:59:16Z",
+  "lastUpdated": "2026-12-19T14:32:52Z",
   "homeTeam": {
    "id": 402,
    "name": "Brentford FC",
