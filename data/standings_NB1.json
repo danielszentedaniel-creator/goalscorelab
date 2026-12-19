@@ -81,6 +81,21 @@
    {
     "position": 6,
     "team": {
+     "id": 1000575209,
+     "name": "Vasas SC",
+     "shortName": "Vasas SC"
+    },
+    "playedGames": 18,
+    "won": 6,
+    "draw": 7,
+    "lost": 5,
+    "goalsFor": 29,
+    "goalsAgainst": 25,
+    "points": 25
+   },
+   {
+    "position": 7,
+    "team": {
      "id": 1002034674,
      "name": "Paks",
      "shortName": "Paks"
@@ -91,21 +106,6 @@
     "lost": 7,
     "goalsFor": 31,
     "goalsAgainst": 30,
-    "points": 24
-   },
-   {
-    "position": 7,
-    "team": {
-     "id": 1000575209,
-     "name": "Vasas SC",
-     "shortName": "Vasas SC"
-    },
-    "playedGames": 17,
-    "won": 6,
-    "draw": 6,
-    "lost": 5,
-    "goalsFor": 29,
-    "goalsAgainst": 25,
     "points": 24
    },
    {
@@ -141,6 +141,21 @@
    {
     "position": 10,
     "team": {
+     "id": 1002045737,
+     "name": "Nyíregyháza",
+     "shortName": "Nyíregyháza"
+    },
+    "playedGames": 18,
+    "won": 4,
+    "draw": 4,
+    "lost": 10,
+    "goalsFor": 23,
+    "goalsAgainst": 35,
+    "points": 16
+   },
+   {
+    "position": 11,
+    "team": {
      "id": 1002039780,
      "name": "MTK Budapest",
      "shortName": "MTK Budapest"
@@ -154,7 +169,7 @@
     "points": 16
    },
    {
-    "position": 11,
+    "position": 12,
     "team": {
      "id": 1002038078,
      "name": "Kisvárda",
@@ -167,21 +182,6 @@
     "goalsFor": 15,
     "goalsAgainst": 21,
     "points": 16
-   },
-   {
-    "position": 12,
-    "team": {
-     "id": 1002045737,
-     "name": "Nyíregyháza",
-     "shortName": "Nyíregyháza"
-    },
-    "playedGames": 17,
-    "won": 4,
-    "draw": 3,
-    "lost": 10,
-    "goalsFor": 23,
-    "goalsAgainst": 35,
-    "points": 15
    }
   ]
  }

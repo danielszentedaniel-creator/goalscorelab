@@ -7856,7 +7856,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57517,
+    "name": "Daniel Schlager",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -7915,7 +7922,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 15408,
+    "name": "Daniel Siebert",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -7974,7 +7988,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 58332,
+    "name": "Max Burda",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
@@ -8033,7 +8054,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 253,
+    "name": "Harm Osmers",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {

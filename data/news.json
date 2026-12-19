@@ -1,5 +1,33 @@
 [
 {
+"id": "rout-NB1-1002045737-2026-12-19",
+"date": "2026-12-19T12:51+00:00",
+"type": "table",
+"comp": "NB1",
+"teams": [
+1002045737
+],
+"hu": "Nyíregyháza kikerült a kiesőzónából, jelenleg a 10. helyen áll.",
+"en": "Nyíregyháza have climbed out of the relegation zone (10th).",
+"link": {
+"t": "nyiregyhaza"
+}
+},
+{
+"id": "rin-NB1-1002039780-2026-12-19",
+"date": "2026-12-19T12:51+00:00",
+"type": "table",
+"comp": "NB1",
+"teams": [
+1002039780
+],
+"hu": "MTK kiesőhelyre csúszott, jelenleg a 11. helyen áll.",
+"en": "MTK have dropped into the relegation zone (11th).",
+"link": {
+"t": "mtk"
+}
+},
+{
 "id": "morning-2026-12-19",
 "date": "2026-12-19T06:00+01:00",
 "type": "morning",
