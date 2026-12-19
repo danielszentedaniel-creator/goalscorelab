@@ -9922,11 +9922,11 @@
   },
   "id": 560695,
   "utcDate": "2026-12-19T12:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T00:20:32Z",
+  "lastUpdated": "2026-12-19T13:25:40Z",
   "homeTeam": {
    "id": 402,
    "name": "Brentford FC",
@@ -9942,15 +9942,15 @@
    "crest": "https://crests.football-data.org/67.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -10022,7 +10022,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11309,
+    "name": "Peter Bankes",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -10081,7 +10088,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11430,
+    "name": "Simon Hooper",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -10140,7 +10154,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11585,
+    "name": "Craig Pawson",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {

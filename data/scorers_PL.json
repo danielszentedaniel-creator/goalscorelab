@@ -156,6 +156,37 @@
  },
  {
   "player": {
+   "id": 8076,
+   "name": "Harvey Barnes",
+   "firstName": "Harvey",
+   "lastName": "Barnes",
+   "dateOfBirth": "1997-12-09",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:44Z"
+  },
+  "team": {
+   "id": 67,
+   "name": "Newcastle United FC",
+   "shortName": "Newcastle",
+   "tla": "NEW",
+   "crest": "https://crests.football-data.org/67.png",
+   "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
+   "website": "http://www.nufc.co.uk",
+   "founded": 1881,
+   "clubColors": "Black / White",
+   "venue": "St. James' Park",
+   "lastUpdated": "2022-09-28T18:51:07Z"
+  },
+  "playedMatches": 16,
+  "goals": 7,
+  "assists": 2,
+  "penalties": 1
+ },
+ {
+  "player": {
    "id": 4359,
    "name": "Oliver McBurnie",
    "firstName": "Oliver",
@@ -246,37 +277,6 @@
   "goals": 6,
   "assists": 2,
   "penalties": null
- },
- {
-  "player": {
-   "id": 8076,
-   "name": "Harvey Barnes",
-   "firstName": "Harvey",
-   "lastName": "Barnes",
-   "dateOfBirth": "1997-12-09",
-   "nationality": "England",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:44Z"
-  },
-  "team": {
-   "id": 67,
-   "name": "Newcastle United FC",
-   "shortName": "Newcastle",
-   "tla": "NEW",
-   "crest": "https://crests.football-data.org/67.png",
-   "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
-   "website": "http://www.nufc.co.uk",
-   "founded": 1881,
-   "clubColors": "Black / White",
-   "venue": "St. James' Park",
-   "lastUpdated": "2022-09-28T18:51:07Z"
-  },
-  "playedMatches": 15,
-  "goals": 6,
-  "assists": 2,
-  "penalties": 1
  },
  {
   "player": {
@@ -428,7 +428,7 @@
    "venue": "Griffin Park",
    "lastUpdated": "2022-04-03T16:24:00Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 1,
   "penalties": null
@@ -707,7 +707,7 @@
    "venue": "Griffin Park",
    "lastUpdated": "2022-04-03T16:24:00Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 4,
   "assists": null,
   "penalties": null
