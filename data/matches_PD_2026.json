@@ -10599,7 +10599,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T13:26:12Z",
+  "lastUpdated": "2026-12-19T13:55:00Z",
   "homeTeam": {
    "id": 559,
    "name": "Sevilla FC",
@@ -10618,12 +10618,12 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 0
    }
   },
   "odds": {

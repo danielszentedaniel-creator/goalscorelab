@@ -9926,7 +9926,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T13:25:40Z",
+  "lastUpdated": "2026-12-19T13:59:16Z",
   "homeTeam": {
    "id": 402,
    "name": "Brentford FC",
@@ -9942,11 +9942,11 @@
    "crest": "https://crests.football-data.org/67.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 1
+    "away": 4
    },
    "halfTime": {
     "home": 1,
