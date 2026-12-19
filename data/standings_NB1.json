@@ -25,13 +25,13 @@
      "name": "Debreceni VSC",
      "shortName": "Debreceni VSC"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 9,
-    "draw": 5,
+    "draw": 6,
     "lost": 3,
     "goalsFor": 36,
     "goalsAgainst": 23,
-    "points": 32
+    "points": 33
    },
    {
     "position": 3,
@@ -51,6 +51,21 @@
    {
     "position": 4,
     "team": {
+     "id": 1000575209,
+     "name": "Vasas SC",
+     "shortName": "Vasas SC"
+    },
+    "playedGames": 18,
+    "won": 7,
+    "draw": 6,
+    "lost": 5,
+    "goalsFor": 31,
+    "goalsAgainst": 25,
+    "points": 27
+   },
+   {
+    "position": 5,
+    "team": {
      "id": 1001919789,
      "name": "Ujpest",
      "shortName": "Ujpest"
@@ -64,7 +79,7 @@
     "points": 26
    },
    {
-    "position": 5,
+    "position": 6,
     "team": {
      "id": 1002035525,
      "name": "Puskás Akadémia",
@@ -79,34 +94,19 @@
     "points": 25
    },
    {
-    "position": 6,
-    "team": {
-     "id": 1000575209,
-     "name": "Vasas SC",
-     "shortName": "Vasas SC"
-    },
-    "playedGames": 18,
-    "won": 6,
-    "draw": 7,
-    "lost": 5,
-    "goalsFor": 29,
-    "goalsAgainst": 25,
-    "points": 25
-   },
-   {
     "position": 7,
     "team": {
      "id": 1002034674,
      "name": "Paks",
      "shortName": "Paks"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 7,
-    "draw": 3,
+    "draw": 4,
     "lost": 7,
     "goalsFor": 31,
     "goalsAgainst": 30,
-    "points": 24
+    "points": 25
    },
    {
     "position": 8,
@@ -141,21 +141,6 @@
    {
     "position": 10,
     "team": {
-     "id": 1002045737,
-     "name": "Nyíregyháza",
-     "shortName": "Nyíregyháza"
-    },
-    "playedGames": 18,
-    "won": 4,
-    "draw": 4,
-    "lost": 10,
-    "goalsFor": 23,
-    "goalsAgainst": 35,
-    "points": 16
-   },
-   {
-    "position": 11,
-    "team": {
      "id": 1002039780,
      "name": "MTK Budapest",
      "shortName": "MTK Budapest"
@@ -169,7 +154,7 @@
     "points": 16
    },
    {
-    "position": 12,
+    "position": 11,
     "team": {
      "id": 1002038078,
      "name": "Kisvárda",
@@ -182,6 +167,21 @@
     "goalsFor": 15,
     "goalsAgainst": 21,
     "points": 16
+   },
+   {
+    "position": 12,
+    "team": {
+     "id": 1002045737,
+     "name": "Nyíregyháza",
+     "shortName": "Nyíregyháza"
+    },
+    "playedGames": 18,
+    "won": 4,
+    "draw": 3,
+    "lost": 11,
+    "goalsFor": 23,
+    "goalsAgainst": 37,
+    "points": 15
    }
   ]
  }

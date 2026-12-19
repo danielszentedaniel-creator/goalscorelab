@@ -1,5 +1,33 @@
 [
 {
+"id": "rout-NB1-1002039780-2026-12-19",
+"date": "2026-12-19T15:08+00:00",
+"type": "table",
+"comp": "NB1",
+"teams": [
+1002039780
+],
+"hu": "MTK kikerült a kiesőzónából, jelenleg a 10. helyen áll.",
+"en": "MTK have climbed out of the relegation zone (10th).",
+"link": {
+"t": "mtk"
+}
+},
+{
+"id": "rin-NB1-1002045737-2026-12-19",
+"date": "2026-12-19T15:08+00:00",
+"type": "table",
+"comp": "NB1",
+"teams": [
+1002045737
+],
+"hu": "Nyíregyháza kiesőhelyre csúszott, jelenleg a 12. helyen áll.",
+"en": "Nyíregyháza have dropped into the relegation zone (12th).",
+"link": {
+"t": "nyiregyhaza"
+}
+},
+{
 "id": "swing-PL-402-2026-12-19",
 "date": "2026-12-19T14:38+00:00",
 "type": "forecast",
@@ -11,6 +39,21 @@
 "en": "Brentford's top-4 chance has fallen from 47% to 29%.",
 "link": {
 "t": "brentford"
+}
+},
+{
+"id": "rep-2327821190",
+"date": "2026-12-19T14:30+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002045737,
+1000575209
+],
+"hu": "Vasas az utolsó percekben győzött Nyíregyháza ellen (2–0). Gólszerzők: Márk Koszta 90'; C. Molnár 90+2'.",
+"en": "Late winner for Vasas against Nyíregyháza (2–0). Scorers: Márk Koszta 90'; C. Molnár 90+2'.",
+"link": {
+"m": "nyiregyhaza-vasas-sc-2026-12-19"
 }
 },
 {

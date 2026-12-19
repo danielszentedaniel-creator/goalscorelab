@@ -89,15 +89,15 @@
      "tla": "SEV",
      "crest": "https://crests.football-data.org/559.png"
     },
-    "playedGames": 16,
-    "form": "D,W,W,D,D",
-    "won": 7,
+    "playedGames": 17,
+    "form": "W,D,W,W,D",
+    "won": 8,
     "draw": 5,
     "lost": 4,
-    "points": 26,
-    "goalsFor": 28,
+    "points": 29,
+    "goalsFor": 32,
     "goalsAgainst": 23,
-    "goalDifference": 5
+    "goalDifference": 9
    },
    {
     "position": 6,
@@ -184,15 +184,15 @@
      "tla": "SAN",
      "crest": "https://crests.football-data.org/5335.png"
     },
-    "playedGames": 16,
-    "form": "D,L,W,W,W",
+    "playedGames": 17,
+    "form": "L,D,L,W,W",
     "won": 6,
     "draw": 3,
-    "lost": 7,
+    "lost": 8,
     "points": 21,
     "goalsFor": 25,
-    "goalsAgainst": 36,
-    "goalDifference": -11
+    "goalsAgainst": 40,
+    "goalDifference": -15
    },
    {
     "position": 11,
@@ -432,6 +432,25 @@
    {
     "position": 3,
     "team": {
+     "id": 559,
+     "name": "Sevilla FC",
+     "shortName": "Sevilla FC",
+     "tla": "SEV",
+     "crest": "https://crests.football-data.org/559.png"
+    },
+    "playedGames": 9,
+    "form": "",
+    "won": 5,
+    "draw": 2,
+    "lost": 2,
+    "points": 17,
+    "goalsFor": 18,
+    "goalsAgainst": 9,
+    "goalDifference": 9
+   },
+   {
+    "position": 4,
+    "team": {
      "id": 90,
      "name": "Real Betis Balompié",
      "shortName": "Real Betis",
@@ -449,7 +468,7 @@
     "goalDifference": 3
    },
    {
-    "position": 4,
+    "position": 5,
     "team": {
      "id": 92,
      "name": "Real Sociedad de Fútbol",
@@ -468,7 +487,7 @@
     "goalDifference": -3
    },
    {
-    "position": 5,
+    "position": 6,
     "team": {
      "id": 79,
      "name": "CA Osasuna",
@@ -487,7 +506,7 @@
     "goalDifference": 4
    },
    {
-    "position": 6,
+    "position": 7,
     "team": {
      "id": 263,
      "name": "Deportivo Alavés",
@@ -506,7 +525,7 @@
     "goalDifference": 7
    },
    {
-    "position": 7,
+    "position": 8,
     "team": {
      "id": 78,
      "name": "Club Atlético de Madrid",
@@ -523,25 +542,6 @@
     "goalsFor": 19,
     "goalsAgainst": 13,
     "goalDifference": 6
-   },
-   {
-    "position": 8,
-    "team": {
-     "id": 559,
-     "name": "Sevilla FC",
-     "shortName": "Sevilla FC",
-     "tla": "SEV",
-     "crest": "https://crests.football-data.org/559.png"
-    },
-    "playedGames": 8,
-    "form": "",
-    "won": 4,
-    "draw": 2,
-    "lost": 2,
-    "points": 14,
-    "goalsFor": 14,
-    "goalsAgainst": 9,
-    "goalDifference": 5
    },
    {
     "position": 9,
@@ -1034,15 +1034,15 @@
      "tla": "SAN",
      "crest": "https://crests.football-data.org/5335.png"
     },
-    "playedGames": 8,
+    "playedGames": 9,
     "form": "",
     "won": 2,
     "draw": 1,
-    "lost": 5,
+    "lost": 6,
     "points": 7,
     "goalsFor": 10,
-    "goalsAgainst": 21,
-    "goalDifference": -11
+    "goalsAgainst": 25,
+    "goalDifference": -15
    },
    {
     "position": 15,

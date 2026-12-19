@@ -10595,11 +10595,11 @@
   },
   "id": 564797,
   "utcDate": "2026-12-19T13:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T14:36:04Z",
+  "lastUpdated": "2026-12-19T15:00:36Z",
   "homeTeam": {
    "id": 559,
    "name": "Sevilla FC",
@@ -10618,7 +10618,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 2,
+    "home": 4,
     "away": 0
    },
    "halfTime": {
