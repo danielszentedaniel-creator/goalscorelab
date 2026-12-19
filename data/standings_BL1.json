@@ -32,15 +32,15 @@
      "tla": "BVB",
      "crest": "https://crests.football-data.org/4.png"
     },
-    "playedGames": 13,
-    "form": "W,W,L,W,W",
+    "playedGames": 14,
+    "form": "L,W,W,L,W",
     "won": 9,
     "draw": 3,
-    "lost": 1,
+    "lost": 2,
     "points": 30,
     "goalsFor": 23,
-    "goalsAgainst": 11,
-    "goalDifference": 12
+    "goalsAgainst": 13,
+    "goalDifference": 10
    },
    {
     "position": 3,
@@ -89,15 +89,15 @@
      "tla": "RBL",
      "crest": "https://crests.football-data.org/721.png"
     },
-    "playedGames": 13,
-    "form": "L,L,D,W,W",
-    "won": 7,
+    "playedGames": 14,
+    "form": "W,L,L,D,W",
+    "won": 8,
     "draw": 1,
     "lost": 5,
-    "points": 22,
-    "goalsFor": 36,
+    "points": 25,
+    "goalsFor": 38,
     "goalsAgainst": 23,
-    "goalDifference": 13
+    "goalDifference": 15
    },
    {
     "position": 6,
@@ -356,6 +356,25 @@
    {
     "position": 1,
     "team": {
+     "id": 721,
+     "name": "RB Leipzig",
+     "shortName": "RB Leipzig",
+     "tla": "RBL",
+     "crest": "https://crests.football-data.org/721.png"
+    },
+    "playedGames": 7,
+    "form": "",
+    "won": 6,
+    "draw": 0,
+    "lost": 1,
+    "points": 18,
+    "goalsFor": 26,
+    "goalsAgainst": 5,
+    "goalDifference": 21
+   },
+   {
+    "position": 2,
+    "team": {
      "id": 3,
      "name": "Bayer 04 Leverkusen",
      "shortName": "Leverkusen",
@@ -373,7 +392,7 @@
     "goalDifference": 14
    },
    {
-    "position": 2,
+    "position": 3,
     "team": {
      "id": 5,
      "name": "FC Bayern München",
@@ -392,7 +411,7 @@
     "goalDifference": 19
    },
    {
-    "position": 3,
+    "position": 4,
     "team": {
      "id": 4,
      "name": "Borussia Dortmund",
@@ -409,25 +428,6 @@
     "goalsFor": 15,
     "goalsAgainst": 7,
     "goalDifference": 8
-   },
-   {
-    "position": 4,
-    "team": {
-     "id": 721,
-     "name": "RB Leipzig",
-     "shortName": "RB Leipzig",
-     "tla": "RBL",
-     "crest": "https://crests.football-data.org/721.png"
-    },
-    "playedGames": 6,
-    "form": "",
-    "won": 5,
-    "draw": 0,
-    "lost": 1,
-    "points": 15,
-    "goalsFor": 24,
-    "goalsAgainst": 5,
-    "goalDifference": 19
    },
    {
     "position": 5,
@@ -711,15 +711,15 @@
      "tla": "BVB",
      "crest": "https://crests.football-data.org/4.png"
     },
-    "playedGames": 6,
+    "playedGames": 7,
     "form": "",
     "won": 4,
     "draw": 2,
-    "lost": 0,
+    "lost": 1,
     "points": 14,
     "goalsFor": 8,
-    "goalsAgainst": 4,
-    "goalDifference": 4
+    "goalsAgainst": 6,
+    "goalDifference": 2
    },
    {
     "position": 2,

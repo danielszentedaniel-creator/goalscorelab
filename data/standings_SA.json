@@ -51,14 +51,14 @@
      "tla": "MIL",
      "crest": "https://crests.football-data.org/98.png"
     },
-    "playedGames": 15,
-    "form": "D,W,W,W,W",
+    "playedGames": 16,
+    "form": "D,D,W,W,W",
     "won": 10,
-    "draw": 4,
+    "draw": 5,
     "lost": 1,
-    "points": 34,
-    "goalsFor": 31,
-    "goalsAgainst": 15,
+    "points": 35,
+    "goalsFor": 32,
+    "goalsAgainst": 16,
     "goalDifference": 16
    },
    {
@@ -89,14 +89,14 @@
      "tla": "COM",
      "crest": "https://crests.football-data.org/7397.png"
     },
-    "playedGames": 15,
-    "form": "W,L,W,W,L",
+    "playedGames": 16,
+    "form": "D,W,L,W,W",
     "won": 10,
-    "draw": 2,
+    "draw": 3,
     "lost": 3,
-    "points": 32,
-    "goalsFor": 25,
-    "goalsAgainst": 13,
+    "points": 33,
+    "goalsFor": 26,
+    "goalsAgainst": 14,
     "goalDifference": 12
    },
    {
@@ -451,6 +451,25 @@
    {
     "position": 4,
     "team": {
+     "id": 98,
+     "name": "AC Milan",
+     "shortName": "Milan",
+     "tla": "MIL",
+     "crest": "https://crests.football-data.org/98.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 6,
+    "draw": 1,
+    "lost": 1,
+    "points": 19,
+    "goalsFor": 20,
+    "goalsAgainst": 9,
+    "goalDifference": 11
+   },
+   {
+    "position": 5,
+    "team": {
      "id": 7397,
      "name": "Como 1907",
      "shortName": "Como 1907",
@@ -468,7 +487,7 @@
     "goalDifference": 10
    },
    {
-    "position": 5,
+    "position": 6,
     "team": {
      "id": 470,
      "name": "Frosinone Calcio",
@@ -485,25 +504,6 @@
     "goalsFor": 25,
     "goalsAgainst": 16,
     "goalDifference": 9
-   },
-   {
-    "position": 6,
-    "team": {
-     "id": 98,
-     "name": "AC Milan",
-     "shortName": "Milan",
-     "tla": "MIL",
-     "crest": "https://crests.football-data.org/98.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 6,
-    "draw": 0,
-    "lost": 1,
-    "points": 18,
-    "goalsFor": 19,
-    "goalsAgainst": 8,
-    "goalDifference": 11
    },
    {
     "position": 7,
@@ -857,6 +857,25 @@
    {
     "position": 5,
     "team": {
+     "id": 7397,
+     "name": "Como 1907",
+     "shortName": "Como 1907",
+     "tla": "COM",
+     "crest": "https://crests.football-data.org/7397.png"
+    },
+    "playedGames": 9,
+    "form": "",
+    "won": 4,
+    "draw": 2,
+    "lost": 3,
+    "points": 14,
+    "goalsFor": 14,
+    "goalsAgainst": 12,
+    "goalDifference": 2
+   },
+   {
+    "position": 6,
+    "team": {
      "id": 103,
      "name": "Bologna FC 1909",
      "shortName": "Bologna",
@@ -872,25 +891,6 @@
     "goalsFor": 11,
     "goalsAgainst": 8,
     "goalDifference": 3
-   },
-   {
-    "position": 6,
-    "team": {
-     "id": 7397,
-     "name": "Como 1907",
-     "shortName": "Como 1907",
-     "tla": "COM",
-     "crest": "https://crests.football-data.org/7397.png"
-    },
-    "playedGames": 8,
-    "form": "",
-    "won": 4,
-    "draw": 1,
-    "lost": 3,
-    "points": 13,
-    "goalsFor": 13,
-    "goalsAgainst": 11,
-    "goalDifference": 2
    },
    {
     "position": 7,
