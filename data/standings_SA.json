@@ -273,6 +273,25 @@
    {
     "position": 15,
     "team": {
+     "id": 471,
+     "name": "US Sassuolo Calcio",
+     "shortName": "Sassuolo",
+     "tla": "SAS",
+     "crest": "https://crests.football-data.org/471.png"
+    },
+    "playedGames": 16,
+    "form": "W,W,L,D,L",
+    "won": 4,
+    "draw": 3,
+    "lost": 9,
+    "points": 15,
+    "goalsFor": 22,
+    "goalsAgainst": 34,
+    "goalDifference": -12
+   },
+   {
+    "position": 16,
+    "team": {
      "id": 5890,
      "name": "US Lecce",
      "shortName": "Lecce",
@@ -290,7 +309,7 @@
     "goalDifference": -18
    },
    {
-    "position": 16,
+    "position": 17,
     "team": {
      "id": 99,
      "name": "ACF Fiorentina",
@@ -309,45 +328,7 @@
     "goalDifference": -11
    },
    {
-    "position": 17,
-    "team": {
-     "id": 471,
-     "name": "US Sassuolo Calcio",
-     "shortName": "Sassuolo",
-     "tla": "SAS",
-     "crest": "https://crests.football-data.org/471.png"
-    },
-    "playedGames": 15,
-    "form": "W,L,D,L,L",
-    "won": 3,
-    "draw": 3,
-    "lost": 9,
-    "points": 12,
-    "goalsFor": 18,
-    "goalsAgainst": 33,
-    "goalDifference": -15
-   },
-   {
     "position": 18,
-    "team": {
-     "id": 112,
-     "name": "Parma Calcio 1913",
-     "shortName": "Parma",
-     "tla": "PAR",
-     "crest": "https://crests.football-data.org/112.png"
-    },
-    "playedGames": 15,
-    "form": "W,L,L,L,L",
-    "won": 3,
-    "draw": 2,
-    "lost": 10,
-    "points": 11,
-    "goalsFor": 11,
-    "goalsAgainst": 26,
-    "goalDifference": -15
-   },
-   {
-    "position": 19,
     "team": {
      "id": 454,
      "name": "Venezia FC",
@@ -364,6 +345,25 @@
     "goalsFor": 10,
     "goalsAgainst": 26,
     "goalDifference": -16
+   },
+   {
+    "position": 19,
+    "team": {
+     "id": 112,
+     "name": "Parma Calcio 1913",
+     "shortName": "Parma",
+     "tla": "PAR",
+     "crest": "https://crests.football-data.org/112.png"
+    },
+    "playedGames": 16,
+    "form": "L,W,L,L,L",
+    "won": 3,
+    "draw": 2,
+    "lost": 11,
+    "points": 11,
+    "goalsFor": 12,
+    "goalsAgainst": 30,
+    "goalDifference": -18
    },
    {
     "position": 20,
@@ -603,6 +603,25 @@
    {
     "position": 12,
     "team": {
+     "id": 471,
+     "name": "US Sassuolo Calcio",
+     "shortName": "Sassuolo",
+     "tla": "SAS",
+     "crest": "https://crests.football-data.org/471.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 3,
+    "draw": 2,
+    "lost": 3,
+    "points": 11,
+    "goalsFor": 14,
+    "goalsAgainst": 17,
+    "goalDifference": -3
+   },
+   {
+    "position": 13,
+    "team": {
      "id": 454,
      "name": "Venezia FC",
      "shortName": "Venezia FC",
@@ -620,7 +639,7 @@
     "goalDifference": -5
    },
    {
-    "position": 13,
+    "position": 14,
     "team": {
      "id": 103,
      "name": "Bologna FC 1909",
@@ -639,7 +658,7 @@
     "goalDifference": -1
    },
    {
-    "position": 14,
+    "position": 15,
     "team": {
      "id": 104,
      "name": "Cagliari Calcio",
@@ -656,25 +675,6 @@
     "goalsFor": 3,
     "goalsAgainst": 5,
     "goalDifference": -2
-   },
-   {
-    "position": 15,
-    "team": {
-     "id": 471,
-     "name": "US Sassuolo Calcio",
-     "shortName": "Sassuolo",
-     "tla": "SAS",
-     "crest": "https://crests.football-data.org/471.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 2,
-    "draw": 2,
-    "lost": 3,
-    "points": 8,
-    "goalsFor": 10,
-    "goalsAgainst": 16,
-    "goalDifference": -6
    },
    {
     "position": 16,
@@ -1129,15 +1129,15 @@
      "tla": "PAR",
      "crest": "https://crests.football-data.org/112.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 1,
     "draw": 0,
-    "lost": 6,
+    "lost": 7,
     "points": 3,
-    "goalsFor": 5,
-    "goalsAgainst": 13,
-    "goalDifference": -8
+    "goalsFor": 6,
+    "goalsAgainst": 17,
+    "goalDifference": -11
    },
    {
     "position": 20,

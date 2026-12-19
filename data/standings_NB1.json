@@ -26,12 +26,12 @@
      "shortName": "Debreceni VSC"
     },
     "playedGames": 18,
-    "won": 9,
-    "draw": 6,
+    "won": 10,
+    "draw": 5,
     "lost": 3,
-    "goalsFor": 36,
-    "goalsAgainst": 23,
-    "points": 33
+    "goalsFor": 39,
+    "goalsAgainst": 25,
+    "points": 35
    },
    {
     "position": 3,
@@ -102,11 +102,11 @@
     },
     "playedGames": 18,
     "won": 7,
-    "draw": 4,
-    "lost": 7,
-    "goalsFor": 31,
-    "goalsAgainst": 30,
-    "points": 25
+    "draw": 3,
+    "lost": 8,
+    "goalsFor": 33,
+    "goalsAgainst": 33,
+    "points": 24
    },
    {
     "position": 8,
