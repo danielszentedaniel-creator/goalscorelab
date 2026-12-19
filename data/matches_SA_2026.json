@@ -10051,7 +10051,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T14:37:08Z",
+  "lastUpdated": "2026-12-19T15:35:48Z",
   "homeTeam": {
    "id": 471,
    "name": "US Sassuolo Calcio",
@@ -10070,12 +10070,12 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {

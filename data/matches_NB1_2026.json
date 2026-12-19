@@ -1840,8 +1840,8 @@
   "venue": null,
   "score": {
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    }
   }
  },

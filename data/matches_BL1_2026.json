@@ -7826,7 +7826,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T14:36:36Z",
+  "lastUpdated": "2026-12-19T15:22:28Z",
   "homeTeam": {
    "id": 719,
    "name": "SV 07 Elversberg",
@@ -7849,8 +7849,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -7892,7 +7892,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T14:36:36Z",
+  "lastUpdated": "2026-12-19T15:23:32Z",
   "homeTeam": {
    "id": 3,
    "name": "Bayer 04 Leverkusen",
@@ -7908,15 +7908,15 @@
    "crest": "https://crests.football-data.org/19.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
@@ -7958,7 +7958,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T14:37:08Z",
+  "lastUpdated": "2026-12-19T15:24:04Z",
   "homeTeam": {
    "id": 15,
    "name": "1. FSV Mainz 05",
@@ -7974,15 +7974,15 @@
    "crest": "https://crests.football-data.org/1.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 2,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    }
   },
   "odds": {
@@ -8024,7 +8024,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T14:36:36Z",
+  "lastUpdated": "2026-12-19T15:22:28Z",
   "homeTeam": {
    "id": 16,
    "name": "FC Augsburg",
@@ -8040,15 +8040,15 @@
    "crest": "https://crests.football-data.org/29.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
@@ -8120,7 +8120,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57519,
+    "name": "Robert Schröder",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
