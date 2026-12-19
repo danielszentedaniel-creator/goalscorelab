@@ -1,1 +1,21 @@
-{}
+{
+ "morning-2026-12-19": {
+  "caption": "⚽ Mai meccsek – dec. 19.\n\n13:30 Brentford – Newcastle · modell: hazai győzelem (48%), 2-1\n13:30 Nyíregyháza – Vasas · modell: vendéggyőzelem (46%), 1-2\n16:00 Leeds United – Fulham · modell: hazai győzelem (45%), 1-0\n16:00 Man City – Hull City · modell: hazai győzelem (52%), 2-1\n16:00 Debrecen – Paks · modell: hazai győzelem (42%), 2-1\n18:30 Újpest – Ferencváros · modell: vendéggyőzelem (56%), 1-2\n…és még 14 meccs.\n\nMinden meccs, esélyek és tabellák: https://goalscorelab.com\n\nStatisztikai előrejelzés, nem fogadási tanács.\n#foci #GoalScoreLab #NBI #PremierLeague",
+  "created": "2026-12-19T09:20+01:00",
+  "expires": "2026-12-19T13:20+01:00",
+  "image": "/social/morning-2026-12-19.jpg",
+  "kind": "morning",
+  "link": "https://goalscorelab.com/",
+  "rows": [
+   560695,
+   2327821190,
+   560692,
+   560696,
+   2327818637,
+   2327822892
+  ],
+  "sub": "dec. 19.",
+  "title": "Mai meccsek",
+  "tries": 0
+ }
+}
