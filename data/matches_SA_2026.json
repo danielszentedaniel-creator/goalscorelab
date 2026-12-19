@@ -10183,7 +10183,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T20:25:56Z",
+  "lastUpdated": "2026-12-19T20:56:52Z",
   "homeTeam": {
    "id": 100,
    "name": "AS Roma",
@@ -10203,11 +10203,11 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 1
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    }
   },
   "odds": {
