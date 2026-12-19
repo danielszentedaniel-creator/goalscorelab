@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-BL1-721-2026-12-19",
+"date": "2026-12-19T20:27+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+721
+],
+"hu": "RB Leipzig esélye az első négy helyre 48%-ról 59%-ra nőtt.",
+"en": "RB Leipzig's top-4 chance has risen from 48% to 59%.",
+"link": {
+"t": "rb-leipzig"
+}
+},
+{
 "id": "goals-SA-203511-5",
 "date": "2026-12-19T19:59+00:00",
 "type": "scorers",
@@ -39,6 +53,21 @@
 "en": "Francis Onyeka (Elversberg) has reached 5 goals this season and now has 5.",
 "link": {
 "t": "elversberg"
+}
+},
+{
+"id": "rep-2327822892",
+"date": "2026-12-19T19:30+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1001919789,
+1000554785
+],
+"hu": "Újpest az utolsó percekben mentett pontot Ferencváros ellen (1–1). Gólszerzők: Kristoffer Zachariassen 35' (11m); Péter Szappanos 90+8'.",
+"en": "Újpest snatch a late point against Ferencváros (1–1). Scorers: Kristoffer Zachariassen 35' (pen); Péter Szappanos 90+8'.",
+"link": {
+"m": "ujpest-ferencvarosi-tc-2026-12-19"
 }
 },
 {
