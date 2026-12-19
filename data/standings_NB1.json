@@ -26,12 +26,12 @@
      "shortName": "Debreceni VSC"
     },
     "playedGames": 18,
-    "won": 10,
+    "won": 9,
     "draw": 5,
-    "lost": 3,
-    "goalsFor": 39,
-    "goalsAgainst": 25,
-    "points": 35
+    "lost": 4,
+    "goalsFor": 38,
+    "goalsAgainst": 26,
+    "points": 32
    },
    {
     "position": 3,
@@ -51,6 +51,21 @@
    {
     "position": 4,
     "team": {
+     "id": 1002034674,
+     "name": "Paks",
+     "shortName": "Paks"
+    },
+    "playedGames": 18,
+    "won": 8,
+    "draw": 3,
+    "lost": 7,
+    "goalsFor": 34,
+    "goalsAgainst": 32,
+    "points": 27
+   },
+   {
+    "position": 5,
+    "team": {
      "id": 1000575209,
      "name": "Vasas SC",
      "shortName": "Vasas SC"
@@ -64,7 +79,7 @@
     "points": 27
    },
    {
-    "position": 5,
+    "position": 6,
     "team": {
      "id": 1001919789,
      "name": "Ujpest",
@@ -79,7 +94,7 @@
     "points": 26
    },
    {
-    "position": 6,
+    "position": 7,
     "team": {
      "id": 1002035525,
      "name": "Puskás Akadémia",
@@ -92,21 +107,6 @@
     "goalsFor": 24,
     "goalsAgainst": 25,
     "points": 25
-   },
-   {
-    "position": 7,
-    "team": {
-     "id": 1002034674,
-     "name": "Paks",
-     "shortName": "Paks"
-    },
-    "playedGames": 18,
-    "won": 7,
-    "draw": 3,
-    "lost": 8,
-    "goalsFor": 33,
-    "goalsAgainst": 33,
-    "points": 24
    },
    {
     "position": 8,

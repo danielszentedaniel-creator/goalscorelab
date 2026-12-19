@@ -28,6 +28,21 @@
 }
 },
 {
+"id": "rep-2327818637",
+"date": "2026-12-19T17:00+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002036376,
+1002034674
+],
+"hu": "Paks fordított Debrecen ellen (3–2). Gólszerzők: Kristóf Papp 16'; Blaz Boskovic 24'; Ákos Szendrei 40'; Balázs Balogh 41'; Akos Debreceni 78'.",
+"en": "Paks come from behind to beat Debrecen (3–2). Scorers: Kristóf Papp 16'; Blaz Boskovic 24'; Ákos Szendrei 40'; Balázs Balogh 41'; Akos Debreceni 78'.",
+"link": {
+"m": "debreceni-vsc-paks-2026-12-19"
+}
+},
+{
 "id": "lead-BL1-3-2026-12-19",
 "date": "2026-12-19T16:44+00:00",
 "type": "leader",

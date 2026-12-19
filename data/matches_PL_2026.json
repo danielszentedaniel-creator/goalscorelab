@@ -10186,11 +10186,11 @@
   },
   "id": 560700,
   "utcDate": "2026-12-19T17:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T00:20:32Z",
+  "lastUpdated": "2026-12-19T17:43:16Z",
   "homeTeam": {
    "id": 64,
    "name": "Liverpool FC",
@@ -10206,11 +10206,11 @@
    "crest": "https://crests.football-data.org/73.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
