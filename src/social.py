@@ -275,8 +275,8 @@ def due(now, matches, hist, featured, teams, news, arts, state):
             if a["date"] == str(now.date()) and k not in posted:
                 url = f"{BASE_URL}/cikkek/{a['slug']}/"
                 out[k] = {"kind": "article", "kicker": "Új cikk", "title": a["title_hu"], "lines": [a["desc_hu"][:90]],
-                          "caption": f"📝 {a['title_hu']}\n\n{a['desc_hu']}\n\nOlvasd el: {url}\n#foci #GoalScoreLab",
-                          "link": url}
+                          "caption": f"📝 {a['title_hu']}\n\n{a['desc_hu']}\n\nOlvasd el: {url}\n\n{FOOT}\n#foci #GoalScoreLab",
+                          "link": url, "match_slug": a.get("match")}
     return out
 
 
@@ -317,8 +317,34 @@ def prepare(matches, teams, hist, featured, news, arts):
             print("Posztkép hiba:", k, exc)
         if not ok:
             del queue[k]
+            continue
+        if it.get("match_slug") and not it.get("no_video"):
+            _video(k, it, matches, hist, teams)
     _save(QUEUE, queue)
     return len(queue)
+
+
+def _video(k, it, matches, hist, teams):
+    """Hangos álló videó (Reels) a cikk meccséhez. Ha nem sikerül, a poszt a képpel megy ki."""
+    import reels
+    it.pop("video", None)
+    if not reels.enabled():
+        return
+    m = next((x for x in matches if x.get("slug") == it["match_slug"]), None)
+    if not m:
+        it["no_video"] = True
+        return
+    try:
+        info = reels.build(m, hist.get(m["id"]), matches, teams, OUT / f"{k}.mp4")
+        it["video"] = f"/social/{k}.mp4"
+        it["video_info"] = {"seconds": info["seconds"], "slides": info["slides"]}
+        print("Videó elkészült:", k, info["seconds"], "mp")
+    except Exception as exc:  # a videó hibája ne állítsa meg a frissítést
+        print("Videó kihagyva:", k, exc)
+        it["video_error"] = str(exc)[:200]
+        it["vtries"] = it.get("vtries", 0) + 1
+        if it["vtries"] >= 2 or "elkezdődött" in str(exc) or "nincs előrejelzés" in str(exc):
+            it["no_video"] = True
 
 
 # ---------------------------------------------------------------- posztolás
@@ -384,7 +410,11 @@ def post():
     for k, it in list(queue.items()):
         img = SITE + it["image"] + f"?t={int(time.time())}"
         if DRY:
-            print("[próba]", k, img, "\n", it["caption"])
+            print("[próba]", k, SITE + it["video"] if it.get("video") else img, "\n", it["caption"])
+            continue
+        if it.get("video") and not it.get("no_video"):
+            if _post_video(k, it, state, now, page_id, tok, ig):
+                del queue[k]
             continue
         if not _live(SITE + it["image"]):
             it["tries"] = it.get("tries", 0) + 1
@@ -416,6 +446,76 @@ def post():
             print("Posztolási hiba:", k, exc)
             if it["tries"] >= 3:
                 del queue[k]
+    _finish(state, queue, now)
+
+
+def _post_video(k, it, state, now, page_id, tok, ig):
+    """Videós poszt: Facebook Reels + Instagram Reels. Igaz, ha mindkettő kiment.
+    Két sikertelen próba után a poszt a képpel megy ki (no_video), hogy a cikk-poszt ne vesszen el."""
+    url = SITE + it["video"]
+    if not _live(url):
+        it["vlive"] = it.get("vlive", 0) + 1
+        print("A videó még nem érhető el:", k)
+        if it["vlive"] >= 3:
+            it["no_video"] = True
+        return False
+    rec = state["posted"].get(k, {"day": str(now.date())})
+    try:
+        if not rec.get("fb"):
+            st = _call("POST", f"{page_id}/video_reels", {"upload_phase": "start", "access_token": tok})
+            vid = st["video_id"]
+            up = st.get("upload_url") or f"https://rupload.facebook.com/video-upload/{GRAPH.rsplit('/', 1)[-1]}/{vid}"
+            req = urllib.request.Request(up, data=b"", method="POST",
+                                         headers={"Authorization": f"OAuth {tok}", "file_url": url})
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    json.load(r)
+            except urllib.error.HTTPError as e:
+                raise RuntimeError(f"FB feltöltés {e.code}: {e.read().decode('utf-8', 'replace')[:200]}") from None
+            for _ in range(30):
+                s = _call("GET", vid, {"fields": "status", "access_token": tok}).get("status") or {}
+                ph = (s.get("uploading_phase") or {}).get("status")
+                if ph == "complete":
+                    break
+                if ph == "error" or s.get("video_status") == "error":
+                    raise RuntimeError(f"FB videó feldolgozási hiba: {json.dumps(s)[:200]}")
+                time.sleep(5)
+            _call("POST", f"{page_id}/video_reels", {"upload_phase": "finish", "video_id": vid,
+                                                     "video_state": "PUBLISHED", "description": it["caption"],
+                                                     "access_token": tok})
+            rec["fb"] = vid
+            rec["fb_video"] = True
+            state["posted"][k] = rec
+        if ig and not rec.get("ig"):
+            c = _call("POST", f"{ig}/media", {"media_type": "REELS", "video_url": url, "caption": it["caption"],
+                                              "share_to_feed": "true", "access_token": tok})
+            for _ in range(40):
+                st = _call("GET", c["id"], {"fields": "status_code,status", "access_token": tok})
+                if st.get("status_code") == "FINISHED":
+                    break
+                if st.get("status_code") == "ERROR":
+                    raise RuntimeError(f"Instagram nem tudta feldolgozni a videót: {st.get('status')}")
+                time.sleep(10)
+            else:
+                raise RuntimeError("Instagram: a videó feldolgozása 6 perc alatt sem készült el")
+            rec["ig"] = _call("POST", f"{ig}/media_publish", {"creation_id": c["id"], "access_token": tok}).get("id")
+            rec["ig_video"] = True
+        rec["at"] = now.isoformat(timespec="minutes")
+        state["posted"][k] = rec
+        print("Videó kiposztolva:", k, "FB" if rec.get("fb") else "", "IG" if rec.get("ig") else "")
+        return True
+    except Exception as exc:
+        if rec.get("fb"):
+            state["posted"][k] = rec
+        it["vtries"] = it.get("vtries", 0) + 1
+        state["last_error"] = f"{k} (videó): {str(exc)[:300]}"
+        print("Videó-posztolási hiba:", k, exc)
+        if it["vtries"] >= 2:
+            it["no_video"] = True   # következő futás: a megmaradt helyre képpel
+        return False
+
+
+def _finish(state, queue, now):
     # régi bejegyzések törlése (60 nap)
     lim = str((now - timedelta(days=60)).date())
     state["posted"] = {k: v for k, v in state["posted"].items() if v.get("day", "9999") >= lim}

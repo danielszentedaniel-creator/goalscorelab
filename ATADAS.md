@@ -14,7 +14,8 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v33** (első saját cikk: `cikkek/ujpest-ferencvaros-derbi-elozetes.md`, Újpest–Ferencváros előzetes, 2026-12-19; kód nem változott).
+- Az utolsó kiadott csomag: **v34** (hangos Reels-videó az „Új cikk” posztokhoz: `src/reels.py`, Azure Speech hang, saját háttérzene; 2026-12-19).
+  Előtte v33 (első saját cikk: `cikkek/ujpest-ferencvaros-derbi-elozetes.md`, Újpest–Ferencváros előzetes, 2026-12-19; kód nem változott).
   Előtte v32 (keresőoptimalizálás: belső linkek, régi meccsoldalak, sitemap-dátumok, 2026-12-18).
 
 ## Az oldal felépítése
@@ -33,6 +34,9 @@
 - Közösségi tippjáték: Cloudflare Worker `goalscorelab-tips` + D1 (`cloudflare/worker.js`), cím: GitHub változó `TIPS_API_URL`.
 - Facebook/Instagram automatikus posztolás (`src/social.py`): **élesben 2026-12-18 óta** (`META_PAGE_TOKEN` megadva,
   első poszt 9:42 „Mai meccsek”, FB + IG). Működése: DOKUMENTACIO.md 11. pont.
+- **Hangos videó (v34)**: ha egy cikkhez meccs tartozik, az „Új cikk” poszt Reels-videó (FB + IG), magyar hanggal
+  (Azure Speech, Secrets: `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`). Kulcs vagy hiba esetén a régi képes poszt megy. Kiejtés: `data/kiejtes.json`.
+  Részletek: DOKUMENTACIO.md 11/a. **Élesben még nem próbált** (Azure-hang és Reels-feltöltés).
 - Telegram-poszt (`src/telegram.py`): **nincs beállítva** (nincs `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID`), kikapcsolva.
 - Látogatottság: GoatCounter. Fiókok listája: Claude Doc „GoalScoreLab – fiókok és szolgáltatások”.
 

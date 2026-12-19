@@ -1,0 +1,21 @@
+{
+ "_leiras": "A videók hangalámondásának kiejtési szótára. csapatnevek: a képen látható név -> ahogy a hang mondja. kiejtes: szó vagy név -> kimondott alak (pl. idegen játékosnevek). Bővíthető; a változás a következő videótól él.",
+ "csapatnevek": {
+  "ZTE": "zé-té-é",
+  "MTK": "em-té-ká"
+ },
+ "kiejtes": {
+  "goalscorelab.com": "gólszkórlab pont kom",
+  "ETO": "e-té-ó",
+  "Mbappé": "Embappé",
+  "Haaland": "Háland",
+  "Bayern München": "Bájern Münhen",
+  "Manchester City": "Mencseszter Szití",
+  "Manchester United": "Mencseszter Junájted",
+  "Liverpool": "Liverpúl",
+  "Juventus": "Juventusz",
+  "Real Madrid": "Reál Madrid",
+  "Paris Saint-Germain": "Pári Szen Zsermen",
+  "PSG": "pé-esz-zsé"
+ }
+}

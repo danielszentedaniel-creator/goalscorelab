@@ -102,9 +102,19 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 - cikkek/ mappa, egy cikk egy .md fájl (minta: cikkek/minta.md); szerző: GoalScoreLab; magyar + opcionális angol rész (===EN===).
 - Meccsbeszámolók: v19 (mind a 7 bajnokság).
 - Első saját cikk (v33, 2026-12-19): Újpest–Ferencváros derbi-előzetes, magyar + angol. A cikk napján 10–21 óra között
-  az „Új cikk” FB/IG poszt automatikusan kimegy. Megfigyelés: a poszt szövegében nincs „nem fogadási tanács” sor
-  (a reggeli/esti posztokban van) – kis kódjavítás, „mehet” kell. A `leiras` első 90 karaktere kerül a képre: legyen rövid.
+  az „Új cikk” FB/IG poszt automatikusan kimegy. A „nem fogadási tanács” sor v34 óta ebben a posztban is ott van.
+  A `leiras` első 90 karaktere kerül a képre: legyen rövid.
   Ötlet: kiemelt meccsekre (derbi, rangadó) rendszeres előzetes cikk.
+
+## Hangos videó (v34 kész, 2026-12-19)
+
+- Az „Új cikk” poszt Reels-videó, ha a cikkhez meccs tartozik (cím, esélyek, tabella, forma, góllövők/egymás elleni, zárókép),
+  Azure Speech magyar hanggal, saját háttérzenével. Ingyenes keret: havi 500 ezer karakter, egy videó kb. 500.
+- Az első éles videó után ellenőrizni: kiejtés (csapat- és játékosnevek → `data/kiejtes.json`), hossz (cél 30–35 mp),
+  Facebook szerzői jogi ellenőrzés eredménye, Instagram-elérés a képes posztokhoz képest.
+- Lehetséges bővítés („mehet” kell): videó a kiemelt meccsekhez cikk nélkül is (derbi, rangadó), heti mérleg-videó,
+  meccs nélküli napokra tabella-videó; férfi/női hang váltogatása; NB I góllövők, ha lesz megbízható forrás
+  (a meccsrészletekből számolt NB I góllövőlista most hiányos, ezért nincs a videóban).
 
 ## Egyéb ötletek (még nem kértük)
 - cron-job.org külső időzítő a valódi 10 perces frissítéshez (külön végigvezetés).

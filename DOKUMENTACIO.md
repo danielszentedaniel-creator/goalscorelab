@@ -54,6 +54,7 @@ Tartalom:
 | football-data.org | menetrend, eredmény, tabella, góllövők, keretek (NB I kivételével) | ingyenes csomag, percenként 10 kérés |
 | Highlightly (highlightly.net), Football API Pro | NB I adatai, meccsrészletek, xG, videók, szorzók (csak méréshez) | 2026-12-16 óta előfizetve, havi 9,49 $, napi 7500 kérés |
 | Cloudflare | Worker `goalscorelab-tips` + D1 adatbázis | ingyenes csomag, közösségi tippek |
+| Microsoft Azure, Speech szolgáltatás (Free F0) | magyar hangalámondás a videókhoz | ingyenes szint: havi 500 ezer karakter, egy videó kb. 500; régió West Europe |
 | Meta (Facebook-oldal + Instagram) | automatikus posztok | facebook.com/goalscorelab, Instagram @goal.scorelab (szakmai fiók, az oldalhoz kötve) |
 | GoatCounter | látogatottság, süti nélkül | kód: `goalscorelab` (src/config.py) |
 | Google Search Console | keresőindexelés | sitemap: goalscorelab.com/sitemap.xml |
@@ -69,12 +70,14 @@ Tartalom:
 | `src/` | a program (részletesen lent) |
 | `templates/app.html` | a főoldal sablonja (az élő meccslista JavaScriptje is itt van) |
 | `static/` | logók, ikonok, alap megosztási kép, `assets/tips.js` (tippjáték). Minden futáskor bemásolódik a `docs/`-ba. |
+| `media/hatter.m4a` | a videók halk háttérzenéje (saját szintetizált zene, `tools/make_music.py` készítette; lecserélhető, ha jogtiszta) |
 | `fonts/` | Inter betűtípus a generált képekhez (OFL licenc) |
 | `cikkek/` | saját cikkek, egy cikk egy `.md` fájl (minta: `cikkek/minta.md`, a `minta…` fájlokat kihagyja) |
 | `cloudflare/worker.js` | a tippjáték Workerének teljes kódja (a Cloudflare felületén kell beilleszteni) |
 | `data/` | minden adat és állapot (6. pont) |
 | `docs/` | **a kész weboldal, generált. Kézzel ne szerkeszd.** |
 | `tools/make_demo_data.py` | kitalált demóadat a helyi kipróbáláshoz |
+| `tools/make_music.py` | a háttérzene újragyártása (numpy + ffmpeg kell hozzá) |
 | `ATADAS.md`, `TERVEK.md`, `DOKUMENTACIO.md`, `README.md` | leírások, az oldalon nem jelennek meg |
 
 **A `src/` fájljai:**
@@ -100,6 +103,7 @@ Tartalom:
 | `badges.py` | csapatmonogramok (címerek helyett: rövidítés + klubszínek) |
 | `og_images.py` | megosztási képek a meccsoldalakhoz (`docs/og/`) |
 | `social.py`, `social_post.py` | Facebook/Instagram posztok (11. pont) |
+| `reels.py` | hangos álló videó (Reels) a cikkek meccseihez (11. pont) |
 | `telegram.py` | napi Telegram-poszt (kikapcsolva) |
 | `health.py`, `health_check.py` | állapotellenőrzés (13. pont) |
 
@@ -294,7 +298,7 @@ A hibájuk csak naplóüzenet, az oldal ettől még frissül. Ezeket az üzenete
 | 📝 Új cikk | `art-<slug>` | 10:00–21:00 | a cikk dátuma a mai nap |
 
 - Naponta legfeljebb 4 poszt. Egy képen legfeljebb 6 meccs. Sorrend: kiemelt, majd NB I, BL, PL, végül a többi.
-- Szöveg vége: „Statisztikai előrejelzés, nem fogadási tanács.” és hashtagek.
+- Szöveg vége: „Statisztikai előrejelzés, nem fogadási tanács.” és hashtagek (v34 óta az „Új cikk” posztban is).
 - **Meccs nélküli napon nincs poszt.** Javaslat van rá (ATADAS 1b), „mehet” kell hozzá.
 - Dupla poszt ellen: a `posted` kulcsai 60 napig megmaradnak. Ha a Facebook kiment, de az Instagram nem, a következő próba csak az Instagramot küldi.
 - Hiba esetén:
@@ -308,6 +312,29 @@ A hibájuk csak naplóüzenet, az oldal ettől még frissül. Ezeket az üzenete
   - Az Instagram-azonosítót az oldalhoz kötött szakmai fiókból olvassa ki. A `page_id` és az `ig_id` a state-fájlba kerül, de minden posztoláskor újra felderíti őket.
   - Graph API: v24.0 (felülírható a `META_GRAPH_VERSION`-nel, most nincs megadva).
 - Teszteléshez (csak helyben): `SOCIAL_DRY=1`, `SOCIAL_NOW`, `SOCIAL_SITE`, `META_GRAPH_BASE`.
+
+### 11/a. Hangos videó (Reels) – v34, 2026-12-19
+
+- **Mikor:** az „Új cikk” posztnál, ha a cikkben van `meccs:` sor, a meccs még nem kezdődött el, és van előrejelzés.
+  Ilyenkor a poszt kép helyett videó: Facebook Reels + Instagram Reels (a feedben is megjelenik).
+- **Tartalom** (`src/reels.py`): 1080×1920, 30 fps, 5–6 kép áttűnéssel:
+  cím → modell-esélyek + legvalószínűbb eredmény → tabella → forma (utolsó 5 bajnoki) →
+  góllövők (ha a football-data góllövőlistája mindkét csapatra megvan; NB I-ben nincs) vagy egymás elleni meccsek → zárókép.
+  Minden képen: „Statisztikai előrejelzés, nem fogadási tanács.” Szorzó, iroda nincs benne.
+- **Hang:** Azure Speech, alapból `hu-HU-NoemiNeural` (női). Férfi hanghoz: Variable `AZURE_SPEECH_VOICE` = `hu-HU-TamasNeural`.
+  A szöveget a program írja az adatokból (kb. 500 karakter, 30–40 mp). Minden képhez külön mondat, a kép addig marad, amíg a hang tart.
+- **Kiejtés:** `data/kiejtes.json`. `csapatnevek`: a képen látható név → kimondott alak (az „a/az” névelőt is ez dönti el);
+  `kiejtes`: szó → kimondott alak (pl. `"Mbappé": "Embappé"`). Bővíthető, a következő videótól él.
+- **Zene:** `media/hatter.m4a`, halkan (13%) a hang alatt, a végén elhalkul. Ha a fájl hiányzik, zene nélkül készül.
+- **Menet:** `prepare()` elkészíti a `docs/social/<kulcs>.mp4`-et (a repóba nem kerül) → az oldal kirakása után `post()`:
+  Facebook: `{page}/video_reels` start → `rupload.facebook.com` (`file_url` fejléc) → állapot → finish (PUBLISHED);
+  Instagram: `{ig}/media` (`media_type=REELS`, `video_url`) → FINISHED (legfeljebb 6 perc) → `media_publish`.
+- **Ha valami nem megy, a poszt nem vész el:**
+  nincs Azure-kulcs, vagy a videó elkészítése hibás → a megszokott képes poszt megy ki ugyanabban a futásban;
+  a Meta kétszer elutasítja a videót, vagy háromszor nem érhető el → a következő futás képpel posztol (ahová még nem ment ki).
+  Hibák: `social_queue.json` → `video_error`, `social_state.json` → `last_error`. Videós posztnál a `posted` bejegyzésben `fb_video` / `ig_video`.
+- **ffmpeg:** a gépen lévőt használja, ha nincs, az `imageio-ffmpeg` csomagét (a workflow telepíti).
+- Helyi teszt kulcs nélkül: `REELS_SILENT=1` (néma hang, a zene és a képek valódiak).
 
 ## 12. Telegram
 
@@ -342,6 +369,9 @@ GitHub → repó → *Settings → Secrets and variables → Actions*. **Érték
 | `META_PAGE_TOKEN` | Secret | posztokhoz | Facebook/Instagram |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Secret | nem (most nincs megadva) | Telegram |
 | `TIPS_API_URL` | **Variable** | tippjátékhoz | a Cloudflare Worker címe |
+| `AZURE_SPEECH_KEY` | Secret | videóhoz (nélküle képes poszt megy) | Azure Speech, KEY 1 |
+| `AZURE_SPEECH_REGION` | Secret | videóhoz | `westeurope` (ha üres, ez az alap) |
+| `AZURE_SPEECH_VOICE` | Variable | nem | más hang, pl. `hu-HU-TamasNeural` |
 
 A Cloudflare Workerhez nem kell kulcs a GitHubon. A Worker a D1 adatbázist a saját kötésén (binding) keresztül éri el.
 
@@ -395,6 +425,7 @@ Akkor kell, ha a repó, a fiók vagy a Pages elveszne. A sorrend fontos.
 | Riasztó e-mail 8 órakor | állapotlap, `data/health.json` | a levél felsorolja a 6 óránál régebbi hibát |
 | Nincs NB I / beszámoló / videó | `data/hl_state.json` (`error`, `used`) | Highlightly-kulcs, előfizetés vagy elfogyott napi keret |
 | Nem jön FB/IG poszt | Actions → „Facebook és Instagram posztok” lépés; `social_state.json` → `last_error` | lejárt vagy visszavont token (Graph 190-es hiba), nem volt meccs, időablakon kívül van, vagy nincs Pillow |
+| Cikk-poszt videó helyett képpel ment ki | `social_queue.json` → `video_error`, `last_error` | nincs vagy rossz `AZURE_SPEECH_KEY` (401), elfogyott az ingyenes keret, a meccs már elkezdődött, vagy a Meta elutasította a videót |
 | „A posztkép még nem érhető el” | ugyanott | a Pages-kirakás nem sikerült vagy késett; a következő futás újrapróbálja |
 | Góllövőlista vagy keret régi | `data/players_state.json` → `errors` | a football-data elutasítás; futásonként 4 keret frissül, ez lassú, de magától utoléri magát |
 | Tippjáték nem jelenik meg | `TIPS_API_URL`, a Worker címe böngészőben (`{"ok":true}`) | üres változó, vagy a Worker / D1 hibás |
@@ -411,7 +442,7 @@ Akkor kell, ha a repó, a fiók vagy a Pages elveszne. A sorrend fontos.
 - A csomagok másolata a Claude-projekt `releases/` mappájában van.
 - Helyi kipróbálás:
   ```
-  pip install pillow
+  pip install pillow imageio-ffmpeg
   python tools/make_demo_data.py      # kitalált adat, csak üres data/ mappánál
   python src/run.py --offline --demo  # letöltés nélkül
   cd docs && python -m http.server 8000
