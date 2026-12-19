@@ -1,5 +1,33 @@
 [
 {
+"id": "swing-SA-471-2026-12-19",
+"date": "2026-12-19T16:26+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+471
+],
+"hu": "Sassuolo kiesési esélye 22%-ról 11%-ra csökkent.",
+"en": "Sassuolo's relegation risk has fallen from 22% to 11%.",
+"link": {
+"t": "sassuolo"
+}
+},
+{
+"id": "swing-SA-112-2026-12-19",
+"date": "2026-12-19T16:26+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+112
+],
+"hu": "Parma kiesési esélye 50%-ról 65%-ra nőtt.",
+"en": "Parma's relegation risk has risen from 50% to 65%.",
+"link": {
+"t": "parma"
+}
+},
+{
 "id": "rout-NB1-1002039780-2026-12-19",
 "date": "2026-12-19T15:08+00:00",
 "type": "table",

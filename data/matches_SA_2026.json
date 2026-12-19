@@ -10047,11 +10047,11 @@
   },
   "id": 558480,
   "utcDate": "2026-12-19T14:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T15:35:48Z",
+  "lastUpdated": "2026-12-19T16:01:24Z",
   "homeTeam": {
    "id": 471,
    "name": "US Sassuolo Calcio",
@@ -10067,10 +10067,10 @@
    "crest": "https://crests.football-data.org/112.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 4,
     "away": 1
    },
    "halfTime": {
