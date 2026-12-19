@@ -10727,11 +10727,11 @@
   },
   "id": 564792,
   "utcDate": "2026-12-19T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T19:25:40Z",
+  "lastUpdated": "2026-12-19T19:34:12Z",
   "homeTeam": {
    "id": 79,
    "name": "CA Osasuna",

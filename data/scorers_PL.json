@@ -25,9 +25,40 @@
    "venue": "Etihad Stadium",
    "lastUpdated": "2022-02-10T19:48:37Z"
   },
-  "playedMatches": 15,
-  "goals": 13,
+  "playedMatches": 16,
+  "goals": 15,
   "assists": null,
+  "penalties": 1
+ },
+ {
+  "player": {
+   "id": 7839,
+   "name": "Dominic Calvert-Lewin",
+   "firstName": "Dominic",
+   "lastName": "Calvert-Lewin",
+   "dateOfBirth": "1997-03-16",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:44Z"
+  },
+  "team": {
+   "id": 341,
+   "name": "Leeds United FC",
+   "shortName": "Leeds United",
+   "tla": "LEE",
+   "crest": "https://crests.football-data.org/341.png",
+   "address": "Elland Road Leeds LS11 0ES",
+   "website": "http://www.leedsunited.com",
+   "founded": 1904,
+   "clubColors": "White / Blue",
+   "venue": "Elland Road",
+   "lastUpdated": "2022-02-10T19:27:14Z"
+  },
+  "playedMatches": 16,
+  "goals": 9,
+  "assists": 2,
   "penalties": 1
  },
  {
@@ -60,6 +91,37 @@
   "goals": 9,
   "assists": 1,
   "penalties": null
+ },
+ {
+  "player": {
+   "id": 8076,
+   "name": "Harvey Barnes",
+   "firstName": "Harvey",
+   "lastName": "Barnes",
+   "dateOfBirth": "1997-12-09",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:44Z"
+  },
+  "team": {
+   "id": 67,
+   "name": "Newcastle United FC",
+   "shortName": "Newcastle",
+   "tla": "NEW",
+   "crest": "https://crests.football-data.org/67.png",
+   "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
+   "website": "http://www.nufc.co.uk",
+   "founded": 1881,
+   "clubColors": "Black / White",
+   "venue": "St. James' Park",
+   "lastUpdated": "2022-09-28T18:51:07Z"
+  },
+  "playedMatches": 16,
+  "goals": 8,
+  "assists": 3,
+  "penalties": 1
  },
  {
   "player": {
@@ -118,72 +180,10 @@
    "venue": "Anfield",
    "lastUpdated": "2022-02-10T19:30:22Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 7,
   "assists": null,
   "penalties": null
- },
- {
-  "player": {
-   "id": 7839,
-   "name": "Dominic Calvert-Lewin",
-   "firstName": "Dominic",
-   "lastName": "Calvert-Lewin",
-   "dateOfBirth": "1997-03-16",
-   "nationality": "England",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:44Z"
-  },
-  "team": {
-   "id": 341,
-   "name": "Leeds United FC",
-   "shortName": "Leeds United",
-   "tla": "LEE",
-   "crest": "https://crests.football-data.org/341.png",
-   "address": "Elland Road Leeds LS11 0ES",
-   "website": "http://www.leedsunited.com",
-   "founded": 1904,
-   "clubColors": "White / Blue",
-   "venue": "Elland Road",
-   "lastUpdated": "2022-02-10T19:27:14Z"
-  },
-  "playedMatches": 15,
-  "goals": 7,
-  "assists": 2,
-  "penalties": 1
- },
- {
-  "player": {
-   "id": 8076,
-   "name": "Harvey Barnes",
-   "firstName": "Harvey",
-   "lastName": "Barnes",
-   "dateOfBirth": "1997-12-09",
-   "nationality": "England",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:44Z"
-  },
-  "team": {
-   "id": 67,
-   "name": "Newcastle United FC",
-   "shortName": "Newcastle",
-   "tla": "NEW",
-   "crest": "https://crests.football-data.org/67.png",
-   "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
-   "website": "http://www.nufc.co.uk",
-   "founded": 1881,
-   "clubColors": "Black / White",
-   "venue": "St. James' Park",
-   "lastUpdated": "2022-09-28T18:51:07Z"
-  },
-  "playedMatches": 16,
-  "goals": 7,
-  "assists": 2,
-  "penalties": 1
  },
  {
   "player": {
@@ -242,7 +242,7 @@
    "venue": "Vitality Stadium",
    "lastUpdated": "2024-08-29T08:54:34Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 6,
   "assists": 1,
   "penalties": null
@@ -335,7 +335,7 @@
    "venue": "Vitality Stadium",
    "lastUpdated": "2024-08-29T08:54:34Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 6,
   "assists": 5,
   "penalties": null
@@ -490,7 +490,7 @@
    "venue": "Etihad Stadium",
    "lastUpdated": "2022-02-10T19:48:37Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 5,
   "assists": 2,
   "penalties": null
@@ -769,7 +769,7 @@
    "venue": "Kingston Communications Stadium",
    "lastUpdated": "2022-02-22T14:19:00Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 4,
   "assists": 3,
   "penalties": null
@@ -862,10 +862,41 @@
    "venue": "Coventry Building Society Arena",
    "lastUpdated": "2026-09-30T17:18:48Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 4,
   "assists": 3,
   "penalties": 2
+ },
+ {
+  "player": {
+   "id": 3992,
+   "name": "James Maddison",
+   "firstName": "James",
+   "lastName": "Maddison",
+   "dateOfBirth": "1996-11-23",
+   "nationality": "England",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:42Z"
+  },
+  "team": {
+   "id": 73,
+   "name": "Tottenham Hotspur FC",
+   "shortName": "Tottenham",
+   "tla": "TOT",
+   "crest": "https://crests.football-data.org/73.png",
+   "address": "Bill Nicholson Way, 748 High Road London N17 0AP",
+   "website": "http://www.tottenhamhotspur.com",
+   "founded": 1882,
+   "clubColors": "Navy Blue / White",
+   "venue": "Tottenham Hotspur Stadium",
+   "lastUpdated": "2024-05-11T21:39:03Z"
+  },
+  "playedMatches": 13,
+  "goals": 4,
+  "assists": null,
+  "penalties": null
  },
  {
   "player": {
@@ -893,40 +924,9 @@
    "venue": "Craven Cottage",
    "lastUpdated": "2024-07-29T17:16:11Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 4,
   "assists": 1,
   "penalties": 1
- },
- {
-  "player": {
-   "id": 150599,
-   "name": "Emanuel Emegha",
-   "firstName": "Emmanuel",
-   "lastName": "Emegha",
-   "dateOfBirth": "2003-02-03",
-   "nationality": "Netherlands",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:42Z"
-  },
-  "team": {
-   "id": 61,
-   "name": "Chelsea FC",
-   "shortName": "Chelsea",
-   "tla": "CHE",
-   "crest": "https://crests.football-data.org/61.png",
-   "address": "Fulham Road London SW6 1HS",
-   "website": "http://www.chelseafc.com",
-   "founded": 1905,
-   "clubColors": "Royal Blue / White",
-   "venue": "Stamford Bridge",
-   "lastUpdated": "2022-02-10T19:24:40Z"
-  },
-  "playedMatches": 7,
-  "goals": 4,
-  "assists": null,
-  "penalties": null
  }
 ]

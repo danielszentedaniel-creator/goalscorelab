@@ -1,5 +1,47 @@
 [
 {
+"id": "goals-SA-203511-5",
+"date": "2026-12-19T19:59+00:00",
+"type": "scorers",
+"comp": "SA",
+"teams": [
+7397
+],
+"hu": "Nico Paz (Como 1907) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Nico Paz (Como 1907) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "como-1907"
+}
+},
+{
+"id": "goals-PL-38101-15",
+"date": "2026-12-19T19:59+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+65
+],
+"hu": "Erling Haaland (Man City) elérte a 15. gólját a szezonban, jelenleg 15 gólnál tart.",
+"en": "Erling Haaland (Man City) has reached 15 goals this season and now has 15.",
+"link": {
+"t": "man-city"
+}
+},
+{
+"id": "goals-BL1-245832-5",
+"date": "2026-12-19T19:59+00:00",
+"type": "scorers",
+"comp": "BL1",
+"teams": [
+719
+],
+"hu": "Francis Onyeka (Elversberg) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Francis Onyeka (Elversberg) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "elversberg"
+}
+},
+{
 "id": "fres-2327822892",
 "date": "2026-12-19T19:30+00:00",
 "type": "featured",

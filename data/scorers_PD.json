@@ -25,7 +25,7 @@
    "venue": "Camp Nou",
    "lastUpdated": "2024-07-29T17:09:22Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 22,
   "assists": 3,
   "penalties": 5
@@ -149,7 +149,7 @@
    "venue": "Camp Nou",
    "lastUpdated": "2024-07-29T17:09:22Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 10,
   "assists": 6,
   "penalties": null
@@ -180,7 +180,7 @@
    "venue": "Estadio El Sadar",
    "lastUpdated": "2024-07-29T17:09:06Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 10,
   "assists": null,
   "penalties": 5
@@ -211,10 +211,41 @@
    "venue": "RCDE Stadium",
    "lastUpdated": "2024-07-29T17:09:12Z"
   },
-  "playedMatches": 16,
-  "goals": 8,
+  "playedMatches": 17,
+  "goals": 9,
   "assists": 1,
   "penalties": null
+ },
+ {
+  "player": {
+   "id": 136646,
+   "name": "Georges Mikautadze",
+   "firstName": "Georges",
+   "lastName": "Mikautadze",
+   "dateOfBirth": "2000-10-31",
+   "nationality": "Georgia",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 18,
+   "lastUpdated": "2026-08-09T17:00:04Z"
+  },
+  "team": {
+   "id": 94,
+   "name": "Villarreal CF",
+   "shortName": "Villarreal",
+   "tla": "VIL",
+   "crest": "https://crests.football-data.org/94.png",
+   "address": "Camino Miralcamp, s/n Villarreal 12540",
+   "website": "http://www.villarrealcf.es",
+   "founded": 1923,
+   "clubColors": "Yellow / Blue",
+   "venue": "Estadio de la Cerámica",
+   "lastUpdated": "2022-02-22T18:26:04Z"
+  },
+  "playedMatches": 17,
+  "goals": 8,
+  "assists": 1,
+  "penalties": 2
  },
  {
   "player": {
@@ -404,37 +435,6 @@
  },
  {
   "player": {
-   "id": 136646,
-   "name": "Georges Mikautadze",
-   "firstName": "Georges",
-   "lastName": "Mikautadze",
-   "dateOfBirth": "2000-10-31",
-   "nationality": "Georgia",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 18,
-   "lastUpdated": "2026-08-09T17:00:04Z"
-  },
-  "team": {
-   "id": 94,
-   "name": "Villarreal CF",
-   "shortName": "Villarreal",
-   "tla": "VIL",
-   "crest": "https://crests.football-data.org/94.png",
-   "address": "Camino Miralcamp, s/n Villarreal 12540",
-   "website": "http://www.villarrealcf.es",
-   "founded": 1923,
-   "clubColors": "Yellow / Blue",
-   "venue": "Estadio de la Cerámica",
-   "lastUpdated": "2022-02-22T18:26:04Z"
-  },
-  "playedMatches": 16,
-  "goals": 6,
-  "assists": 1,
-  "penalties": 2
- },
- {
-  "player": {
    "id": 82516,
    "name": "Luka Sučić",
    "firstName": "Luka",
@@ -459,7 +459,7 @@
    "venue": "Estadio Municipal de Anoeta",
    "lastUpdated": "2024-07-29T17:10:27Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 6,
   "assists": null,
   "penalties": null
@@ -738,7 +738,7 @@
    "venue": "Camp Nou",
    "lastUpdated": "2024-07-29T17:09:22Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 5,
   "assists": 1,
   "penalties": null
@@ -893,7 +893,7 @@
    "venue": "Estadio de la Cerámica",
    "lastUpdated": "2022-02-22T18:26:04Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 4,
   "assists": 1,
   "penalties": 1

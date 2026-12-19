@@ -10186,11 +10186,11 @@
   },
   "id": 560700,
   "utcDate": "2026-12-19T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T19:26:44Z",
+  "lastUpdated": "2026-12-19T19:29:56Z",
   "homeTeam": {
    "id": 64,
    "name": "Liverpool FC",

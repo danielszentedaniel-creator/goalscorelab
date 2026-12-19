@@ -25,7 +25,7 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2025-02-17T16:53:31Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 14,
   "assists": 3,
   "penalties": null
@@ -211,7 +211,7 @@
    "venue": "Stadio Giuseppe Sinigaglia",
    "lastUpdated": "2025-02-17T16:52:41Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 7,
   "assists": 1,
   "penalties": null
@@ -280,6 +280,37 @@
  },
  {
   "player": {
+   "id": 145,
+   "name": "Christian Pulisic",
+   "firstName": "Christian",
+   "lastName": "Pulišić",
+   "dateOfBirth": "1998-09-18",
+   "nationality": "USA",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:31Z"
+  },
+  "team": {
+   "id": 98,
+   "name": "AC Milan",
+   "shortName": "Milan",
+   "tla": "MIL",
+   "crest": "https://crests.football-data.org/98.png",
+   "address": "Via Filippo Turati 3 Milano 20121",
+   "website": "http://www.acmilan.com",
+   "founded": 1899,
+   "clubColors": "Red / Black",
+   "venue": "Stadio Giuseppe Meazza",
+   "lastUpdated": "2024-04-09T16:20:58Z"
+  },
+  "playedMatches": 16,
+  "goals": 7,
+  "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 192142,
    "name": "Alphadjo Cisse",
    "firstName": "Alphadjo",
@@ -304,7 +335,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2024-04-09T16:20:58Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 6,
   "assists": null,
   "penalties": null
@@ -466,37 +497,6 @@
  },
  {
   "player": {
-   "id": 145,
-   "name": "Christian Pulisic",
-   "firstName": "Christian",
-   "lastName": "Pulišić",
-   "dateOfBirth": "1998-09-18",
-   "nationality": "USA",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 98,
-   "name": "AC Milan",
-   "shortName": "Milan",
-   "tla": "MIL",
-   "crest": "https://crests.football-data.org/98.png",
-   "address": "Via Filippo Turati 3 Milano 20121",
-   "website": "http://www.acmilan.com",
-   "founded": 1899,
-   "clubColors": "Red / Black",
-   "venue": "Stadio Giuseppe Meazza",
-   "lastUpdated": "2024-04-09T16:20:58Z"
-  },
-  "playedMatches": 15,
-  "goals": 6,
-  "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
    "id": 128007,
    "name": "Gustav Isaksen",
    "firstName": "Gustav",
@@ -552,7 +552,7 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2025-02-17T16:53:31Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 3,
   "penalties": null
@@ -583,9 +583,40 @@
    "venue": "Stadio Olimpico",
    "lastUpdated": "2025-02-17T16:53:31Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 203511,
+   "name": "Nico Paz",
+   "firstName": "",
+   "lastName": "Nico Paz",
+   "dateOfBirth": "2004-09-08",
+   "nationality": "Argentina",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:29Z"
+  },
+  "team": {
+   "id": 7397,
+   "name": "Como 1907",
+   "shortName": "Como 1907",
+   "tla": "COM",
+   "crest": "https://crests.football-data.org/7397.png",
+   "address": "Viale Sinigaglia 2 Como 22100",
+   "website": "http://www.como1907.net/",
+   "founded": 1907,
+   "clubColors": "Sky Blue / White",
+   "venue": "Stadio Giuseppe Sinigaglia",
+   "lastUpdated": "2025-02-17T16:52:41Z"
+  },
+  "playedMatches": 16,
+  "goals": 5,
+  "assists": 5,
   "penalties": null
  },
  {
@@ -714,37 +745,6 @@
  },
  {
   "player": {
-   "id": 203511,
-   "name": "Nico Paz",
-   "firstName": "",
-   "lastName": "Nico Paz",
-   "dateOfBirth": "2004-09-08",
-   "nationality": "Argentina",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 7397,
-   "name": "Como 1907",
-   "shortName": "Como 1907",
-   "tla": "COM",
-   "crest": "https://crests.football-data.org/7397.png",
-   "address": "Viale Sinigaglia 2 Como 22100",
-   "website": "http://www.como1907.net/",
-   "founded": 1907,
-   "clubColors": "Sky Blue / White",
-   "venue": "Stadio Giuseppe Sinigaglia",
-   "lastUpdated": "2025-02-17T16:52:41Z"
-  },
-  "playedMatches": 15,
-  "goals": 4,
-  "assists": 5,
-  "penalties": null
- },
- {
-  "player": {
    "id": 250304,
    "name": "Franco Mastantuono",
    "firstName": "Franco",
@@ -800,7 +800,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "lastUpdated": "2024-04-09T16:20:58Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 4,
   "assists": 4,
   "penalties": null
@@ -831,7 +831,7 @@
    "venue": "Stadio Giuseppe Sinigaglia",
    "lastUpdated": "2025-02-17T16:52:41Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 4,
   "assists": null,
   "penalties": null
@@ -869,6 +869,37 @@
  },
  {
   "player": {
+   "id": 44033,
+   "name": "Kristian Thorstvedt",
+   "firstName": "Kristian",
+   "lastName": "Thorstvedt",
+   "dateOfBirth": "1999-03-13",
+   "nationality": "Norway",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:30Z"
+  },
+  "team": {
+   "id": 471,
+   "name": "US Sassuolo Calcio",
+   "shortName": "Sassuolo",
+   "tla": "SAS",
+   "crest": "https://crests.football-data.org/471.png",
+   "address": "Piazza Risorgimento, 47 Sassuolo 41049",
+   "website": "http://www.sassuolocalcio.it",
+   "founded": 1920,
+   "clubColors": "Green / Black",
+   "venue": "Mapei Stadium - Città del Tricolore",
+   "lastUpdated": "2024-04-09T16:20:13Z"
+  },
+  "playedMatches": 15,
+  "goals": 4,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 7905,
    "name": "Scott McTominay",
    "firstName": "Scott",
@@ -896,37 +927,6 @@
   "playedMatches": 12,
   "goals": 4,
   "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 16346,
-   "name": "Romano Schmid",
-   "firstName": "Romano",
-   "lastName": "Schmid",
-   "dateOfBirth": "2000-01-27",
-   "nationality": "Austria",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 470,
-   "name": "Frosinone Calcio",
-   "shortName": "Frosinone",
-   "tla": "FRO",
-   "crest": "https://crests.football-data.org/470.png",
-   "address": "Via Marittima, 2 Frosinone 03100",
-   "website": "http://www.frosinonecalcio.com",
-   "founded": 1912,
-   "clubColors": "Yellow / Blue",
-   "venue": "Stadio Benito Stirpe",
-   "lastUpdated": "2022-03-20T17:51:41Z"
-  },
-  "playedMatches": 16,
-  "goals": 4,
-  "assists": 4,
   "penalties": null
  }
 ]

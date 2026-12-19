@@ -11,12 +11,12 @@
      "shortName": "Ferencvárosi TC"
     },
     "playedGames": 18,
-    "won": 11,
-    "draw": 5,
+    "won": 10,
+    "draw": 6,
     "lost": 2,
     "goalsFor": 30,
-    "goalsAgainst": 13,
-    "points": 38
+    "goalsAgainst": 14,
+    "points": 36
    },
    {
     "position": 2,
@@ -87,11 +87,11 @@
     },
     "playedGames": 18,
     "won": 7,
-    "draw": 5,
-    "lost": 6,
-    "goalsFor": 29,
+    "draw": 6,
+    "lost": 5,
+    "goalsFor": 30,
     "goalsAgainst": 27,
-    "points": 26
+    "points": 27
    },
    {
     "position": 7,
