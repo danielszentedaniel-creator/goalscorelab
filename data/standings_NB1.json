@@ -10,13 +10,13 @@
      "name": "Ferencvárosi TC",
      "shortName": "Ferencvárosi TC"
     },
-    "playedGames": 17,
-    "won": 10,
+    "playedGames": 18,
+    "won": 11,
     "draw": 5,
     "lost": 2,
-    "goalsFor": 29,
+    "goalsFor": 30,
     "goalsAgainst": 13,
-    "points": 35
+    "points": 38
    },
    {
     "position": 2,
@@ -85,12 +85,12 @@
      "name": "Ujpest",
      "shortName": "Ujpest"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 7,
     "draw": 5,
-    "lost": 5,
+    "lost": 6,
     "goalsFor": 29,
-    "goalsAgainst": 26,
+    "goalsAgainst": 27,
     "points": 26
    },
    {
