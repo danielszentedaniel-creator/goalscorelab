@@ -7822,11 +7822,11 @@
   },
   "id": 565895,
   "utcDate": "2026-12-19T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T16:08:20Z",
+  "lastUpdated": "2026-12-19T16:29:40Z",
   "homeTeam": {
    "id": 719,
    "name": "SV 07 Elversberg",
@@ -7888,11 +7888,11 @@
   },
   "id": 565896,
   "utcDate": "2026-12-19T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T16:08:20Z",
+  "lastUpdated": "2026-12-19T16:32:52Z",
   "homeTeam": {
    "id": 3,
    "name": "Bayer 04 Leverkusen",
@@ -7911,8 +7911,8 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
-    "away": 0
+    "home": 4,
+    "away": 1
    },
    "halfTime": {
     "home": 1,
@@ -7954,11 +7954,11 @@
   },
   "id": 565899,
   "utcDate": "2026-12-19T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T16:08:20Z",
+  "lastUpdated": "2026-12-19T16:28:36Z",
   "homeTeam": {
    "id": 15,
    "name": "1. FSV Mainz 05",
@@ -8020,11 +8020,11 @@
   },
   "id": 565901,
   "utcDate": "2026-12-19T14:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T16:08:20Z",
+  "lastUpdated": "2026-12-19T16:28:36Z",
   "homeTeam": {
    "id": 16,
    "name": "FC Augsburg",
@@ -8044,7 +8044,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 3,
-    "away": 1
+    "away": 2
    },
    "halfTime": {
     "home": 0,
