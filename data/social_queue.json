@@ -1,1 +1,21 @@
-{}
+{
+ "evening-2026-12-19": {
+  "caption": "🌙 Ez történt ma – dec. 19.\n\nBrentford – Newcastle 1–4 ❌\nNyíregyháza – Vasas 0–2 ✅\nLeeds United – Fulham 3–0 ✅\nMan City – Hull City 2–1 ✅\nDebrecen – Paks 2–3 ❌\nÚjpest – Ferencváros 1–1 ❌\nA modell 6 meccsből 3 kimenetelt talált el.\n\nBeszámolók és részletek: https://goalscorelab.com\n#foci #GoalScoreLab #NBI #PremierLeague",
+  "created": "2026-12-19T23:21+01:00",
+  "expires": "2026-12-20T03:21+01:00",
+  "image": "/social/evening-2026-12-19.jpg",
+  "kind": "evening",
+  "link": "https://goalscorelab.com/",
+  "rows": [
+   560695,
+   2327821190,
+   560692,
+   560696,
+   2327818637,
+   2327822892
+  ],
+  "sub": "dec. 19.",
+  "title": "Ez történt ma",
+  "tries": 0
+ }
+}

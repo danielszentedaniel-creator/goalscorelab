@@ -1,5 +1,29 @@
 [
 {
+"id": "swing-SA-100-2026-12-19",
+"date": "2026-12-19T22:21+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+100
+],
+"hu": "Roma esélye az első négy helyre 85%-ról 72%-ra csökkent.",
+"en": "Roma's top-4 chance has fallen from 85% to 72%.",
+"link": {
+"t": "roma"
+}
+},
+{
+"id": "evening-2026-12-19",
+"date": "2026-12-19T22:21+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 20 meccs ért véget, összesen 66 gól esett (meccsenként 3,3). A nap legnagyobb győzelme: Sevilla FC – Santander 4–0. A modell 20 meccsből 10 kimenetelét találta el.",
+"en": "20 matches finished with 66 goals in total (3.3 per game). Biggest win: Sevilla FC 4–0 Santander. The model called 10 of 20 outcomes correctly.",
+"link": null
+},
+{
 "id": "swing-BL1-721-2026-12-19",
 "date": "2026-12-19T20:27+00:00",
 "type": "forecast",

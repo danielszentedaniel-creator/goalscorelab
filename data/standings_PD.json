@@ -13,15 +13,15 @@
      "tla": "FCB",
      "crest": "https://crests.football-data.org/81.png"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "form": "W,W,W,W,W",
-    "won": 16,
+    "won": 17,
     "draw": 0,
     "lost": 1,
-    "points": 48,
-    "goalsFor": 68,
+    "points": 51,
+    "goalsFor": 71,
     "goalsAgainst": 18,
-    "goalDifference": 50
+    "goalDifference": 53
    },
    {
     "position": 2,
@@ -127,15 +127,15 @@
      "tla": "RSO",
      "crest": "https://crests.football-data.org/92.png"
     },
-    "playedGames": 17,
-    "form": "W,L,L,L,L",
+    "playedGames": 18,
+    "form": "L,W,L,L,L",
     "won": 8,
     "draw": 1,
-    "lost": 8,
+    "lost": 9,
     "points": 25,
     "goalsFor": 28,
-    "goalsAgainst": 34,
-    "goalDifference": -6
+    "goalsAgainst": 37,
+    "goalDifference": -9
    },
    {
     "position": 8,
@@ -400,15 +400,15 @@
      "tla": "FCB",
      "crest": "https://crests.football-data.org/81.png"
     },
-    "playedGames": 9,
+    "playedGames": 10,
     "form": "",
-    "won": 8,
+    "won": 9,
     "draw": 0,
     "lost": 1,
-    "points": 24,
-    "goalsFor": 33,
+    "points": 27,
+    "goalsFor": 36,
     "goalsAgainst": 11,
-    "goalDifference": 22
+    "goalDifference": 25
    },
    {
     "position": 2,
@@ -996,15 +996,15 @@
      "tla": "RSO",
      "crest": "https://crests.football-data.org/92.png"
     },
-    "playedGames": 8,
+    "playedGames": 9,
     "form": "",
     "won": 3,
     "draw": 0,
-    "lost": 5,
+    "lost": 6,
     "points": 9,
     "goalsFor": 16,
-    "goalsAgainst": 19,
-    "goalDifference": -3
+    "goalsAgainst": 22,
+    "goalDifference": -6
    },
    {
     "position": 13,

@@ -10793,11 +10793,11 @@
   },
   "id": 564793,
   "utcDate": "2026-12-19T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T21:53:24Z",
+  "lastUpdated": "2026-12-19T22:08:20Z",
   "homeTeam": {
    "id": 81,
    "name": "FC Barcelona",
