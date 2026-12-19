@@ -27,8 +27,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Képkészítő csomag telepítése (megosztási képekhez; ha nem sikerül, a frissítés enélkül is fut)
-        run: pip install --quiet pillow || true
+      - name: Kép- és videókészítő csomagok telepítése (ha nem sikerül, a frissítés enélkül is fut)
+        run: pip install --quiet pillow imageio-ffmpeg || true
 
       - name: Adatok lekérése, előrejelzések és oldalak készítése
         env:
@@ -38,6 +38,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TIPS_API_URL: ${{ vars.TIPS_API_URL }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          AZURE_SPEECH_VOICE: ${{ vars.AZURE_SPEECH_VOICE }}
         run: python src/run.py
 
       - name: Változások mentése
