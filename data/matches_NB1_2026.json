@@ -1822,7 +1822,7 @@
  {
   "id": 2327818637,
   "utcDate": "2026-12-19T15:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "stage": "REGULAR_SEASON",
   "matchday": 18,
   "homeTeam": {

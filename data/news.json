@@ -1,5 +1,33 @@
 [
 {
+"id": "swing-NB1-1002036376-2026-12-19",
+"date": "2026-12-19T17:16+00:00",
+"type": "forecast",
+"comp": "NB1",
+"teams": [
+1002036376
+],
+"hu": "Debrecen esélye a dobogóra 75%-ról 58%-ra csökkent.",
+"en": "Debrecen's chance of a top-3 finish has fallen from 75% to 58%.",
+"link": {
+"t": "debrecen"
+}
+},
+{
+"id": "unb-2327818637-1002036376",
+"date": "2026-12-19T17:00+00:00",
+"type": "streak",
+"comp": "NB1",
+"teams": [
+1002036376
+],
+"hu": "Véget ért Debrecen 9 meccses veretlenségi sorozata: Paks ellen kikapott (2–3).",
+"en": "Debrecen's 9-match unbeaten run is over after a 2–3 defeat to Paks.",
+"link": {
+"t": "debrecen"
+}
+},
+{
 "id": "lead-BL1-3-2026-12-19",
 "date": "2026-12-19T16:44+00:00",
 "type": "leader",

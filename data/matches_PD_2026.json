@@ -10665,7 +10665,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T16:07:48Z",
+  "lastUpdated": "2026-12-19T17:13:56Z",
   "homeTeam": {
    "id": 95,
    "name": "Valencia CF",
@@ -10685,11 +10685,11 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 1
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    }
   },
   "odds": {
