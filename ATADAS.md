@@ -1,6 +1,6 @@
 # GoalScoreLab – átadás új beszélgetéshez
 
-Állapot: 2026. december 18. Ezt a fájlt az új Claude-beszélgetés elején kell elolvastatni
+Állapot: 2026. december 19. Ezt a fájlt az új Claude-beszélgetés elején kell elolvastatni
 („Olvasd el a github.com/danielszentedaniel-creator/goalscorelab repó ATADAS.md és TERVEK.md fájlját”).
 **Teljes műszaki leírás és újraépítési útmutató: `DOKUMENTACIO.md`** (minden rész működése, adatfájlok, titkok, hibaelhárítás).
 
@@ -14,7 +14,8 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v32** (keresőoptimalizálás: belső linkek, régi meccsoldalak, sitemap-dátumok, 2026-12-18).
+- Az utolsó kiadott csomag: **v33** (első saját cikk: `cikkek/ujpest-ferencvaros-derbi-elozetes.md`, Újpest–Ferencváros előzetes, 2026-12-19; kód nem változott).
+  Előtte v32 (keresőoptimalizálás: belső linkek, régi meccsoldalak, sitemap-dátumok, 2026-12-18).
 
 ## Az oldal felépítése
 

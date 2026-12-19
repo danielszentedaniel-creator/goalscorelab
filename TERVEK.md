@@ -101,6 +101,10 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 
 - cikkek/ mappa, egy cikk egy .md fájl (minta: cikkek/minta.md); szerző: GoalScoreLab; magyar + opcionális angol rész (===EN===).
 - Meccsbeszámolók: v19 (mind a 7 bajnokság).
+- Első saját cikk (v33, 2026-12-19): Újpest–Ferencváros derbi-előzetes, magyar + angol. A cikk napján 10–21 óra között
+  az „Új cikk” FB/IG poszt automatikusan kimegy. Megfigyelés: a poszt szövegében nincs „nem fogadási tanács” sor
+  (a reggeli/esti posztokban van) – kis kódjavítás, „mehet” kell. A `leiras` első 90 karaktere kerül a képre: legyen rövid.
+  Ötlet: kiemelt meccsekre (derbi, rangadó) rendszeres előzetes cikk.
 
 ## Egyéb ötletek (még nem kértük)
 - cron-job.org külső időzítő a valódi 10 perces frissítéshez (külön végigvezetés).
