@@ -10731,7 +10731,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T17:43:16Z",
+  "lastUpdated": "2026-12-19T18:09:56Z",
   "homeTeam": {
    "id": 79,
    "name": "CA Osasuna",
@@ -10747,11 +10747,11 @@
    "crest": "https://crests.football-data.org/94.png"
   },
   "score": {
-   "winner": "HOME_TEAM",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 0
+    "away": 2
    },
    "halfTime": {
     "home": null,
@@ -10827,7 +10827,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 214213,
+    "name": "Francisco Hernández Maeso",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {

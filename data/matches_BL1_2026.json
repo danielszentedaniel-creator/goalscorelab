@@ -8090,7 +8090,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-19T17:43:16Z",
+  "lastUpdated": "2026-12-19T18:08:52Z",
   "homeTeam": {
    "id": 721,
    "name": "RB Leipzig",
@@ -8106,10 +8106,10 @@
    "crest": "https://crests.football-data.org/4.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "halfTime": {
