@@ -1,5 +1,19 @@
 [
 {
+"id": "goals-SA-133547-5",
+"date": "2026-12-20T02:23+00:00",
+"type": "scorers",
+"comp": "SA",
+"teams": [
+109
+],
+"hu": "Nick Woltemade (Juventus) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Nick Woltemade (Juventus) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "juventus"
+}
+},
+{
 "id": "swing-SA-100-2026-12-19",
 "date": "2026-12-19T22:21+00:00",
 "type": "forecast",

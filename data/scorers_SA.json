@@ -714,6 +714,37 @@
  },
  {
   "player": {
+   "id": 133547,
+   "name": "Nick Woltemade",
+   "firstName": "Nick",
+   "lastName": "Woltemade",
+   "dateOfBirth": "2002-02-14",
+   "nationality": "Germany",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2025-06-24T09:41:51Z"
+  },
+  "team": {
+   "id": 109,
+   "name": "Juventus FC",
+   "shortName": "Juventus",
+   "tla": "JUV",
+   "crest": "https://crests.football-data.org/109.png",
+   "address": "Corso Galileo Ferraris, 32 Torino 10128",
+   "website": "http://www.juventus.com",
+   "founded": 1897,
+   "clubColors": "White / Black",
+   "venue": "Allianz Stadium",
+   "lastUpdated": "2024-04-09T16:20:37Z"
+  },
+  "playedMatches": 14,
+  "goals": 5,
+  "assists": 1,
+  "penalties": 1
+ },
+ {
+  "player": {
    "id": 3654,
    "name": "Kevin De Bruyne",
    "firstName": "Kevin",
@@ -894,37 +925,6 @@
    "lastUpdated": "2024-04-09T16:20:13Z"
   },
   "playedMatches": 15,
-  "goals": 4,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 7905,
-   "name": "Scott McTominay",
-   "firstName": "Scott",
-   "lastName": "McTominay",
-   "dateOfBirth": "1996-12-08",
-   "nationality": "Scotland",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:32Z"
-  },
-  "team": {
-   "id": 113,
-   "name": "SSC Napoli",
-   "shortName": "Napoli",
-   "tla": "NAP",
-   "crest": "https://crests.football-data.org/113.png",
-   "address": "Centro Tecnico di Castel Volturno, Via S.S. Domitana, Km 35 Castel Volturno 81030",
-   "website": "http://www.sscnapoli.it",
-   "founded": 1904,
-   "clubColors": "Sky Blue / White",
-   "venue": "Stadio San Paolo",
-   "lastUpdated": "2025-02-17T16:51:11Z"
-  },
-  "playedMatches": 12,
   "goals": 4,
   "assists": null,
   "penalties": null
