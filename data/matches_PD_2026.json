@@ -10859,11 +10859,11 @@
   },
   "id": 564795,
   "utcDate": "2026-12-20T13:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T00:20:30Z",
+  "lastUpdated": "2026-12-20T13:25:08Z",
   "homeTeam": {
    "id": 87,
    "name": "Rayo Vallecano de Madrid",
@@ -10879,11 +10879,11 @@
    "crest": "https://crests.football-data.org/84.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "halfTime": {
     "home": null,
@@ -10959,7 +10959,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 206203,
+    "name": "Juan Martínez Munuera",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {
