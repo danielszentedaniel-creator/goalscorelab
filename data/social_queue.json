@@ -1,1 +1,29 @@
-{}
+{
+ "art-arsenal-manchester-united-elozetes": {
+  "caption": "📝 Arsenal–Manchester United: az éllovas a 19. helyezettet fogadja\n\nModellünk szerint Arsenal 68%, döntetlen 19%, MU 13%. Forma, tabella, góllövők.\n\nOlvasd el: https://goalscorelab.com/cikkek/arsenal-manchester-united-elozetes/\n\nStatisztikai előrejelzés, nem fogadási tanács.\n#foci #GoalScoreLab",
+  "created": "2026-12-20T10:16+01:00",
+  "expires": "2026-12-20T14:16+01:00",
+  "image": "/social/art-arsenal-manchester-united-elozetes.jpg",
+  "kicker": "Új cikk",
+  "kind": "article",
+  "lines": [
+   "Modellünk szerint Arsenal 68%, döntetlen 19%, MU 13%. Forma, tabella, góllövők."
+  ],
+  "link": "https://goalscorelab.com/cikkek/arsenal-manchester-united-elozetes/",
+  "match_slug": "arsenal-man-united-2026-12-20",
+  "title": "Arsenal–Manchester United: az éllovas a 19. helyezettet fogadja",
+  "tries": 0,
+  "video": "/social/art-arsenal-manchester-united-elozetes.mp4",
+  "video_info": {
+   "seconds": 66.8,
+   "slides": [
+    "title",
+    "probs",
+    "table",
+    "form",
+    "scorers",
+    "end"
+   ]
+  }
+ }
+}
