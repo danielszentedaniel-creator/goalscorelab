@@ -1,5 +1,20 @@
 [
 {
+"id": "rep-2327820339",
+"date": "2026-12-20T16:15+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002038078,
+1002039780
+],
+"hu": "Kisvárda két gólos hátrányból mentett pontot MTK ellen (2–2). Gólszerzők: Krisztián László 26'; Gabor Jurek 67'; Bálint Oláh 82'; Teslim Abdulateef Balogun 90+3'.",
+"en": "Kisvárda fight back from two goals down to draw with MTK (2–2). Scorers: Krisztián László 26'; Gabor Jurek 67'; Bálint Oláh 82'; Teslim Abdulateef Balogun 90+3'.",
+"link": {
+"m": "kisvarda-mtk-2026-12-20"
+}
+},
+{
 "id": "rep-2327819488",
 "date": "2026-12-20T14:00+00:00",
 "type": "report",

@@ -8222,7 +8222,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T16:36:36Z",
+  "lastUpdated": "2026-12-20T17:22:28Z",
   "homeTeam": {
    "id": 28,
    "name": "1. FC Union Berlin",
@@ -8238,15 +8238,15 @@
    "crest": "https://crests.football-data.org/2.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 3
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 3
    }
   },
   "odds": {
