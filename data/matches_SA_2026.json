@@ -10315,7 +10315,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T14:54:44Z",
+  "lastUpdated": "2026-12-20T15:41:40Z",
   "homeTeam": {
    "id": 586,
    "name": "Torino FC",
@@ -10334,7 +10334,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "halfTime": {
@@ -10381,7 +10381,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T14:53:40Z",
+  "lastUpdated": "2026-12-20T15:41:40Z",
   "homeTeam": {
    "id": 454,
    "name": "Venezia FC",
@@ -10397,11 +10397,11 @@
    "crest": "https://crests.football-data.org/5911.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 1
+    "away": 2
    },
    "halfTime": {
     "home": 1,

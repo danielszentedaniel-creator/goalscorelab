@@ -10925,11 +10925,11 @@
   },
   "id": 564794,
   "utcDate": "2026-12-20T15:15:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T00:20:30Z",
+  "lastUpdated": "2026-12-20T15:41:08Z",
   "homeTeam": {
    "id": 558,
    "name": "RC Celta de Vigo",
@@ -10945,11 +10945,11 @@
    "crest": "https://crests.football-data.org/78.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -11025,7 +11025,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 206223,
+    "name": "José Munuera Montero",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {
@@ -11084,7 +11091,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 207080,
+    "name": "José Sánchez Martínez",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {

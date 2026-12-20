@@ -8152,11 +8152,11 @@
   },
   "id": 565897,
   "utcDate": "2026-12-20T14:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T01:32:00Z",
+  "lastUpdated": "2026-12-20T15:41:40Z",
   "homeTeam": {
    "id": 17,
    "name": "SC Freiburg",
@@ -8172,15 +8172,15 @@
    "crest": "https://crests.football-data.org/10.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
@@ -8252,7 +8252,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 58466,
+    "name": "Florian Exner",
+    "type": "REFEREE",
+    "nationality": "Germany"
+   }
+  ]
  },
  {
   "area": {
