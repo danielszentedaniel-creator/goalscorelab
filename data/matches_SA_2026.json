@@ -10443,11 +10443,11 @@
   },
   "id": 558485,
   "utcDate": "2026-12-20T17:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T18:16:20Z",
+  "lastUpdated": "2026-12-20T18:57:56Z",
   "homeTeam": {
    "id": 107,
    "name": "Genoa CFC",
@@ -10463,11 +10463,11 @@
    "crest": "https://crests.football-data.org/115.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 2
    },
    "halfTime": {
     "home": 0,

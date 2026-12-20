@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-SA-115-2026-12-20",
+"date": "2026-12-20T19:07+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+115
+],
+"hu": "Udinese kiesési esélye 52%-ról 35%-ra csökkent.",
+"en": "Udinese's relegation risk has fallen from 52% to 35%.",
+"link": {
+"t": "udinese"
+}
+},
+{
 "id": "rep-2327820339",
 "date": "2026-12-20T16:15+00:00",
 "type": "report",

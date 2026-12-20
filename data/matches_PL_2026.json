@@ -10450,11 +10450,11 @@
   },
   "id": 560699,
   "utcDate": "2026-12-20T16:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T18:15:48Z",
+  "lastUpdated": "2026-12-20T18:29:40Z",
   "homeTeam": {
    "id": 57,
    "name": "Arsenal FC",

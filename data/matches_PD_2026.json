@@ -10995,7 +10995,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T18:16:20Z",
+  "lastUpdated": "2026-12-20T19:04:20Z",
   "homeTeam": {
    "id": 82,
    "name": "Getafe CF",
@@ -11018,8 +11018,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -11061,7 +11061,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T18:16:20Z",
+  "lastUpdated": "2026-12-20T19:04:20Z",
   "homeTeam": {
    "id": 263,
    "name": "Deportivo Alavés",
@@ -11077,15 +11077,15 @@
    "crest": "https://crests.football-data.org/285.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
