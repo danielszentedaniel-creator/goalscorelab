@@ -10454,7 +10454,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T17:24:36Z",
+  "lastUpdated": "2026-12-20T18:15:48Z",
   "homeTeam": {
    "id": 57,
    "name": "Arsenal FC",
@@ -10473,8 +10473,8 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 2,
-    "away": 1
+    "home": 3,
+    "away": 2
    },
    "halfTime": {
     "home": 2,

@@ -100,13 +100,13 @@
      "name": "Puskás Akadémia",
      "shortName": "Puskás Akadémia"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 8,
-    "draw": 1,
+    "draw": 2,
     "lost": 8,
     "goalsFor": 24,
     "goalsAgainst": 25,
-    "points": 25
+    "points": 26
    },
    {
     "position": 8,
@@ -115,13 +115,13 @@
      "name": "Zalaegerszegi TE",
      "shortName": "Zalaegerszegi TE"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 5,
-    "draw": 3,
+    "draw": 4,
     "lost": 9,
     "goalsFor": 21,
     "goalsAgainst": 27,
-    "points": 18
+    "points": 19
    },
    {
     "position": 9,

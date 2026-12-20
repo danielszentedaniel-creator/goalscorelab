@@ -10447,7 +10447,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T17:31:32Z",
+  "lastUpdated": "2026-12-20T18:16:20Z",
   "homeTeam": {
    "id": 107,
    "name": "Genoa CFC",
@@ -10470,8 +10470,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -10543,7 +10543,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11043,
+    "name": "Maurizio Mariani",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {
