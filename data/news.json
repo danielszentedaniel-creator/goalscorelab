@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-PD-82-2026-12-20",
+"date": "2026-12-20T20:23+00:00",
+"type": "forecast",
+"comp": "PD",
+"teams": [
+82
+],
+"hu": "Getafe kiesési esélye 61%-ról 45%-ra csökkent.",
+"en": "Getafe's relegation risk has fallen from 61% to 45%.",
+"link": {
+"t": "getafe"
+}
+},
+{
 "id": "rout-PD-82-2026-12-20",
 "date": "2026-12-20T19:43+00:00",
 "type": "table",
@@ -25,6 +39,36 @@
 "en": "Levante have dropped into the relegation zone (18th).",
 "link": {
 "t": "levante"
+}
+},
+{
+"id": "rep-564789",
+"date": "2026-12-20T19:30+00:00",
+"type": "report",
+"comp": "PD",
+"teams": [
+82,
+88
+],
+"hu": "Getafe az utolsó percekben győzött Levante ellen (1–0). Gólszerzők: Enes Ünal 90+1' (11m).",
+"en": "Late winner for Getafe against Levante (1–0). Scorers: Enes Ünal 90+1' (pen).",
+"link": {
+"m": "getafe-levante-2026-12-20"
+}
+},
+{
+"id": "fres-564789",
+"date": "2026-12-20T19:30+00:00",
+"type": "featured",
+"comp": "PD",
+"teams": [
+82,
+88
+],
+"hu": "Véget ért a kiemelt meccs: Getafe – Levante 1–0. A modell előrejelzése nem jött be (előrejelzés: 0-1).",
+"en": "Featured match finished: Getafe 1–0 Levante. The model got it wrong (forecast: 0-1).",
+"link": {
+"m": "getafe-levante-2026-12-20"
 }
 },
 {

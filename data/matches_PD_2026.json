@@ -10991,11 +10991,11 @@
   },
   "id": 564789,
   "utcDate": "2026-12-20T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T19:04:20Z",
+  "lastUpdated": "2026-12-20T19:36:20Z",
   "homeTeam": {
    "id": 82,
    "name": "Getafe CF",
@@ -11011,10 +11011,10 @@
    "crest": "https://crests.football-data.org/88.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "halfTime": {
@@ -11057,11 +11057,11 @@
   },
   "id": 564790,
   "utcDate": "2026-12-20T17:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T19:04:20Z",
+  "lastUpdated": "2026-12-20T19:28:52Z",
   "homeTeam": {
    "id": 263,
    "name": "Deportivo Alavés",
@@ -11080,7 +11080,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "halfTime": {
@@ -11123,11 +11123,11 @@
   },
   "id": 564796,
   "utcDate": "2026-12-20T20:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T01:32:00Z",
+  "lastUpdated": "2026-12-20T20:20:36Z",
   "homeTeam": {
    "id": 560,
    "name": "RC Deportivo La Coruña",
@@ -11143,11 +11143,11 @@
    "crest": "https://crests.football-data.org/86.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
