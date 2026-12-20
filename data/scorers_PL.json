@@ -149,7 +149,7 @@
    "venue": "Goodison Park",
    "lastUpdated": "2022-02-10T19:47:42Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 7,
   "assists": 2,
   "penalties": null
@@ -521,7 +521,7 @@
    "venue": "The American Express Community Stadium",
    "lastUpdated": "2024-07-29T17:18:23Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 4,
   "penalties": 2
@@ -614,7 +614,7 @@
    "venue": "Selhurst Park",
    "lastUpdated": "2022-02-10T19:22:36Z"
   },
-  "playedMatches": 7,
+  "playedMatches": 8,
   "goals": 5,
   "assists": null,
   "penalties": null
@@ -645,7 +645,7 @@
    "venue": "Goodison Park",
    "lastUpdated": "2022-02-10T19:47:42Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 4,
   "assists": 1,
   "penalties": null
@@ -680,6 +680,37 @@
   "goals": 4,
   "assists": 3,
   "penalties": 1
+ },
+ {
+  "player": {
+   "id": 77641,
+   "name": "Dan Ndoye",
+   "firstName": "Dan",
+   "lastName": "Ndoye",
+   "dateOfBirth": "2000-10-25",
+   "nationality": "Switzerland",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": 14,
+   "lastUpdated": "2026-06-01T11:16:32Z"
+  },
+  "team": {
+   "id": 351,
+   "name": "Nottingham Forest FC",
+   "shortName": "Nottingham",
+   "tla": "NOT",
+   "crest": "https://crests.football-data.org/351.png",
+   "address": "Pavilion Road, West Bridgeford Nottingham NG2 5GJ",
+   "website": "http://www.nottinghamforest.co.uk",
+   "founded": 1865,
+   "clubColors": "Red / White",
+   "venue": "The City Ground",
+   "lastUpdated": "2022-07-26T17:53:21Z"
+  },
+  "playedMatches": 16,
+  "goals": 4,
+  "assists": 1,
+  "penalties": null
  },
  {
   "player": {
@@ -738,7 +769,7 @@
    "venue": "The City Ground",
    "lastUpdated": "2022-07-26T17:53:21Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 4,
   "assists": null,
   "penalties": null
@@ -800,7 +831,7 @@
    "venue": "The American Express Community Stadium",
    "lastUpdated": "2024-07-29T17:18:23Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 4,
   "assists": 2,
   "penalties": null
@@ -897,36 +928,5 @@
   "goals": 4,
   "assists": null,
   "penalties": null
- },
- {
-  "player": {
-   "id": 138036,
-   "name": "Rodrigo Muniz",
-   "firstName": "",
-   "lastName": "Rodrigo Muniz",
-   "dateOfBirth": "2001-05-04",
-   "nationality": "Brazil",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:43Z"
-  },
-  "team": {
-   "id": 63,
-   "name": "Fulham FC",
-   "shortName": "Fulham",
-   "tla": "FUL",
-   "crest": "https://crests.football-data.org/63.png",
-   "address": "Craven Cottage, Stevenage Road London SW6 6HH",
-   "website": "http://www.fulhamfc.com",
-   "founded": 1879,
-   "clubColors": "White / Black",
-   "venue": "Craven Cottage",
-   "lastUpdated": "2024-07-29T17:16:11Z"
-  },
-  "playedMatches": 16,
-  "goals": 4,
-  "assists": 1,
-  "penalties": 1
  }
 ]

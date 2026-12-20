@@ -1,5 +1,20 @@
 [
 {
+"id": "rep-2327819488",
+"date": "2026-12-20T14:00+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1000490960,
+1002044886
+],
+"hu": "Három pont Győri ETO számára Honvéd ellen (2–0). Gólszerzők: Balint Selyem 32'; Daniel Štefulj 90+7'.",
+"en": "Three points for Győri ETO against Honvéd (2–0). Scorers: Balint Selyem 32'; Daniel Štefulj 90+7'.",
+"link": {
+"m": "honved-gyori-eto-2026-12-20"
+}
+},
+{
 "id": "morning-2026-12-20",
 "date": "2026-12-20T06:00+01:00",
 "type": "morning",

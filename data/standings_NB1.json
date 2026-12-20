@@ -21,6 +21,21 @@
    {
     "position": 2,
     "team": {
+     "id": 1002044886,
+     "name": "Gyori ETO FC",
+     "shortName": "Gyori ETO FC"
+    },
+    "playedGames": 18,
+    "won": 9,
+    "draw": 7,
+    "lost": 2,
+    "goalsFor": 33,
+    "goalsAgainst": 20,
+    "points": 34
+   },
+   {
+    "position": 3,
+    "team": {
      "id": 1002036376,
      "name": "Debreceni VSC",
      "shortName": "Debreceni VSC"
@@ -32,21 +47,6 @@
     "goalsFor": 38,
     "goalsAgainst": 26,
     "points": 32
-   },
-   {
-    "position": 3,
-    "team": {
-     "id": 1002044886,
-     "name": "Gyori ETO FC",
-     "shortName": "Gyori ETO FC"
-    },
-    "playedGames": 17,
-    "won": 8,
-    "draw": 7,
-    "lost": 2,
-    "goalsFor": 31,
-    "goalsAgainst": 20,
-    "points": 31
    },
    {
     "position": 4,
@@ -130,12 +130,12 @@
      "name": "Budapest Honved",
      "shortName": "Budapest Honved"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 4,
     "draw": 5,
-    "lost": 8,
+    "lost": 9,
     "goalsFor": 19,
-    "goalsAgainst": 28,
+    "goalsAgainst": 30,
     "points": 17
    },
    {
@@ -145,13 +145,13 @@
      "name": "MTK Budapest",
      "shortName": "MTK Budapest"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 4,
-    "draw": 4,
+    "draw": 5,
     "lost": 9,
     "goalsFor": 23,
     "goalsAgainst": 37,
-    "points": 16
+    "points": 17
    },
    {
     "position": 11,
@@ -160,13 +160,13 @@
      "name": "Kisvárda",
      "shortName": "Kisvárda"
     },
-    "playedGames": 17,
+    "playedGames": 18,
     "won": 3,
-    "draw": 7,
+    "draw": 8,
     "lost": 7,
     "goalsFor": 15,
     "goalsAgainst": 21,
-    "points": 16
+    "points": 17
    },
    {
     "position": 12,

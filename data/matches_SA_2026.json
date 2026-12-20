@@ -10315,7 +10315,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T14:20:36Z",
+  "lastUpdated": "2026-12-20T14:54:44Z",
   "homeTeam": {
    "id": 586,
    "name": "Torino FC",
@@ -10331,15 +10331,15 @@
    "crest": "https://crests.football-data.org/104.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
@@ -10381,7 +10381,7 @@
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T14:20:36Z",
+  "lastUpdated": "2026-12-20T14:53:40Z",
   "homeTeam": {
    "id": 454,
    "name": "Venezia FC",
@@ -10400,12 +10400,12 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -10477,7 +10477,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11065,
+    "name": "Daniele Doveri",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {

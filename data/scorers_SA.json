@@ -56,7 +56,7 @@
    "venue": "Stadio Comunale Brianteo",
    "lastUpdated": "2025-02-17T16:54:02Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 12,
   "assists": 1,
   "penalties": 3
@@ -214,6 +214,37 @@
   "playedMatches": 16,
   "goals": 7,
   "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 157538,
+   "name": "Mateo Pellegrino",
+   "firstName": "Mateo",
+   "lastName": "Pellegrino",
+   "dateOfBirth": "2001-10-22",
+   "nationality": "Argentina",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 99,
+   "name": "ACF Fiorentina",
+   "shortName": "Fiorentina",
+   "tla": "FIO",
+   "crest": "https://crests.football-data.org/99.png",
+   "address": "Viale Manfredo Fanti 4 Firenze 50137",
+   "website": "http://www.acffiorentina.it",
+   "founded": 1926,
+   "clubColors": "Purple / White",
+   "venue": "Stadio Artemio Franchi",
+   "lastUpdated": "2024-04-09T16:20:54Z"
+  },
+  "playedMatches": 16,
+  "goals": 7,
+  "assists": null,
   "penalties": null
  },
  {
@@ -397,7 +428,7 @@
    "venue": "Stadio Olimpico di Torino",
    "lastUpdated": "2024-04-09T16:20:07Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 6,
   "assists": null,
   "penalties": null
@@ -462,37 +493,6 @@
   "playedMatches": 14,
   "goals": 6,
   "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 157538,
-   "name": "Mateo Pellegrino",
-   "firstName": "Mateo",
-   "lastName": "Pellegrino",
-   "dateOfBirth": "2001-10-22",
-   "nationality": "Argentina",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:16Z"
-  },
-  "team": {
-   "id": 99,
-   "name": "ACF Fiorentina",
-   "shortName": "Fiorentina",
-   "tla": "FIO",
-   "crest": "https://crests.football-data.org/99.png",
-   "address": "Viale Manfredo Fanti 4 Firenze 50137",
-   "website": "http://www.acffiorentina.it",
-   "founded": 1926,
-   "clubColors": "Purple / White",
-   "venue": "Stadio Artemio Franchi",
-   "lastUpdated": "2024-04-09T16:20:54Z"
-  },
-  "playedMatches": 15,
-  "goals": 6,
-  "assists": null,
   "penalties": null
  },
  {
@@ -645,7 +645,7 @@
    "venue": "Sardegna Arena",
    "lastUpdated": "2024-04-09T16:20:43Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 1,
   "penalties": 1
@@ -800,7 +800,7 @@
    "venue": "Stadio Artemio Franchi",
    "lastUpdated": "2024-04-09T16:20:54Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 4,
   "assists": null,
   "penalties": null
