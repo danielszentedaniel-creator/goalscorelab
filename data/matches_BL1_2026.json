@@ -8288,7 +8288,7 @@
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T19:05:24Z",
+  "lastUpdated": "2026-12-20T19:40:36Z",
   "homeTeam": {
    "id": 6,
    "name": "FC Schalke 04",
@@ -8311,8 +8311,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
