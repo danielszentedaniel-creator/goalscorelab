@@ -1,5 +1,17 @@
 [
 {
+"id": "morning-2026-12-20",
+"date": "2026-12-20T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 20 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Brighton (68%) otthon Ipswich Town ellen. A legkiegyenlítettebb: Nottingham Forest – Everton (36% / 30% / 34%). Kiemelt meccs: Getafe – Levante (18:30).",
+"en": "20 games in the tracked competitions. Biggest favourite of the day: Brighton (68%) at home to Ipswich Town. Closest call: Nottingham Forest vs Everton (36% / 30% / 34%). Featured: Getafe vs Levante (18:30).",
+"link": {
+"m": "getafe-levante-2026-12-20"
+}
+},
+{
 "id": "goals-SA-133547-5",
 "date": "2026-12-20T02:23+00:00",
 "type": "scorers",
