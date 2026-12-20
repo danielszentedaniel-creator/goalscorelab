@@ -1,1 +1,21 @@
-{}
+{
+ "evening-2026-12-20": {
+  "caption": "🌙 Ez történt ma – dec. 20.\n\nHonvéd – Győri ETO 0–2 ✅\nBrighton – Ipswich Town 4–0 ✅\nNottingham Forest – Everton 2–1 ✅\nKisvárda – MTK 2–2 ❌\nPuskás Akadémia – ZTE 0–1 ❌\nGetafe – Levante 1–0 ❌\nA modell 6 meccsből 3 kimenetelt talált el.\n\nBeszámolók és részletek: https://goalscorelab.com\n#foci #GoalScoreLab #LaLiga #NBI #PremierLeague",
+  "created": "2026-12-20T23:03+01:00",
+  "expires": "2026-12-21T03:03+01:00",
+  "image": "/social/evening-2026-12-20.jpg",
+  "kind": "evening",
+  "link": "https://goalscorelab.com/",
+  "rows": [
+   2327819488,
+   560693,
+   560694,
+   2327820339,
+   2327822041,
+   564789
+  ],
+  "sub": "dec. 20.",
+  "title": "Ez történt ma",
+  "tries": 0
+ }
+}

@@ -11123,11 +11123,11 @@
   },
   "id": 564796,
   "utcDate": "2026-12-20T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T21:19:16Z",
+  "lastUpdated": "2026-12-20T21:57:40Z",
   "homeTeam": {
    "id": 560,
    "name": "RC Deportivo La Coruña",
@@ -11147,7 +11147,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 1
+    "away": 3
    },
    "halfTime": {
     "home": 0,
