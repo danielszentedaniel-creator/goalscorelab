@@ -10245,11 +10245,11 @@
   },
   "id": 558484,
   "utcDate": "2026-12-20T11:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T01:32:00Z",
+  "lastUpdated": "2026-12-20T11:55:00Z",
   "homeTeam": {
    "id": 99,
    "name": "ACF Fiorentina",
@@ -10265,11 +10265,11 @@
    "crest": "https://crests.football-data.org/103.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
     "home": null,
