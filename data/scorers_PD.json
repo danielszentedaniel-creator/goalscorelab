@@ -56,10 +56,10 @@
    "venue": "Estadio Santiago Bernabéu",
    "lastUpdated": "2022-02-19T08:59:31Z"
   },
-  "playedMatches": 17,
-  "goals": 15,
+  "playedMatches": 18,
+  "goals": 16,
   "assists": 3,
-  "penalties": 4
+  "penalties": 5
  },
  {
   "player": {
@@ -280,6 +280,37 @@
  },
  {
   "player": {
+   "id": 11113,
+   "name": "Lucas Boyé",
+   "firstName": "Lucas",
+   "lastName": "Boyé",
+   "dateOfBirth": "1996-02-28",
+   "nationality": "Argentina",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2024-08-05T08:21:33Z"
+  },
+  "team": {
+   "id": 263,
+   "name": "Deportivo Alavés",
+   "shortName": "Alavés",
+   "tla": "ALA",
+   "crest": "https://crests.football-data.org/263.png",
+   "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
+   "website": "http://www.alaves.com",
+   "founded": 1921,
+   "clubColors": "Blue / White",
+   "venue": "Estadio de Mendizorroza",
+   "lastUpdated": "2022-02-19T08:23:45Z"
+  },
+  "playedMatches": 16,
+  "goals": 8,
+  "assists": 1,
+  "penalties": 2
+ },
+ {
+  "player": {
    "id": 16739,
    "name": "Alejandro Grimaldo",
    "firstName": "",
@@ -335,7 +366,7 @@
    "venue": "Estadio Abanca-Riazor",
    "lastUpdated": "2024-07-29T17:11:14Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 14,
   "goals": 7,
   "assists": 2,
   "penalties": null
@@ -404,37 +435,6 @@
  },
  {
   "player": {
-   "id": 11113,
-   "name": "Lucas Boyé",
-   "firstName": "Lucas",
-   "lastName": "Boyé",
-   "dateOfBirth": "1996-02-28",
-   "nationality": "Argentina",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2024-08-05T08:21:33Z"
-  },
-  "team": {
-   "id": 263,
-   "name": "Deportivo Alavés",
-   "shortName": "Alavés",
-   "tla": "ALA",
-   "crest": "https://crests.football-data.org/263.png",
-   "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
-   "website": "http://www.alaves.com",
-   "founded": 1921,
-   "clubColors": "Blue / White",
-   "venue": "Estadio de Mendizorroza",
-   "lastUpdated": "2022-02-19T08:23:45Z"
-  },
-  "playedMatches": 15,
-  "goals": 7,
-  "assists": 1,
-  "penalties": 2
- },
- {
-  "player": {
    "id": 82516,
    "name": "Luka Sučić",
    "firstName": "Luka",
@@ -490,7 +490,7 @@
    "venue": "Estadio Manuel Martínez Valero",
    "lastUpdated": "2022-02-24T07:42:28Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 6,
   "assists": null,
   "penalties": 1
@@ -525,6 +525,37 @@
   "goals": 6,
   "assists": 6,
   "penalties": 2
+ },
+ {
+  "player": {
+   "id": 11733,
+   "name": "Toni Martínez",
+   "firstName": "",
+   "lastName": "Toni Martínez",
+   "dateOfBirth": "1997-06-30",
+   "nationality": "Spain",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-09T17:00:04Z"
+  },
+  "team": {
+   "id": 263,
+   "name": "Deportivo Alavés",
+   "shortName": "Alavés",
+   "tla": "ALA",
+   "crest": "https://crests.football-data.org/263.png",
+   "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
+   "website": "http://www.alaves.com",
+   "founded": 1921,
+   "clubColors": "Blue / White",
+   "venue": "Estadio de Mendizorroza",
+   "lastUpdated": "2022-02-19T08:23:45Z"
+  },
+  "playedMatches": 16,
+  "goals": 6,
+  "assists": null,
+  "penalties": 3
  },
  {
   "player": {
@@ -583,7 +614,7 @@
    "venue": "Estadio Santiago Bernabéu",
    "lastUpdated": "2022-02-19T08:59:31Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 5,
   "assists": 6,
   "penalties": null
@@ -645,7 +676,7 @@
    "venue": "Estadio Ciudad de Valencia",
    "lastUpdated": "2024-07-29T17:11:36Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 1,
   "penalties": null
@@ -676,7 +707,7 @@
    "venue": "Estadio Santiago Bernabéu",
    "lastUpdated": "2022-02-19T08:59:31Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 5,
   "assists": 7,
   "penalties": null
@@ -709,7 +740,7 @@
   },
   "playedMatches": 15,
   "goals": 5,
-  "assists": 3,
+  "assists": 4,
   "penalties": null
  },
  {
@@ -807,37 +838,6 @@
  },
  {
   "player": {
-   "id": 11733,
-   "name": "Toni Martínez",
-   "firstName": "",
-   "lastName": "Toni Martínez",
-   "dateOfBirth": "1997-06-30",
-   "nationality": "Spain",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-09T17:00:04Z"
-  },
-  "team": {
-   "id": 263,
-   "name": "Deportivo Alavés",
-   "shortName": "Alavés",
-   "tla": "ALA",
-   "crest": "https://crests.football-data.org/263.png",
-   "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
-   "website": "http://www.alaves.com",
-   "founded": 1921,
-   "clubColors": "Blue / White",
-   "venue": "Estadio de Mendizorroza",
-   "lastUpdated": "2022-02-19T08:23:45Z"
-  },
-  "playedMatches": 15,
-  "goals": 5,
-  "assists": null,
-  "penalties": 3
- },
- {
-  "player": {
    "id": 8474,
    "name": "Mariano Díaz",
    "firstName": "Mariano",
@@ -862,7 +862,7 @@
    "venue": "Estadio de Mendizorroza",
    "lastUpdated": "2022-02-19T08:23:45Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 4,
   "assists": 5,
   "penalties": null

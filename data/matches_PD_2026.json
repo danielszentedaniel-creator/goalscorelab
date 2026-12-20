@@ -11127,7 +11127,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T20:20:36Z",
+  "lastUpdated": "2026-12-20T21:19:16Z",
   "homeTeam": {
    "id": 560,
    "name": "RC Deportivo La Coruña",
@@ -11143,15 +11143,15 @@
    "crest": "https://crests.football-data.org/86.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {

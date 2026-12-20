@@ -8284,11 +8284,11 @@
   },
   "id": 565893,
   "utcDate": "2026-12-20T18:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 14,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T20:21:08Z",
+  "lastUpdated": "2026-12-20T20:27:32Z",
   "homeTeam": {
    "id": 6,
    "name": "FC Schalke 04",
@@ -8304,10 +8304,10 @@
    "crest": "https://crests.football-data.org/18.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "halfTime": {

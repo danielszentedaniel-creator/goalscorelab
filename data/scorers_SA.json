@@ -57,7 +57,7 @@
    "lastUpdated": "2025-02-17T16:54:02Z"
   },
   "playedMatches": 15,
-  "goals": 12,
+  "goals": 13,
   "assists": 1,
   "penalties": 3
  },
@@ -87,8 +87,8 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "lastUpdated": "2024-04-09T16:20:48Z"
   },
-  "playedMatches": 15,
-  "goals": 10,
+  "playedMatches": 16,
+  "goals": 11,
   "assists": 2,
   "penalties": null
  },
@@ -490,7 +490,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "lastUpdated": "2024-04-09T16:20:41Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 6,
   "assists": 1,
   "penalties": null
@@ -714,6 +714,37 @@
  },
  {
   "player": {
+   "id": 7905,
+   "name": "Scott McTominay",
+   "firstName": "Scott",
+   "lastName": "McTominay",
+   "dateOfBirth": "1996-12-08",
+   "nationality": "Scotland",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:32Z"
+  },
+  "team": {
+   "id": 113,
+   "name": "SSC Napoli",
+   "shortName": "Napoli",
+   "tla": "NAP",
+   "crest": "https://crests.football-data.org/113.png",
+   "address": "Centro Tecnico di Castel Volturno, Via S.S. Domitana, Km 35 Castel Volturno 81030",
+   "website": "http://www.sscnapoli.it",
+   "founded": 1904,
+   "clubColors": "Sky Blue / White",
+   "venue": "Stadio San Paolo",
+   "lastUpdated": "2025-02-17T16:51:11Z"
+  },
+  "playedMatches": 13,
+  "goals": 5,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 133547,
    "name": "Nick Woltemade",
    "firstName": "Nick",
@@ -773,6 +804,37 @@
   "goals": 4,
   "assists": 2,
   "penalties": 1
+ },
+ {
+  "player": {
+   "id": 152770,
+   "name": "Rasmus Højlund",
+   "firstName": "Rasmus",
+   "lastName": "Højlund",
+   "dateOfBirth": "2003-02-04",
+   "nationality": "Denmark",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-08-19T06:54:16Z"
+  },
+  "team": {
+   "id": 113,
+   "name": "SSC Napoli",
+   "shortName": "Napoli",
+   "tla": "NAP",
+   "crest": "https://crests.football-data.org/113.png",
+   "address": "Centro Tecnico di Castel Volturno, Via S.S. Domitana, Km 35 Castel Volturno 81030",
+   "website": "http://www.sscnapoli.it",
+   "founded": 1904,
+   "clubColors": "Sky Blue / White",
+   "venue": "Stadio San Paolo",
+   "lastUpdated": "2025-02-17T16:51:11Z"
+  },
+  "playedMatches": 15,
+  "goals": 4,
+  "assists": null,
+  "penalties": null
  },
  {
   "player": {
@@ -863,68 +925,6 @@
    "lastUpdated": "2025-02-17T16:52:41Z"
   },
   "playedMatches": 16,
-  "goals": 4,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 1911,
-   "name": "Nicolò Barella",
-   "firstName": "Nicolò",
-   "lastName": "Barella",
-   "dateOfBirth": "1997-02-07",
-   "nationality": "Italy",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-08-19T06:54:16Z"
-  },
-  "team": {
-   "id": 108,
-   "name": "FC Internazionale Milano",
-   "shortName": "Inter",
-   "tla": "INT",
-   "crest": "https://crests.football-data.org/108.png",
-   "address": "Corso Vittorio Emanuele II 9 Milano 20122",
-   "website": "http://www.inter.it",
-   "founded": 1908,
-   "clubColors": "Blue / Black",
-   "venue": "Stadio Giuseppe Meazza",
-   "lastUpdated": "2021-11-24T14:55:58Z"
-  },
-  "playedMatches": 16,
-  "goals": 4,
-  "assists": 3,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 44033,
-   "name": "Kristian Thorstvedt",
-   "firstName": "Kristian",
-   "lastName": "Thorstvedt",
-   "dateOfBirth": "1999-03-13",
-   "nationality": "Norway",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:30Z"
-  },
-  "team": {
-   "id": 471,
-   "name": "US Sassuolo Calcio",
-   "shortName": "Sassuolo",
-   "tla": "SAS",
-   "crest": "https://crests.football-data.org/471.png",
-   "address": "Piazza Risorgimento, 47 Sassuolo 41049",
-   "website": "http://www.sassuolocalcio.it",
-   "founded": 1920,
-   "clubColors": "Green / Black",
-   "venue": "Mapei Stadium - Città del Tricolore",
-   "lastUpdated": "2024-04-09T16:20:13Z"
-  },
-  "playedMatches": 15,
   "goals": 4,
   "assists": null,
   "penalties": null

@@ -187,6 +187,37 @@
  },
  {
   "player": {
+   "id": 3257,
+   "name": "Bruno Fernandes",
+   "firstName": "",
+   "lastName": "Bruno Fernandes",
+   "dateOfBirth": "1994-09-08",
+   "nationality": "Portugal",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:29Z"
+  },
+  "team": {
+   "id": 66,
+   "name": "Manchester United FC",
+   "shortName": "Man United",
+   "tla": "MUN",
+   "crest": "https://crests.football-data.org/66.png",
+   "address": "Sir Matt Busby Way Manchester M16 0RA",
+   "website": "http://www.manutd.com",
+   "founded": 1878,
+   "clubColors": "Red / White",
+   "venue": "Old Trafford",
+   "lastUpdated": "2022-02-10T19:27:46Z"
+  },
+  "playedMatches": 16,
+  "goals": 7,
+  "assists": 4,
+  "penalties": 3
+ },
+ {
+  "player": {
    "id": 4359,
    "name": "Oliver McBurnie",
    "firstName": "Oliver",
@@ -215,6 +246,37 @@
   "goals": 7,
   "assists": 3,
   "penalties": 3
+ },
+ {
+  "player": {
+   "id": 171,
+   "name": "Kai Havertz",
+   "firstName": "Kai",
+   "lastName": "Havertz",
+   "dateOfBirth": "1999-06-11",
+   "nationality": "Germany",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:31Z"
+  },
+  "team": {
+   "id": 57,
+   "name": "Arsenal FC",
+   "shortName": "Arsenal",
+   "tla": "ARS",
+   "crest": "https://crests.football-data.org/57.png",
+   "address": "75 Drayton Park London N5 1BU",
+   "website": "http://www.arsenal.com",
+   "founded": 1886,
+   "clubColors": "Red / White",
+   "venue": "Emirates Stadium",
+   "lastUpdated": "2022-02-10T19:48:56Z"
+  },
+  "playedMatches": 16,
+  "goals": 6,
+  "assists": 1,
+  "penalties": 1
  },
  {
   "player": {
@@ -280,6 +342,37 @@
  },
  {
   "player": {
+   "id": 8273,
+   "name": "Pascal Groß",
+   "firstName": "Pascal",
+   "lastName": "Groß",
+   "dateOfBirth": "1991-06-15",
+   "nationality": "Germany",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:31Z"
+  },
+  "team": {
+   "id": 397,
+   "name": "Brighton & Hove Albion FC",
+   "shortName": "Brighton Hove",
+   "tla": "BHA",
+   "crest": "https://crests.football-data.org/397.png",
+   "address": "44 North Road Brighton & Hove BN1 1YR",
+   "website": "http://www.seagulls.co.uk",
+   "founded": 1898,
+   "clubColors": "Blue / White",
+   "venue": "The American Express Community Stadium",
+   "lastUpdated": "2024-07-29T17:18:23Z"
+  },
+  "playedMatches": 16,
+  "goals": 6,
+  "assists": 4,
+  "penalties": 2
+ },
+ {
+  "player": {
    "id": 260718,
    "name": "Alysson",
    "firstName": "",
@@ -342,37 +435,6 @@
  },
  {
   "player": {
-   "id": 171,
-   "name": "Kai Havertz",
-   "firstName": "Kai",
-   "lastName": "Havertz",
-   "dateOfBirth": "1999-06-11",
-   "nationality": "Germany",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 57,
-   "name": "Arsenal FC",
-   "shortName": "Arsenal",
-   "tla": "ARS",
-   "crest": "https://crests.football-data.org/57.png",
-   "address": "75 Drayton Park London N5 1BU",
-   "website": "http://www.arsenal.com",
-   "founded": 1886,
-   "clubColors": "Red / White",
-   "venue": "Emirates Stadium",
-   "lastUpdated": "2022-02-10T19:48:56Z"
-  },
-  "playedMatches": 15,
-  "goals": 5,
-  "assists": 1,
-  "penalties": 1
- },
- {
-  "player": {
    "id": 7427,
    "name": "Martin Ødegaard",
    "firstName": "Martin",
@@ -397,7 +459,7 @@
    "venue": "Emirates Stadium",
    "lastUpdated": "2022-02-10T19:48:56Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 1,
   "penalties": 1
@@ -497,68 +559,6 @@
  },
  {
   "player": {
-   "id": 8273,
-   "name": "Pascal Groß",
-   "firstName": "Pascal",
-   "lastName": "Groß",
-   "dateOfBirth": "1991-06-15",
-   "nationality": "Germany",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 397,
-   "name": "Brighton & Hove Albion FC",
-   "shortName": "Brighton Hove",
-   "tla": "BHA",
-   "crest": "https://crests.football-data.org/397.png",
-   "address": "44 North Road Brighton & Hove BN1 1YR",
-   "website": "http://www.seagulls.co.uk",
-   "founded": 1898,
-   "clubColors": "Blue / White",
-   "venue": "The American Express Community Stadium",
-   "lastUpdated": "2024-07-29T17:18:23Z"
-  },
-  "playedMatches": 16,
-  "goals": 5,
-  "assists": 4,
-  "penalties": 2
- },
- {
-  "player": {
-   "id": 3257,
-   "name": "Bruno Fernandes",
-   "firstName": "",
-   "lastName": "Bruno Fernandes",
-   "dateOfBirth": "1994-09-08",
-   "nationality": "Portugal",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 66,
-   "name": "Manchester United FC",
-   "shortName": "Man United",
-   "tla": "MUN",
-   "crest": "https://crests.football-data.org/66.png",
-   "address": "Sir Matt Busby Way Manchester M16 0RA",
-   "website": "http://www.manutd.com",
-   "founded": 1878,
-   "clubColors": "Red / White",
-   "venue": "Old Trafford",
-   "lastUpdated": "2022-02-10T19:27:46Z"
-  },
-  "playedMatches": 15,
-  "goals": 5,
-  "assists": 4,
-  "penalties": 2
- },
- {
-  "player": {
    "id": 8626,
    "name": "Bryan Mbeumo",
    "firstName": "Bryan",
@@ -583,9 +583,40 @@
    "venue": "Old Trafford",
    "lastUpdated": "2022-02-10T19:27:46Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 151095,
+   "name": "Liam Delap",
+   "firstName": "Liam",
+   "lastName": "Delap",
+   "dateOfBirth": "2003-02-08",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:42Z"
+  },
+  "team": {
+   "id": 351,
+   "name": "Nottingham Forest FC",
+   "shortName": "Nottingham",
+   "tla": "NOT",
+   "crest": "https://crests.football-data.org/351.png",
+   "address": "Pavilion Road, West Bridgeford Nottingham NG2 5GJ",
+   "website": "http://www.nottinghamforest.co.uk",
+   "founded": 1865,
+   "clubColors": "Red / White",
+   "venue": "The City Ground",
+   "lastUpdated": "2022-07-26T17:53:21Z"
+  },
+  "playedMatches": 14,
+  "goals": 5,
+  "assists": null,
   "penalties": null
  },
  {
@@ -745,37 +776,6 @@
  },
  {
   "player": {
-   "id": 151095,
-   "name": "Liam Delap",
-   "firstName": "Liam",
-   "lastName": "Delap",
-   "dateOfBirth": "2003-02-08",
-   "nationality": "England",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:42Z"
-  },
-  "team": {
-   "id": 351,
-   "name": "Nottingham Forest FC",
-   "shortName": "Nottingham",
-   "tla": "NOT",
-   "crest": "https://crests.football-data.org/351.png",
-   "address": "Pavilion Road, West Bridgeford Nottingham NG2 5GJ",
-   "website": "http://www.nottinghamforest.co.uk",
-   "founded": 1865,
-   "clubColors": "Red / White",
-   "venue": "The City Ground",
-   "lastUpdated": "2022-07-26T17:53:21Z"
-  },
-  "playedMatches": 14,
-  "goals": 4,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
    "id": 213072,
    "name": "Mohamed Belloumi",
    "firstName": "Mohamed",
@@ -900,33 +900,33 @@
  },
  {
   "player": {
-   "id": 3992,
-   "name": "James Maddison",
-   "firstName": "James",
-   "lastName": "Maddison",
-   "dateOfBirth": "1996-11-23",
-   "nationality": "England",
+   "id": 178951,
+   "name": "Diego Gómez",
+   "firstName": "Diego",
+   "lastName": "Gómez",
+   "dateOfBirth": "2003-03-27",
+   "nationality": "Paraguay",
    "section": "Midfield",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:42Z"
+   "lastUpdated": "2026-06-01T11:16:31Z"
   },
   "team": {
-   "id": 73,
-   "name": "Tottenham Hotspur FC",
-   "shortName": "Tottenham",
-   "tla": "TOT",
-   "crest": "https://crests.football-data.org/73.png",
-   "address": "Bill Nicholson Way, 748 High Road London N17 0AP",
-   "website": "http://www.tottenhamhotspur.com",
-   "founded": 1882,
-   "clubColors": "Navy Blue / White",
-   "venue": "Tottenham Hotspur Stadium",
-   "lastUpdated": "2024-05-11T21:39:03Z"
+   "id": 397,
+   "name": "Brighton & Hove Albion FC",
+   "shortName": "Brighton Hove",
+   "tla": "BHA",
+   "crest": "https://crests.football-data.org/397.png",
+   "address": "44 North Road Brighton & Hove BN1 1YR",
+   "website": "http://www.seagulls.co.uk",
+   "founded": 1898,
+   "clubColors": "Blue / White",
+   "venue": "The American Express Community Stadium",
+   "lastUpdated": "2024-07-29T17:18:23Z"
   },
-  "playedMatches": 13,
+  "playedMatches": 16,
   "goals": 4,
-  "assists": null,
+  "assists": 4,
   "penalties": null
  }
 ]

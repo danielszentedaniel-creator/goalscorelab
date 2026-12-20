@@ -1,5 +1,89 @@
 [
 {
+"id": "swing-BL1-6-2026-12-20",
+"date": "2026-12-20T21:21+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+6
+],
+"hu": "Schalke kiesési esélye 49%-ról 29%-ra csökkent.",
+"en": "Schalke's relegation risk has fallen from 49% to 29%.",
+"link": {
+"t": "schalke"
+}
+},
+{
+"id": "swing-BL1-28-2026-12-20",
+"date": "2026-12-20T21:21+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+28
+],
+"hu": "Union Berlin kiesési esélye 70%-ról 80%-ra nőtt.",
+"en": "Union Berlin's relegation risk has risen from 70% to 80%.",
+"link": {
+"t": "union-berlin"
+}
+},
+{
+"id": "swing-BL1-18-2026-12-20",
+"date": "2026-12-20T21:21+00:00",
+"type": "forecast",
+"comp": "BL1",
+"teams": [
+18
+],
+"hu": "Gladbach kiesési esélye 61%-ról 72%-ra nőtt.",
+"en": "Gladbach's relegation risk has risen from 61% to 72%.",
+"link": {
+"t": "gladbach"
+}
+},
+{
+"id": "goals-SA-7905-5",
+"date": "2026-12-20T21:21+00:00",
+"type": "scorers",
+"comp": "SA",
+"teams": [
+113
+],
+"hu": "Scott McTominay (Napoli) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Scott McTominay (Napoli) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "napoli"
+}
+},
+{
+"id": "goals-PL-151095-5",
+"date": "2026-12-20T21:21+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+351
+],
+"hu": "Liam Delap (Nottingham) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Liam Delap (Nottingham) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "nottingham-forest"
+}
+},
+{
+"id": "goals-BL1-99042-5",
+"date": "2026-12-20T21:21+00:00",
+"type": "scorers",
+"comp": "BL1",
+"teams": [
+2
+],
+"hu": "Adam Hložek (Hoffenheim) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Adam Hložek (Hoffenheim) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "hoffenheim"
+}
+},
+{
 "id": "swing-PD-82-2026-12-20",
 "date": "2026-12-20T20:23+00:00",
 "type": "forecast",
@@ -83,6 +167,21 @@
 "en": "Udinese's relegation risk has fallen from 52% to 35%.",
 "link": {
 "t": "udinese"
+}
+},
+{
+"id": "rep-2327822041",
+"date": "2026-12-20T18:30+00:00",
+"type": "report",
+"comp": "NB1",
+"teams": [
+1002035525,
+1002055098
+],
+"hu": "ZTE győzött Puskás Akadémia ellen (1–0). Gólszerzők: Jose Manuel Calderon Portillo 48'.",
+"en": "Victory for ZTE against Puskás Akadémia (1–0). Scorers: Jose Manuel Calderon Portillo 48'.",
+"link": {
+"m": "puskas-akademia-zte-2026-12-20"
 }
 },
 {
