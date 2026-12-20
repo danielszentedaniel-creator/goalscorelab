@@ -1718,7 +1718,7 @@
  {
   "id": 2327822041,
   "utcDate": "2026-12-20T16:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "stage": "REGULAR_SEASON",
   "matchday": 18,
   "homeTeam": {
@@ -1736,15 +1736,15 @@
   "venue": null,
   "score": {
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   }
  },
  {
   "id": 2327820339,
   "utcDate": "2026-12-20T14:15:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "stage": "REGULAR_SEASON",
   "matchday": 18,
   "homeTeam": {
@@ -1762,7 +1762,7 @@
   "venue": null,
   "score": {
    "fullTime": {
-    "home": 0,
+    "home": 2,
     "away": 2
    }
   }

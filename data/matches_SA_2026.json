@@ -10311,11 +10311,11 @@
   },
   "id": 558487,
   "utcDate": "2026-12-20T14:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T15:41:40Z",
+  "lastUpdated": "2026-12-20T16:10:16Z",
   "homeTeam": {
    "id": 586,
    "name": "Torino FC",
@@ -10334,7 +10334,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 2,
+    "home": 1,
     "away": 0
    },
    "halfTime": {
@@ -10377,11 +10377,11 @@
   },
   "id": 558488,
   "utcDate": "2026-12-20T14:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-20T15:41:40Z",
+  "lastUpdated": "2026-12-20T15:59:48Z",
   "homeTeam": {
    "id": 454,
    "name": "Venezia FC",
