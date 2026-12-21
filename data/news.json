@@ -1,5 +1,17 @@
 [
 {
+"id": "week-2026-12-21",
+"date": "2026-12-21T08:00+00:00",
+"type": "weekly",
+"comp": null,
+"teams": [],
+"hu": "Heti összefoglaló: a modell az elmúlt hét 48 meccséből 28 esetben jól jósolta meg a kimenetelt (58%). A hét legnagyobb meglepetése: Juventus – Monza 1–2 (a modell szerint 17% esélye volt).",
+"en": "Weekly round-up: the model called 28 of last week's 48 matches correctly (58%). Biggest upset: Juventus 1–2 Monza (a 17% chance according to the model).",
+"link": {
+"m": "juventus-monza-2026-12-14"
+}
+},
+{
 "id": "evening-2026-12-20",
 "date": "2026-12-20T22:03+00:00",
 "type": "evening",
