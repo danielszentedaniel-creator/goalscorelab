@@ -11193,7 +11193,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-21T20:21:40Z",
+  "lastUpdated": "2026-12-21T20:57:56Z",
   "homeTeam": {
    "id": 77,
    "name": "Athletic Club",
@@ -11216,8 +11216,8 @@
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {

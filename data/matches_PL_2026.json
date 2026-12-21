@@ -10516,11 +10516,11 @@
   },
   "id": 560701,
   "utcDate": "2026-12-21T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "PAUSED",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-21T20:22:44Z",
+  "lastUpdated": "2026-12-21T20:53:40Z",
   "homeTeam": {
    "id": 61,
    "name": "Chelsea FC",
@@ -10540,11 +10540,11 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 1
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    }
   },
   "odds": {
