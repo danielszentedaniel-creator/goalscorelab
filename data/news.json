@@ -1,5 +1,29 @@
 [
 {
+"id": "swing-PD-90-2026-12-21",
+"date": "2026-12-21T22:27+00:00",
+"type": "forecast",
+"comp": "PD",
+"teams": [
+90
+],
+"hu": "Real Betis esélye az első négy helyre 58%-ról 46%-ra csökkent.",
+"en": "Real Betis's top-4 chance has fallen from 58% to 46%.",
+"link": {
+"t": "real-betis"
+}
+},
+{
+"id": "evening-2026-12-21",
+"date": "2026-12-21T22:27+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 2 meccs ért véget, összesen 5 gól esett (meccsenként 2,5). A nap legnagyobb győzelme: Chelsea – Aston Villa 0–2. A modell 2 meccsből 0 kimenetelét találta el.",
+"en": "2 matches finished with 5 goals in total (2.5 per game). Biggest win: Chelsea 0–2 Aston Villa. The model called 0 of 2 outcomes correctly.",
+"link": null
+},
+{
 "id": "week-2026-12-21",
 "date": "2026-12-21T08:00+00:00",
 "type": "weekly",
