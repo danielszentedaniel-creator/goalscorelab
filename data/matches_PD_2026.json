@@ -11193,7 +11193,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-21T20:57:56Z",
+  "lastUpdated": "2026-12-21T21:44:52Z",
   "homeTeam": {
    "id": 77,
    "name": "Athletic Club",
@@ -11209,10 +11209,10 @@
    "crest": "https://crests.football-data.org/90.png"
   },
   "score": {
-   "winner": "AWAY_TEAM",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 2,
     "away": 1
    },
    "halfTime": {
