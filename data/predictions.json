@@ -74203,5 +74203,71 @@
   "score": "2-1",
   "reliability": "magas",
   "made_at": "2026-12-20T21:21:53+00:00"
+ },
+ "2327879909": {
+  "xg_home": 1.67,
+  "xg_away": 1.54,
+  "p_home": 0.402,
+  "p_draw": 0.25,
+  "p_away": 0.347,
+  "pick": "1",
+  "score": "2-1",
+  "reliability": "magas",
+  "made_at": "2026-12-21T08:50:42+00:00"
+ },
+ "2327880760": {
+  "xg_home": 1.25,
+  "xg_away": 1.67,
+  "p_home": 0.278,
+  "p_draw": 0.259,
+  "p_away": 0.463,
+  "pick": "2",
+  "score": "1-2",
+  "reliability": "magas",
+  "made_at": "2026-12-21T08:50:42+00:00"
+ },
+ "2327881611": {
+  "xg_home": 1.41,
+  "xg_away": 2.18,
+  "p_home": 0.238,
+  "p_draw": 0.218,
+  "p_away": 0.544,
+  "pick": "2",
+  "score": "1-2",
+  "reliability": "magas",
+  "made_at": "2026-12-21T08:50:42+00:00"
+ },
+ "2327882462": {
+  "xg_home": 0.99,
+  "xg_away": 2.09,
+  "p_home": 0.164,
+  "p_draw": 0.219,
+  "p_away": 0.617,
+  "pick": "2",
+  "score": "0-2",
+  "reliability": "magas",
+  "made_at": "2026-12-21T08:50:42+00:00"
+ },
+ "2327883313": {
+  "xg_home": 1.44,
+  "xg_away": 1.12,
+  "p_home": 0.436,
+  "p_draw": 0.282,
+  "p_away": 0.282,
+  "pick": "1",
+  "score": "1-0",
+  "reliability": "magas",
+  "made_at": "2026-12-21T08:50:42+00:00"
+ },
+ "2327884164": {
+  "xg_home": 1.49,
+  "xg_away": 1.46,
+  "p_home": 0.375,
+  "p_draw": 0.263,
+  "p_away": 0.361,
+  "pick": "1",
+  "score": "2-1",
+  "reliability": "magas",
+  "made_at": "2026-12-21T08:50:42+00:00"
  }
 }
