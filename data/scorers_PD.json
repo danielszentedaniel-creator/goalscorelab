@@ -57,8 +57,8 @@
    "lastUpdated": "2022-02-19T08:59:31Z"
   },
   "playedMatches": 18,
-  "goals": 16,
-  "assists": 3,
+  "goals": 17,
+  "assists": 4,
   "penalties": 5
  },
  {
@@ -435,6 +435,37 @@
  },
  {
   "player": {
+   "id": 125010,
+   "name": "Jude Bellingham",
+   "firstName": "Jude",
+   "lastName": "Bellingham",
+   "dateOfBirth": "2003-06-29",
+   "nationality": "England",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:29Z"
+  },
+  "team": {
+   "id": 86,
+   "name": "Real Madrid CF",
+   "shortName": "Real Madrid",
+   "tla": "RMA",
+   "crest": "https://crests.football-data.org/86.png",
+   "address": "Avenida Concha Espina, 1 Madrid 28036",
+   "website": "http://www.realmadrid.com",
+   "founded": 1902,
+   "clubColors": "White / Purple",
+   "venue": "Estadio Santiago Bernabéu",
+   "lastUpdated": "2022-02-19T08:59:31Z"
+  },
+  "playedMatches": 17,
+  "goals": 6,
+  "assists": 6,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 82516,
    "name": "Luka Sučić",
    "firstName": "Luka",
@@ -590,37 +621,6 @@
  },
  {
   "player": {
-   "id": 125010,
-   "name": "Jude Bellingham",
-   "firstName": "Jude",
-   "lastName": "Bellingham",
-   "dateOfBirth": "2003-06-29",
-   "nationality": "England",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 86,
-   "name": "Real Madrid CF",
-   "shortName": "Real Madrid",
-   "tla": "RMA",
-   "crest": "https://crests.football-data.org/86.png",
-   "address": "Avenida Concha Espina, 1 Madrid 28036",
-   "website": "http://www.realmadrid.com",
-   "founded": 1902,
-   "clubColors": "White / Purple",
-   "venue": "Estadio Santiago Bernabéu",
-   "lastUpdated": "2022-02-19T08:59:31Z"
-  },
-  "playedMatches": 17,
-  "goals": 5,
-  "assists": 6,
-  "penalties": null
- },
- {
-  "player": {
    "id": 171964,
    "name": "Giuliano Simeone",
    "firstName": "Giuliano",
@@ -709,7 +709,7 @@
   },
   "playedMatches": 18,
   "goals": 5,
-  "assists": 7,
+  "assists": 8,
   "penalties": null
  },
  {
