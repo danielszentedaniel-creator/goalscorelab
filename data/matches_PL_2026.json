@@ -10516,11 +10516,11 @@
   },
   "id": 560701,
   "utcDate": "2026-12-21T20:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 16,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-21T00:20:28Z",
+  "lastUpdated": "2026-12-21T20:22:44Z",
   "homeTeam": {
    "id": 61,
    "name": "Chelsea FC",
@@ -10536,11 +10536,11 @@
    "crest": "https://crests.football-data.org/58.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "halfTime": {
     "home": null,
