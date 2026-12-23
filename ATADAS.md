@@ -14,7 +14,8 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v35** (cikk: Arsenal–Manchester United előzetes, dec. 20., ez hozza az első Reels-videót; kiejtési szótár bővítése;
+- Az utolsó kiadott csomag: **v36** (cikk: Newcastle–Manchester City előzetes, dec. 26. 21:00, Reels-videóval; kiejtési szótár bővítése; 2026-12-23).
+  Előtte **v35** (cikk: Arsenal–Manchester United előzetes, dec. 20., ez hozza az első Reels-videót; kiejtési szótár bővítése;
   doksi: Azure-régió northeurope, hangpróba-terv; kód nem változott; 2026-12-19).
   Előtte **v34** (hangos Reels-videó az „Új cikk” posztokhoz: `src/reels.py`, Azure Speech hang, saját háttérzene; 2026-12-19).
   Előtte v33 (első saját cikk: `cikkek/ujpest-ferencvaros-derbi-elozetes.md`, Újpest–Ferencváros előzetes, 2026-12-19; kód nem változott).
@@ -38,7 +39,7 @@
   első poszt 9:42 „Mai meccsek”, FB + IG). Működése: DOKUMENTACIO.md 11. pont.
 - **Hangos videó (v34)**: ha egy cikkhez meccs tartozik, az „Új cikk” poszt Reels-videó (FB + IG), magyar hanggal
   (Azure Speech, Secrets: `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`). Kulcs vagy hiba esetén a régi képes poszt megy. Kiejtés: `data/kiejtes.json`.
-  Részletek: DOKUMENTACIO.md 11/a. **Élesben még nem próbált** (Azure-hang és Reels-feltöltés); az első videó 2026-12-20-án megy ki. Azure-régió: northeurope.
+  Részletek: DOKUMENTACIO.md 11/a. **Élesben kipróbálva**: az első videó 2026-12-20-án 10:17-kor rendben kiment (FB + IG Reels). Azure-régió: northeurope.
 - Telegram-poszt (`src/telegram.py`): **nincs beállítva** (nincs `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID`), kikapcsolva.
 - Látogatottság: GoatCounter. Fiókok listája: Claude Doc „GoalScoreLab – fiókok és szolgáltatások”.
 
