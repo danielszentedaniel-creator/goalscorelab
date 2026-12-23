@@ -8,40 +8,6 @@
  "last_live": "2026-12-20T17:33:11+00:00",
  "detail_tries": {},
  "day_lists": {
-  "2486|2026-02-17": [
-   {
-    "id": 1289705751,
-    "date": "2026-02-17T20:00:00.000Z",
-    "home": "Monaco",
-    "away": "Paris Saint Germain"
-   },
-   {
-    "id": 1289704900,
-    "date": "2026-02-17T20:00:00.000Z",
-    "home": "Borussia Dortmund",
-    "away": "Atalanta"
-   },
-   {
-    "id": 1289704049,
-    "date": "2026-02-17T20:00:00.000Z",
-    "home": "Benfica",
-    "away": "Real Madrid"
-   },
-   {
-    "id": 1289703198,
-    "date": "2026-02-17T17:45:00.000Z",
-    "home": "Galatasaray",
-    "away": "Juventus"
-   }
-  ],
-  "119924|2026-02-16": [
-   {
-    "id": 1183786036,
-    "date": "2026-02-16T20:00:00.000Z",
-    "home": "Girona",
-    "away": "Barcelona"
-   }
-  ],
   "115669|2026-02-16": [
    {
     "id": 1172767288,
