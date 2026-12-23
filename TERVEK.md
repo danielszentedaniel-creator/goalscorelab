@@ -112,7 +112,8 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
   Azure Speech magyar hanggal, saját háttérzenével. Ingyenes keret: havi 500 ezer karakter, egy videó kb. 500.
 - **Hangpróba** (a tulajdonos döntése, 2026-12-19): 1–2 hétig Noémi (`hu-HU-NoemiNeural`, az alapérték), utána ugyanannyi ideig
   Tamás (Variable `AZURE_SPEECH_VOICE` = `hu-HU-TamasNeural`), és a Reels-nézettség alapján döntünk. Tempó most +6% (`src/reels.py`).
-- Első videó: Arsenal–Manchester United előzetes (cikk: `cikkek/arsenal-manchester-united-elozetes.md`, kimegy 2026-12-20 10 óra után).
+- Első videó: Arsenal–Manchester United előzetes, 2026-12-20 10:17, FB + IG Reels, hiba nélkül. Második: Newcastle–Manchester City (2026-12-26).
+- Apró javítási ötlet („mehet” kell): a videó tabellaképén mindig látszódjon az éllovas is (most csak a két csapat környéke).
 - Az első éles videó után ellenőrizni: kiejtés (csapat- és játékosnevek → `data/kiejtes.json`), hossz (cél 30–35 mp),
   Facebook szerzői jogi ellenőrzés eredménye, Instagram-elérés a képes posztokhoz képest.
 - Lehetséges bővítés („mehet” kell): videó a kiemelt meccsekhez cikk nélkül is (derbi, rangadó), heti mérleg-videó,
