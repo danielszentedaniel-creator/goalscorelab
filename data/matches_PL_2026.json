@@ -10586,7 +10586,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T13:03:16Z",
+  "lastUpdated": "2026-12-26T13:44:52Z",
   "homeTeam": {
    "id": 58,
    "name": "Aston Villa FC",
@@ -10605,12 +10605,12 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 0
    }
   },
   "odds": {
