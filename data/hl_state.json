@@ -8,58 +8,6 @@
  "last_live": "2026-12-20T17:33:11+00:00",
  "detail_tries": {},
  "day_lists": {
-  "67162|2026-02-14": [
-   {
-    "id": 1181617688,
-    "date": "2026-02-14T17:30:00.000Z",
-    "home": "VfB Stuttgart",
-    "away": "FC Koln"
-   },
-   {
-    "id": 1181618539,
-    "date": "2026-02-14T14:30:00.000Z",
-    "home": "Werder Bremen",
-    "away": "Bayern Munich"
-   },
-   {
-    "id": 1181615986,
-    "date": "2026-02-14T14:30:00.000Z",
-    "home": "1899 Hoffenheim",
-    "away": "SC Freiburg"
-   },
-   {
-    "id": 1181615135,
-    "date": "2026-02-14T14:30:00.000Z",
-    "home": "Hamburger SV",
-    "away": "Union Berlin"
-   },
-   {
-    "id": 1181614284,
-    "date": "2026-02-14T14:30:00.000Z",
-    "home": "Eintracht Frankfurt",
-    "away": "Borussia Mönchengladbach"
-   },
-   {
-    "id": 1181612582,
-    "date": "2026-02-14T14:30:00.000Z",
-    "home": "Bayer Leverkusen",
-    "away": "FC St. Pauli"
-   }
-  ],
-  "52695|2026-02-13": [
-   {
-    "id": 1181097727,
-    "date": "2026-02-13T20:05:00.000Z",
-    "home": "Monaco",
-    "away": "Nantes"
-   },
-   {
-    "id": 1181099429,
-    "date": "2026-02-13T18:00:00.000Z",
-    "home": "Rennes FC",
-    "away": "Paris Saint Germain"
-   }
-  ],
   "119924|2026-02-13": [
    {
     "id": 1183783483,
