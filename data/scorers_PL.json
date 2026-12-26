@@ -25,9 +25,9 @@
    "venue": "Etihad Stadium",
    "lastUpdated": "2022-02-10T19:48:37Z"
   },
-  "playedMatches": 16,
-  "goals": 15,
-  "assists": null,
+  "playedMatches": 17,
+  "goals": 16,
+  "assists": 1,
   "penalties": 1
  },
  {
@@ -118,7 +118,7 @@
    "venue": "St. James' Park",
    "lastUpdated": "2022-09-28T18:51:07Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 8,
   "assists": 3,
   "penalties": 1
@@ -583,7 +583,7 @@
    "venue": "Etihad Stadium",
    "lastUpdated": "2022-02-10T19:48:37Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": 2,
   "penalties": null
