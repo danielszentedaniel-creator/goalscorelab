@@ -1,5 +1,19 @@
 [
 {
+"id": "swing-PL-397-2026-12-26",
+"date": "2026-12-26T19:58+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+397
+],
+"hu": "Brighton esélye az első négy helyre 75%-ról 85%-ra nőtt.",
+"en": "Brighton's top-4 chance has risen from 75% to 85%.",
+"link": {
+"t": "brighton"
+}
+},
+{
 "id": "swing-PL-71-2026-12-26",
 "date": "2026-12-26T17:05+00:00",
 "type": "forecast",
