@@ -1,1 +1,29 @@
-{}
+{
+ "art-newcastle-manchester-city-elozetes": {
+  "caption": "📝 Newcastle–Manchester City: a forma csapata fogadja a második helyezettet\n\nModellünk szerint City 46%, döntetlen 24%, Newcastle 30%. Forma, tabella, Haaland.\n\nOlvasd el: https://goalscorelab.com/cikkek/newcastle-manchester-city-elozetes/\n\nStatisztikai előrejelzés, nem fogadási tanács.\n#foci #GoalScoreLab",
+  "created": "2026-12-26T10:23+01:00",
+  "expires": "2026-12-26T14:23+01:00",
+  "image": "/social/art-newcastle-manchester-city-elozetes.jpg",
+  "kicker": "Új cikk",
+  "kind": "article",
+  "lines": [
+   "Modellünk szerint City 46%, döntetlen 24%, Newcastle 30%. Forma, tabella, Haaland."
+  ],
+  "link": "https://goalscorelab.com/cikkek/newcastle-manchester-city-elozetes/",
+  "match_slug": "newcastle-man-city-2026-12-26",
+  "title": "Newcastle–Manchester City: a forma csapata fogadja a második helyezettet",
+  "tries": 0,
+  "video": "/social/art-newcastle-manchester-city-elozetes.mp4",
+  "video_info": {
+   "seconds": 64.7,
+   "slides": [
+    "title",
+    "probs",
+    "table",
+    "form",
+    "scorers",
+    "end"
+   ]
+  }
+ }
+}
