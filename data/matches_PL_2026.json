@@ -10582,11 +10582,11 @@
   },
   "id": 560702,
   "utcDate": "2026-12-26T12:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T00:20:28Z",
+  "lastUpdated": "2026-12-26T13:03:16Z",
   "homeTeam": {
    "id": 58,
    "name": "Aston Villa FC",
@@ -10602,11 +10602,11 @@
    "crest": "https://crests.football-data.org/341.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -10682,7 +10682,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11378,
+    "name": "Tony Harrington",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -10741,7 +10748,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 214210,
+    "name": "Thomas Kirk",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -10800,7 +10814,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 213813,
+    "name": "Sam Barrott",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -10859,7 +10880,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11327,
+    "name": "John Brooks",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
