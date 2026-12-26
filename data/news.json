@@ -1,5 +1,37 @@
 [
 {
+"id": "fpre-564805",
+"date": "2026-12-26T20:27+00:00",
+"type": "preview",
+"comp": "PD",
+"teams": [
+80,
+81
+],
+"hu": "Kiemelt meccs érkezik – barcelonai derbi: Espanyol – Barcelona (jan. 2. 21:00). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up – the Barcelona derby: Espanyol vs Barcelona (2 Jan, 21:00). Full preview on the match page.",
+"link": {
+"m": "espanyol-barcelona-2027-01-02",
+"kick": "2027-01-02T20:00:00+00:00"
+}
+},
+{
+"id": "fpre-559590",
+"date": "2026-12-26T20:27+00:00",
+"type": "preview",
+"comp": "FL1",
+"teams": [
+548,
+522
+],
+"hu": "Kiemelt meccs érkezik – Côte d'Azur-derbi: Monaco – Nice (jan. 2. 21:00). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up – the Côte d'Azur derby: Monaco vs Nice (2 Jan, 21:00). Full preview on the match page.",
+"link": {
+"m": "monaco-nice-2027-01-02",
+"kick": "2027-01-02T20:00:00+00:00"
+}
+},
+{
 "id": "swing-PL-397-2026-12-26",
 "date": "2026-12-26T19:58+00:00",
 "type": "forecast",
