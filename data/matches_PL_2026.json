@@ -10982,7 +10982,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T20:24:52Z",
+  "lastUpdated": "2026-12-26T20:54:44Z",
   "homeTeam": {
    "id": 67,
    "name": "Newcastle United FC",
@@ -11001,12 +11001,12 @@
    "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 1
+    "home": 1,
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    }
   },
   "odds": {
