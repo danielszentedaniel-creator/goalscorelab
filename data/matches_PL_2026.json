@@ -10652,7 +10652,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T15:53:56Z",
+  "lastUpdated": "2026-12-26T16:28:04Z",
   "homeTeam": {
    "id": 62,
    "name": "Everton FC",
@@ -10718,7 +10718,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T15:53:56Z",
+  "lastUpdated": "2026-12-26T16:28:04Z",
   "homeTeam": {
    "id": 63,
    "name": "Fulham FC",
@@ -10738,7 +10738,7 @@
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 1
+    "away": 3
    },
    "halfTime": {
     "home": 0,
@@ -10784,7 +10784,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T15:52:52Z",
+  "lastUpdated": "2026-12-26T16:28:04Z",
   "homeTeam": {
    "id": 73,
    "name": "Tottenham Hotspur FC",
@@ -10850,7 +10850,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T15:53:56Z",
+  "lastUpdated": "2026-12-26T16:28:04Z",
   "homeTeam": {
    "id": 349,
    "name": "Ipswich Town FC",
