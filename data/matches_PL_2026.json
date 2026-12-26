@@ -10916,7 +10916,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T18:44:04Z",
+  "lastUpdated": "2026-12-26T19:21:56Z",
   "homeTeam": {
    "id": 322,
    "name": "Hull City AFC",
@@ -10932,10 +10932,10 @@
    "crest": "https://crests.football-data.org/64.png"
   },
   "score": {
-   "winner": "AWAY_TEAM",
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 1,
     "away": 1
    },
    "halfTime": {
