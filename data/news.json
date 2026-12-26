@@ -1,5 +1,15 @@
 [
 {
+"id": "evening-2026-12-26",
+"date": "2026-12-26T22:38+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 7 meccs ért véget, összesen 14 gól esett (meccsenként 2,0). A nap legnagyobb győzelme: Fulham – Brighton 0–4. A modell 7 meccsből 4 kimenetelét találta el.",
+"en": "7 matches finished with 14 goals in total (2.0 per game). Biggest win: Fulham 0–4 Brighton. The model called 4 of 7 outcomes correctly.",
+"link": null
+},
+{
 "id": "fpre-564805",
 "date": "2026-12-26T20:27+00:00",
 "type": "preview",

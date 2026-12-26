@@ -10978,11 +10978,11 @@
   },
   "id": 560707,
   "utcDate": "2026-12-26T20:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T21:59:48Z",
+  "lastUpdated": "2026-12-26T22:05:08Z",
   "homeTeam": {
    "id": 67,
    "name": "Newcastle United FC",
