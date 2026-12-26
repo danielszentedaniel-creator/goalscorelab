@@ -1,6 +1,6 @@
 {
  "day": "2026-12-26",
- "used": 6,
+ "used": 8,
  "league_id": 231405,
  "league_name": "NB I",
  "last_full": "2026-12-26T06:16:41+00:00",
@@ -8547,6 +8547,50 @@
     "home": "Athletic Club",
     "away": "Real Betis"
    }
+  ],
+  "33973|2026-12-26": [
+   {
+    "id": 1325463069,
+    "date": "2026-12-26T20:00:00.000Z",
+    "home": "Newcastle United",
+    "away": "Manchester City"
+   },
+   {
+    "id": 1325460516,
+    "date": "2026-12-26T17:30:00.000Z",
+    "home": "Hull City",
+    "away": "Liverpool"
+   },
+   {
+    "id": 1325463920,
+    "date": "2026-12-26T15:00:00.000Z",
+    "home": "Tottenham",
+    "away": "Bournemouth"
+   },
+   {
+    "id": 1325461367,
+    "date": "2026-12-26T15:00:00.000Z",
+    "home": "Ipswich",
+    "away": "Brentford"
+   },
+   {
+    "id": 1325459665,
+    "date": "2026-12-26T15:00:00.000Z",
+    "home": "Fulham",
+    "away": "Brighton"
+   },
+   {
+    "id": 1325458814,
+    "date": "2026-12-26T15:00:00.000Z",
+    "home": "Everton",
+    "away": "Sunderland"
+   },
+   {
+    "id": 1325456261,
+    "date": "2026-12-26T12:30:00.000Z",
+    "home": "Aston Villa",
+    "away": "Leeds"
+   }
   ]
  },
  "league_ids": {
@@ -8868,7 +8912,8 @@
   "558483": 1319254173,
   "564796": 1336493731,
   "560701": 1325451155,
-  "564788": 1336491178
+  "564788": 1336491178,
+  "560702": 1325456261
  },
  "mk_tries": {
   "559598": 2,
