@@ -10652,7 +10652,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T15:21:56Z",
+  "lastUpdated": "2026-12-26T15:53:56Z",
   "homeTeam": {
    "id": 62,
    "name": "Everton FC",
@@ -10668,15 +10668,15 @@
    "crest": "https://crests.football-data.org/71.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
@@ -10718,7 +10718,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T15:21:56Z",
+  "lastUpdated": "2026-12-26T15:53:56Z",
   "homeTeam": {
    "id": 63,
    "name": "Fulham FC",
@@ -10741,8 +10741,8 @@
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
@@ -10784,7 +10784,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T15:21:56Z",
+  "lastUpdated": "2026-12-26T15:52:52Z",
   "homeTeam": {
    "id": 73,
    "name": "Tottenham Hotspur FC",
@@ -10807,8 +10807,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
@@ -10850,7 +10850,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T15:21:56Z",
+  "lastUpdated": "2026-12-26T15:53:56Z",
   "homeTeam": {
    "id": 349,
    "name": "Ipswich Town FC",
@@ -10873,8 +10873,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -10946,7 +10946,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11469,
+    "name": "Darren England",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
