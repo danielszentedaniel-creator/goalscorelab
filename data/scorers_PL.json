@@ -32,37 +32,6 @@
  },
  {
   "player": {
-   "id": 7839,
-   "name": "Dominic Calvert-Lewin",
-   "firstName": "Dominic",
-   "lastName": "Calvert-Lewin",
-   "dateOfBirth": "1997-03-16",
-   "nationality": "England",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:44Z"
-  },
-  "team": {
-   "id": 341,
-   "name": "Leeds United FC",
-   "shortName": "Leeds United",
-   "tla": "LEE",
-   "crest": "https://crests.football-data.org/341.png",
-   "address": "Elland Road Leeds LS11 0ES",
-   "website": "http://www.leedsunited.com",
-   "founded": 1904,
-   "clubColors": "White / Blue",
-   "venue": "Elland Road",
-   "lastUpdated": "2022-02-10T19:27:14Z"
-  },
-  "playedMatches": 16,
-  "goals": 9,
-  "assists": 2,
-  "penalties": 1
- },
- {
-  "player": {
    "id": 152515,
    "name": "Nicolas Jackson",
    "firstName": "Nicolas",
@@ -87,10 +56,41 @@
    "venue": "Villa Park",
    "lastUpdated": "2022-04-03T16:22:14Z"
   },
-  "playedMatches": 15,
-  "goals": 9,
+  "playedMatches": 16,
+  "goals": 10,
   "assists": 1,
   "penalties": null
+ },
+ {
+  "player": {
+   "id": 7839,
+   "name": "Dominic Calvert-Lewin",
+   "firstName": "Dominic",
+   "lastName": "Calvert-Lewin",
+   "dateOfBirth": "1997-03-16",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:44Z"
+  },
+  "team": {
+   "id": 341,
+   "name": "Leeds United FC",
+   "shortName": "Leeds United",
+   "tla": "LEE",
+   "crest": "https://crests.football-data.org/341.png",
+   "address": "Elland Road Leeds LS11 0ES",
+   "website": "http://www.leedsunited.com",
+   "founded": 1904,
+   "clubColors": "White / Blue",
+   "venue": "Elland Road",
+   "lastUpdated": "2022-02-10T19:27:14Z"
+  },
+  "playedMatches": 17,
+  "goals": 9,
+  "assists": 2,
+  "penalties": 1
  },
  {
   "player": {
@@ -180,7 +180,7 @@
    "venue": "Goodison Park",
    "lastUpdated": "2022-02-10T19:47:42Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 7,
   "assists": 2,
   "penalties": null
@@ -211,7 +211,7 @@
    "venue": "Anfield",
    "lastUpdated": "2022-02-10T19:30:22Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 7,
   "assists": null,
   "penalties": null
@@ -335,7 +335,7 @@
    "venue": "Vitality Stadium",
    "lastUpdated": "2024-08-29T08:54:34Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 6,
   "assists": 1,
   "penalties": null
@@ -397,7 +397,7 @@
    "venue": "The American Express Community Stadium",
    "lastUpdated": "2024-07-29T17:18:23Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 6,
   "assists": 4,
   "penalties": 2
@@ -428,7 +428,7 @@
    "venue": "Vitality Stadium",
    "lastUpdated": "2024-08-29T08:54:34Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 6,
   "assists": 5,
   "penalties": null
@@ -490,9 +490,40 @@
    "venue": "Griffin Park",
    "lastUpdated": "2022-04-03T16:24:00Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 5,
   "assists": 1,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 190851,
+   "name": "Jack Hinshelwood",
+   "firstName": "Jack",
+   "lastName": "Hinshelwood",
+   "dateOfBirth": "2005-04-11",
+   "nationality": "England",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:43Z"
+  },
+  "team": {
+   "id": 397,
+   "name": "Brighton & Hove Albion FC",
+   "shortName": "Brighton Hove",
+   "tla": "BHA",
+   "crest": "https://crests.football-data.org/397.png",
+   "address": "44 North Road Brighton & Hove BN1 1YR",
+   "website": "http://www.seagulls.co.uk",
+   "founded": 1898,
+   "clubColors": "Blue / White",
+   "venue": "The American Express Community Stadium",
+   "lastUpdated": "2024-07-29T17:18:23Z"
+  },
+  "playedMatches": 12,
+  "goals": 5,
+  "assists": null,
   "penalties": null
  },
  {
@@ -621,6 +652,68 @@
  },
  {
   "player": {
+   "id": 264300,
+   "name": "Charalampos Kostoulas",
+   "firstName": "Charalampos",
+   "lastName": "Kostoulas",
+   "dateOfBirth": "2007-05-30",
+   "nationality": "Greece",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-03-31T09:41:44Z"
+  },
+  "team": {
+   "id": 397,
+   "name": "Brighton & Hove Albion FC",
+   "shortName": "Brighton Hove",
+   "tla": "BHA",
+   "crest": "https://crests.football-data.org/397.png",
+   "address": "44 North Road Brighton & Hove BN1 1YR",
+   "website": "http://www.seagulls.co.uk",
+   "founded": 1898,
+   "clubColors": "Blue / White",
+   "venue": "The American Express Community Stadium",
+   "lastUpdated": "2024-07-29T17:18:23Z"
+  },
+  "playedMatches": 17,
+  "goals": 5,
+  "assists": 2,
+  "penalties": null
+ },
+ {
+  "player": {
+   "id": 3992,
+   "name": "James Maddison",
+   "firstName": "James",
+   "lastName": "Maddison",
+   "dateOfBirth": "1996-11-23",
+   "nationality": "England",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:42Z"
+  },
+  "team": {
+   "id": 73,
+   "name": "Tottenham Hotspur FC",
+   "shortName": "Tottenham",
+   "tla": "TOT",
+   "crest": "https://crests.football-data.org/73.png",
+   "address": "Bill Nicholson Way, 748 High Road London N17 0AP",
+   "website": "http://www.tottenhamhotspur.com",
+   "founded": 1882,
+   "clubColors": "Navy Blue / White",
+   "venue": "Tottenham Hotspur Stadium",
+   "lastUpdated": "2024-05-11T21:39:03Z"
+  },
+  "playedMatches": 14,
+  "goals": 5,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 641,
    "name": "Jean-Philippe Mateta",
    "firstName": "Jean-Philippe",
@@ -676,7 +769,7 @@
    "venue": "Goodison Park",
    "lastUpdated": "2022-02-10T19:47:42Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 4,
   "assists": 1,
   "penalties": null
@@ -769,7 +862,7 @@
    "venue": "Griffin Park",
    "lastUpdated": "2022-04-03T16:24:00Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 4,
   "assists": null,
   "penalties": null
@@ -800,115 +893,22 @@
    "venue": "Kingston Communications Stadium",
    "lastUpdated": "2022-02-22T14:19:00Z"
   },
-  "playedMatches": 15,
-  "goals": 4,
-  "assists": 3,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 264300,
-   "name": "Charalampos Kostoulas",
-   "firstName": "Charalampos",
-   "lastName": "Kostoulas",
-   "dateOfBirth": "2007-05-30",
-   "nationality": "Greece",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-03-31T09:41:44Z"
-  },
-  "team": {
-   "id": 397,
-   "name": "Brighton & Hove Albion FC",
-   "shortName": "Brighton Hove",
-   "tla": "BHA",
-   "crest": "https://crests.football-data.org/397.png",
-   "address": "44 North Road Brighton & Hove BN1 1YR",
-   "website": "http://www.seagulls.co.uk",
-   "founded": 1898,
-   "clubColors": "Blue / White",
-   "venue": "The American Express Community Stadium",
-   "lastUpdated": "2024-07-29T17:18:23Z"
-  },
-  "playedMatches": 16,
-  "goals": 4,
-  "assists": 2,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 16058,
-   "name": "Noah Okafor",
-   "firstName": "Noah",
-   "lastName": "Okafor",
-   "dateOfBirth": "2000-05-24",
-   "nationality": "Switzerland",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:32Z"
-  },
-  "team": {
-   "id": 341,
-   "name": "Leeds United FC",
-   "shortName": "Leeds United",
-   "tla": "LEE",
-   "crest": "https://crests.football-data.org/341.png",
-   "address": "Elland Road Leeds LS11 0ES",
-   "website": "http://www.leedsunited.com",
-   "founded": 1904,
-   "clubColors": "White / Blue",
-   "venue": "Elland Road",
-   "lastUpdated": "2022-02-10T19:27:14Z"
-  },
-  "playedMatches": 13,
-  "goals": 4,
-  "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 114123,
-   "name": "Jack Rudoni",
-   "firstName": "Jack",
-   "lastName": "Rudoni",
-   "dateOfBirth": "2001-06-14",
-   "nationality": "England",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:44Z"
-  },
-  "team": {
-   "id": 1076,
-   "name": "Coventry City FC",
-   "shortName": "Coventry City",
-   "tla": "COV",
-   "crest": "https://crests.football-data.org/1076.png",
-   "address": " Judds Lane Coventry CV6 6GE",
-   "website": "http://www.ccfc.co.uk",
-   "founded": 1883,
-   "clubColors": "Sky Blue / White",
-   "venue": "Coventry Building Society Arena",
-   "lastUpdated": "2026-09-30T17:18:48Z"
-  },
   "playedMatches": 16,
   "goals": 4,
   "assists": 3,
-  "penalties": 2
+  "penalties": null
  },
  {
   "player": {
-   "id": 178951,
-   "name": "Diego Gómez",
-   "firstName": "Diego",
-   "lastName": "Gómez",
-   "dateOfBirth": "2003-03-27",
-   "nationality": "Paraguay",
+   "id": 145613,
+   "name": "Yasin Ayari",
+   "firstName": "Yasin",
+   "lastName": "Ayari",
+   "dateOfBirth": "2003-10-06",
+   "nationality": "Sweden",
    "section": "Midfield",
    "position": null,
-   "shirtNumber": null,
+   "shirtNumber": 26,
    "lastUpdated": "2026-06-01T11:16:31Z"
   },
   "team": {
@@ -926,7 +926,7 @@
   },
   "playedMatches": 16,
   "goals": 4,
-  "assists": 4,
+  "assists": 1,
   "penalties": null
  }
 ]

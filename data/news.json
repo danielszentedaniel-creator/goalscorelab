@@ -1,5 +1,89 @@
 [
 {
+"id": "swing-PL-71-2026-12-26",
+"date": "2026-12-26T17:05+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+71
+],
+"hu": "Sunderland kiesési esélye 33%-ról 18%-ra csökkent.",
+"en": "Sunderland's relegation risk has fallen from 33% to 18%.",
+"link": {
+"t": "sunderland"
+}
+},
+{
+"id": "swing-PL-63-2026-12-26",
+"date": "2026-12-26T17:05+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+63
+],
+"hu": "Fulham kiesési esélye 29%-ról 42%-ra nőtt.",
+"en": "Fulham's relegation risk has risen from 29% to 42%.",
+"link": {
+"t": "fulham"
+}
+},
+{
+"id": "goals-PL-3992-5",
+"date": "2026-12-26T17:05+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+73
+],
+"hu": "James Maddison (Tottenham) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "James Maddison (Tottenham) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "tottenham"
+}
+},
+{
+"id": "goals-PL-264300-5",
+"date": "2026-12-26T17:05+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+397
+],
+"hu": "Charalampos Kostoulas (Brighton Hove) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Charalampos Kostoulas (Brighton Hove) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "brighton"
+}
+},
+{
+"id": "goals-PL-190851-5",
+"date": "2026-12-26T17:05+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+397
+],
+"hu": "Jack Hinshelwood (Brighton Hove) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Jack Hinshelwood (Brighton Hove) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "brighton"
+}
+},
+{
+"id": "goals-PL-152515-10",
+"date": "2026-12-26T17:05+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+58
+],
+"hu": "Nicolas Jackson (Aston Villa) elérte a 10. gólját a szezonban, jelenleg 10 gólnál tart.",
+"en": "Nicolas Jackson (Aston Villa) has reached 10 goals this season and now has 10.",
+"link": {
+"t": "aston-villa"
+}
+},
+{
 "id": "morning-2026-12-26",
 "date": "2026-12-26T06:00+01:00",
 "type": "morning",
