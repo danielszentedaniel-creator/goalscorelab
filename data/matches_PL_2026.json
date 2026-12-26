@@ -10916,7 +10916,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-26T17:35:48Z",
+  "lastUpdated": "2026-12-26T18:04:36Z",
   "homeTeam": {
    "id": 322,
    "name": "Hull City AFC",
@@ -11012,7 +11012,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11494,
+    "name": "Stuart Attwell",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
