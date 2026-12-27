@@ -1,5 +1,15 @@
 [
 {
+"id": "evening-2026-12-27",
+"date": "2026-12-27T21:00+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 3 meccs ért véget, összesen 8 gól esett (meccsenként 2,7). A nap legnagyobb győzelme: Coventry City – Chelsea 1–3. A modell 3 meccsből 2 kimenetelét találta el.",
+"en": "3 matches finished with 8 goals in total (2.7 per game). Biggest win: Coventry City 1–3 Chelsea. The model called 2 of 3 outcomes correctly.",
+"link": null
+},
+{
 "id": "rout-PL-66-2026-12-27",
 "date": "2026-12-27T18:38+00:00",
 "type": "table",

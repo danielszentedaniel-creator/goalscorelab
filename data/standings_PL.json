@@ -13,14 +13,14 @@
      "tla": "ARS",
      "crest": "https://crests.football-data.org/57.png"
     },
-    "playedGames": 16,
-    "form": "W,W,D,D,D",
+    "playedGames": 17,
+    "form": "D,W,W,D,D",
     "won": 11,
-    "draw": 4,
+    "draw": 5,
     "lost": 1,
-    "points": 37,
-    "goalsFor": 28,
-    "goalsAgainst": 14,
+    "points": 38,
+    "goalsFor": 29,
+    "goalsAgainst": 15,
     "goalDifference": 14
    },
    {
@@ -349,6 +349,25 @@
    {
     "position": 19,
     "team": {
+     "id": 354,
+     "name": "Crystal Palace FC",
+     "shortName": "Crystal Palace",
+     "tla": "CRY",
+     "crest": "https://crests.football-data.org/354.png"
+    },
+    "playedGames": 17,
+    "form": "D,D,W,D,L",
+    "won": 3,
+    "draw": 4,
+    "lost": 10,
+    "points": 13,
+    "goalsFor": 23,
+    "goalsAgainst": 39,
+    "goalDifference": -16
+   },
+   {
+    "position": 20,
+    "team": {
      "id": 349,
      "name": "Ipswich Town FC",
      "shortName": "Ipswich Town",
@@ -364,25 +383,6 @@
     "goalsFor": 18,
     "goalsAgainst": 35,
     "goalDifference": -17
-   },
-   {
-    "position": 20,
-    "team": {
-     "id": 354,
-     "name": "Crystal Palace FC",
-     "shortName": "Crystal Palace",
-     "tla": "CRY",
-     "crest": "https://crests.football-data.org/354.png"
-    },
-    "playedGames": 16,
-    "form": "D,W,D,L,L",
-    "won": 3,
-    "draw": 3,
-    "lost": 10,
-    "points": 12,
-    "goalsFor": 22,
-    "goalsAgainst": 38,
-    "goalDifference": -16
    }
   ]
  },
@@ -742,14 +742,14 @@
      "tla": "CRY",
      "crest": "https://crests.football-data.org/354.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 2,
-    "draw": 0,
+    "draw": 1,
     "lost": 5,
-    "points": 6,
-    "goalsFor": 11,
-    "goalsAgainst": 17,
+    "points": 7,
+    "goalsFor": 12,
+    "goalsAgainst": 18,
     "goalDifference": -6
    },
    {
@@ -800,6 +800,25 @@
    {
     "position": 2,
     "team": {
+     "id": 57,
+     "name": "Arsenal FC",
+     "shortName": "Arsenal",
+     "tla": "ARS",
+     "crest": "https://crests.football-data.org/57.png"
+    },
+    "playedGames": 9,
+    "form": "",
+    "won": 4,
+    "draw": 4,
+    "lost": 1,
+    "points": 16,
+    "goalsFor": 10,
+    "goalsAgainst": 8,
+    "goalDifference": 2
+   },
+   {
+    "position": 3,
+    "team": {
      "id": 58,
      "name": "Aston Villa FC",
      "shortName": "Aston Villa",
@@ -817,7 +836,7 @@
     "goalDifference": 6
    },
    {
-    "position": 3,
+    "position": 4,
     "team": {
      "id": 64,
      "name": "Liverpool FC",
@@ -834,25 +853,6 @@
     "goalsFor": 12,
     "goalsAgainst": 9,
     "goalDifference": 3
-   },
-   {
-    "position": 4,
-    "team": {
-     "id": 57,
-     "name": "Arsenal FC",
-     "shortName": "Arsenal",
-     "tla": "ARS",
-     "crest": "https://crests.football-data.org/57.png"
-    },
-    "playedGames": 8,
-    "form": "",
-    "won": 4,
-    "draw": 3,
-    "lost": 1,
-    "points": 15,
-    "goalsFor": 9,
-    "goalsAgainst": 7,
-    "goalDifference": 2
    },
    {
     "position": 5,
