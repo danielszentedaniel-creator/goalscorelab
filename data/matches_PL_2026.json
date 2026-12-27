@@ -11044,11 +11044,11 @@
   },
   "id": 560706,
   "utcDate": "2026-12-27T14:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-27T01:32:00Z",
+  "lastUpdated": "2026-12-27T14:49:24Z",
   "homeTeam": {
    "id": 1076,
    "name": "Coventry City FC",
@@ -11064,11 +11064,11 @@
    "crest": "https://crests.football-data.org/61.png"
   },
   "score": {
-   "winner": null,
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    },
    "halfTime": {
     "home": null,
@@ -11144,7 +11144,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11423,
+    "name": "Andy Madley",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
