@@ -11114,7 +11114,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-27T17:13:56Z",
+  "lastUpdated": "2026-12-27T17:22:28Z",
   "homeTeam": {
    "id": 66,
    "name": "Manchester United FC",
@@ -11137,8 +11137,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
