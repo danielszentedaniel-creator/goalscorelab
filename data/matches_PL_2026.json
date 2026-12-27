@@ -11044,11 +11044,11 @@
   },
   "id": 560706,
   "utcDate": "2026-12-27T14:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-27T15:51:16Z",
+  "lastUpdated": "2026-12-27T16:00:52Z",
   "homeTeam": {
    "id": 1076,
    "name": "Coventry City FC",
@@ -11110,11 +11110,11 @@
   },
   "id": 560703,
   "utcDate": "2026-12-27T16:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-27T00:20:30Z",
+  "lastUpdated": "2026-12-27T16:59:00Z",
   "homeTeam": {
    "id": 66,
    "name": "Manchester United FC",
@@ -11130,11 +11130,11 @@
    "crest": "https://crests.football-data.org/351.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
