@@ -11048,7 +11048,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-27T15:18:12Z",
+  "lastUpdated": "2026-12-27T15:51:16Z",
   "homeTeam": {
    "id": 1076,
    "name": "Coventry City FC",
@@ -11067,8 +11067,8 @@
    "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 1
+    "home": 1,
+    "away": 3
    },
    "halfTime": {
     "home": 0,
