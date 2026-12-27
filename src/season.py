@@ -43,7 +43,7 @@ def simulate(code, season_matches, model):
             elif hg < ag: pts[a] += 3
             else: pts[h] += 1; pts[a] += 1
         elif m["status"] not in ("CANCELLED",):
-            remaining.append((m["home"], m["away"], *model.expected(m["home"], m["away"])))
+            remaining.append((m["home"], m["away"], *model.expected(m["home"], m["away"], comp=m["comp"])))
     # Még ki nem írt meccsek (pl. az NB I harmadik köre): semleges pályán számoljuk őket
     unscheduled = 0
     gpp = GAMES_PER_PAIR.get(code)
@@ -52,7 +52,7 @@ def simulate(code, season_matches, model):
         for i, h in enumerate(tl):
             for a in tl[i + 1:]:
                 for _ in range(max(0, gpp - pair_count.get(frozenset((h, a)), 0))):
-                    remaining.append((h, a, *model.expected(h, a, neutral=True)))
+                    remaining.append((h, a, *model.expected(h, a, neutral=True, comp=code)))
                     unscheduled += 1
     if not teams or not remaining:
         return None

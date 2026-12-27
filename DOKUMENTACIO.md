@@ -202,20 +202,35 @@ A hibájuk csak naplóüzenet, az oldal ettől még frissül. Ezeket az üzenete
   - Minden csapatnak van támadóereje és védekezési gyengesége, plusz egy hazai előny, csapatonként is.
   - A régi meccsek súlya feleződik (`half_life` nap).
   - A kevés adatú csapatokat az átlag felé húzza (`prior`).
-  - Fáradtsági levonás, ha egy csapat 3 napon belül már játszott.
+  - Fáradtsági levonás, ha egy csapat 3 napon belül már játszott (`rest_pen`; v37 óta 0, a visszamérésben nem segített).
   - A BL-meccsek összekötik a bajnokságokat.
+  - **v37 (2026-12-27):**
+    - **xG** (`xg_w` = 0,3): a tanulásban a gól 70%-ban, az xG 30%-ban számít. Forrás: `data/match_details/` („Expected Goals”).
+      Ahol nincs xG (NB I), ott lövésekből becsüli (`PSEUDO_XG`: kaput eltaláló lövés 0,21, egyéb lövés 0,07).
+      Az xG a meccs után néhány órával érkezik meg, addig a meccs csak a góljaival számít.
+    - **Sorozatonkénti gólátlag és hazai előny** (`league_k` = 30): a közös érték körül, kevés adatnál ahhoz húzva.
+    - **Feljutók** (`new_shift` = 0,1): támadás 0,9-ről, védekezés 1,1-ről indul. A feljutókat a program a menetrendből
+      ismeri fel (aki a bajnokság előző szezonjában nem szerepelt): `new_teams_index()`.
+    - **Élesítés** (`temp` = 1,05): az 1X2 esélyek enyhe széthúzása, mert a modell a visszamérésben óvatosabb volt a kelleténél.
+    - A modell beállításainak változása napján nem készül „szezonvégi esély változott” hír (`news.py`, `model_changed`).
 - A tipp (`pick`) a legnagyobb valószínűségű kimenetel. A legvalószínűbb pontos eredmény ehhez igazodik.
-  A döntetlen szinte soha nem a legnagyobb esély, ezért **a modell gyakorlatilag soha nem tippel X-et.** Ez ismert, januárban vizsgáljuk.
+  A döntetlen szinte soha nem a legnagyobb esély, ezért **a modell gyakorlatilag soha nem tippel X-et.** Megvizsgálva (2026-12-27):
+  ez nem hiba. A döntetlenre adott esély pontos (jósolt 24,5%, tényleges 23,8%), és a fogadóirodák 312 meccsből egyszer sem tippeltek X-et.
 - Hangolás (`tuning.py`), 90 naponként magától:
   - heti visszamérés,
   - a paraméterrács keresése a meccsek első 75%-án,
   - **csak akkor veszi át** az új beállítást, ha a maradék 25%-on is jobb (logloss).
   - Kézzel: `python src/tuning.py`.
-  - A jelenlegi paraméterek (2026-12-05): half_life 540, prior 8, rho −0,08, team_home_k 20, rest_pen 0,02.
+  - A jelenlegi paraméterek (2026-12-27, kézi frissítés, v37): half_life 365, prior 4, rho −0,08, team_home_k 40, rest_pen 0,
+    xg_w 0,3, league_k 30, new_shift 0,1, temp 1,05. Előtte (2026-12-05): half_life 540, prior 8, rho −0,08, team_home_k 20, rest_pen 0,02.
+  - A v37 visszamérése: saját adat (2618 meccs) logloss 1,0009 → 0,9945, Brier 0,5971 → 0,5924, találat 51,6% → 52,5%.
+    Külső ellenőrzés (football-data.co.uk, 5 nagy bajnokság, 2016/17–2024/25, 16 185 meccs): logloss 0,9866 → 0,9797,
+    találat 52,55% → 53,23%, mind a 9 szezonban és mind az 5 bajnokságban jobb. Fogadóirodák ugyanott: 0,9610 / 54,4%.
+    A mérő programok: a projekt fájljai között, `modell-meres/` mappa.
 - **Szabály:** a modellen csak visszaméréssel igazolt javulás után változtatunk.
 - Szezonvégi esélyek: a hátralévő meccsek 4000-szeri szimulációja, zónák a `config.py`-ban (`ZONES`).
   Az NB I-ben a még ki nem írt harmadik kört semleges pályán számolja.
-- Mérések (ATADAS.md-ben a friss számok): 2026-12-16-án élesben 119 meccs, 43,7% találat, Brier 0,648.
+- Mérések (ATADAS.md-ben a friss számok): 2026-12-27-én élesben 171 meccs, 47,4% találat, Brier 0,618 (még a régi modellel).
   Visszamenőleg ~3000 meccs, 50%, Brier 0,60.
 
 ## 8. A weboldal (`docs/`)

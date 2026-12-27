@@ -1,46 +1,57 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-27",
  "params": {
-  "half_life": 540,
-  "prior": 8,
+  "half_life": 365,
+  "prior": 4,
   "rho": -0.08,
-  "team_home_k": 20.0,
-  "rest_pen": 0.02
+  "team_home_k": 40.0,
+  "rest_pen": 0.0,
+  "xg_w": 0.3,
+  "league_k": 30.0,
+  "new_shift": 0.1,
+  "temp": 1.05
  },
  "adopted": true,
+ "note": "Kézi modellfrissítés (v37): xG, sorozatonkénti gólátlag és hazai előny, feljutók, élesítés. Külső ellenőrzés: 16 185 meccs (5 nagy bajnokság, 2016/17–2024/25), logloss 0,9866 → 0,9797, találat 52,55% → 53,23%, mind a 9 szezonban jobb.",
  "holdout": {
   "new": {
-   "n": 662,
-   "logloss": 0.9605,
-   "brier": 0.5683,
-   "accuracy": 0.5483
+   "n": 784,
+   "logloss": 0.971,
+   "brier": 0.5754,
+   "accuracy": 0.5497
   },
   "previous": {
-   "n": 662,
-   "logloss": 0.9615,
-   "brier": 0.569,
-   "accuracy": 0.5408
+   "n": 784,
+   "logloss": 0.9776,
+   "brier": 0.5802,
+   "accuracy": 0.5383
   },
   "original": {
-   "n": 662,
-   "logloss": 0.9615,
-   "brier": 0.569,
-   "accuracy": 0.5408
+   "n": 784,
+   "logloss": 0.9726,
+   "brier": 0.5768,
+   "accuracy": 0.5459
   }
  },
  "all": {
   "new": {
-   "n": 2336,
-   "logloss": 0.9941,
+   "n": 2618,
+   "logloss": 0.9945,
    "brier": 0.5924,
-   "accuracy": 0.5214
+   "accuracy": 0.5248
+  },
+  "previous": {
+   "n": 2618,
+   "logloss": 1.0009,
+   "brier": 0.5971,
+   "accuracy": 0.5157
   },
   "original": {
-   "n": 2336,
-   "logloss": 0.9962,
-   "brier": 0.5938,
-   "accuracy": 0.5146
+   "n": 2618,
+   "logloss": 0.9951,
+   "brier": 0.593,
+   "accuracy": 0.5256
   }
  },
- "seconds": 53
+ "seconds": 0
 }

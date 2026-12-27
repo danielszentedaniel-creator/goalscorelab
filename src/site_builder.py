@@ -1062,7 +1062,7 @@ def match_page(lang, m, ctx):
     if not fin and m["home"] in model.att and m["away"] in model.att:
         from model import rest_days
         hr, ar = rest_days(ctx["ridx"], m["home"], m["date"]), rest_days(ctx["ridx"], m["away"], m["date"])
-        tops, info["over25"], info["btts"] = model.top_scores(m["home"], m["away"], 5, m.get("stage") == "FINAL", hr, ar)
+        tops, info["over25"], info["btts"] = model.top_scores(m["home"], m["away"], 5, m.get("stage") == "FINAL", hr, ar, comp=m["comp"])
     if fin:
         info["result"] = (m["hg"], m["ag"])
     feat = ctx["featured"].get(m["id"])

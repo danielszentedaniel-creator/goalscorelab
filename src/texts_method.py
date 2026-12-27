@@ -28,6 +28,9 @@ def method(lang, params):
     hl = params.get("half_life", 180)
     team_home = (params.get("team_home_k") or 0) > 0
     rest = (params.get("rest_pen") or 0) > 0
+    xg = (params.get("xg_w") or 0) > 0
+    league = (params.get("league_k") or 0) > 0
+    newc = (params.get("new_shift") or 0) > 0
     sims = f"{SEASON_SIMULATIONS:,}".replace(",", " " if lang == "hu" else ",")
     if lang == "hu":
         home_li = ("<li><b>A hazai pálya előnyét</b> a modell méri, nem mi írjuk be kézzel, és csapatonként is figyelembe veszi: "
@@ -35,19 +38,32 @@ def method(lang, params):
                    "<li><b>A hazai pálya előnyét</b> a modell méri, nem mi írjuk be kézzel.</li>")
         rest_li = ("<li><b>Fáradtság:</b> ha egy csapat 3 napon belül másodszor lép pályára, a modell kicsit rontja az esélyeit.</li>"
                    if rest else "")
+        xg_li = ("<li><b>Nem csak a gólok számítanak:</b> a modell a helyzetek minőségét (xG, várható gól) is figyelembe veszi, "
+                 "mert az jobban mutatja a csapat valódi erejét, mint egy-egy szerencsés vagy peches eredmény. "
+                 "Az NB I-hez nincs xG-adat, ott a lövésekből becsüljük.</li>" if xg else "")
+        league_li = ("<li><b>Minden bajnokság más:</b> a gólátlagot és a hazai pálya előnyét a modell sorozatonként külön is méri.</li>"
+                     if league else "")
+        few_li = ("<li><b>Kevés adatnál óvatosság:</b> egy ritkán szereplő csapatot a modell az átlag felé húz, amíg nincs róla elég adat. "
+                  "A frissen feljutott csapatok az átlagnál kicsit gyengébbről indulnak, mert az első szezonjukban többnyire így teljesítenek.</li>"
+                  if newc else
+                  "<li><b>Kevés adatnál óvatosság:</b> egy feljutott vagy ritkán szereplő csapatot a modell az átlag felé húz, amíg nincs róla elég adat.</li>")
+        blind_li = ("<li>Nem ismeri a kezdőcsapatokat és a játékosok egyéni formáját.</li>" if xg else
+                    "<li>Nem lát xG-t, lövésszámot vagy játékosadatot, csak a végeredményeket és a meccsek időpontját.</li>")
         return ("Hogyan számolunk?",
                 "A GoalScoreLab statisztikai modelljének közérthető leírása: Poisson-modell, szezon-szimuláció, önellenőrzés és nyilvános pontosságmérés.",
                 f"""
 <h1>Hogyan számolunk?</h1>
-<p class="sub">Röviden: a csapatok eddigi góljaiból becsüljük meg, mennyi gól várható a következő meccseken, és ebből számolunk esélyeket.</p>
+<p class="sub">Röviden: a csapatok eddigi {"góljaiból és helyzeteiből" if xg else "góljaiból"} becsüljük meg, mennyi gól várható a következő meccseken, és ebből számolunk esélyeket.</p>
 <div class="prose">
 <h2>1. Támadóerő és védekezés</h2>
 <p>Minden csapatnak két száma van: egy <b>támadóerő</b> (mennyivel lő több gólt az átlagnál) és egy <b>védekezési gyengeség</b> (mennyivel kap többet az átlagnál). Az 1,00 jelenti az átlagos csapatot. Ezeket a számokat a modell az aktuális és az előző szezon összes követett meccséből tanulja meg.</p>
 <ul>
 <li><b>A friss meccsek többet számítanak.</b> Egy meccs súlya {_span_hu(hl)} alatt csökken a felére, így a modell követi a forma változását, de egy-két rossz eredmény miatt nem dobja el a csapatról addig tudottakat.</li>
+{xg_li}
 {home_li}
+{league_li}
 {rest_li}
-<li><b>Kevés adatnál óvatosság:</b> egy feljutott vagy ritkán szereplő csapatot a modell az átlag felé húz, amíg nincs róla elég adat.</li>
+{few_li}
 <li><b>Bajnokságok között is tanul:</b> a Bajnokok Ligájában különböző országok csapatai találkoznak, így a modell a nagy bajnokságok erősségét össze tudja mérni. Az NB I-re ez nem érvényes, mert a követett BL-meccsek között nincs magyar csapat, ezért az NB I csapatait csak egymáshoz méri.</li>
 </ul>
 <h2>2. Egy meccs előrejelzése</h2>
@@ -64,7 +80,7 @@ def method(lang, params):
 <h2>6. Amit a modell nem tud</h2>
 <ul>
 <li>Nem ismeri a sérüléseket, eltiltásokat, edzőváltást vagy a csapatok motivációját.</li>
-<li>Nem lát xG-t, lövésszámot vagy játékosadatot, csak a végeredményeket és a meccsek időpontját.</li>
+{blind_li}
 <li>A foci nagyon véletlenszerű sport: egy 70%-os esély 10-ből 3 alkalommal nem jön be.</li>
 </ul>
 <h2>7. Szövegek és hírek</h2>
@@ -76,19 +92,31 @@ def method(lang, params):
                "sides that consistently do better at home get a bigger home edge.</li>" if team_home else
                "<li><b>Home advantage</b> is measured by the model, not set by hand.</li>")
     rest_li = ("<li><b>Fatigue:</b> when a team plays twice within 3 days, the model trims its chances slightly.</li>" if rest else "")
+    xg_li = ("<li><b>More than goals:</b> the model also uses chance quality (xG, expected goals), which shows a team's real strength "
+             "better than a lucky or unlucky scoreline. There is no xG data for Hungary's NB I, so there we estimate it from shots.</li>" if xg else "")
+    league_li = ("<li><b>Every league is different:</b> scoring rates and home advantage are also measured separately for each competition.</li>"
+                 if league else "")
+    few_li = ("<li><b>Caution with little data:</b> rarely seen teams are pulled towards average until there is enough evidence. "
+              "Newly promoted teams start slightly below average, because that is how they usually perform in their first season.</li>"
+              if newc else
+              "<li><b>Caution with little data:</b> promoted or rarely seen teams are pulled towards average until there is enough evidence.</li>")
+    blind_li = ("<li>Line-ups and individual player form.</li>" if xg else
+                "<li>xG, shots or player data – only final scores and match dates.</li>")
     return ("How it works",
             "A plain-language explanation of the GoalScoreLab model: Poisson forecasts, season simulation, self-checking and public accuracy tracking.",
             f"""
 <h1>How it works</h1>
-<p class="sub">In short: we estimate how many goals each team is likely to score from their past results, and turn that into probabilities.</p>
+<p class="sub">In short: we estimate how many goals each team is likely to score from their past {"results and chances" if xg else "results"}, and turn that into probabilities.</p>
 <div class="prose">
 <h2>1. Attack and defence ratings</h2>
 <p>Every team has two numbers: an <b>attack strength</b> (how much more than average it scores) and a <b>defensive weakness</b> (how much more than average it concedes). 1.00 is an average team. The model learns these from every tracked match of the current and the previous season.</p>
 <ul>
 <li><b>Recent matches count more.</b> A match loses half its weight over {_span_en(hl)}, so the model follows changes in form without throwing away what it knows after one or two bad results.</li>
+{xg_li}
 {home_li}
+{league_li}
 {rest_li}
-<li><b>Caution with little data:</b> promoted or rarely seen teams are pulled towards average until there is enough evidence.</li>
+{few_li}
 <li><b>Learning across leagues:</b> Champions League matches connect teams from different countries, so the model can compare the strength of the big leagues. This does not apply to Hungary's NB I: no Hungarian team appears in the tracked Champions League matches, so NB I teams are only rated against each other.</li>
 </ul>
 <h2>2. Forecasting a match</h2>
@@ -105,7 +133,7 @@ def method(lang, params):
 <h2>6. What the model doesn't know</h2>
 <ul>
 <li>Injuries, suspensions, managerial changes or motivation.</li>
-<li>xG, shots or player data – only final scores and match dates.</li>
+{blind_li}
 <li>Football is highly random: a 70% chance fails 3 times out of 10.</li>
 </ul>
 <h2>7. Texts and news</h2>
