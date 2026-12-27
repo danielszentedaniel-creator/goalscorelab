@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 from config import (COMPETITIONS, DATA_DIR, MATCH_PAGE_FUTURE_DAYS, MATCH_PAGE_PAST_DAYS, NAME_FIXES,
                     SHOW_FUTURE_DAYS, SHOW_PAST_DAYS, SITE_DIR)
 from fetch import current_season
-from model import PoissonModel, rest_days, rest_days_index
+from model import PoissonModel, attach_xg, new_teams_index, rest_days, rest_days_index
 from season import simulate
 
 LIVE = {"IN_PLAY", "PAUSED", "LIVE"}
@@ -129,7 +129,8 @@ def main():
     # A modell a nap elejéhez igazodik: egy napon belül csak új eredmény változtat rajta
     model_now = now.replace(hour=0, minute=0, second=0, microsecond=0)
     season_start = f"{current_season(now)}-07-01"
-    matches = load_matches()
+    matches = attach_xg(load_matches())   # xG a modell tanulásához (ahol van részletes adat)
+    new_idx = new_teams_index(matches)     # feljutók szezononként
     # Csak azok a sorozatok jelenjenek meg, amelyekhez van adat (pl. NB I kulcs nélkül rejtve marad)
     present = {m["comp"] for m in matches}
     for code in list(COMPETITIONS):
@@ -146,7 +147,7 @@ def main():
         except Exception as exc:  # hangolási hiba esetén a korábbi paraméterekkel megyünk tovább
             print("Hangolás kihagyva:", exc)
 
-    model = PoissonModel().fit(finished, model_now)
+    model = PoissonModel().fit(finished, model_now, new_teams=new_idx)
     ridx = rest_days_index(matches)
     rest = lambda m: (rest_days(ridx, m["home"], m["date"]), rest_days(ridx, m["away"], m["date"]))
     teams = build_teams(matches, season_start)
@@ -158,7 +159,7 @@ def main():
     fin_dates = [f["date"] for f in finished]
     for m in matches:
         if m["status"] in UPCOMING:
-            p = model.predict(m["home"], m["away"], (m["stage"] == "FINAL"), *rest(m))
+            p = model.predict(m["home"], m["away"], (m["stage"] == "FINAL"), *rest(m), comp=m["comp"])
             old_p = {k: v for k, v in hist.get(m["id"], {}).items() if k != "made_at"}
             if old_p != p:
                 p["made_at"] = now.isoformat(timespec="seconds")
@@ -168,11 +169,12 @@ def main():
             key = m["date"][:10]
             if key not in backfill_models:
                 before = [f for f, d in zip(finished, fin_dates) if d < key]
-                backfill_models[key] = (PoissonModel().fit(before, datetime.fromisoformat(key + "T00:00:00+00:00"), iters=25)
+                backfill_models[key] = (PoissonModel().fit(before, datetime.fromisoformat(key + "T00:00:00+00:00"), iters=25,
+                                                             new_teams=new_idx)
                                         if len(before) >= 30 else None)
             bm = backfill_models[key]
             if bm:
-                p = bm.predict(m["home"], m["away"], (m["stage"] == "FINAL"), *rest(m))
+                p = bm.predict(m["home"], m["away"], (m["stage"] == "FINAL"), *rest(m), comp=m["comp"])
                 p["made_at"] = m["date"]
                 p["backfilled"] = True
                 hist[m["id"]] = p

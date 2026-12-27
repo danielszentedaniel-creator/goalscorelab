@@ -1,6 +1,6 @@
 # GoalScoreLab – átadás új beszélgetéshez
 
-Állapot: 2026. december 19. Ezt a fájlt az új Claude-beszélgetés elején kell elolvastatni
+Állapot: 2026. december 27. Ezt a fájlt az új Claude-beszélgetés elején kell elolvastatni
 („Olvasd el a github.com/danielszentedaniel-creator/goalscorelab repó ATADAS.md és TERVEK.md fájlját”).
 **Teljes műszaki leírás és újraépítési útmutató: `DOKUMENTACIO.md`** (minden rész működése, adatfájlok, titkok, hibaelhárítás).
 
@@ -14,7 +14,8 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v36** (cikk: Newcastle–Manchester City előzetes, dec. 26. 21:00, Reels-videóval; kiejtési szótár bővítése; 2026-12-23).
+- Az utolsó kiadott csomag: **v37** (modellfrissítés: xG, sorozatonkénti gólátlag és hazai előny, feljutók, élesítés; 2026-12-27).
+  Előtte **v36** (cikk: Newcastle–Manchester City előzetes, dec. 26. 21:00, Reels-videóval; kiejtési szótár bővítése; 2026-12-23).
   Előtte **v35** (cikk: Arsenal–Manchester United előzetes, dec. 20., ez hozza az első Reels-videót; kiejtési szótár bővítése;
   doksi: Azure-régió northeurope, hangpróba-terv; kód nem változott; 2026-12-19).
   Előtte **v34** (hangos Reels-videó az „Új cikk” posztokhoz: `src/reels.py`, Azure Speech hang, saját háttérzene; 2026-12-19).
@@ -33,6 +34,8 @@
     meccsrészletek (`src/details.py`, xG is, NB I-ben nincs xG), videók (`src/highlights.py`, csak VERIFIED),
     szorzók (`src/market.py`, csak összehasonlításra). Secret: `HIGHLIGHTLY_API_KEY`. Állapot: `data/hl_state.json`.
 - Modell: Poisson / Dixon–Coles (`src/model.py`), hangolás `data/tuning.json`. Előrejelzés kezdéskor befagy.
+  **v37 óta xG-ből is tanul** (NB I-ben lövésekből becsülve), sorozatonként külön gólátlaggal és hazai előnnyel,
+  a feljutók gyengébbről indulnak. Részletek és mérések: DOKUMENTACIO.md 7. pont.
 - Tartalom: meccsbeszámolók (`src/texts_report.py`), hírek (`src/news.py`), saját cikkek (`cikkek/*.md`, minta: `cikkek/minta.md`).
 - Közösségi tippjáték: Cloudflare Worker `goalscorelab-tips` + D1 (`cloudflare/worker.js`), cím: GitHub változó `TIPS_API_URL`.
 - Facebook/Instagram automatikus posztolás (`src/social.py`): **élesben 2026-12-18 óta** (`META_PAGE_TOKEN` megadva,
@@ -42,6 +45,17 @@
   Részletek: DOKUMENTACIO.md 11/a. **Élesben kipróbálva**: az első videó 2026-12-20-án 10:17-kor rendben kiment (FB + IG Reels). Azure-régió: northeurope.
 - Telegram-poszt (`src/telegram.py`): **nincs beállítva** (nincs `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID`), kikapcsolva.
 - Látogatottság: GoatCounter. Fiókok listája: Claude Doc „GoalScoreLab – fiókok és szolgáltatások”.
+
+## Modellfrissítés (v37, 2026-12-27)
+
+- Visszamérés a saját adaton (2618 meccs): találat 51,6% → 52,5%, Brier 0,597 → 0,592. Idei szezon: 52,7% → 54,0%.
+- Külső ellenőrzés 16 185 korábbi meccsen (5 nagy bajnokság, 9 szezon): 52,6% → 53,2%, mind a 9 szezonban jobb.
+  A fogadóirodák ugyanott 54,4%: a különbség nagyjából harmadát hoztuk be, a többi sérülés-, keret- és piaci információ.
+- Élesben (2026-12-27, még a régi modellel): 171 meccs, 47,4% találat, Brier 0,618. A modell saját esélyei szerint 50,3% volt várható.
+- Döntetlenek: megvizsgálva, nem hiba (jósolt 24,5%, tényleges 23,8%; a fogadóirodák sem tippelnek X-et).
+- A v37 csak a még el nem kezdett meccsek előrejelzését változtatja; a befagyott és a visszamenőleges számok maradnak.
+- **Ellenőrizni kb. február végén** (200+ új éles meccs után): az éles találat és a „Modell vs. fogadóirodák” különbsége csökkent-e.
+- Következő automatikus hangolás: 2027. március vége (90 nap).
 
 ## Mérések (2026-12-16)
 
@@ -92,8 +106,8 @@
 2. **Meglepetés-hírek** a piaci esély figyelembevételével (jóváhagyva, a szorzók stabil működése után).
 3. **Kis csomag** (még „mehet” kell): lábléc „© GoalScoreLab – minden jog fenntartva” + LICENSE; tippjáték: Vissza gomb
    után régi állapot (bfcache → `pageshow`); a privát repó + Cloudflare Pages kimérése (Actions-percek).
-4. **Január közepe: modell-ellenőrzés** – xG beépítése, döntetlenek kezelése, kalibráció; `data/market_report.json`
-   mutatja, merre tér el a modell a piactól bajnokságonként.
+4. ~~Modell-ellenőrzés~~ – kész (v37, 2026-12-27). Következő: február végén éles számok ellenőrzése.
+   További ötletek (csak visszaméréssel): NB I xG-forrás; piaci esély mint külön mérce marad (a modellbe nem kerül).
 5. Később: saját cikkek a tulajdonostól (Claude formázza, fordítja), CS2 ötlet (TERVEK.md), cron-job.org.
 6. Tulajdonos saját teendői: kétlépcsős azonosítás (Gmail, GitHub, Porkbun, Cloudflare, Facebook), Porkbun auto-renew.
 

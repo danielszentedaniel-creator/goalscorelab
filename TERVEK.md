@@ -60,7 +60,17 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
 - **Korlát**: másik eszközről/böngészőből újra lehet tippelni; csalásbiztos változat (becenév,
   bejelentkezés, ranglista) csak később, ha beindul.
 
-## Modell-ellenőrzés (2027. január közepe, kb. 150–200 éles meccsnél)
+## Modell-ellenőrzés (KÉSZ: v37, 2026-12-27)
+
+- Beépítve, visszaméréssel igazolva (saját 2618 + külső 16 185 meccs): xG a tanulásban (30%), sorozatonkénti gólátlag
+  és hazai előny, gyengébbről induló feljutók, enyhe élesítés; rövidebb emlékezet (365 nap) és kisebb átlag felé húzás (4).
+- Mérés: saját adat 51,6% → 52,5%, külső adat 52,6% → 53,2% (9/9 szezonban jobb). Fogadóirodák: 54,4%.
+- Kipróbálva, de nem segített (nem került be): fáradtsági levonás, a rendes játékidő külön kezelése (BL-hosszabbítás),
+  az előző szezon külön leértékelése, bajnokságonkénti átlag felé húzás, gólszám-plafon (nagy különbségű meccsek).
+- Döntetlen: nem kell külön kezelni (az esély pontos; X-tipp a fogadóirodáknál sincs).
+- Következő ellenőrzés: február vége (éles számok). Az alábbi régi jegyzet a kiinduló állapot.
+
+### Kiinduló állapot (2026. december)
 
 - 2026-12-11 állapot: 65 éles meccs, 40% kimenetel-találat (a modell saját esélyei alapján várt: 51%),
   éles Brier 0,676 (egyenletes 1/3-os becslés: 0,667), visszamenőleg (2962 meccs) 50,2% / Brier 0,603.

@@ -5,6 +5,7 @@ nagy változás a szezonvégi esélyekben, sorozatok (győzelmi sorozat, véget 
 heti összefoglaló. Minden hír egyszer készül el (azonosító alapján), és archívumba kerül
 (data/news.json). Az első futás nem árasztja el a rovatot: csak a friss eseményekből ír.
 """
+import json
 from datetime import datetime, timedelta
 
 from config import ZONES
@@ -306,9 +307,14 @@ def update(news, state, matches, hist, featured, pos_by_comp, fhist, teams, now,
     state["leaders"], state["releg"] = leaders, zone_sets
 
     # 4. nagy változás a szezonvégi esélyekben (tegnap -> ma)
+    # Ha a modell beállításai változtak, aznap nem írunk ilyen hírt: az eltérést a modell okozná, nem a meccsek.
+    from model import load_params
+    sig = json.dumps(load_params(), sort_keys=True)
+    if state.get("model_sig") != sig:
+        state["model_sig"], state["model_changed"] = sig, today
     for comp, days in fhist.items():
         ds = sorted(days)
-        if len(ds) < 2 or ds[-1] != today:
+        if len(ds) < 2 or ds[-1] != today or state.get("model_changed") == today:
             continue
         a, b = days[ds[-2]], days[ds[-1]]
         zones = ZONES.get(comp, [])
