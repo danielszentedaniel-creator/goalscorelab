@@ -94,6 +94,37 @@
  },
  {
   "player": {
+   "id": 103125,
+   "name": "João Pedro",
+   "firstName": "",
+   "lastName": "João Pedro",
+   "dateOfBirth": "2001-09-26",
+   "nationality": "Brazil",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:42Z"
+  },
+  "team": {
+   "id": 61,
+   "name": "Chelsea FC",
+   "shortName": "Chelsea",
+   "tla": "CHE",
+   "crest": "https://crests.football-data.org/61.png",
+   "address": "Fulham Road London SW6 1HS",
+   "website": "http://www.chelseafc.com",
+   "founded": 1905,
+   "clubColors": "Royal Blue / White",
+   "venue": "Stamford Bridge",
+   "lastUpdated": "2022-02-10T19:24:40Z"
+  },
+  "playedMatches": 8,
+  "goals": 8,
+  "assists": 3,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 8076,
    "name": "Harvey Barnes",
    "firstName": "Harvey",
@@ -242,9 +273,9 @@
    "venue": "Old Trafford",
    "lastUpdated": "2022-02-10T19:27:46Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 7,
-  "assists": 4,
+  "assists": 5,
   "penalties": 3
  },
  {
@@ -366,9 +397,9 @@
    "venue": "Stamford Bridge",
    "lastUpdated": "2022-02-10T19:24:40Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 6,
-  "assists": 2,
+  "assists": 3,
   "penalties": null
  },
  {
@@ -528,37 +559,6 @@
  },
  {
   "player": {
-   "id": 103125,
-   "name": "João Pedro",
-   "firstName": "",
-   "lastName": "João Pedro",
-   "dateOfBirth": "2001-09-26",
-   "nationality": "Brazil",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:42Z"
-  },
-  "team": {
-   "id": 61,
-   "name": "Chelsea FC",
-   "shortName": "Chelsea",
-   "tla": "CHE",
-   "crest": "https://crests.football-data.org/61.png",
-   "address": "Fulham Road London SW6 1HS",
-   "website": "http://www.chelseafc.com",
-   "founded": 1905,
-   "clubColors": "Royal Blue / White",
-   "venue": "Stamford Bridge",
-   "lastUpdated": "2022-02-10T19:24:40Z"
-  },
-  "playedMatches": 7,
-  "goals": 5,
-  "assists": 3,
-  "penalties": null
- },
- {
-  "player": {
    "id": 133242,
    "name": "Rayan Cherki",
    "firstName": "Rayan",
@@ -614,7 +614,7 @@
    "venue": "Old Trafford",
    "lastUpdated": "2022-02-10T19:27:46Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 5,
   "assists": 1,
   "penalties": null
@@ -645,7 +645,7 @@
    "venue": "The City Ground",
    "lastUpdated": "2022-07-26T17:53:21Z"
   },
-  "playedMatches": 14,
+  "playedMatches": 15,
   "goals": 5,
   "assists": null,
   "penalties": null
@@ -800,9 +800,9 @@
    "venue": "Stamford Bridge",
    "lastUpdated": "2022-02-10T19:24:40Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 4,
-  "assists": 3,
+  "assists": 4,
   "penalties": 1
  },
  {
@@ -831,7 +831,7 @@
    "venue": "The City Ground",
    "lastUpdated": "2022-07-26T17:53:21Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 4,
   "assists": 1,
   "penalties": null
