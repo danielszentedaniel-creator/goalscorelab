@@ -120,15 +120,17 @@ html{scrollbar-gutter:stable}
 <main>
 
 <h1>Hogyan számolunk?</h1>
-<p class="sub">Röviden: a csapatok eddigi góljaiból becsüljük meg, mennyi gól várható a következő meccseken, és ebből számolunk esélyeket.</p>
+<p class="sub">Röviden: a csapatok eddigi góljaiból és helyzeteiből becsüljük meg, mennyi gól várható a következő meccseken, és ebből számolunk esélyeket.</p>
 <div class="prose">
 <h2>1. Támadóerő és védekezés</h2>
 <p>Minden csapatnak két száma van: egy <b>támadóerő</b> (mennyivel lő több gólt az átlagnál) és egy <b>védekezési gyengeség</b> (mennyivel kap többet az átlagnál). Az 1,00 jelenti az átlagos csapatot. Ezeket a számokat a modell az aktuális és az előző szezon összes követett meccséből tanulja meg.</p>
 <ul>
-<li><b>A friss meccsek többet számítanak.</b> Egy meccs súlya kb. másfél év alatt csökken a felére, így a modell követi a forma változását, de egy-két rossz eredmény miatt nem dobja el a csapatról addig tudottakat.</li>
+<li><b>A friss meccsek többet számítanak.</b> Egy meccs súlya kb. egy év alatt csökken a felére, így a modell követi a forma változását, de egy-két rossz eredmény miatt nem dobja el a csapatról addig tudottakat.</li>
+<li><b>Nem csak a gólok számítanak:</b> a modell a helyzetek minőségét (xG, várható gól) is figyelembe veszi, mert az jobban mutatja a csapat valódi erejét, mint egy-egy szerencsés vagy peches eredmény. Az NB I-hez nincs xG-adat, ott a lövésekből becsüljük.</li>
 <li><b>A hazai pálya előnyét</b> a modell méri, nem mi írjuk be kézzel, és csapatonként is figyelembe veszi: akinek otthon tartósan jobban megy, annak nagyobb hazai előnyt számol.</li>
-<li><b>Fáradtság:</b> ha egy csapat 3 napon belül másodszor lép pályára, a modell kicsit rontja az esélyeit.</li>
-<li><b>Kevés adatnál óvatosság:</b> egy feljutott vagy ritkán szereplő csapatot a modell az átlag felé húz, amíg nincs róla elég adat.</li>
+<li><b>Minden bajnokság más:</b> a gólátlagot és a hazai pálya előnyét a modell sorozatonként külön is méri.</li>
+
+<li><b>Kevés adatnál óvatosság:</b> egy ritkán szereplő csapatot a modell az átlag felé húz, amíg nincs róla elég adat. A frissen feljutott csapatok az átlagnál kicsit gyengébbről indulnak, mert az első szezonjukban többnyire így teljesítenek.</li>
 <li><b>Bajnokságok között is tanul:</b> a Bajnokok Ligájában különböző országok csapatai találkoznak, így a modell a nagy bajnokságok erősségét össze tudja mérni. Az NB I-re ez nem érvényes, mert a követett BL-meccsek között nincs magyar csapat, ezért az NB I csapatait csak egymáshoz méri.</li>
 </ul>
 <h2>2. Egy meccs előrejelzése</h2>
@@ -145,7 +147,7 @@ html{scrollbar-gutter:stable}
 <h2>6. Amit a modell nem tud</h2>
 <ul>
 <li>Nem ismeri a sérüléseket, eltiltásokat, edzőváltást vagy a csapatok motivációját.</li>
-<li>Nem lát xG-t, lövésszámot vagy játékosadatot, csak a végeredményeket és a meccsek időpontját.</li>
+<li>Nem ismeri a kezdőcsapatokat és a játékosok egyéni formáját.</li>
 <li>A foci nagyon véletlenszerű sport: egy 70%-os esély 10-ből 3 alkalommal nem jön be.</li>
 </ul>
 <h2>7. Szövegek és hírek</h2>

@@ -120,15 +120,17 @@ html{scrollbar-gutter:stable}
 <main>
 
 <h1>How it works</h1>
-<p class="sub">In short: we estimate how many goals each team is likely to score from their past results, and turn that into probabilities.</p>
+<p class="sub">In short: we estimate how many goals each team is likely to score from their past results and chances, and turn that into probabilities.</p>
 <div class="prose">
 <h2>1. Attack and defence ratings</h2>
 <p>Every team has two numbers: an <b>attack strength</b> (how much more than average it scores) and a <b>defensive weakness</b> (how much more than average it concedes). 1.00 is an average team. The model learns these from every tracked match of the current and the previous season.</p>
 <ul>
-<li><b>Recent matches count more.</b> A match loses half its weight over about a year and a half, so the model follows changes in form without throwing away what it knows after one or two bad results.</li>
+<li><b>Recent matches count more.</b> A match loses half its weight over about a year, so the model follows changes in form without throwing away what it knows after one or two bad results.</li>
+<li><b>More than goals:</b> the model also uses chance quality (xG, expected goals), which shows a team's real strength better than a lucky or unlucky scoreline. There is no xG data for Hungary's NB I, so there we estimate it from shots.</li>
 <li><b>Home advantage</b> is measured by the model rather than set by hand, and it is team-specific: sides that consistently do better at home get a bigger home edge.</li>
-<li><b>Fatigue:</b> when a team plays twice within 3 days, the model trims its chances slightly.</li>
-<li><b>Caution with little data:</b> promoted or rarely seen teams are pulled towards average until there is enough evidence.</li>
+<li><b>Every league is different:</b> scoring rates and home advantage are also measured separately for each competition.</li>
+
+<li><b>Caution with little data:</b> rarely seen teams are pulled towards average until there is enough evidence. Newly promoted teams start slightly below average, because that is how they usually perform in their first season.</li>
 <li><b>Learning across leagues:</b> Champions League matches connect teams from different countries, so the model can compare the strength of the big leagues. This does not apply to Hungary's NB I: no Hungarian team appears in the tracked Champions League matches, so NB I teams are only rated against each other.</li>
 </ul>
 <h2>2. Forecasting a match</h2>
@@ -145,7 +147,7 @@ html{scrollbar-gutter:stable}
 <h2>6. What the model doesn't know</h2>
 <ul>
 <li>Injuries, suspensions, managerial changes or motivation.</li>
-<li>xG, shots or player data – only final scores and match dates.</li>
+<li>Line-ups and individual player form.</li>
 <li>Football is highly random: a 70% chance fails 3 times out of 10.</li>
 </ul>
 <h2>7. Texts and news</h2>

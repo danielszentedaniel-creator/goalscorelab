@@ -11114,7 +11114,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-27T16:59:00Z",
+  "lastUpdated": "2026-12-27T17:13:56Z",
   "homeTeam": {
    "id": 66,
    "name": "Manchester United FC",
@@ -11210,7 +11210,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11520,
+    "name": "Paul Tierney",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
