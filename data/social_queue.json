@@ -1,1 +1,18 @@
-{}
+{
+ "evening-2026-12-27": {
+  "caption": "🌙 Ez történt ma – dec. 27.\n\nCoventry City – Chelsea 1–3 ✅\nMan United – Nottingham Forest 2–0 ✅\nCrystal Palace – Arsenal 1–1 ❌\nA modell 3 meccsből 2 kimenetelt talált el.\n\nBeszámolók és részletek: https://goalscorelab.com\n#foci #GoalScoreLab #PremierLeague",
+  "created": "2026-12-27T23:02+01:00",
+  "expires": "2026-12-28T03:02+01:00",
+  "image": "/social/evening-2026-12-27.jpg",
+  "kind": "evening",
+  "link": "https://goalscorelab.com/",
+  "rows": [
+   560706,
+   560703,
+   560704
+  ],
+  "sub": "dec. 27.",
+  "title": "Ez történt ma",
+  "tries": 0
+ }
+}
