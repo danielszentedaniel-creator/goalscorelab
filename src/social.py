@@ -337,7 +337,7 @@ def _video(k, it, matches, hist, teams):
     try:
         info = reels.build(m, hist.get(m["id"]), matches, teams, OUT / f"{k}.mp4")
         it["video"] = f"/social/{k}.mp4"
-        it["video_info"] = {"seconds": info["seconds"], "slides": info["slides"]}
+        it["video_info"] = {"seconds": info["seconds"], "slides": info["slides"], "voice": info.get("voice")}
         print("Videó elkészült:", k, info["seconds"], "mp")
     except Exception as exc:  # a videó hibája ne állítsa meg a frissítést
         print("Videó kihagyva:", k, exc)
@@ -501,6 +501,8 @@ def _post_video(k, it, state, now, page_id, tok, ig):
             rec["ig"] = _call("POST", f"{ig}/media_publish", {"creation_id": c["id"], "access_token": tok}).get("id")
             rec["ig_video"] = True
         rec["at"] = now.isoformat(timespec="minutes")
+        if it.get("video_info"):
+            rec["video_info"] = it["video_info"]   # a hangmérés megmarad a state-ben (ellenőrzéshez)
         state["posted"][k] = rec
         print("Videó kiposztolva:", k, "FB" if rec.get("fb") else "", "IG" if rec.get("ig") else "")
         return True

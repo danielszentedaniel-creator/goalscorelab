@@ -14,7 +14,8 @@
 - Feltöltés módja: Claude zip-csomagot ad (`goalscorelab-vNN.zip`, benne `src/`, néha `templates/`, `static/`),
   a tulajdonos a GitHub webes felületén tölti fel (*Add file → Upload files*), majd *Actions → Run workflow*.
   A `.github/workflows/update.yml`-t a GitHub szerkesztőben teljes tartalomcserével frissíti.
-- Az utolsó kiadott csomag: **v37** (modellfrissítés: xG, sorozatonkénti gólátlag és hazai előny, feljutók, élesítés; 2026-12-27).
+- Az utolsó kiadott csomag: **v38** (videók beszédhangjának javítása: `src/reels.py`, `src/social.py`; cikk: Aston Villa–Liverpool előzetes, dec. 30., ez teszteli a javított hangot; 2026-12-28).
+  Előtte **v37** (modellfrissítés: xG, sorozatonkénti gólátlag és hazai előny, feljutók, élesítés; 2026-12-27).
   Előtte **v36** (cikk: Newcastle–Manchester City előzetes, dec. 26. 21:00, Reels-videóval; kiejtési szótár bővítése; 2026-12-23).
   Előtte **v35** (cikk: Arsenal–Manchester United előzetes, dec. 20., ez hozza az első Reels-videót; kiejtési szótár bővítése;
   doksi: Azure-régió northeurope, hangpróba-terv; kód nem változott; 2026-12-19).
@@ -42,7 +43,8 @@
   első poszt 9:42 „Mai meccsek”, FB + IG). Működése: DOKUMENTACIO.md 11. pont.
 - **Hangos videó (v34)**: ha egy cikkhez meccs tartozik, az „Új cikk” poszt Reels-videó (FB + IG), magyar hanggal
   (Azure Speech, Secrets: `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`). Kulcs vagy hiba esetén a régi képes poszt megy. Kiejtés: `data/kiejtes.json`.
-  Részletek: DOKUMENTACIO.md 11/a. **Élesben kipróbálva**: az első videó 2026-12-20-án 10:17-kor rendben kiment (FB + IG Reels). Azure-régió: northeurope.
+  Részletek: DOKUMENTACIO.md 11/a. A Reels-feltöltés működik (2026-12-20, 12-26), **de a két videón nem hallatszott a beszéd, csak a zene** (tulajdonos, 12-27).
+  v38: hangerőmérés mondatonként, néma hangnál képes poszt, beszéd-normalizálás, zene lehalkítása beszéd alatt; mért értékek: `social_state.json` → `video_info.voice`. Azure-régió: northeurope.
 - Telegram-poszt (`src/telegram.py`): **nincs beállítva** (nincs `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID`), kikapcsolva.
 - Látogatottság: GoatCounter. Fiókok listája: Claude Doc „GoalScoreLab – fiókok és szolgáltatások”.
 
