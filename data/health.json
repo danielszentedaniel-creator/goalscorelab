@@ -10,10 +10,13 @@
    "status": "ok"
   },
   "log": {
-   "items": [],
+   "items": [
+    "BL1 most nem frissült, a legutóbbi mentett adattal megyünk tovább: Nem sikerült lekérni: /competitions/BL1/matches?season=2026 (HTTP Error 500: )",
+    "Kimaradt bajnokságok ebben a körben: BL1"
+   ],
    "label": "Kihagyott lépés vagy hibaüzenet a futásban",
-   "since": null,
-   "status": "ok"
+   "since": "2026-12-28T09:51+00:00",
+   "status": "error"
   },
   "missing": {
    "items": [],
