@@ -1,5 +1,17 @@
 [
 {
+"id": "week-2026-12-28",
+"date": "2026-12-28T08:00+00:00",
+"type": "weekly",
+"comp": null,
+"teams": [],
+"hu": "Heti összefoglaló: a modell az elmúlt hét 12 meccséből 6 esetben jól jósolta meg a kimenetelt (50%). A hét legnagyobb meglepetése: Ipswich Town – Brentford 0–0 (a modell szerint 22% esélye volt).",
+"en": "Weekly round-up: the model called 6 of last week's 12 matches correctly (50%). Biggest upset: Ipswich Town 0–0 Brentford (a 22% chance according to the model).",
+"link": {
+"m": "ipswich-town-brentford-2026-12-26"
+}
+},
+{
 "id": "evening-2026-12-27",
 "date": "2026-12-27T21:00+00:00",
 "type": "evening",

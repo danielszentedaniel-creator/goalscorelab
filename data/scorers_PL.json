@@ -187,6 +187,37 @@
  },
  {
   "player": {
+   "id": 171,
+   "name": "Kai Havertz",
+   "firstName": "Kai",
+   "lastName": "Havertz",
+   "dateOfBirth": "1999-06-11",
+   "nationality": "Germany",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:31Z"
+  },
+  "team": {
+   "id": 57,
+   "name": "Arsenal FC",
+   "shortName": "Arsenal",
+   "tla": "ARS",
+   "crest": "https://crests.football-data.org/57.png",
+   "address": "75 Drayton Park London N5 1BU",
+   "website": "http://www.arsenal.com",
+   "founded": 1886,
+   "clubColors": "Red / White",
+   "venue": "Emirates Stadium",
+   "lastUpdated": "2022-02-10T19:48:56Z"
+  },
+  "playedMatches": 17,
+  "goals": 7,
+  "assists": 1,
+  "penalties": 1
+ },
+ {
+  "player": {
    "id": 171995,
    "name": "Thierno Barry",
    "firstName": "Thierno",
@@ -308,37 +339,6 @@
   "goals": 7,
   "assists": 3,
   "penalties": 3
- },
- {
-  "player": {
-   "id": 171,
-   "name": "Kai Havertz",
-   "firstName": "Kai",
-   "lastName": "Havertz",
-   "dateOfBirth": "1999-06-11",
-   "nationality": "Germany",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 57,
-   "name": "Arsenal FC",
-   "shortName": "Arsenal",
-   "tla": "ARS",
-   "crest": "https://crests.football-data.org/57.png",
-   "address": "75 Drayton Park London N5 1BU",
-   "website": "http://www.arsenal.com",
-   "founded": 1886,
-   "clubColors": "Red / White",
-   "venue": "Emirates Stadium",
-   "lastUpdated": "2022-02-10T19:48:56Z"
-  },
-  "playedMatches": 16,
-  "goals": 6,
-  "assists": 1,
-  "penalties": 1
  },
  {
   "player": {
@@ -490,9 +490,9 @@
    "venue": "Emirates Stadium",
    "lastUpdated": "2022-02-10T19:48:56Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 5,
-  "assists": 1,
+  "assists": 2,
   "penalties": 1
  },
  {
