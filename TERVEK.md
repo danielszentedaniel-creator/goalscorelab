@@ -124,6 +124,10 @@ bajnokságban érhető el, ezért a kódnak kezelnie kell a hiányzó mezőket.
   Tamás (Variable `AZURE_SPEECH_VOICE` = `hu-HU-TamasNeural`), és a Reels-nézettség alapján döntünk. Tempó most +6% (`src/reels.py`).
 - Első videó: Arsenal–Manchester United előzetes, 2026-12-20 10:17, FB + IG Reels, hiba nélkül. Második: Newcastle–Manchester City (2026-12-26).
 - Apró javítási ötlet („mehet” kell): a videó tabellaképén mindig látszódjon az éllovas is (most csak a két csapat környéke).
+- **Hiba (2026-12-27):** az első két videón nem volt beszéd, csak zene. A keverés próbahanggal jó volt, a videó hossza szerint
+  jött hang az Azure-tól. v38: nyers PCM, mondatonkénti hangerőmérés (néma → képes poszt), normalizálás, mért értékek a state-ben.
+  A következő videó után a `video_info.voice` értékeiből látszik, mi jött.
+- Képek a videóba (tulajdonos kérése, „mehet” még nincs): szabad licencű Wikimedia Commons játékos-/stadionfotók szerzőmegjelöléssel.
 - Az első éles videó után ellenőrizni: kiejtés (csapat- és játékosnevek → `data/kiejtes.json`), hossz (cél 30–35 mp),
   Facebook szerzői jogi ellenőrzés eredménye, Instagram-elérés a képes posztokhoz képest.
 - Lehetséges bővítés („mehet” kell): videó a kiemelt meccsekhez cikk nélkül is (derbi, rangadó), heti mérleg-videó,

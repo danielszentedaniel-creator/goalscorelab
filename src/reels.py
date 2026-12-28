@@ -12,6 +12,7 @@ Kiejtés: data/kiejtes.json („csapatnevek”: kimondott csapatnév; „kiejtes
 Teszteléshez (csak helyben): REELS_SILENT=1 – hang nélküli videó, Azure-kulcs nélkül.
 """
 import json
+import math
 import os
 import re
 import shutil
@@ -20,6 +21,7 @@ import tempfile
 import urllib.error
 import urllib.request
 import wave
+from array import array
 from datetime import datetime
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -38,7 +40,10 @@ FADE = 0.4            # áttűnés két kép között (mp)
 LEAD = 0.25           # a hang ennyivel a kép után indul
 GAP = 0.55            # szünet a mondat után, mielőtt jön a következő kép
 MUSIC = ROOT / "media" / "hatter.m4a"
-MUSIC_VOL = 0.13
+MUSIC_VOL = 0.12      # zene alapszint; beszéd alatt ennél is halkabb (sidechain-lehalkítás)
+VOICE_PEAK = 0.89     # a beszéd csúcsa normalizálás után (kb. -1 dBFS)
+VOICE_MAX_GAIN = 40.0 # ennél jobban nem erősítünk (a néma hangból ne legyen zaj)
+SILENT_RMS_DB = -50.0 # ennél halkabb mondat = néma, nem posztolunk vele videót
 LEX = DATA_DIR / "kiejtes.json"
 FOOT = "Statisztikai előrejelzés, nem fogadási tanács."
 COMP = {"PL": "Premier League", "CL": "Bajnokok Ligája", "PD": "La Liga", "SA": "Serie A", "BL1": "Bundesliga",
@@ -385,42 +390,75 @@ def ssml(text):
             f"<prosody rate='+6%'>{t}</prosody></voice></speak>")
 
 
+def _level(pcm):
+    """Csúcs- és átlagos hangerő (dBFS) 16 bites mono PCM-ből."""
+    a = array("h")
+    a.frombytes(pcm[: len(pcm) // 2 * 2])
+    if not a:
+        return -120.0, -120.0, 0
+    pk = max(abs(min(a)), abs(max(a)))
+    step = max(1, len(a) // 200000)          # mintavétel a gyorsaságért
+    sm = sum(x * x for x in a[::step]) / len(a[::step])
+    db = lambda v: round(20 * math.log10(v / 32768), 1) if v > 0 else -120.0
+    return db(pk), db(math.sqrt(sm)), pk
+
+
+def _gain(pcm, g):
+    a = array("h")
+    a.frombytes(pcm[: len(pcm) // 2 * 2])
+    for i, x in enumerate(a):
+        a[i] = max(-32767, min(32767, int(x * g)))
+    return a.tobytes()
+
+
 def tts(text, path):
-    """Egy mondatcsoport felolvasása WAV-ba (48 kHz, 16 bit, mono). Visszaad: hossz mp-ben."""
+    """Egy mondatcsoport felolvasása nyers PCM-be (48 kHz, 16 bit, mono), hangerő-ellenőrzéssel és normalizálással.
+    Visszaad: (hossz mp-ben, mérési adatok). Néma vagy hibás hang esetén kivételt dob (a poszt akkor képpel megy)."""
+    sr = 48000
     if SILENT:
-        n = int(48000 * max(2.5, len(text) / 16.0))
-        with wave.open(str(path), "wb") as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(48000)
-            w.writeframes(b"\0\0" * n)
-        return n / 48000
+        n = int(sr * max(2.5, len(text) / 16.0))
+        path.write_bytes(b"\0\0" * n)
+        return n / sr, {"silent_test": True}
     url = f"https://{REGION}.tts.speech.microsoft.com/cognitiveservices/v1"
     req = urllib.request.Request(url, data=ssml(text).encode("utf-8"), method="POST", headers={
         "Ocp-Apim-Subscription-Key": KEY, "Content-Type": "application/ssml+xml",
-        "X-Microsoft-OutputFormat": "riff-48khz-16bit-mono-pcm", "User-Agent": "goalscorelab"})
+        "X-Microsoft-OutputFormat": "raw-48khz-16bit-mono-pcm", "User-Agent": "goalscorelab"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
-            path.write_bytes(r.read())
+            pcm, ctype = r.read(), r.headers.get("Content-Type", "")
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Azure Speech {e.code}: {e.read().decode('utf-8', 'replace')[:200]}") from None
-    with wave.open(str(path), "rb") as w:
-        return w.getnframes() / w.getframerate()
+    if pcm[:4] == b"RIFF":                    # ha mégis fejléces WAV jönne: a fejléc levágása
+        j = pcm.find(b"data")
+        pcm = pcm[j + 8:] if j >= 0 else pcm[44:]
+    peak_db, rms_db, pk = _level(pcm)
+    info = {"bytes": len(pcm), "sec": round(len(pcm) / 2 / sr, 2), "type": ctype[:40], "peak_db": peak_db,
+            "rms_db": rms_db}
+    if len(pcm) < sr:                         # fél mp-nél rövidebb: hibás válasz
+        raise RuntimeError(f"Azure Speech: túl rövid hang ({info})")
+    if rms_db < SILENT_RMS_DB:
+        raise RuntimeError(f"Azure Speech: néma hang ({info})")
+    g = min(VOICE_MAX_GAIN, VOICE_PEAK * 32767 / pk)
+    if abs(g - 1) > 0.05:
+        pcm = _gain(pcm, g)
+    info["gain"] = round(g, 2)
+    path.write_bytes(pcm)
+    return len(pcm) / 2 / sr, info
 
 
 def _voice_track(parts, starts, total, path):
     """A mondatok egy sávba, a képek kezdéséhez igazítva."""
     sr = 48000
     buf = bytearray(b"\0\0" * int(total * sr))
-    for wav, st in zip(parts, starts):
-        with wave.open(str(wav), "rb") as w:
-            if w.getframerate() != sr or w.getsampwidth() != 2 or w.getnchannels() != 1:
-                raise RuntimeError("váratlan hangformátum")
-            fr = w.readframes(w.getnframes())
+    for raw, st in zip(parts, starts):
+        fr = raw.read_bytes()
         i = int((st + LEAD) * sr) * 2
         fr = fr[: max(0, len(buf) - i)]
         buf[i:i + len(fr)] = fr
     with wave.open(str(path), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
         w.writeframes(bytes(buf))
+    return _level(bytes(buf))[:2]
 
 
 # ---------------------------------------------------------------- összeállítás
@@ -438,18 +476,21 @@ def build(match, pred, matches, teams, out_path):
     sc = script(ctx)
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
-        imgs, wavs, durs = [], [], []
+        imgs, wavs, durs, levels = [], [], [], []
         for i, (kind, data, text) in enumerate(sc):
             img = td / f"s{i}.png"
             _slide(og, kind, data, ctx, i, len(sc), img)
-            wav = td / f"v{i}.wav"
-            ln = tts(text, wav)
+            wav = td / f"v{i}.pcm"
+            ln, lv = tts(text, wav)
+            levels.append(lv)
             imgs.append(img); wavs.append(wav); durs.append(round(LEAD + ln + GAP, 2))
         durs[-1] += 1.2   # a zárókép kicsit tovább marad
         starts = [sum(durs[:i]) for i in range(len(durs))]
         total = sum(durs) + FADE
         voice = td / "voice.wav"
-        _voice_track(wavs, starts, total, voice)
+        vpk, vrms = _voice_track(wavs, starts, total, voice)
+        if not SILENT and vrms < SILENT_RMS_DB:
+            raise RuntimeError(f"a beszédsáv néma (csúcs {vpk} dB, átlag {vrms} dB)")
         cmd = [ff, "-y", "-loglevel", "error"]
         for img, dur in zip(imgs, durs):
             cmd += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur + FADE:.2f}", "-i", str(img)]
@@ -465,9 +506,11 @@ def build(match, pred, matches, teams, out_path):
             last = lab
         fc.append(f"[{last}]format=yuv420p,setsar=1[vout]")
         if have_music:
-            fc.append(f"[{n + 1}:a]volume={MUSIC_VOL},afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5[mus]")
-            fc.append(f"[{n}:a]aformat=channel_layouts=stereo[vo]")
-            fc.append("[vo][mus]amix=inputs=2:duration=first:normalize=0[aout]")
+            fc.append(f"[{n + 1}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={MUSIC_VOL},"
+                      f"afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5[mus]")
+            fc.append(f"[{n}:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[vo][sc]")
+            fc.append("[mus][sc]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[duck]")
+            fc.append("[vo][duck]amix=inputs=2:duration=first:normalize=0[aout]")
         else:
             fc.append(f"[{n}:a]aformat=channel_layouts=stereo[aout]")
         cmd += ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", f"{total:.2f}",
@@ -478,4 +521,5 @@ def build(match, pred, matches, teams, out_path):
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
         if r.returncode != 0 or not out_path.exists():
             raise RuntimeError("ffmpeg: " + (r.stderr or "")[-300:])
-    return {"seconds": round(total, 1), "slides": [k for k, _, _ in sc], "text": " ".join(t for _, _, t in sc)}
+    return {"seconds": round(total, 1), "slides": [k for k, _, _ in sc], "text": " ".join(t for _, _, t in sc),
+            "voice": {"peak_db": vpk, "rms_db": vrms, "parts": levels}}

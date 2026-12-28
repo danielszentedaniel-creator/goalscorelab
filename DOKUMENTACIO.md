@@ -340,7 +340,11 @@ A hibájuk csak naplóüzenet, az oldal ettől még frissül. Ezeket az üzenete
   A szöveget a program írja az adatokból (kb. 500 karakter, 30–40 mp). Minden képhez külön mondat, a kép addig marad, amíg a hang tart.
 - **Kiejtés:** `data/kiejtes.json`. `csapatnevek`: a képen látható név → kimondott alak (az „a/az” névelőt is ez dönti el);
   `kiejtes`: szó → kimondott alak (pl. `"Mbappé": "Embappé"`). Bővíthető, a következő videótól él.
-- **Zene:** `media/hatter.m4a`, halkan (13%) a hang alatt, a végén elhalkul. Ha a fájl hiányzik, zene nélkül készül.
+- **Hangellenőrzés (v38):** az Azure nyers PCM-et küld (`raw-48khz-16bit-mono-pcm`). Minden mondat hangerejét megméri;
+  ha egy mondat néma (átlag −50 dB alatt) vagy fél mp-nél rövidebb, nem készül videó, a poszt képpel megy ki.
+  A beszédet egységes hangerőre (csúcs kb. −1 dB) erősíti. A mért értékek: `social_queue.json` és kiposztolás után
+  `social_state.json` → `posted.<kulcs>.video_info.voice` (`peak_db`, `rms_db`, mondatonként `parts`).
+- **Zene:** `media/hatter.m4a`, halkan (12%) a hang alatt, beszéd közben automatikusan még halkabb (sidechain), a végén elhalkul. Ha a fájl hiányzik, zene nélkül készül.
 - **Menet:** `prepare()` elkészíti a `docs/social/<kulcs>.mp4`-et (a repóba nem kerül) → az oldal kirakása után `post()`:
   Facebook: `{page}/video_reels` start → `rupload.facebook.com` (`file_url` fejléc) → állapot → finish (PUBLISHED);
   Instagram: `{ig}/media` (`media_type=REELS`, `video_url`) → FINISHED (legfeljebb 6 perc) → `media_publish`.
