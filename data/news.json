@@ -1,5 +1,19 @@
 [
 {
+"id": "goals-PL-7839-10",
+"date": "2026-12-29T23:28+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+341
+],
+"hu": "Dominic Calvert-Lewin (Leeds United) elérte a 10. gólját a szezonban, jelenleg 10 gólnál tart.",
+"en": "Dominic Calvert-Lewin (Leeds United) has reached 10 goals this season and now has 10.",
+"link": {
+"t": "leeds-united"
+}
+},
+{
 "id": "evening-2026-12-29",
 "date": "2026-12-29T22:21+00:00",
 "type": "evening",
