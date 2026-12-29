@@ -1,5 +1,15 @@
 [
 {
+"id": "morning-2026-12-29",
+"date": "2026-12-29T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 3 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Man City (54%) idegenben Everton ellen. A legkiegyenlítettebb: Hull City – Leeds United (38% / 30% / 32%).",
+"en": "3 games in the tracked competitions. Biggest favourite of the day: Man City (54%) away at Everton. Closest call: Hull City vs Leeds United (38% / 30% / 32%).",
+"link": null
+},
+{
 "id": "week-2026-12-28",
 "date": "2026-12-28T08:00+00:00",
 "type": "weekly",
