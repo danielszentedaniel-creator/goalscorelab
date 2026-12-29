@@ -1,5 +1,15 @@
 [
 {
+"id": "evening-2026-12-29",
+"date": "2026-12-29T22:21+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 3 meccs ért véget, összesen 7 gól esett (meccsenként 2,3). A nap legnagyobb győzelme: Hull City – Leeds United 0–5. A modell 3 meccsből 0 kimenetelét találta el.",
+"en": "3 matches finished with 7 goals in total (2.3 per game). Biggest win: Hull City 0–5 Leeds United. The model called 0 of 3 outcomes correctly.",
+"link": null
+},
+{
 "id": "swing-PL-341-2026-12-29",
 "date": "2026-12-29T21:50+00:00",
 "type": "forecast",

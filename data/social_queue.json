@@ -1,1 +1,18 @@
-{}
+{
+ "evening-2026-12-29": {
+  "caption": "🌙 Ez történt ma – dec. 29.\n\nHull City – Leeds United 0–5 ❌\nTottenham – Brighton 1–1 ❌\nEverton – Man City 0–0 ❌\nA modell 3 meccsből 0 kimenetelt talált el.\n\nBeszámolók és részletek: https://goalscorelab.com\n#foci #GoalScoreLab #PremierLeague",
+  "created": "2026-12-29T23:21+01:00",
+  "expires": "2026-12-30T03:21+01:00",
+  "image": "/social/evening-2026-12-29.jpg",
+  "kind": "evening",
+  "link": "https://goalscorelab.com/",
+  "rows": [
+   560716,
+   560719,
+   560720
+  ],
+  "sub": "dec. 29.",
+  "title": "Ez történt ma",
+  "tries": 0
+ }
+}
