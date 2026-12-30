@@ -1,5 +1,15 @@
 [
 {
+"id": "morning-2026-12-30",
+"date": "2026-12-30T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 7 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Arsenal (59%) idegenben Fulham ellen. A legkiegyenlítettebb: Aston Villa – Liverpool (39% / 26% / 36%).",
+"en": "7 games in the tracked competitions. Biggest favourite of the day: Arsenal (59%) away at Fulham. Closest call: Aston Villa vs Liverpool (39% / 26% / 36%).",
+"link": null
+},
+{
 "id": "goals-PL-7839-10",
 "date": "2026-12-29T23:28+00:00",
 "type": "scorers",
