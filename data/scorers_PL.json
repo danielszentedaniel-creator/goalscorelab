@@ -87,40 +87,9 @@
    "venue": "Villa Park",
    "lastUpdated": "2022-04-03T16:22:14Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 10,
   "assists": 1,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 103125,
-   "name": "João Pedro",
-   "firstName": "",
-   "lastName": "João Pedro",
-   "dateOfBirth": "2001-09-26",
-   "nationality": "Brazil",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:42Z"
-  },
-  "team": {
-   "id": 61,
-   "name": "Chelsea FC",
-   "shortName": "Chelsea",
-   "tla": "CHE",
-   "crest": "https://crests.football-data.org/61.png",
-   "address": "Fulham Road London SW6 1HS",
-   "website": "http://www.chelseafc.com",
-   "founded": 1905,
-   "clubColors": "Royal Blue / White",
-   "venue": "Stamford Bridge",
-   "lastUpdated": "2022-02-10T19:24:40Z"
-  },
-  "playedMatches": 8,
-  "goals": 8,
-  "assists": 3,
   "penalties": null
  },
  {
@@ -149,10 +118,41 @@
    "venue": "St. James' Park",
    "lastUpdated": "2022-09-28T18:51:07Z"
   },
-  "playedMatches": 17,
-  "goals": 8,
+  "playedMatches": 18,
+  "goals": 9,
   "assists": 3,
   "penalties": 1
+ },
+ {
+  "player": {
+   "id": 103125,
+   "name": "João Pedro",
+   "firstName": "",
+   "lastName": "João Pedro",
+   "dateOfBirth": "2001-09-26",
+   "nationality": "Brazil",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:42Z"
+  },
+  "team": {
+   "id": 61,
+   "name": "Chelsea FC",
+   "shortName": "Chelsea",
+   "tla": "CHE",
+   "crest": "https://crests.football-data.org/61.png",
+   "address": "Fulham Road London SW6 1HS",
+   "website": "http://www.chelseafc.com",
+   "founded": 1905,
+   "clubColors": "Royal Blue / White",
+   "venue": "Stamford Bridge",
+   "lastUpdated": "2022-02-10T19:24:40Z"
+  },
+  "playedMatches": 9,
+  "goals": 8,
+  "assists": 3,
+  "penalties": null
  },
  {
   "player": {
@@ -180,7 +180,7 @@
    "venue": "Villa Park",
    "lastUpdated": "2022-04-03T16:22:14Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 8,
   "assists": null,
   "penalties": null
@@ -211,7 +211,7 @@
    "venue": "Emirates Stadium",
    "lastUpdated": "2022-02-10T19:48:56Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 7,
   "assists": 1,
   "penalties": 1
@@ -273,7 +273,7 @@
    "venue": "Anfield",
    "lastUpdated": "2022-02-10T19:30:22Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 17,
   "goals": 7,
   "assists": null,
   "penalties": null
@@ -304,7 +304,7 @@
    "venue": "Old Trafford",
    "lastUpdated": "2022-02-10T19:27:46Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 7,
   "assists": 5,
   "penalties": 3
@@ -366,7 +366,7 @@
    "venue": "Vitality Stadium",
    "lastUpdated": "2024-08-29T08:54:34Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 6,
   "assists": 1,
   "penalties": null
@@ -397,7 +397,7 @@
    "venue": "Stamford Bridge",
    "lastUpdated": "2022-02-10T19:24:40Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 6,
   "assists": 3,
   "penalties": null
@@ -490,7 +490,7 @@
    "venue": "Vitality Stadium",
    "lastUpdated": "2024-08-29T08:54:34Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 6,
   "assists": 5,
   "penalties": null
@@ -521,7 +521,7 @@
    "venue": "Emirates Stadium",
    "lastUpdated": "2022-02-10T19:48:56Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 5,
   "assists": 2,
   "penalties": 1
@@ -552,7 +552,7 @@
    "venue": "Griffin Park",
    "lastUpdated": "2022-04-03T16:24:00Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 5,
   "assists": 1,
   "penalties": null
@@ -645,9 +645,9 @@
    "venue": "Old Trafford",
    "lastUpdated": "2022-02-10T19:27:46Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 5,
-  "assists": 1,
+  "assists": 2,
   "penalties": null
  },
  {
@@ -676,7 +676,7 @@
    "venue": "The City Ground",
    "lastUpdated": "2022-07-26T17:53:21Z"
   },
-  "playedMatches": 15,
+  "playedMatches": 16,
   "goals": 5,
   "assists": null,
   "penalties": null
@@ -800,7 +800,7 @@
    "venue": "Stamford Bridge",
    "lastUpdated": "2022-02-10T19:24:40Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 4,
   "assists": 4,
   "penalties": 1
@@ -831,7 +831,7 @@
    "venue": "The City Ground",
    "lastUpdated": "2022-07-26T17:53:21Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 4,
   "assists": 1,
   "penalties": null
@@ -862,7 +862,7 @@
    "venue": "Griffin Park",
    "lastUpdated": "2022-04-03T16:24:00Z"
   },
-  "playedMatches": 17,
+  "playedMatches": 18,
   "goals": 4,
   "assists": null,
   "penalties": null

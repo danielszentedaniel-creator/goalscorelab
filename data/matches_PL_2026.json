@@ -11440,11 +11440,11 @@
   },
   "id": 560712,
   "utcDate": "2026-12-30T19:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T00:20:25Z",
+  "lastUpdated": "2026-12-30T19:40:32Z",
   "homeTeam": {
    "id": 63,
    "name": "Fulham FC",
@@ -11460,11 +11460,11 @@
    "crest": "https://crests.football-data.org/57.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -11506,11 +11506,11 @@
   },
   "id": 560713,
   "utcDate": "2026-12-30T19:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T00:20:25Z",
+  "lastUpdated": "2026-12-30T19:40:00Z",
   "homeTeam": {
    "id": 1076,
    "name": "Coventry City FC",
@@ -11526,11 +11526,11 @@
    "crest": "https://crests.football-data.org/402.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -11572,11 +11572,11 @@
   },
   "id": 560715,
   "utcDate": "2026-12-30T19:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T01:32:00Z",
+  "lastUpdated": "2026-12-30T19:40:00Z",
   "homeTeam": {
    "id": 67,
    "name": "Newcastle United FC",
@@ -11592,11 +11592,11 @@
    "crest": "https://crests.football-data.org/351.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -11638,11 +11638,11 @@
   },
   "id": 560717,
   "utcDate": "2026-12-30T19:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T00:20:25Z",
+  "lastUpdated": "2026-12-30T19:40:00Z",
   "homeTeam": {
    "id": 66,
    "name": "Manchester United FC",
@@ -11658,11 +11658,11 @@
    "crest": "https://crests.football-data.org/71.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -11704,11 +11704,11 @@
   },
   "id": 560721,
   "utcDate": "2026-12-30T19:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T00:20:25Z",
+  "lastUpdated": "2026-12-30T19:40:00Z",
   "homeTeam": {
    "id": 354,
    "name": "Crystal Palace FC",
@@ -11724,11 +11724,11 @@
    "crest": "https://crests.football-data.org/bournemouth.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
