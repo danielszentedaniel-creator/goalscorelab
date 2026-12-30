@@ -1,5 +1,21 @@
 [
 {
+"id": "fpre-558465",
+"date": "2026-12-30T11:34+00:00",
+"type": "preview",
+"comp": "SA",
+"teams": [
+109,
+586
+],
+"hu": "Kiemelt meccs érkezik – torinói derbi: Juventus – Torino (jan. 6. 12:30). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up – the Turin derby: Juventus vs Torino (6 Jan, 12:30). Full preview on the match page.",
+"link": {
+"m": "juventus-torino-2027-01-06",
+"kick": "2027-01-06T11:30:00+00:00"
+}
+},
+{
 "id": "morning-2026-12-30",
 "date": "2026-12-30T06:00+01:00",
 "type": "morning",
