@@ -1,5 +1,59 @@
 [
 {
+"id": "swing-PL-64-2026-12-30",
+"date": "2026-12-30T22:32+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+64
+],
+"hu": "Liverpool esélye az első négy helyre 54%-ról 68%-ra nőtt.",
+"en": "Liverpool's top-4 chance has risen from 54% to 68%.",
+"link": {
+"t": "liverpool"
+}
+},
+{
+"id": "swing-PL-58-2026-12-30",
+"date": "2026-12-30T22:32+00:00",
+"type": "forecast",
+"comp": "PL",
+"teams": [
+58
+],
+"hu": "Aston Villa esélye az első négy helyre 20%-ról 8%-ra csökkent.",
+"en": "Aston Villa's top-4 chance has fallen from 20% to 8%.",
+"link": {
+"t": "aston-villa"
+}
+},
+{
+"id": "fpre-560741",
+"date": "2026-12-30T22:32+00:00",
+"type": "preview",
+"comp": "PL",
+"teams": [
+349,
+1076
+],
+"hu": "Kiemelt meccs érkezik: Ipswich Town – Coventry City (jan. 6. 20:30). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up: Ipswich Town vs Coventry City (6 Jan, 20:30). Full preview on the match page.",
+"link": {
+"m": "ipswich-town-coventry-city-2027-01-06",
+"kick": "2027-01-06T19:30:00+00:00"
+}
+},
+{
+"id": "evening-2026-12-30",
+"date": "2026-12-30T22:32+00:00",
+"type": "evening",
+"comp": null,
+"teams": [],
+"hu": "Ma 7 meccs ért véget, összesen 26 gól esett (meccsenként 3,7). A nap legnagyobb győzelme: Ipswich Town – Chelsea 0–4. A modell 7 meccsből 5 kimenetelét találta el.",
+"en": "7 matches finished with 26 goals in total (3.7 per game). Biggest win: Ipswich Town 0–4 Chelsea. The model called 5 of 7 outcomes correctly.",
+"link": null
+},
+{
 "id": "fpre-560733",
 "date": "2026-12-30T20:29+00:00",
 "type": "preview",

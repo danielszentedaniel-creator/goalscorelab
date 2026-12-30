@@ -1,1 +1,21 @@
-{}
+{
+ "evening-2026-12-30": {
+  "caption": "🌙 Ez történt ma – dec. 30.\n\nFulham – Arsenal 1–2 ✅\nCoventry City – Brentford 1–3 ✅\nNewcastle – Nottingham Forest 2–2 ❌\nMan United – Sunderland 2–0 ✅\nCrystal Palace – Bournemouth 0–2 ✅\nAston Villa – Liverpool 2–5 ❌\nA modell 6 meccsből 4 kimenetelt talált el.\n\nBeszámolók és részletek: https://goalscorelab.com\n#foci #GoalScoreLab #PremierLeague",
+  "created": "2026-12-30T23:32+01:00",
+  "expires": "2026-12-31T03:32+01:00",
+  "image": "/social/evening-2026-12-30.jpg",
+  "kind": "evening",
+  "link": "https://goalscorelab.com/",
+  "rows": [
+   560712,
+   560713,
+   560715,
+   560717,
+   560721,
+   560714
+  ],
+  "sub": "dec. 30.",
+  "title": "Ez történt ma",
+  "tries": 0
+ }
+}
