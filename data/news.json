@@ -1,5 +1,21 @@
 [
 {
+"id": "fpre-558468",
+"date": "2026-12-30T14:17+00:00",
+"type": "preview",
+"comp": "SA",
+"teams": [
+5890,
+112
+],
+"hu": "Kiemelt meccs érkezik: Lecce – Parma (jan. 6. 15:00). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up: Lecce vs Parma (6 Jan, 15:00). Full preview on the match page.",
+"link": {
+"m": "lecce-parma-2027-01-06",
+"kick": "2027-01-06T14:00:00+00:00"
+}
+},
+{
 "id": "fpre-558465",
 "date": "2026-12-30T11:34+00:00",
 "type": "preview",
