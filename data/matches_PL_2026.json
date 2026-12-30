@@ -11444,7 +11444,7 @@
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T19:40:32Z",
+  "lastUpdated": "2026-12-30T20:22:40Z",
   "homeTeam": {
    "id": 63,
    "name": "Fulham FC",
@@ -11460,15 +11460,15 @@
    "crest": "https://crests.football-data.org/57.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    }
   },
   "odds": {
@@ -11510,7 +11510,7 @@
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T19:40:00Z",
+  "lastUpdated": "2026-12-30T20:25:52Z",
   "homeTeam": {
    "id": 1076,
    "name": "Coventry City FC",
@@ -11526,15 +11526,15 @@
    "crest": "https://crests.football-data.org/402.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    }
   },
   "odds": {
@@ -11576,7 +11576,7 @@
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T19:40:00Z",
+  "lastUpdated": "2026-12-30T20:24:48Z",
   "homeTeam": {
    "id": 67,
    "name": "Newcastle United FC",
@@ -11592,15 +11592,15 @@
    "crest": "https://crests.football-data.org/351.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
+    "home": 2,
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 0
    }
   },
   "odds": {
@@ -11642,7 +11642,7 @@
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T19:40:00Z",
+  "lastUpdated": "2026-12-30T20:23:44Z",
   "homeTeam": {
    "id": 66,
    "name": "Manchester United FC",
@@ -11665,8 +11665,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
@@ -11708,7 +11708,7 @@
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T19:40:00Z",
+  "lastUpdated": "2026-12-30T20:26:56Z",
   "homeTeam": {
    "id": 354,
    "name": "Crystal Palace FC",
@@ -11770,11 +11770,11 @@
   },
   "id": 560714,
   "utcDate": "2026-12-30T20:15:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T01:32:00Z",
+  "lastUpdated": "2026-12-30T20:26:56Z",
   "homeTeam": {
    "id": 58,
    "name": "Aston Villa FC",
@@ -11790,11 +11790,11 @@
    "crest": "https://crests.football-data.org/64.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -11836,11 +11836,11 @@
   },
   "id": 560718,
   "utcDate": "2026-12-30T20:15:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2026-12-30T00:20:25Z",
+  "lastUpdated": "2026-12-30T20:26:56Z",
   "homeTeam": {
    "id": 349,
    "name": "Ipswich Town FC",
@@ -11856,11 +11856,11 @@
    "crest": "https://crests.football-data.org/61.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,

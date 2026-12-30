@@ -1,5 +1,21 @@
 [
 {
+"id": "fpre-560733",
+"date": "2026-12-30T20:29+00:00",
+"type": "preview",
+"comp": "PL",
+"teams": [
+341,
+65
+],
+"hu": "Kiemelt meccs érkezik: Leeds United – Man City (jan. 6. 21:15). Részletes elemzés a meccsoldalon.",
+"en": "Featured match coming up: Leeds United vs Man City (6 Jan, 21:15). Full preview on the match page.",
+"link": {
+"m": "leeds-united-man-city-2027-01-06",
+"kick": "2027-01-06T20:15:00+00:00"
+}
+},
+{
 "id": "fpre-558468",
 "date": "2026-12-30T14:17+00:00",
 "type": "preview",
