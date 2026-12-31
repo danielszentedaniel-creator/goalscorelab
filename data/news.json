@@ -1,5 +1,33 @@
 [
 {
+"id": "goals-PL-8076-10",
+"date": "2026-12-31T02:25+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+67
+],
+"hu": "Harvey Barnes (Newcastle) elérte a 10. gólját a szezonban, jelenleg 10 gólnál tart.",
+"en": "Harvey Barnes (Newcastle) has reached 10 goals this season and now has 10.",
+"link": {
+"t": "newcastle"
+}
+},
+{
+"id": "goals-PL-114123-5",
+"date": "2026-12-31T02:25+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+1076
+],
+"hu": "Jack Rudoni (Coventry City) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Jack Rudoni (Coventry City) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "coventry-city"
+}
+},
+{
 "id": "swing-PL-64-2026-12-30",
 "date": "2026-12-30T22:32+00:00",
 "type": "forecast",

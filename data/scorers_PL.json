@@ -63,6 +63,37 @@
  },
  {
   "player": {
+   "id": 8076,
+   "name": "Harvey Barnes",
+   "firstName": "Harvey",
+   "lastName": "Barnes",
+   "dateOfBirth": "1997-12-09",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:44Z"
+  },
+  "team": {
+   "id": 67,
+   "name": "Newcastle United FC",
+   "shortName": "Newcastle",
+   "tla": "NEW",
+   "crest": "https://crests.football-data.org/67.png",
+   "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
+   "website": "http://www.nufc.co.uk",
+   "founded": 1881,
+   "clubColors": "Black / White",
+   "venue": "St. James' Park",
+   "lastUpdated": "2022-09-28T18:51:07Z"
+  },
+  "playedMatches": 18,
+  "goals": 10,
+  "assists": 3,
+  "penalties": 1
+ },
+ {
+  "player": {
    "id": 152515,
    "name": "Nicolas Jackson",
    "firstName": "Nicolas",
@@ -94,37 +125,6 @@
  },
  {
   "player": {
-   "id": 8076,
-   "name": "Harvey Barnes",
-   "firstName": "Harvey",
-   "lastName": "Barnes",
-   "dateOfBirth": "1997-12-09",
-   "nationality": "England",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:44Z"
-  },
-  "team": {
-   "id": 67,
-   "name": "Newcastle United FC",
-   "shortName": "Newcastle",
-   "tla": "NEW",
-   "crest": "https://crests.football-data.org/67.png",
-   "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
-   "website": "http://www.nufc.co.uk",
-   "founded": 1881,
-   "clubColors": "Black / White",
-   "venue": "St. James' Park",
-   "lastUpdated": "2022-09-28T18:51:07Z"
-  },
-  "playedMatches": 18,
-  "goals": 9,
-  "assists": 3,
-  "penalties": 1
- },
- {
-  "player": {
    "id": 103125,
    "name": "João Pedro",
    "firstName": "",
@@ -150,9 +150,40 @@
    "lastUpdated": "2022-02-10T19:24:40Z"
   },
   "playedMatches": 9,
-  "goals": 8,
+  "goals": 9,
   "assists": 3,
   "penalties": null
+ },
+ {
+  "player": {
+   "id": 3257,
+   "name": "Bruno Fernandes",
+   "firstName": "",
+   "lastName": "Bruno Fernandes",
+   "dateOfBirth": "1994-09-08",
+   "nationality": "Portugal",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:29Z"
+  },
+  "team": {
+   "id": 66,
+   "name": "Manchester United FC",
+   "shortName": "Man United",
+   "tla": "MUN",
+   "crest": "https://crests.football-data.org/66.png",
+   "address": "Sir Matt Busby Way Manchester M16 0RA",
+   "website": "http://www.manutd.com",
+   "founded": 1878,
+   "clubColors": "Red / White",
+   "venue": "Old Trafford",
+   "lastUpdated": "2022-02-10T19:27:46Z"
+  },
+  "playedMatches": 18,
+  "goals": 8,
+  "assists": 5,
+  "penalties": 3
  },
  {
   "player": {
@@ -213,7 +244,7 @@
   },
   "playedMatches": 18,
   "goals": 7,
-  "assists": 1,
+  "assists": 2,
   "penalties": 1
  },
  {
@@ -249,6 +280,37 @@
  },
  {
   "player": {
+   "id": 82140,
+   "name": "Morgan Rogers",
+   "firstName": "Morgan",
+   "lastName": "Rogers",
+   "dateOfBirth": "2002-07-26",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-12-17T16:33:40Z"
+  },
+  "team": {
+   "id": 61,
+   "name": "Chelsea FC",
+   "shortName": "Chelsea",
+   "tla": "CHE",
+   "crest": "https://crests.football-data.org/61.png",
+   "address": "Fulham Road London SW6 1HS",
+   "website": "http://www.chelseafc.com",
+   "founded": 1905,
+   "clubColors": "Royal Blue / White",
+   "venue": "Stamford Bridge",
+   "lastUpdated": "2022-02-10T19:24:40Z"
+  },
+  "playedMatches": 18,
+  "goals": 7,
+  "assists": 4,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 6486,
    "name": "Alexander Isak",
    "firstName": "Alexander",
@@ -277,37 +339,6 @@
   "goals": 7,
   "assists": null,
   "penalties": null
- },
- {
-  "player": {
-   "id": 3257,
-   "name": "Bruno Fernandes",
-   "firstName": "",
-   "lastName": "Bruno Fernandes",
-   "dateOfBirth": "1994-09-08",
-   "nationality": "Portugal",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-06-01T11:16:29Z"
-  },
-  "team": {
-   "id": 66,
-   "name": "Manchester United FC",
-   "shortName": "Man United",
-   "tla": "MUN",
-   "crest": "https://crests.football-data.org/66.png",
-   "address": "Sir Matt Busby Way Manchester M16 0RA",
-   "website": "http://www.manutd.com",
-   "founded": 1878,
-   "clubColors": "Red / White",
-   "venue": "Old Trafford",
-   "lastUpdated": "2022-02-10T19:27:46Z"
-  },
-  "playedMatches": 18,
-  "goals": 7,
-  "assists": 5,
-  "penalties": 3
  },
  {
   "player": {
@@ -373,37 +404,6 @@
  },
  {
   "player": {
-   "id": 82140,
-   "name": "Morgan Rogers",
-   "firstName": "Morgan",
-   "lastName": "Rogers",
-   "dateOfBirth": "2002-07-26",
-   "nationality": "England",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-12-17T16:33:40Z"
-  },
-  "team": {
-   "id": 61,
-   "name": "Chelsea FC",
-   "shortName": "Chelsea",
-   "tla": "CHE",
-   "crest": "https://crests.football-data.org/61.png",
-   "address": "Fulham Road London SW6 1HS",
-   "website": "http://www.chelseafc.com",
-   "founded": 1905,
-   "clubColors": "Royal Blue / White",
-   "venue": "Stamford Bridge",
-   "lastUpdated": "2022-02-10T19:24:40Z"
-  },
-  "playedMatches": 18,
-  "goals": 6,
-  "assists": 3,
-  "penalties": null
- },
- {
-  "player": {
    "id": 8273,
    "name": "Pascal Groß",
    "firstName": "Pascal",
@@ -432,6 +432,37 @@
   "goals": 6,
   "assists": 5,
   "penalties": 2
+ },
+ {
+  "player": {
+   "id": 151095,
+   "name": "Liam Delap",
+   "firstName": "Liam",
+   "lastName": "Delap",
+   "dateOfBirth": "2003-02-08",
+   "nationality": "England",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:42Z"
+  },
+  "team": {
+   "id": 351,
+   "name": "Nottingham Forest FC",
+   "shortName": "Nottingham",
+   "tla": "NOT",
+   "crest": "https://crests.football-data.org/351.png",
+   "address": "Pavilion Road, West Bridgeford Nottingham NG2 5GJ",
+   "website": "http://www.nottinghamforest.co.uk",
+   "founded": 1865,
+   "clubColors": "Red / White",
+   "venue": "The City Ground",
+   "lastUpdated": "2022-07-26T17:53:21Z"
+  },
+  "playedMatches": 16,
+  "goals": 6,
+  "assists": null,
+  "penalties": null
  },
  {
   "player": {
@@ -652,34 +683,34 @@
  },
  {
   "player": {
-   "id": 151095,
-   "name": "Liam Delap",
-   "firstName": "Liam",
-   "lastName": "Delap",
-   "dateOfBirth": "2003-02-08",
+   "id": 114123,
+   "name": "Jack Rudoni",
+   "firstName": "Jack",
+   "lastName": "Rudoni",
+   "dateOfBirth": "2001-06-14",
    "nationality": "England",
-   "section": "Offence",
+   "section": "Midfield",
    "position": null,
    "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:42Z"
+   "lastUpdated": "2026-07-15T09:25:44Z"
   },
   "team": {
-   "id": 351,
-   "name": "Nottingham Forest FC",
-   "shortName": "Nottingham",
-   "tla": "NOT",
-   "crest": "https://crests.football-data.org/351.png",
-   "address": "Pavilion Road, West Bridgeford Nottingham NG2 5GJ",
-   "website": "http://www.nottinghamforest.co.uk",
-   "founded": 1865,
-   "clubColors": "Red / White",
-   "venue": "The City Ground",
-   "lastUpdated": "2022-07-26T17:53:21Z"
+   "id": 1076,
+   "name": "Coventry City FC",
+   "shortName": "Coventry City",
+   "tla": "COV",
+   "crest": "https://crests.football-data.org/1076.png",
+   "address": " Judds Lane Coventry CV6 6GE",
+   "website": "http://www.ccfc.co.uk",
+   "founded": 1883,
+   "clubColors": "Sky Blue / White",
+   "venue": "Coventry Building Society Arena",
+   "lastUpdated": "2026-09-30T17:18:48Z"
   },
-  "playedMatches": 16,
+  "playedMatches": 18,
   "goals": 5,
-  "assists": null,
-  "penalties": null
+  "assists": 3,
+  "penalties": 2
  },
  {
   "player": {
@@ -838,6 +869,37 @@
  },
  {
   "player": {
+   "id": 4091,
+   "name": "Morgan Gibbs-White",
+   "firstName": "Morgan",
+   "lastName": "Gibbs-White",
+   "dateOfBirth": "2000-01-27",
+   "nationality": "England",
+   "section": "Midfield",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-07-15T09:25:44Z"
+  },
+  "team": {
+   "id": 351,
+   "name": "Nottingham Forest FC",
+   "shortName": "Nottingham",
+   "tla": "NOT",
+   "crest": "https://crests.football-data.org/351.png",
+   "address": "Pavilion Road, West Bridgeford Nottingham NG2 5GJ",
+   "website": "http://www.nottinghamforest.co.uk",
+   "founded": 1865,
+   "clubColors": "Red / White",
+   "venue": "The City Ground",
+   "lastUpdated": "2022-07-26T17:53:21Z"
+  },
+  "playedMatches": 17,
+  "goals": 4,
+  "assists": 4,
+  "penalties": 2
+ },
+ {
+  "player": {
    "id": 123286,
    "name": "Kevin Schade",
    "firstName": "Kevin",
@@ -865,68 +927,6 @@
   "playedMatches": 18,
   "goals": 4,
   "assists": null,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 213072,
-   "name": "Mohamed Belloumi",
-   "firstName": "Mohamed",
-   "lastName": "Belloumi",
-   "dateOfBirth": "2002-06-01",
-   "nationality": "Algeria",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": null,
-   "lastUpdated": "2026-07-15T09:25:44Z"
-  },
-  "team": {
-   "id": 322,
-   "name": "Hull City AFC",
-   "shortName": "Hull City",
-   "tla": "HUL",
-   "crest": "https://crests.football-data.org/322.png",
-   "address": "Walton Street Hull HU3 6HU",
-   "website": "http://www.hullcitytigers.com",
-   "founded": 1904,
-   "clubColors": "Orange / Black",
-   "venue": "Kingston Communications Stadium",
-   "lastUpdated": "2022-02-22T14:19:00Z"
-  },
-  "playedMatches": 17,
-  "goals": 4,
-  "assists": 3,
-  "penalties": null
- },
- {
-  "player": {
-   "id": 145613,
-   "name": "Yasin Ayari",
-   "firstName": "Yasin",
-   "lastName": "Ayari",
-   "dateOfBirth": "2003-10-06",
-   "nationality": "Sweden",
-   "section": "Midfield",
-   "position": null,
-   "shirtNumber": 26,
-   "lastUpdated": "2026-06-01T11:16:31Z"
-  },
-  "team": {
-   "id": 397,
-   "name": "Brighton & Hove Albion FC",
-   "shortName": "Brighton Hove",
-   "tla": "BHA",
-   "crest": "https://crests.football-data.org/397.png",
-   "address": "44 North Road Brighton & Hove BN1 1YR",
-   "website": "http://www.seagulls.co.uk",
-   "founded": 1898,
-   "clubColors": "Blue / White",
-   "venue": "The American Express Community Stadium",
-   "lastUpdated": "2024-07-29T17:18:23Z"
-  },
-  "playedMatches": 17,
-  "goals": 4,
-  "assists": 1,
   "penalties": null
  }
 ]
