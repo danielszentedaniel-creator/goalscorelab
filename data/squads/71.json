@@ -180,6 +180,12 @@
    "position": "Offence",
    "dateOfBirth": "2005-02-09",
    "nationality": "Ivory Coast"
+  },
+  {
+   "name": "Ben Kindon",
+   "position": null,
+   "dateOfBirth": "2007-03-13",
+   "nationality": "England"
   }
  ]
 }
