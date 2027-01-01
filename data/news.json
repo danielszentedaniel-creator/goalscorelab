@@ -1,5 +1,19 @@
 [
 {
+"id": "goals-PL-16058-5",
+"date": "2027-01-01T23:42+00:00",
+"type": "scorers",
+"comp": "PL",
+"teams": [
+341
+],
+"hu": "Noah Okafor (Leeds United) elérte a 5. gólját a szezonban, jelenleg 5 gólnál tart.",
+"en": "Noah Okafor (Leeds United) has reached 5 goals this season and now has 5.",
+"link": {
+"t": "leeds-united"
+}
+},
+{
 "id": "morning-2027-01-01",
 "date": "2027-01-01T06:00+01:00",
 "type": "morning",

@@ -56,9 +56,9 @@
    "venue": "Elland Road",
    "lastUpdated": "2022-02-10T19:27:14Z"
   },
-  "playedMatches": 18,
-  "goals": 10,
-  "assists": 2,
+  "playedMatches": 19,
+  "goals": 11,
+  "assists": 3,
   "penalties": 2
  },
  {
@@ -273,7 +273,7 @@
    "venue": "Goodison Park",
    "lastUpdated": "2022-02-10T19:47:42Z"
   },
-  "playedMatches": 18,
+  "playedMatches": 19,
   "goals": 7,
   "assists": 2,
   "penalties": null
@@ -683,6 +683,37 @@
  },
  {
   "player": {
+   "id": 16058,
+   "name": "Noah Okafor",
+   "firstName": "Noah",
+   "lastName": "Okafor",
+   "dateOfBirth": "2000-05-24",
+   "nationality": "Switzerland",
+   "section": "Offence",
+   "position": null,
+   "shirtNumber": null,
+   "lastUpdated": "2026-06-01T11:16:32Z"
+  },
+  "team": {
+   "id": 341,
+   "name": "Leeds United FC",
+   "shortName": "Leeds United",
+   "tla": "LEE",
+   "crest": "https://crests.football-data.org/341.png",
+   "address": "Elland Road Leeds LS11 0ES",
+   "website": "http://www.leedsunited.com",
+   "founded": 1904,
+   "clubColors": "White / Blue",
+   "venue": "Elland Road",
+   "lastUpdated": "2022-02-10T19:27:14Z"
+  },
+  "playedMatches": 16,
+  "goals": 5,
+  "assists": null,
+  "penalties": null
+ },
+ {
+  "player": {
    "id": 114123,
    "name": "Jack Rudoni",
    "firstName": "Jack",
@@ -800,7 +831,7 @@
    "venue": "Goodison Park",
    "lastUpdated": "2022-02-10T19:47:42Z"
   },
-  "playedMatches": 18,
+  "playedMatches": 19,
   "goals": 4,
   "assists": 1,
   "penalties": null
@@ -897,36 +928,5 @@
   "goals": 4,
   "assists": 4,
   "penalties": 2
- },
- {
-  "player": {
-   "id": 123286,
-   "name": "Kevin Schade",
-   "firstName": "Kevin",
-   "lastName": "Schade",
-   "dateOfBirth": "2001-11-27",
-   "nationality": "Germany",
-   "section": "Offence",
-   "position": null,
-   "shirtNumber": 16,
-   "lastUpdated": "2026-07-15T09:25:43Z"
-  },
-  "team": {
-   "id": 402,
-   "name": "Brentford FC",
-   "shortName": "Brentford",
-   "tla": "BRE",
-   "crest": "https://crests.football-data.org/402.png",
-   "address": "Braemar Road Brentford TW8 0NT",
-   "website": "http://www.brentfordfc.co.uk",
-   "founded": 1889,
-   "clubColors": "Red / White / Black",
-   "venue": "Griffin Park",
-   "lastUpdated": "2022-04-03T16:24:00Z"
-  },
-  "playedMatches": 18,
-  "goals": 4,
-  "assists": null,
-  "penalties": null
  }
 ]
