@@ -1,16 +1,1 @@
-{
- "morning-2027-01-01": {
-  "caption": "⚽ Mai meccsek – jan. 1.\n\n21:00 Leeds United – Everton · modell: hazai győzelem (52%), 1-0\n\nMinden meccs, esélyek és tabellák: https://goalscorelab.com\n\nStatisztikai előrejelzés, nem fogadási tanács.\n#foci #GoalScoreLab #PremierLeague",
-  "created": "2027-01-01T09:37+01:00",
-  "expires": "2027-01-01T13:37+01:00",
-  "image": "/social/morning-2027-01-01.jpg",
-  "kind": "morning",
-  "link": "https://goalscorelab.com/",
-  "rows": [
-   560724
-  ],
-  "sub": "jan. 1.",
-  "title": "Mai meccsek",
-  "tries": 0
- }
-}
+{}
