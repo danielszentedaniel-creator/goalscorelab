@@ -1,5 +1,15 @@
 [
 {
+"id": "morning-2027-01-01",
+"date": "2027-01-01T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 1 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Leeds United (52%) otthon Everton ellen.",
+"en": "1 games in the tracked competitions. Biggest favourite of the day: Leeds United (52%) at home to Everton.",
+"link": null
+},
+{
 "id": "goals-PL-8076-10",
 "date": "2026-12-31T02:25+00:00",
 "type": "scorers",
