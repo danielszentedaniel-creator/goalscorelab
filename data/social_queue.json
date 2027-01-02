@@ -1,1 +1,21 @@
-{}
+{
+ "morning-2027-01-02": {
+  "caption": "⚽ Mai meccsek – jan. 2.\n\n13:30 Brighton – Man United · modell: hazai győzelem (57%), 2-1\n16:00 Brentford – Crystal Palace · modell: hazai győzelem (63%), 2-1\n16:00 Arsenal – Ipswich Town · modell: hazai győzelem (84%), 2-0\n16:00 Sunderland – Hull City · modell: hazai győzelem (37%), 1-0\n21:00 Monaco – Nice · modell: hazai győzelem (55%), 2-1\n21:00 Espanyol – Barcelona · modell: vendéggyőzelem (68%), 0-2\n…és még 15 meccs.\n\nMinden meccs, esélyek és tabellák: https://goalscorelab.com\n\nStatisztikai előrejelzés, nem fogadási tanács.\n#foci #GoalScoreLab #LaLiga #Ligue1 #PremierLeague",
+  "created": "2027-01-02T09:22+01:00",
+  "expires": "2027-01-02T13:22+01:00",
+  "image": "/social/morning-2027-01-02.jpg",
+  "kind": "morning",
+  "link": "https://goalscorelab.com/",
+  "rows": [
+   560730,
+   560723,
+   560725,
+   560726,
+   559590,
+   564805
+  ],
+  "sub": "jan. 2.",
+  "title": "Mai meccsek",
+  "tries": 0
+ }
+}
