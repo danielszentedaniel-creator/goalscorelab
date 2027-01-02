@@ -11289,7 +11289,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 265471,
+    "name": "Carlos Muñiz Muñoz",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {
