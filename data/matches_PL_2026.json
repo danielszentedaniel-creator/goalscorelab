@@ -11968,11 +11968,11 @@
   },
   "id": 560730,
   "utcDate": "2027-01-02T12:30:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T13:22:24Z",
   "homeTeam": {
    "id": 397,
    "name": "Brighton & Hove Albion FC",
@@ -11988,15 +11988,15 @@
    "crest": "https://crests.football-data.org/66.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    }
   },
   "odds": {
@@ -12068,7 +12068,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 81840,
+    "name": "Lewis Smith",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -12127,7 +12134,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11446,
+    "name": "Robert Jones",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -12186,7 +12200,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 213813,
+    "name": "Sam Barrott",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -12245,7 +12266,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11378,
+    "name": "Tony Harrington",
+    "type": "REFEREE",
+    "nationality": "England"
+   }
+  ]
  },
  {
   "area": {
@@ -12304,7 +12332,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 23568,
+    "name": "Jarred Gillett",
+    "type": "REFEREE",
+    "nationality": "Australia"
+   }
+  ]
  },
  {
   "area": {

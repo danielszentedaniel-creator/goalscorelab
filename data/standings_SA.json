@@ -197,6 +197,25 @@
    {
     "position": 11,
     "team": {
+     "id": 104,
+     "name": "Cagliari Calcio",
+     "shortName": "Cagliari",
+     "tla": "CAG",
+     "crest": "https://crests.football-data.org/104.png"
+    },
+    "playedGames": 17,
+    "form": "W,L,D,L,L",
+    "won": 6,
+    "draw": 2,
+    "lost": 9,
+    "points": 20,
+    "goalsFor": 13,
+    "goalsAgainst": 23,
+    "goalDifference": -10
+   },
+   {
+    "position": 12,
+    "team": {
      "id": 586,
      "name": "Torino FC",
      "shortName": "Torino",
@@ -214,7 +233,7 @@
     "goalDifference": -3
    },
    {
-    "position": 12,
+    "position": 13,
     "team": {
      "id": 5911,
      "name": "AC Monza",
@@ -233,25 +252,6 @@
     "goalDifference": -5
    },
    {
-    "position": 13,
-    "team": {
-     "id": 104,
-     "name": "Cagliari Calcio",
-     "shortName": "Cagliari",
-     "tla": "CAG",
-     "crest": "https://crests.football-data.org/104.png"
-    },
-    "playedGames": 16,
-    "form": "L,D,L,L,L",
-    "won": 5,
-    "draw": 2,
-    "lost": 9,
-    "points": 17,
-    "goalsFor": 11,
-    "goalsAgainst": 22,
-    "goalDifference": -11
-   },
-   {
     "position": 14,
     "team": {
      "id": 107,
@@ -260,15 +260,15 @@
      "tla": "GEN",
      "crest": "https://crests.football-data.org/107.png"
     },
-    "playedGames": 16,
-    "form": "L,L,D,L,W",
+    "playedGames": 17,
+    "form": "L,L,L,D,L",
     "won": 5,
     "draw": 2,
-    "lost": 9,
+    "lost": 10,
     "points": 17,
-    "goalsFor": 15,
-    "goalsAgainst": 27,
-    "goalDifference": -12
+    "goalsFor": 16,
+    "goalsAgainst": 29,
+    "goalDifference": -13
    },
    {
     "position": 15,
@@ -584,6 +584,25 @@
    {
     "position": 11,
     "team": {
+     "id": 104,
+     "name": "Cagliari Calcio",
+     "shortName": "Cagliari",
+     "tla": "CAG",
+     "crest": "https://crests.football-data.org/104.png"
+    },
+    "playedGames": 8,
+    "form": "",
+    "won": 3,
+    "draw": 2,
+    "lost": 3,
+    "points": 11,
+    "goalsFor": 5,
+    "goalsAgainst": 6,
+    "goalDifference": -1
+   },
+   {
+    "position": 12,
+    "team": {
      "id": 471,
      "name": "US Sassuolo Calcio",
      "shortName": "Sassuolo",
@@ -601,7 +620,7 @@
     "goalDifference": -3
    },
    {
-    "position": 12,
+    "position": 13,
     "team": {
      "id": 107,
      "name": "Genoa CFC",
@@ -620,7 +639,7 @@
     "goalDifference": -4
    },
    {
-    "position": 13,
+    "position": 14,
     "team": {
      "id": 586,
      "name": "Torino FC",
@@ -639,7 +658,7 @@
     "goalDifference": -3
    },
    {
-    "position": 14,
+    "position": 15,
     "team": {
      "id": 454,
      "name": "Venezia FC",
@@ -658,7 +677,7 @@
     "goalDifference": -6
    },
    {
-    "position": 15,
+    "position": 16,
     "team": {
      "id": 103,
      "name": "Bologna FC 1909",
@@ -675,25 +694,6 @@
     "goalsFor": 8,
     "goalsAgainst": 9,
     "goalDifference": -1
-   },
-   {
-    "position": 16,
-    "team": {
-     "id": 104,
-     "name": "Cagliari Calcio",
-     "shortName": "Cagliari",
-     "tla": "CAG",
-     "crest": "https://crests.football-data.org/104.png"
-    },
-    "playedGames": 7,
-    "form": "",
-    "won": 2,
-    "draw": 2,
-    "lost": 3,
-    "points": 8,
-    "goalsFor": 3,
-    "goalsAgainst": 5,
-    "goalDifference": -2
    },
    {
     "position": 17,
@@ -1091,15 +1091,15 @@
      "tla": "GEN",
      "crest": "https://crests.football-data.org/107.png"
     },
-    "playedGames": 7,
+    "playedGames": 8,
     "form": "",
     "won": 2,
     "draw": 0,
-    "lost": 5,
+    "lost": 6,
     "points": 6,
-    "goalsFor": 5,
-    "goalsAgainst": 13,
-    "goalDifference": -8
+    "goalsFor": 6,
+    "goalsAgainst": 15,
+    "goalDifference": -9
    },
    {
     "position": 18,

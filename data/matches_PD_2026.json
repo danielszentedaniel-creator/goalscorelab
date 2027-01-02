@@ -11255,11 +11255,11 @@
   },
   "id": 564807,
   "utcDate": "2027-01-02T13:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T13:25:04Z",
   "homeTeam": {
    "id": 87,
    "name": "Rayo Vallecano de Madrid",
@@ -11275,11 +11275,11 @@
    "crest": "https://crests.football-data.org/78.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -11355,7 +11355,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 214410,
+    "name": "Alejandro Quintero González",
+    "type": "REFEREE",
+    "nationality": "Spain"
+   }
+  ]
  },
  {
   "area": {

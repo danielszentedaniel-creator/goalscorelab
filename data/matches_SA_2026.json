@@ -10579,7 +10579,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T12:23:44Z",
+  "lastUpdated": "2027-01-02T13:25:36Z",
   "homeTeam": {
    "id": 104,
    "name": "Cagliari Calcio",
@@ -10595,10 +10595,10 @@
    "crest": "https://crests.football-data.org/107.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "halfTime": {
