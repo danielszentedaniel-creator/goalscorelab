@@ -8338,11 +8338,11 @@
   },
   "id": 559587,
   "utcDate": "2027-01-02T16:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 15,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T16:19:28Z",
   "homeTeam": {
    "id": 512,
    "name": "Stade Brestois 29",
@@ -8358,11 +8358,11 @@
    "crest": "https://crests.football-data.org/516.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -8372,7 +8372,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 57042,
+    "name": "Willy Delajod",
+    "type": "REFEREE",
+    "nationality": "France"
+   }
+  ]
  },
  {
   "area": {

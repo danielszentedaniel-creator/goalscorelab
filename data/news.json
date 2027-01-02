@@ -1,5 +1,47 @@
 [
 {
+"id": "swing-SA-99-2027-01-02",
+"date": "2027-01-02T16:20+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+99
+],
+"hu": "Fiorentina kiesési esélye 22%-ról 9%-ra csökkent.",
+"en": "Fiorentina's relegation risk has fallen from 22% to 9%.",
+"link": {
+"t": "fiorentina"
+}
+},
+{
+"id": "swing-SA-110-2027-01-02",
+"date": "2027-01-02T16:20+00:00",
+"type": "forecast",
+"comp": "SA",
+"teams": [
+110
+],
+"hu": "Lazio esélye az első négy helyre 80%-ról 66%-ra csökkent.",
+"en": "Lazio's top-4 chance has fallen from 80% to 66%.",
+"link": {
+"t": "lazio"
+}
+},
+{
+"id": "unb-558478-110",
+"date": "2027-01-02T16:00+00:00",
+"type": "streak",
+"comp": "SA",
+"teams": [
+110
+],
+"hu": "Véget ért Lazio 17 meccses veretlenségi sorozata: Fiorentina ellen kikapott (2–5).",
+"en": "Lazio's 17-match unbeaten run is over after a 2–5 defeat to Fiorentina.",
+"link": {
+"t": "lazio"
+}
+},
+{
 "id": "morning-2027-01-02",
 "date": "2027-01-02T06:00+01:00",
 "type": "morning",

@@ -11325,7 +11325,7 @@
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T15:46:24Z",
+  "lastUpdated": "2027-01-02T16:08:48Z",
   "homeTeam": {
    "id": 88,
    "name": "Levante UD",
@@ -11348,8 +11348,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {

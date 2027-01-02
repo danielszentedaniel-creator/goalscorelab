@@ -12038,7 +12038,7 @@
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T15:46:24Z",
+  "lastUpdated": "2027-01-02T16:17:20Z",
   "homeTeam": {
    "id": 402,
    "name": "Brentford FC",
@@ -12061,8 +12061,8 @@
     "away": 2
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    }
   },
   "odds": {
@@ -12104,7 +12104,7 @@
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T15:46:24Z",
+  "lastUpdated": "2027-01-02T16:17:20Z",
   "homeTeam": {
    "id": 57,
    "name": "Arsenal FC",
@@ -12127,8 +12127,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -12170,7 +12170,7 @@
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T15:46:24Z",
+  "lastUpdated": "2027-01-02T16:17:20Z",
   "homeTeam": {
    "id": 71,
    "name": "Sunderland AFC",
@@ -12186,15 +12186,15 @@
    "crest": "https://crests.football-data.org/322.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
@@ -12236,7 +12236,7 @@
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T15:46:24Z",
+  "lastUpdated": "2027-01-02T16:17:20Z",
   "homeTeam": {
    "id": 64,
    "name": "Liverpool FC",
@@ -12252,15 +12252,15 @@
    "crest": "https://crests.football-data.org/1076.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 1
    }
   },
   "odds": {
@@ -12302,7 +12302,7 @@
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T15:45:52Z",
+  "lastUpdated": "2027-01-02T16:17:52Z",
   "homeTeam": {
    "id": 351,
    "name": "Nottingham Forest FC",
@@ -12325,8 +12325,8 @@
     "away": 0
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    }
   },
   "odds": {
