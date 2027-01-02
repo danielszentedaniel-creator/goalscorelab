@@ -11259,7 +11259,7 @@
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T13:52:48Z",
+  "lastUpdated": "2027-01-02T14:36:32Z",
   "homeTeam": {
    "id": 87,
    "name": "Rayo Vallecano de Madrid",
@@ -11275,11 +11275,11 @@
    "crest": "https://crests.football-data.org/78.png"
   },
   "score": {
-   "winner": "DRAW",
+   "winner": "AWAY_TEAM",
    "duration": "REGULAR",
    "fullTime": {
     "home": 1,
-    "away": 1
+    "away": 2
    },
    "halfTime": {
     "home": 1,

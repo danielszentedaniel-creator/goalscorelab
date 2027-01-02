@@ -10641,11 +10641,11 @@
   },
   "id": 558474,
   "utcDate": "2027-01-02T14:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T14:36:32Z",
   "homeTeam": {
    "id": 586,
    "name": "Torino FC",
@@ -10661,11 +10661,11 @@
    "crest": "https://crests.football-data.org/454.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
     "home": null,
@@ -10707,11 +10707,11 @@
   },
   "id": 558478,
   "utcDate": "2027-01-02T14:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T14:36:32Z",
   "homeTeam": {
    "id": 99,
    "name": "ACF Fiorentina",
@@ -10727,11 +10727,11 @@
    "crest": "https://crests.football-data.org/110.png"
   },
   "score": {
-   "winner": null,
+   "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    },
    "halfTime": {
     "home": null,

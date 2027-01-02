@@ -11968,11 +11968,11 @@
   },
   "id": 560730,
   "utcDate": "2027-01-02T12:30:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T14:04:00Z",
+  "lastUpdated": "2027-01-02T14:29:36Z",
   "homeTeam": {
    "id": 397,
    "name": "Brighton & Hove Albion FC",
@@ -11991,7 +11991,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 3,
+    "home": 4,
     "away": 2
    },
    "halfTime": {
