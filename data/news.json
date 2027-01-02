@@ -1,5 +1,17 @@
 [
 {
+"id": "morning-2027-01-02",
+"date": "2027-01-02T06:00+01:00",
+"type": "morning",
+"comp": null,
+"teams": [],
+"hu": "Ma 21 meccset rendeznek a követett bajnokságokban. A nap legnagyobb esélyese Arsenal (84%) otthon Ipswich Town ellen. A legkiegyenlítettebb: Brest – Marseille (37% / 25% / 38%). Kiemelt meccs: Espanyol – Barcelona (21:00).",
+"en": "21 games in the tracked competitions. Biggest favourite of the day: Arsenal (84%) at home to Ipswich Town. Closest call: Brest vs Marseille (37% / 25% / 38%). Featured: Espanyol vs Barcelona (21:00).",
+"link": {
+"m": "espanyol-barcelona-2027-01-02"
+}
+},
+{
 "id": "goals-PL-16058-5",
 "date": "2027-01-01T23:42+00:00",
 "type": "scorers",
