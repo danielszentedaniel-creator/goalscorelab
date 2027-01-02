@@ -16,10 +16,12 @@
    "status": "ok"
   },
   "missing": {
-   "items": [],
+   "items": [
+    "Nincs eredmény: Leeds United – Everton (PL, 2027.01.01. 21:00, állapot: TIMED)"
+   ],
    "label": "Hiányzó keret vagy eredmény",
-   "since": null,
-   "status": "ok"
+   "since": "2027-01-02T00:18+00:00",
+   "status": "error"
   },
   "news": {
    "items": [
