@@ -1,1 +1,16 @@
-{}
+{
+ "evening-2027-01-01": {
+  "caption": "🌙 Ez történt ma – jan. 1.\n\nLeeds United – Everton 3–1 ✅\nA modell 1 meccsből 1 kimenetelt talált el.\n\nBeszámolók és részletek: https://goalscorelab.com\n#foci #GoalScoreLab #PremierLeague",
+  "created": "2027-01-02T02:25+01:00",
+  "expires": "2027-01-02T06:25+01:00",
+  "image": "/social/evening-2027-01-01.jpg",
+  "kind": "evening",
+  "link": "https://goalscorelab.com/",
+  "rows": [
+   560724
+  ],
+  "sub": "jan. 1.",
+  "title": "Ez történt ma",
+  "tries": 0
+ }
+}
