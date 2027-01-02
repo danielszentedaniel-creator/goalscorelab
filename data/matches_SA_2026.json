@@ -10645,7 +10645,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T14:36:32Z",
+  "lastUpdated": "2027-01-02T15:12:48Z",
   "homeTeam": {
    "id": 586,
    "name": "Torino FC",
@@ -10668,8 +10668,8 @@
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -10711,7 +10711,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T14:36:32Z",
+  "lastUpdated": "2027-01-02T15:12:48Z",
   "homeTeam": {
    "id": 99,
    "name": "ACF Fiorentina",
@@ -10734,8 +10734,8 @@
     "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 1
    }
   },
   "odds": {
@@ -10807,7 +10807,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 10985,
+    "name": "Michael Fabbri",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {

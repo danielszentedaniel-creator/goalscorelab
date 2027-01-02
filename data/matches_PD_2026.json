@@ -11255,11 +11255,11 @@
   },
   "id": 564807,
   "utcDate": "2027-01-02T13:00:00Z",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "matchday": 18,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T14:36:32Z",
+  "lastUpdated": "2027-01-02T15:01:04Z",
   "homeTeam": {
    "id": 87,
    "name": "Rayo Vallecano de Madrid",

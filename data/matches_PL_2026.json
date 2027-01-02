@@ -12034,11 +12034,11 @@
   },
   "id": 560723,
   "utcDate": "2027-01-02T15:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T15:12:16Z",
   "homeTeam": {
    "id": 402,
    "name": "Brentford FC",
@@ -12054,11 +12054,11 @@
    "crest": "https://crests.football-data.org/354.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -12100,11 +12100,11 @@
   },
   "id": 560725,
   "utcDate": "2027-01-02T15:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T15:12:16Z",
   "homeTeam": {
    "id": 57,
    "name": "Arsenal FC",
@@ -12120,11 +12120,11 @@
    "crest": "https://crests.football-data.org/349.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -12166,11 +12166,11 @@
   },
   "id": 560726,
   "utcDate": "2027-01-02T15:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T15:12:16Z",
   "homeTeam": {
    "id": 71,
    "name": "Sunderland AFC",
@@ -12186,11 +12186,11 @@
    "crest": "https://crests.football-data.org/322.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -12232,11 +12232,11 @@
   },
   "id": 560727,
   "utcDate": "2027-01-02T15:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T01:32:00Z",
+  "lastUpdated": "2027-01-02T15:12:16Z",
   "homeTeam": {
    "id": 64,
    "name": "Liverpool FC",
@@ -12252,11 +12252,11 @@
    "crest": "https://crests.football-data.org/1076.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
@@ -12298,11 +12298,11 @@
   },
   "id": 560729,
   "utcDate": "2027-01-02T15:00:00Z",
-  "status": "TIMED",
+  "status": "IN_PLAY",
   "matchday": 19,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T00:20:29Z",
+  "lastUpdated": "2027-01-02T15:12:48Z",
   "homeTeam": {
    "id": 351,
    "name": "Nottingham Forest FC",
@@ -12318,11 +12318,11 @@
    "crest": "https://crests.football-data.org/63.png"
   },
   "score": {
-   "winner": null,
+   "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "halfTime": {
     "home": null,
