@@ -8372,14 +8372,7 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": [
-   {
-    "id": 57042,
-    "name": "Willy Delajod",
-    "type": "REFEREE",
-    "nationality": "France"
-   }
-  ]
+  "referees": []
  },
  {
   "area": {

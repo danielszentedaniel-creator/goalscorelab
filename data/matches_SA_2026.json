@@ -10645,7 +10645,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T15:12:48Z",
+  "lastUpdated": "2027-01-02T15:46:56Z",
   "homeTeam": {
    "id": 586,
    "name": "Torino FC",
@@ -10711,7 +10711,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T15:12:48Z",
+  "lastUpdated": "2027-01-02T15:46:56Z",
   "homeTeam": {
    "id": 99,
    "name": "ACF Fiorentina",
@@ -10730,7 +10730,7 @@
    "winner": "HOME_TEAM",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 2,
+    "home": 5,
     "away": 1
    },
    "halfTime": {
