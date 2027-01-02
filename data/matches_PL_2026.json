@@ -11936,14 +11936,7 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": [
-   {
-    "id": 210717,
-    "name": "Farai Hallam",
-    "type": "REFEREE",
-    "nationality": "England"
-   }
-  ]
+  "referees": []
  },
  {
   "area": {
@@ -12398,14 +12391,7 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": [
-   {
-    "id": 11430,
-    "name": "Simon Hooper",
-    "type": "REFEREE",
-    "nationality": "England"
-   }
-  ]
+  "referees": []
  },
  {
   "area": {
