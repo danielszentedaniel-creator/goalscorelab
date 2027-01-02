@@ -10579,7 +10579,7 @@
   "matchday": 17,
   "stage": "REGULAR_SEASON",
   "group": null,
-  "lastUpdated": "2027-01-02T11:56:00Z",
+  "lastUpdated": "2027-01-02T12:23:44Z",
   "homeTeam": {
    "id": 104,
    "name": "Cagliari Calcio",
@@ -10598,12 +10598,12 @@
    "winner": "DRAW",
    "duration": "REGULAR",
    "fullTime": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "halfTime": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
    }
   },
   "odds": {
@@ -10675,7 +10675,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 283434,
+    "name": "Claudio Allegretta",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {
@@ -10734,7 +10741,14 @@
   "odds": {
    "msg": "Activate Odds-Package in User-Panel to retrieve odds."
   },
-  "referees": []
+  "referees": [
+   {
+    "id": 11002,
+    "name": "Luca Pairetto",
+    "type": "REFEREE",
+    "nationality": "Italy"
+   }
+  ]
  },
  {
   "area": {
